@@ -1,0 +1,470 @@
+{
+ "title": "10 Habits That Quietly Ruin Your Life",
+ "chapters": [
+  {
+   "id": "open",
+   "scene": "drip",
+   "label": null,
+   "lines": [
+    {
+     "t": "Most lives aren't ruined by one big disaster.",
+     "pause": 0.8,
+     "file": "voice/00_00.wav",
+     "dur": 3.171,
+     "start": 2.5
+    },
+    {
+     "t": "They're worn down slowly. One small habit at a time. Like water on stone.",
+     "pause": 1.0,
+     "file": "voice/00_01.wav",
+     "dur": 5.609,
+     "start": 6.791
+    },
+    {
+     "t": "You don't notice it happening. Until one day, you look up... and wonder where the years went.",
+     "pause": 1.0,
+     "file": "voice/00_02.wav",
+     "dur": 5.526,
+     "start": 13.8
+    },
+    {
+     "t": "Here are ten habits that quietly ruin your life. And how to break them.",
+     "big": "Ten quiet habits.",
+     "pause": 1.6,
+     "file": "voice/00_03.wav",
+     "dur": 4.634,
+     "start": 20.726
+    }
+   ],
+   "start": 2.5,
+   "cardEnd": 2.5,
+   "end": 27.6
+  },
+  {
+   "id": "h01",
+   "scene": "screen",
+   "label": "01. The Endless Scroll",
+   "lines": [
+    {
+     "t": "The first thing you touch in the morning. The last thing you see at night.",
+     "pause": 0.6,
+     "file": "voice/01_00.wav",
+     "dur": 4.186,
+     "start": 30.8
+    },
+    {
+     "t": "Every scroll feels like nothing. But an hour a day is more than two full weeks a year.",
+     "pause": 0.8,
+     "file": "voice/01_01.wav",
+     "dur": 5.894,
+     "start": 35.826
+    },
+    {
+     "t": "Your attention is your life. Whatever takes it... is taking your life with it.",
+     "big": "Your attention is your life.",
+     "pause": 0.8,
+     "file": "voice/01_02.wav",
+     "dur": 4.841,
+     "start": 42.84
+    },
+    {
+     "t": "Leave the phone in another room tonight. See how quiet your mind becomes.",
+     "pause": 1.0,
+     "file": "voice/01_03.wav",
+     "dur": 5.028,
+     "start": 48.801
+    }
+   ],
+   "start": 27.6,
+   "cardEnd": 30.8,
+   "end": 55.229
+  },
+  {
+   "id": "h02",
+   "scene": "lanterns",
+   "label": "02. Measuring Yourself Against Others",
+   "lines": [
+    {
+     "t": "You compare your behind the scenes with everyone else's highlight reel.",
+     "pause": 0.6,
+     "file": "voice/02_00.wav",
+     "dur": 4.589,
+     "start": 58.429
+    },
+    {
+     "t": "And you always lose. Because the game is rigged.",
+     "pause": 0.8,
+     "file": "voice/02_01.wav",
+     "dur": 3.307,
+     "start": 63.858
+    },
+    {
+     "t": "Someone will always be richer, younger, further ahead. That will never change.",
+     "pause": 0.6,
+     "file": "voice/02_02.wav",
+     "dur": 5.312,
+     "start": 68.285
+    },
+    {
+     "t": "The only fair comparison is with who you were yesterday.",
+     "pause": 1.0,
+     "file": "voice/02_03.wav",
+     "dur": 3.819,
+     "start": 74.437
+    }
+   ],
+   "start": 55.229,
+   "cardEnd": 58.429,
+   "end": 79.656
+  },
+  {
+   "id": "h03",
+   "scene": "threads",
+   "label": "03. Saying Yes When You Mean No",
+   "lines": [
+    {
+     "t": "Every yes you don't mean is a no to something you do.",
+     "big": "Every yes costs something.",
+     "pause": 0.8,
+     "file": "voice/03_00.wav",
+     "dur": 3.619,
+     "start": 82.856
+    },
+    {
+     "t": "Your time. Your rest. Your own plans, quietly pushed aside to keep someone else comfortable.",
+     "pause": 0.6,
+     "file": "voice/03_01.wav",
+     "dur": 6.129,
+     "start": 87.595
+    },
+    {
+     "t": "People who respect you will respect your boundaries. The rest were only using your silence.",
+     "pause": 0.6,
+     "file": "voice/03_02.wav",
+     "dur": 5.931,
+     "start": 94.564
+    },
+    {
+     "t": "No is a complete sentence.",
+     "pause": 1.0,
+     "file": "voice/03_03.wav",
+     "dur": 1.828,
+     "start": 101.335
+    }
+   ],
+   "start": 79.656,
+   "cardEnd": 82.856,
+   "end": 104.563
+  },
+  {
+   "id": "h04",
+   "scene": "storm",
+   "label": "04. The Voice in Your Head",
+   "lines": [
+    {
+     "t": "You would never talk to a friend the way you talk to yourself.",
+     "pause": 0.6,
+     "file": "voice/04_00.wav",
+     "dur": 3.652,
+     "start": 107.763
+    },
+    {
+     "t": "You're so stupid. You always mess this up. Who do you think you are.",
+     "pause": 0.8,
+     "file": "voice/04_01.wav",
+     "dur": 4.479,
+     "start": 112.255
+    },
+    {
+     "t": "Say something often enough, and you start to believe it. Then you start to live it.",
+     "pause": 0.6,
+     "file": "voice/04_02.wav",
+     "dur": 4.72,
+     "start": 117.854
+    },
+    {
+     "t": "Catch that voice. Question it. And then speak to yourself like someone you love.",
+     "pause": 1.0,
+     "file": "voice/04_03.wav",
+     "dur": 5.346,
+     "start": 123.414
+    }
+   ],
+   "start": 104.563,
+   "cardEnd": 107.763,
+   "end": 130.16
+  },
+  {
+   "id": "h05",
+   "scene": "moon",
+   "label": "05. Stealing From Your Sleep",
+   "lines": [
+    {
+     "t": "One more episode. One more hour of work. One more video.",
+     "pause": 0.6,
+     "file": "voice/05_00.wav",
+     "dur": 4.392,
+     "start": 133.36
+    },
+    {
+     "t": "You steal from the night, and the morning pays the price.",
+     "pause": 0.6,
+     "file": "voice/05_01.wav",
+     "dur": 3.46,
+     "start": 138.592
+    },
+    {
+     "t": "Poor sleep makes you anxious, forgetful, hungry, and short with the people you love.",
+     "pause": 0.8,
+     "file": "voice/05_02.wav",
+     "dur": 5.609,
+     "start": 142.892
+    },
+    {
+     "t": "Sleep isn't laziness. It's the foundation everything else stands on.",
+     "big": "Sleep is the foundation.",
+     "pause": 1.0,
+     "file": "voice/05_03.wav",
+     "dur": 4.856,
+     "start": 149.621
+    }
+   ],
+   "start": 130.16,
+   "cardEnd": 133.36,
+   "end": 155.877
+  },
+  {
+   "id": "h06",
+   "scene": "coins",
+   "label": "06. Buying a Better Mood",
+   "lines": [
+    {
+     "t": "A bad day. A quick purchase. A small rush of relief.",
+     "pause": 0.6,
+     "file": "voice/06_00.wav",
+     "dur": 3.827,
+     "start": 159.077
+    },
+    {
+     "t": "And a week later, the thing is forgotten. But the feeling you were running from is still there.",
+     "pause": 0.8,
+     "file": "voice/06_01.wav",
+     "dur": 5.678,
+     "start": 163.744
+    },
+    {
+     "t": "You can't buy your way out of an emotion. You can only feel it, and let it pass.",
+     "pause": 0.6,
+     "file": "voice/06_02.wav",
+     "dur": 5.122,
+     "start": 170.542
+    },
+    {
+     "t": "Next time, wait one day before you buy. Most of the wanting disappears on its own.",
+     "pause": 1.0,
+     "file": "voice/06_03.wav",
+     "dur": 5.792,
+     "start": 176.504
+    }
+   ],
+   "start": 155.877,
+   "cardEnd": 159.077,
+   "end": 183.696
+  },
+  {
+   "id": "h07",
+   "scene": "embers",
+   "label": "07. Living in Yesterday",
+   "lines": [
+    {
+     "t": "Replaying old mistakes. Old arguments. The things you should have said.",
+     "pause": 0.6,
+     "file": "voice/07_00.wav",
+     "dur": 4.936,
+     "start": 186.896
+    },
+    {
+     "t": "You can't change a single second of it. But it can steal every second of today.",
+     "pause": 0.8,
+     "file": "voice/07_01.wav",
+     "dur": 4.954,
+     "start": 192.672
+    },
+    {
+     "t": "Regret is useful for one thing only. Learning the lesson.",
+     "pause": 0.6,
+     "file": "voice/07_02.wav",
+     "dur": 3.838,
+     "start": 198.746
+    },
+    {
+     "t": "Take the lesson. Then put the rest down.",
+     "big": "Take the lesson. Let go.",
+     "pause": 1.0,
+     "file": "voice/07_03.wav",
+     "dur": 2.858,
+     "start": 203.424
+    }
+   ],
+   "start": 183.696,
+   "cardEnd": 186.896,
+   "end": 207.682
+  },
+  {
+   "id": "h08",
+   "scene": "lighthouse",
+   "label": "08. Quietly Disappearing",
+   "lines": [
+    {
+     "t": "It starts small. A missed call. A cancelled plan. A message left on read.",
+     "pause": 0.6,
+     "file": "voice/08_00.wav",
+     "dur": 5.479,
+     "start": 210.882
+    },
+    {
+     "t": "Being alone feels easier. Safer. Until weeks go by, and nobody really knows how you are.",
+     "pause": 0.8,
+     "file": "voice/08_01.wav",
+     "dur": 6.709,
+     "start": 217.201
+    },
+    {
+     "t": "Loneliness is as harmful to your health as smoking. Humans were never built to go it alone.",
+     "pause": 0.6,
+     "file": "voice/08_02.wav",
+     "dur": 6.216,
+     "start": 225.03
+    },
+    {
+     "t": "Send the message today. Someone is probably waiting to hear from you.",
+     "pause": 1.0,
+     "file": "voice/08_03.wav",
+     "dur": 4.391,
+     "start": 232.086
+    }
+   ],
+   "start": 207.682,
+   "cardEnd": 210.882,
+   "end": 237.877
+  },
+  {
+   "id": "h09",
+   "scene": "pages",
+   "label": "09. Tomorrow, I'll Start",
+   "lines": [
+    {
+     "t": "Tomorrow I'll go to the gym. Tomorrow I'll start the project. Tomorrow I'll make the call.",
+     "pause": 0.6,
+     "file": "voice/09_00.wav",
+     "dur": 6.34,
+     "start": 241.077
+    },
+    {
+     "t": "But tomorrow never comes. It just turns into today, and asks you the same question again.",
+     "pause": 0.8,
+     "file": "voice/09_01.wav",
+     "dur": 6.112,
+     "start": 248.257
+    },
+    {
+     "t": "The secret is to make the first step stupidly small. Two minutes. One page. One push up.",
+     "pause": 0.6,
+     "file": "voice/09_02.wav",
+     "dur": 6.521,
+     "start": 255.489
+    },
+    {
+     "t": "Starting is the hardest part. So make starting easy.",
+     "pause": 1.0,
+     "file": "voice/09_03.wav",
+     "dur": 3.791,
+     "start": 262.85
+    }
+   ],
+   "start": 237.877,
+   "cardEnd": 241.077,
+   "end": 268.041
+  },
+  {
+   "id": "h10",
+   "scene": "door",
+   "label": "10. Waiting for the Perfect Moment",
+   "lines": [
+    {
+     "t": "When I have more money. When I'm less busy. When I feel ready.",
+     "pause": 0.6,
+     "file": "voice/10_00.wav",
+     "dur": 3.979,
+     "start": 271.241
+    },
+    {
+     "t": "The perfect moment is a story we tell ourselves so we never have to be afraid.",
+     "pause": 0.8,
+     "file": "voice/10_01.wav",
+     "dur": 5.734,
+     "start": 276.06
+    },
+    {
+     "t": "But life isn't waiting for you to be ready. It's happening right now, while you wait.",
+     "big": "Life is happening now.",
+     "pause": 0.8,
+     "file": "voice/10_02.wav",
+     "dur": 5.188,
+     "start": 282.914
+    },
+    {
+     "t": "Ready is a feeling that comes after you begin. Not before.",
+     "pause": 1.0,
+     "file": "voice/10_03.wav",
+     "dur": 4.153,
+     "start": 289.222
+    }
+   ],
+   "start": 268.041,
+   "cardEnd": 271.241,
+   "end": 294.775
+  },
+  {
+   "id": "close",
+   "scene": "mist",
+   "label": null,
+   "lines": [
+    {
+     "t": "None of these habits will destroy you in a day.",
+     "pause": 0.6,
+     "file": "voice/11_00.wav",
+     "dur": 2.781,
+     "start": 294.775
+    },
+    {
+     "t": "That's what makes them dangerous. And that's also what makes them easy to change.",
+     "pause": 0.8,
+     "file": "voice/11_01.wav",
+     "dur": 5.221,
+     "start": 298.396
+    },
+    {
+     "t": "Because the same quiet power works both ways. Small habits ruin lives. And small habits rebuild them.",
+     "pause": 0.8,
+     "file": "voice/11_02.wav",
+     "dur": 7.766,
+     "start": 304.737
+    },
+    {
+     "t": "Pick one. Just one. And start tonight.",
+     "big": "Pick one. Start tonight.",
+     "pause": 1.4,
+     "file": "voice/11_03.wav",
+     "dur": 2.46,
+     "start": 313.623
+    }
+   ],
+   "start": 294.775,
+   "cardEnd": 294.775,
+   "end": 318.043
+  }
+ ],
+ "outroStart": 318.043,
+ "total": 327.043
+}

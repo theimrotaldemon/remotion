@@ -1,0 +1,78 @@
+{
+  "title": "10 Habits That Quietly Ruin Your Life",
+  "voice": "am_michael",
+  "chapters": [
+    {"id": "open", "scene": "drip", "label": null, "lines": [
+      {"t": "Most lives aren't ruined by one big disaster.", "pause": 0.8},
+      {"t": "They're worn down slowly. One small habit at a time. Like water on stone.", "pause": 1.0},
+      {"t": "You don't notice it happening. Until one day, you look up... and wonder where the years went.", "pause": 1.0},
+      {"t": "Here are ten habits that quietly ruin your life. And how to break them.", "big": "Ten quiet habits.", "pause": 1.6}
+    ]},
+    {"id": "h01", "scene": "screen", "label": "01. The Endless Scroll", "lines": [
+      {"t": "The first thing you touch in the morning. The last thing you see at night.", "pause": 0.6},
+      {"t": "Every scroll feels like nothing. But an hour a day is more than two full weeks a year.", "pause": 0.8},
+      {"t": "Your attention is your life. Whatever takes it... is taking your life with it.", "big": "Your attention is your life.", "pause": 0.8},
+      {"t": "Leave the phone in another room tonight. See how quiet your mind becomes.", "pause": 1.0}
+    ]},
+    {"id": "h02", "scene": "lanterns", "label": "02. Measuring Yourself Against Others", "lines": [
+      {"t": "You compare your behind the scenes with everyone else's highlight reel.", "pause": 0.6},
+      {"t": "And you always lose. Because the game is rigged.", "pause": 0.8},
+      {"t": "Someone will always be richer, younger, further ahead. That will never change.", "pause": 0.6},
+      {"t": "The only fair comparison is with who you were yesterday.", "pause": 1.0}
+    ]},
+    {"id": "h03", "scene": "threads", "label": "03. Saying Yes When You Mean No", "lines": [
+      {"t": "Every yes you don't mean is a no to something you do.", "big": "Every yes costs something.", "pause": 0.8},
+      {"t": "Your time. Your rest. Your own plans, quietly pushed aside to keep someone else comfortable.", "pause": 0.6},
+      {"t": "People who respect you will respect your boundaries. The rest were only using your silence.", "pause": 0.6},
+      {"t": "No is a complete sentence.", "pause": 1.0}
+    ]},
+    {"id": "h04", "scene": "storm", "label": "04. The Voice in Your Head", "lines": [
+      {"t": "You would never talk to a friend the way you talk to yourself.", "pause": 0.6},
+      {"t": "You're so stupid. You always mess this up. Who do you think you are.", "pause": 0.8},
+      {"t": "Say something often enough, and you start to believe it. Then you start to live it.", "pause": 0.6},
+      {"t": "Catch that voice. Question it. And then speak to yourself like someone you love.", "pause": 1.0}
+    ]},
+    {"id": "h05", "scene": "moon", "label": "05. Stealing From Your Sleep", "lines": [
+      {"t": "One more episode. One more hour of work. One more video.", "pause": 0.6},
+      {"t": "You steal from the night, and the morning pays the price.", "pause": 0.6},
+      {"t": "Poor sleep makes you anxious, forgetful, hungry, and short with the people you love.", "pause": 0.8},
+      {"t": "Sleep isn't laziness. It's the foundation everything else stands on.", "big": "Sleep is the foundation.", "pause": 1.0}
+    ]},
+    {"id": "h06", "scene": "coins", "label": "06. Buying a Better Mood", "lines": [
+      {"t": "A bad day. A quick purchase. A small rush of relief.", "pause": 0.6},
+      {"t": "And a week later, the thing is forgotten. But the feeling you were running from is still there.", "pause": 0.8},
+      {"t": "You can't buy your way out of an emotion. You can only feel it, and let it pass.", "pause": 0.6},
+      {"t": "Next time, wait one day before you buy. Most of the wanting disappears on its own.", "pause": 1.0}
+    ]},
+    {"id": "h07", "scene": "embers", "label": "07. Living in Yesterday", "lines": [
+      {"t": "Replaying old mistakes. Old arguments. The things you should have said.", "pause": 0.6},
+      {"t": "You can't change a single second of it. But it can steal every second of today.", "pause": 0.8},
+      {"t": "Regret is useful for one thing only. Learning the lesson.", "pause": 0.6},
+      {"t": "Take the lesson. Then put the rest down.", "big": "Take the lesson. Let go.", "pause": 1.0}
+    ]},
+    {"id": "h08", "scene": "lighthouse", "label": "08. Quietly Disappearing", "lines": [
+      {"t": "It starts small. A missed call. A cancelled plan. A message left on read.", "pause": 0.6},
+      {"t": "Being alone feels easier. Safer. Until weeks go by, and nobody really knows how you are.", "pause": 0.8},
+      {"t": "Loneliness is as harmful to your health as smoking. Humans were never built to go it alone.", "pause": 0.6},
+      {"t": "Send the message today. Someone is probably waiting to hear from you.", "pause": 1.0}
+    ]},
+    {"id": "h09", "scene": "pages", "label": "09. Tomorrow, I'll Start", "lines": [
+      {"t": "Tomorrow I'll go to the gym. Tomorrow I'll start the project. Tomorrow I'll make the call.", "pause": 0.6},
+      {"t": "But tomorrow never comes. It just turns into today, and asks you the same question again.", "pause": 0.8},
+      {"t": "The secret is to make the first step stupidly small. Two minutes. One page. One push up.", "pause": 0.6},
+      {"t": "Starting is the hardest part. So make starting easy.", "pause": 1.0}
+    ]},
+    {"id": "h10", "scene": "door", "label": "10. Waiting for the Perfect Moment", "lines": [
+      {"t": "When I have more money. When I'm less busy. When I feel ready.", "pause": 0.6},
+      {"t": "The perfect moment is a story we tell ourselves so we never have to be afraid.", "pause": 0.8},
+      {"t": "But life isn't waiting for you to be ready. It's happening right now, while you wait.", "big": "Life is happening now.", "pause": 0.8},
+      {"t": "Ready is a feeling that comes after you begin. Not before.", "pause": 1.0}
+    ]},
+    {"id": "close", "scene": "mist", "label": null, "lines": [
+      {"t": "None of these habits will destroy you in a day.", "pause": 0.6},
+      {"t": "That's what makes them dangerous. And that's also what makes them easy to change.", "pause": 0.8},
+      {"t": "Because the same quiet power works both ways. Small habits ruin lives. And small habits rebuild them.", "pause": 0.8},
+      {"t": "Pick one. Just one. And start tonight.", "big": "Pick one. Start tonight.", "pause": 1.4}
+    ]}
+  ]
+}
