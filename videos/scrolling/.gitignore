@@ -1,0 +1,5 @@
+__pycache__
+node_modules
+out
+public/music.wav
+public/sfx.wav

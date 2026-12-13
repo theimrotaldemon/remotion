@@ -1,0 +1,306 @@
+{
+ "title": "Why You Can't Stop Scrolling",
+ "voice": "am_michael",
+ "speed": 0.9,
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "lines": [
+    {
+     "v": "bed",
+     "t": "It's eleven at night. You tell yourself: one more video, and then sleep.",
+     "pause": 0.6
+    },
+    {
+     "v": "bed",
+     "t": "You look up... and it's two in the morning.",
+     "pause": 0.8
+    },
+    {
+     "v": "bed",
+     "t": "You didn't enjoy most of it. You can't even remember most of it.",
+     "pause": 0.6
+    },
+    {
+     "v": "why",
+     "t": "So why couldn't you stop?",
+     "pause": 0.8
+    },
+    {
+     "v": "why",
+     "t": "Because you were never supposed to.",
+     "big": "You were never supposed to stop.",
+     "pause": 1.2,
+     "speed": 0.84
+    },
+    {
+     "v": "title",
+     "t": "Let's look at what's really happening in your brain, and how to take it back.",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "label": "Part 1|The Wanting Chemical",
+   "lines": [
+    {
+     "v": "dopa",
+     "t": "Meet dopamine. People call it the pleasure chemical. But that's not quite right.",
+     "pause": 0.6
+    },
+    {
+     "v": "dopa",
+     "t": "Dopamine is really the wanting chemical. It doesn't make you feel good. It makes you go looking for something that might.",
+     "pause": 0.8
+    },
+    {
+     "v": "cave",
+     "t": "Long ago, that was useful. It pushed our ancestors to find berries, explore new places, and check out that strange noise in the bushes.",
+     "pause": 0.6
+    },
+    {
+     "v": "cave",
+     "t": "Anything new or uncertain got a little spark. Because new information could mean food... or danger.",
+     "pause": 0.8
+    },
+    {
+     "v": "pocket",
+     "t": "Your brain still works exactly the same way. Except now, the bushes are in your pocket.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "label": "Part 2|The Slot Machine in Your Pocket",
+   "lines": [
+    {
+     "v": "pigeon",
+     "t": "In the nineteen fifties, a psychologist named B. F. Skinner put pigeons in a box with a little button to peck.",
+     "pause": 0.6
+    },
+    {
+     "v": "pigeon",
+     "t": "When every peck gave them food, the pigeons pecked calmly, and only when they were hungry.",
+     "pause": 0.6
+    },
+    {
+     "v": "pigeon2",
+     "t": "But when the food came at random... sometimes yes, sometimes no... the pigeons pecked like crazy. Over, and over, and over.",
+     "pause": 0.8
+    },
+    {
+     "v": "slot",
+     "t": "Not knowing what comes next is the hook. It's the same trick that keeps people pulling slot machine levers all night.",
+     "pause": 0.7
+    },
+    {
+     "v": "thumb",
+     "t": "Now look at your thumb. Pull down to refresh. Swipe up for the next video. Maybe it's boring. Maybe it's amazing. You never know.",
+     "pause": 0.7
+    },
+    {
+     "v": "lever",
+     "t": "Every swipe is a pull of the lever. And many of us check our phones around a hundred times a day.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "label": "Part 3|The Feed With No Bottom",
+   "lines": [
+    {
+     "v": "endings",
+     "t": "Think about how old media used to end. A newspaper had a last page. A TV show had credits. A book had chapters.",
+     "pause": 0.6
+    },
+    {
+     "v": "endings",
+     "t": "Each ending was a tiny pause, where your brain asked: should I keep going?",
+     "pause": 0.6
+    },
+    {
+     "v": "cues",
+     "t": "These pauses are called stopping cues. And the modern feed removed almost all of them.",
+     "pause": 0.8
+    },
+    {
+     "v": "infinite",
+     "t": "In two thousand six, a designer named Aza Raskin invented infinite scroll. He later said he regrets how it's being used.",
+     "pause": 0.6
+    },
+    {
+     "v": "autoplay",
+     "t": "No bottom. No ending. And autoplay starts the next video before you've even decided.",
+     "pause": 0.6
+    },
+    {
+     "v": "treadmill",
+     "t": "So you keep going. Not because you chose to... but because you never got the moment to choose.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "label": "Part 4|You Are the Product",
+   "lines": [
+    {
+     "v": "free",
+     "t": "Here's the part that's easy to forget. These apps are free. So how do they make billions?",
+     "pause": 0.6
+    },
+    {
+     "v": "free",
+     "t": "They sell ads. And ads only pay when you're looking.",
+     "pause": 0.6
+    },
+    {
+     "v": "product",
+     "t": "So your attention is the product. Every extra minute you stay is money.",
+     "pause": 0.7
+    },
+    {
+     "v": "engineers",
+     "t": "Behind your screen are thousands of engineers, and some of the smartest algorithms ever built, testing what keeps you there one more minute.",
+     "pause": 0.7
+    },
+    {
+     "v": "fight",
+     "t": "It's you, tired, at two in the morning... versus a machine that has studied billions of people.",
+     "pause": 0.6
+    },
+    {
+     "v": "fight",
+     "t": "That's not a fair fight.",
+     "big": "Not a fair fight.",
+     "pause": 1.0,
+     "speed": 0.84
+    },
+    {
+     "v": "shrug",
+     "t": "So if you've ever felt weak for not stopping, go easy on yourself. But don't give up either.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "label": "Part 5|What It Quietly Costs You",
+   "lines": [
+    {
+     "v": "bar",
+     "t": "Because the scroll takes more than your time.",
+     "pause": 0.5
+    },
+    {
+     "v": "bar",
+     "t": "Every quick hit of something new raises the bar. Slowly, normal life starts to feel boring. A book. A walk. A real conversation.",
+     "pause": 0.6
+    },
+    {
+     "v": "focus",
+     "t": "Your focus gets chopped into tiny pieces, and it gets harder to stay with one thing for long.",
+     "pause": 0.6
+    },
+    {
+     "v": "compare",
+     "t": "You compare your ordinary Tuesday to everyone else's highlight reel.",
+     "pause": 0.7
+    },
+    {
+     "v": "battery",
+     "t": "And you end up tired, but not rested. Busy, but not fulfilled.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "label": "Part 6|How to Break the Loop",
+   "lines": [
+    {
+     "v": "lake",
+     "t": "So how do you take your brain back? You don't need to throw your phone in a lake.",
+     "pause": 0.5
+    },
+    {
+     "v": "lake",
+     "t": "You just need to put the friction back.",
+     "pause": 0.8
+    },
+    {
+     "v": "tip1",
+     "t": "One. Bring back stopping cues. Set a daily timer on your favorite apps. When it pops up, that's your last page.",
+     "pause": 0.7
+    },
+    {
+     "v": "tip2",
+     "t": "Two. Add friction. Log out after each use, and move the apps off your home screen. A few extra seconds gives your brain time to ask: do I actually want this?",
+     "pause": 0.7
+    },
+    {
+     "v": "tip3",
+     "t": "Three. Make your phone boring. Try grayscale mode. Bright colors and red badges are bait.",
+     "pause": 0.7
+    },
+    {
+     "v": "tip4",
+     "t": "Four. Turn off every notification that isn't from a real person.",
+     "pause": 0.7
+    },
+    {
+     "v": "tip5",
+     "t": "Five. Keep the phone out of the bedroom. Get a cheap alarm clock, and charge your phone in the kitchen. The two a.m. scroll can't happen if the phone isn't there.",
+     "pause": 0.7
+    },
+    {
+     "v": "tip6",
+     "t": "Six. Replace, don't just remove. Boredom will show up. Have something ready. A book on your pillow. A walk. A friend to call.",
+     "pause": 0.8
+    },
+    {
+     "v": "notice",
+     "t": "And when you catch yourself scrolling, don't beat yourself up. Just notice, and ask one question.",
+     "pause": 0.4
+    },
+    {
+     "v": "notice",
+     "t": "Am I choosing this... or is it choosing me?",
+     "big": "Am I choosing this?",
+     "pause": 1.3,
+     "speed": 0.84
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "label": null,
+   "lines": [
+    {
+     "v": "walk",
+     "t": "The feed will never tell you to stop. It was built not to.",
+     "pause": 0.6
+    },
+    {
+     "v": "walk",
+     "t": "So the ending has to come from you.",
+     "pause": 0.6
+    },
+    {
+     "v": "walk",
+     "t": "Put the phone down, and go find something real to want.",
+     "pause": 1.0
+    },
+    {
+     "v": "end",
+     "t": "You've reached the end of this video. Consider this your stopping cue.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

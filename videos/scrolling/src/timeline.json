@@ -1,0 +1,477 @@
+{
+ "title": "Why You Can't Stop Scrolling",
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "lines": [
+    {
+     "v": "bed",
+     "t": "It's eleven at night. You tell yourself: one more video, and then sleep.",
+     "pause": 0.6,
+     "file": "voice/00_00.wav",
+     "dur": 4.661,
+     "start": 0.6
+    },
+    {
+     "v": "bed",
+     "t": "You look up... and it's two in the morning.",
+     "pause": 0.8,
+     "file": "voice/00_01.wav",
+     "dur": 2.122,
+     "start": 5.951
+    },
+    {
+     "v": "bed",
+     "t": "You didn't enjoy most of it. You can't even remember most of it.",
+     "pause": 0.6,
+     "file": "voice/00_02.wav",
+     "dur": 4.028,
+     "start": 8.993
+    },
+    {
+     "v": "why",
+     "t": "So why couldn't you stop?",
+     "pause": 0.8,
+     "file": "voice/00_03.wav",
+     "dur": 1.647,
+     "start": 13.711
+    },
+    {
+     "v": "why",
+     "t": "Because you were never supposed to.",
+     "big": "You were never supposed to stop.",
+     "pause": 1.2,
+     "speed": 0.84,
+     "file": "voice/00_04.wav",
+     "dur": 2.264,
+     "start": 16.278
+    },
+    {
+     "v": "title",
+     "t": "Let's look at what's really happening in your brain, and how to take it back.",
+     "pause": 1.4,
+     "file": "voice/00_05.wav",
+     "dur": 4.366,
+     "start": 19.922
+    }
+   ],
+   "start": 0.6,
+   "cardEnd": 0.6,
+   "end": 25.898
+  },
+  {
+   "id": "p1",
+   "label": "Part 1|The Wanting Chemical",
+   "lines": [
+    {
+     "v": "dopa",
+     "t": "Meet dopamine. People call it the pleasure chemical. But that's not quite right.",
+     "pause": 0.6,
+     "file": "voice/01_00.wav",
+     "dur": 5.364,
+     "start": 28.698
+    },
+    {
+     "v": "dopa",
+     "t": "Dopamine is really the wanting chemical. It doesn't make you feel good. It makes you go looking for something that might.",
+     "pause": 0.8,
+     "file": "voice/01_01.wav",
+     "dur": 7.765,
+     "start": 34.752
+    },
+    {
+     "v": "cave",
+     "t": "Long ago, that was useful. It pushed our ancestors to find berries, explore new places, and check out that strange noise in the bushes.",
+     "pause": 0.6,
+     "file": "voice/01_02.wav",
+     "dur": 9.856,
+     "start": 43.437
+    },
+    {
+     "v": "cave",
+     "t": "Anything new or uncertain got a little spark. Because new information could mean food... or danger.",
+     "pause": 0.8,
+     "file": "voice/01_03.wav",
+     "dur": 7.033,
+     "start": 53.983
+    },
+    {
+     "v": "pocket",
+     "t": "Your brain still works exactly the same way. Except now, the bushes are in your pocket.",
+     "pause": 1.1,
+     "file": "voice/01_04.wav",
+     "dur": 6.166,
+     "start": 61.936
+    }
+   ],
+   "start": 25.898,
+   "cardEnd": 28.698,
+   "end": 69.367
+  },
+  {
+   "id": "p2",
+   "label": "Part 2|The Slot Machine in Your Pocket",
+   "lines": [
+    {
+     "v": "pigeon",
+     "t": "In the nineteen fifties, a psychologist named B. F. Skinner put pigeons in a box with a little button to peck.",
+     "pause": 0.6,
+     "file": "voice/02_00.wav",
+     "dur": 8.078,
+     "start": 72.167
+    },
+    {
+     "v": "pigeon",
+     "t": "When every peck gave them food, the pigeons pecked calmly, and only when they were hungry.",
+     "pause": 0.6,
+     "file": "voice/02_01.wav",
+     "dur": 6.043,
+     "start": 80.935
+    },
+    {
+     "v": "pigeon2",
+     "t": "But when the food came at random... sometimes yes, sometimes no... the pigeons pecked like crazy. Over, and over, and over.",
+     "pause": 0.8,
+     "file": "voice/02_02.wav",
+     "dur": 8.661,
+     "start": 87.668
+    },
+    {
+     "v": "slot",
+     "t": "Not knowing what comes next is the hook. It's the same trick that keeps people pulling slot machine levers all night.",
+     "pause": 0.7,
+     "file": "voice/02_03.wav",
+     "dur": 7.566,
+     "start": 97.249
+    },
+    {
+     "v": "thumb",
+     "t": "Now look at your thumb. Pull down to refresh. Swipe up for the next video. Maybe it's boring. Maybe it's amazing. You never know.",
+     "pause": 0.7,
+     "file": "voice/02_04.wav",
+     "dur": 8.74,
+     "start": 105.62
+    },
+    {
+     "v": "lever",
+     "t": "Every swipe is a pull of the lever. And many of us check our phones around a hundred times a day.",
+     "pause": 1.1,
+     "file": "voice/02_05.wav",
+     "dur": 6.27,
+     "start": 115.165
+    }
+   ],
+   "start": 69.367,
+   "cardEnd": 72.167,
+   "end": 122.7
+  },
+  {
+   "id": "p3",
+   "label": "Part 3|The Feed With No Bottom",
+   "lines": [
+    {
+     "v": "endings",
+     "t": "Think about how old media used to end. A newspaper had a last page. A TV show had credits. A book had chapters.",
+     "pause": 0.6,
+     "file": "voice/03_00.wav",
+     "dur": 9.045,
+     "start": 125.5
+    },
+    {
+     "v": "endings",
+     "t": "Each ending was a tiny pause, where your brain asked: should I keep going?",
+     "pause": 0.6,
+     "file": "voice/03_01.wav",
+     "dur": 4.716,
+     "start": 135.235
+    },
+    {
+     "v": "cues",
+     "t": "These pauses are called stopping cues. And the modern feed removed almost all of them.",
+     "pause": 0.8,
+     "file": "voice/03_02.wav",
+     "dur": 6.058,
+     "start": 140.641
+    },
+    {
+     "v": "infinite",
+     "t": "In two thousand six, a designer named Aza Raskin invented infinite scroll. He later said he regrets how it's being used.",
+     "pause": 0.6,
+     "file": "voice/03_03.wav",
+     "dur": 9.488,
+     "start": 147.619
+    },
+    {
+     "v": "autoplay",
+     "t": "No bottom. No ending. And autoplay starts the next video before you've even decided.",
+     "pause": 0.6,
+     "file": "voice/03_04.wav",
+     "dur": 6.432,
+     "start": 157.797
+    },
+    {
+     "v": "treadmill",
+     "t": "So you keep going. Not because you chose to... but because you never got the moment to choose.",
+     "pause": 1.1,
+     "file": "voice/03_05.wav",
+     "dur": 5.9,
+     "start": 164.919
+    }
+   ],
+   "start": 122.7,
+   "cardEnd": 125.5,
+   "end": 172.084
+  },
+  {
+   "id": "p4",
+   "label": "Part 4|You Are the Product",
+   "lines": [
+    {
+     "v": "free",
+     "t": "Here's the part that's easy to forget. These apps are free. So how do they make billions?",
+     "pause": 0.6,
+     "file": "voice/04_00.wav",
+     "dur": 6.189,
+     "start": 174.884
+    },
+    {
+     "v": "free",
+     "t": "They sell ads. And ads only pay when you're looking.",
+     "pause": 0.6,
+     "file": "voice/04_01.wav",
+     "dur": 3.461,
+     "start": 181.763
+    },
+    {
+     "v": "product",
+     "t": "So your attention is the product. Every extra minute you stay is money.",
+     "pause": 0.7,
+     "file": "voice/04_02.wav",
+     "dur": 4.852,
+     "start": 185.914
+    },
+    {
+     "v": "engineers",
+     "t": "Behind your screen are thousands of engineers, and some of the smartest algorithms ever built, testing what keeps you there one more minute.",
+     "pause": 0.7,
+     "file": "voice/04_03.wav",
+     "dur": 9.302,
+     "start": 191.571
+    },
+    {
+     "v": "fight",
+     "t": "It's you, tired, at two in the morning... versus a machine that has studied billions of people.",
+     "pause": 0.6,
+     "file": "voice/04_04.wav",
+     "dur": 6.062,
+     "start": 201.678
+    },
+    {
+     "v": "fight",
+     "t": "That's not a fair fight.",
+     "big": "Not a fair fight.",
+     "pause": 1.0,
+     "speed": 0.84,
+     "file": "voice/04_05.wav",
+     "dur": 1.633,
+     "start": 208.43
+    },
+    {
+     "v": "shrug",
+     "t": "So if you've ever felt weak for not stopping, go easy on yourself. But don't give up either.",
+     "pause": 1.1,
+     "file": "voice/04_06.wav",
+     "dur": 5.923,
+     "start": 211.213
+    }
+   ],
+   "start": 172.084,
+   "cardEnd": 174.884,
+   "end": 218.401
+  },
+  {
+   "id": "p5",
+   "label": "Part 5|What It Quietly Costs You",
+   "lines": [
+    {
+     "v": "bar",
+     "t": "Because the scroll takes more than your time.",
+     "pause": 0.5,
+     "file": "voice/05_00.wav",
+     "dur": 2.48,
+     "start": 221.201
+    },
+    {
+     "v": "bar",
+     "t": "Every quick hit of something new raises the bar. Slowly, normal life starts to feel boring. A book. A walk. A real conversation.",
+     "pause": 0.6,
+     "file": "voice/05_01.wav",
+     "dur": 10.247,
+     "start": 224.256
+    },
+    {
+     "v": "focus",
+     "t": "Your focus gets chopped into tiny pieces, and it gets harder to stay with one thing for long.",
+     "pause": 0.6,
+     "file": "voice/05_02.wav",
+     "dur": 6.16,
+     "start": 235.193
+    },
+    {
+     "v": "compare",
+     "t": "You compare your ordinary Tuesday to everyone else's highlight reel.",
+     "pause": 0.7,
+     "file": "voice/05_03.wav",
+     "dur": 4.586,
+     "start": 242.043
+    },
+    {
+     "v": "battery",
+     "t": "And you end up tired, but not rested. Busy, but not fulfilled.",
+     "pause": 1.1,
+     "file": "voice/05_04.wav",
+     "dur": 4.538,
+     "start": 247.434
+    }
+   ],
+   "start": 218.401,
+   "cardEnd": 221.201,
+   "end": 253.237
+  },
+  {
+   "id": "p6",
+   "label": "Part 6|How to Break the Loop",
+   "lines": [
+    {
+     "v": "lake",
+     "t": "So how do you take your brain back? You don't need to throw your phone in a lake.",
+     "pause": 0.5,
+     "file": "voice/06_00.wav",
+     "dur": 4.709,
+     "start": 256.037
+    },
+    {
+     "v": "lake",
+     "t": "You just need to put the friction back.",
+     "pause": 0.8,
+     "file": "voice/06_01.wav",
+     "dur": 2.128,
+     "start": 261.321
+    },
+    {
+     "v": "tip1",
+     "t": "One. Bring back stopping cues. Set a daily timer on your favorite apps. When it pops up, that's your last page.",
+     "pause": 0.7,
+     "file": "voice/06_02.wav",
+     "dur": 7.937,
+     "start": 264.369
+    },
+    {
+     "v": "tip2",
+     "t": "Two. Add friction. Log out after each use, and move the apps off your home screen. A few extra seconds gives your brain time to ask: do I actually want this?",
+     "pause": 0.7,
+     "file": "voice/06_03.wav",
+     "dur": 11.541,
+     "start": 273.111
+    },
+    {
+     "v": "tip3",
+     "t": "Three. Make your phone boring. Try grayscale mode. Bright colors and red badges are bait.",
+     "pause": 0.7,
+     "file": "voice/06_04.wav",
+     "dur": 6.59,
+     "start": 285.457
+    },
+    {
+     "v": "tip4",
+     "t": "Four. Turn off every notification that isn't from a real person.",
+     "pause": 0.7,
+     "file": "voice/06_05.wav",
+     "dur": 4.344,
+     "start": 292.852
+    },
+    {
+     "v": "tip5",
+     "t": "Five. Keep the phone out of the bedroom. Get a cheap alarm clock, and charge your phone in the kitchen. The two a.m. scroll can't happen if the phone isn't there.",
+     "pause": 0.7,
+     "file": "voice/06_06.wav",
+     "dur": 11.173,
+     "start": 298.001
+    },
+    {
+     "v": "tip6",
+     "t": "Six. Replace, don't just remove. Boredom will show up. Have something ready. A book on your pillow. A walk. A friend to call.",
+     "pause": 0.8,
+     "file": "voice/06_07.wav",
+     "dur": 8.255,
+     "start": 309.979
+    },
+    {
+     "v": "notice",
+     "t": "And when you catch yourself scrolling, don't beat yourself up. Just notice, and ask one question.",
+     "pause": 0.4,
+     "file": "voice/06_08.wav",
+     "dur": 6.448,
+     "start": 319.154
+    },
+    {
+     "v": "notice",
+     "t": "Am I choosing this... or is it choosing me?",
+     "big": "Am I choosing this?",
+     "pause": 1.3,
+     "speed": 0.84,
+     "file": "voice/06_09.wav",
+     "dur": 3.051,
+     "start": 326.062
+    }
+   ],
+   "start": 253.237,
+   "cardEnd": 256.037,
+   "end": 330.608
+  },
+  {
+   "id": "close",
+   "label": null,
+   "lines": [
+    {
+     "v": "walk",
+     "t": "The feed will never tell you to stop. It was built not to.",
+     "pause": 0.6,
+     "file": "voice/07_00.wav",
+     "dur": 3.939,
+     "start": 330.608
+    },
+    {
+     "v": "walk",
+     "t": "So the ending has to come from you.",
+     "pause": 0.6,
+     "file": "voice/07_01.wav",
+     "dur": 2.169,
+     "start": 335.237
+    },
+    {
+     "v": "walk",
+     "t": "Put the phone down, and go find something real to want.",
+     "pause": 1.0,
+     "file": "voice/07_02.wav",
+     "dur": 3.584,
+     "start": 338.096
+    },
+    {
+     "v": "end",
+     "t": "You've reached the end of this video. Consider this your stopping cue.",
+     "pause": 1.0,
+     "file": "voice/07_03.wav",
+     "dur": 4.22,
+     "start": 342.83
+    }
+   ],
+   "start": 330.608,
+   "cardEnd": 330.608,
+   "end": 348.2
+  }
+ ],
+ "outroStart": 348.2,
+ "total": 355.2
+}
