@@ -1,0 +1,7226 @@
+{
+ "title": "Why You Feel Behind in Life (And Why You're Not)",
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "BedScroll",
+     "lines": [
+      {
+       "t": "It's late. You should be asleep. But instead, you're lying in bed, scrolling.",
+       "pause": 0.7,
+       "file": "voice/6df4ff8e31.wav",
+       "dur": 4.728,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "late.",
+         "s": 0.21,
+         "e": 0.53
+        },
+        {
+         "w": "You",
+         "s": 0.53,
+         "e": 0.66
+        },
+        {
+         "w": "should",
+         "s": 0.66,
+         "e": 0.83
+        },
+        {
+         "w": "be",
+         "s": 0.83,
+         "e": 0.99
+        },
+        {
+         "w": "asleep.",
+         "s": 0.99,
+         "e": 1.57
+        },
+        {
+         "w": "But",
+         "s": 1.95,
+         "e": 2.07
+        },
+        {
+         "w": "instead,",
+         "s": 2.07,
+         "e": 2.68
+        },
+        {
+         "w": "you're",
+         "s": 2.68,
+         "e": 2.85
+        },
+        {
+         "w": "lying",
+         "s": 2.85,
+         "e": 3.32
+        },
+        {
+         "w": "in",
+         "s": 3.32,
+         "e": 3.5
+        },
+        {
+         "w": "bed,",
+         "s": 3.5,
+         "e": 3.9
+        },
+        {
+         "w": "scrolling.",
+         "s": 3.9,
+         "e": 4.73
+        }
+       ],
+       "start": 1.7
+      },
+      {
+       "t": "Someone from school just got engaged. Someone else bought a house.",
+       "pause": 0.6,
+       "file": "voice/3f6ba79ef6.wav",
+       "dur": 4.288,
+       "words": [
+        {
+         "w": "Someone",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "from",
+         "s": 0.39,
+         "e": 0.59
+        },
+        {
+         "w": "school",
+         "s": 0.59,
+         "e": 1.03
+        },
+        {
+         "w": "just",
+         "s": 1.03,
+         "e": 1.33
+        },
+        {
+         "w": "got",
+         "s": 1.33,
+         "e": 1.53
+        },
+        {
+         "w": "engaged.",
+         "s": 1.53,
+         "e": 2.33
+        },
+        {
+         "w": "Someone",
+         "s": 2.71,
+         "e": 3.08
+        },
+        {
+         "w": "else",
+         "s": 3.08,
+         "e": 3.32
+        },
+        {
+         "w": "bought",
+         "s": 3.32,
+         "e": 3.62
+        },
+        {
+         "w": "a",
+         "s": 3.62,
+         "e": 3.66
+        },
+        {
+         "w": "house.",
+         "s": 3.66,
+         "e": 4.29
+        }
+       ],
+       "start": 7.128
+      },
+      {
+       "t": "A guy you used to sit next to in class is now running his own business.",
+       "pause": 0.6,
+       "file": "voice/ab1698754c.wav",
+       "dur": 5.027,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "guy",
+         "s": 0.11,
+         "e": 0.53
+        },
+        {
+         "w": "you",
+         "s": 0.53,
+         "e": 0.71
+        },
+        {
+         "w": "used",
+         "s": 0.71,
+         "e": 0.93
+        },
+        {
+         "w": "to",
+         "s": 0.93,
+         "e": 1.0
+        },
+        {
+         "w": "sit",
+         "s": 1.0,
+         "e": 1.24
+        },
+        {
+         "w": "next",
+         "s": 1.24,
+         "e": 1.53
+        },
+        {
+         "w": "to",
+         "s": 1.53,
+         "e": 1.72
+        },
+        {
+         "w": "in",
+         "s": 1.72,
+         "e": 1.83
+        },
+        {
+         "w": "class",
+         "s": 1.83,
+         "e": 2.44
+        },
+        {
+         "w": "is",
+         "s": 2.84,
+         "e": 2.98
+        },
+        {
+         "w": "now",
+         "s": 2.98,
+         "e": 3.5
+        },
+        {
+         "w": "running",
+         "s": 3.5,
+         "e": 3.87
+        },
+        {
+         "w": "his",
+         "s": 3.87,
+         "e": 4.02
+        },
+        {
+         "w": "own",
+         "s": 4.02,
+         "e": 4.32
+        },
+        {
+         "w": "business.",
+         "s": 4.32,
+         "e": 5.03
+        }
+       ],
+       "start": 12.016
+      },
+      {
+       "t": "You put the phone down, stare at the ceiling, and think the same thing you always think.",
+       "pause": 0.9,
+       "file": "voice/12044b6bdf.wav",
+       "dur": 5.58,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "put",
+         "s": 0.16,
+         "e": 0.36
+        },
+        {
+         "w": "the",
+         "s": 0.36,
+         "e": 0.44
+        },
+        {
+         "w": "phone",
+         "s": 0.44,
+         "e": 0.91
+        },
+        {
+         "w": "down,",
+         "s": 0.91,
+         "e": 1.41
+        },
+        {
+         "w": "stare",
+         "s": 1.7,
+         "e": 2.15
+        },
+        {
+         "w": "at",
+         "s": 2.15,
+         "e": 2.23
+        },
+        {
+         "w": "the",
+         "s": 2.23,
+         "e": 2.32
+        },
+        {
+         "w": "ceiling,",
+         "s": 2.32,
+         "e": 2.96
+        },
+        {
+         "w": "and",
+         "s": 3.3,
+         "e": 3.45
+        },
+        {
+         "w": "think",
+         "s": 3.45,
+         "e": 3.68
+        },
+        {
+         "w": "the",
+         "s": 3.68,
+         "e": 3.77
+        },
+        {
+         "w": "same",
+         "s": 3.77,
+         "e": 4.14
+        },
+        {
+         "w": "thing",
+         "s": 4.14,
+         "e": 4.38
+        },
+        {
+         "w": "you",
+         "s": 4.38,
+         "e": 4.54
+        },
+        {
+         "w": "always",
+         "s": 4.54,
+         "e": 5.05
+        },
+        {
+         "w": "think.",
+         "s": 5.05,
+         "e": 5.58
+        }
+       ],
+       "start": 17.643
+      }
+     ],
+     "start": 0.6,
+     "end": 24.823
+    },
+    {
+     "scene": "ImBehind",
+     "lines": [
+      {
+       "t": "I'm behind.",
+       "pause": 1.2,
+       "speed": 0.8,
+       "file": "voice/bff4589905.wav",
+       "dur": 1.265,
+       "words": [
+        {
+         "w": "I'm",
+         "s": 0.0,
+         "e": 0.37
+        },
+        {
+         "w": "behind.",
+         "s": 0.37,
+         "e": 1.26
+        }
+       ],
+       "start": 25.923
+      },
+      {
+       "t": "Behind on money. Behind on love. Behind on my career. Behind on, everything.",
+       "pause": 0.9,
+       "file": "voice/8f32f086f4.wav",
+       "dur": 5.49,
+       "words": [
+        {
+         "w": "Behind",
+         "s": 0.0,
+         "e": 0.47
+        },
+        {
+         "w": "on",
+         "s": 0.47,
+         "e": 0.66
+        },
+        {
+         "w": "money.",
+         "s": 0.66,
+         "e": 1.03
+        },
+        {
+         "w": "Behind",
+         "s": 1.28,
+         "e": 1.75
+        },
+        {
+         "w": "on",
+         "s": 1.75,
+         "e": 1.95
+        },
+        {
+         "w": "love.",
+         "s": 1.95,
+         "e": 2.56
+        },
+        {
+         "w": "Behind",
+         "s": 2.56,
+         "e": 2.98
+        },
+        {
+         "w": "on",
+         "s": 2.98,
+         "e": 3.06
+        },
+        {
+         "w": "my",
+         "s": 3.06,
+         "e": 3.23
+        },
+        {
+         "w": "career.",
+         "s": 3.23,
+         "e": 4.01
+        },
+        {
+         "w": "Behind",
+         "s": 4.01,
+         "e": 4.43
+        },
+        {
+         "w": "on,",
+         "s": 4.43,
+         "e": 4.81
+        },
+        {
+         "w": "everything.",
+         "s": 4.92,
+         "e": 5.49
+        }
+       ],
+       "start": 28.388
+      },
+      {
+       "t": "If that feeling sounds familiar, you're definitely not alone.",
+       "pause": 0.5,
+       "file": "voice/b9f799a2dd.wav",
+       "dur": 3.878,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "that",
+         "s": 0.18,
+         "e": 0.37
+        },
+        {
+         "w": "feeling",
+         "s": 0.37,
+         "e": 0.81
+        },
+        {
+         "w": "sounds",
+         "s": 0.81,
+         "e": 1.21
+        },
+        {
+         "w": "familiar,",
+         "s": 1.21,
+         "e": 1.86
+        },
+        {
+         "w": "you're",
+         "s": 2.25,
+         "e": 2.4
+        },
+        {
+         "w": "definitely",
+         "s": 2.4,
+         "e": 3.05
+        },
+        {
+         "w": "not",
+         "s": 3.05,
+         "e": 3.27
+        },
+        {
+         "w": "alone.",
+         "s": 3.27,
+         "e": 3.88
+        }
+       ],
+       "start": 34.778
+      },
+      {
+       "t": "Millions of people go to sleep every night with that same quiet weight on their chest.",
+       "pause": 0.7,
+       "file": "voice/724aa8ee47.wav",
+       "dur": 5.5,
+       "words": [
+        {
+         "w": "Millions",
+         "s": 0.0,
+         "e": 0.53
+        },
+        {
+         "w": "of",
+         "s": 0.53,
+         "e": 0.61
+        },
+        {
+         "w": "people",
+         "s": 0.61,
+         "e": 1.15
+        },
+        {
+         "w": "go",
+         "s": 1.15,
+         "e": 1.33
+        },
+        {
+         "w": "to",
+         "s": 1.33,
+         "e": 1.4
+        },
+        {
+         "w": "sleep",
+         "s": 1.4,
+         "e": 1.97
+        },
+        {
+         "w": "every",
+         "s": 1.97,
+         "e": 2.23
+        },
+        {
+         "w": "night",
+         "s": 2.23,
+         "e": 2.62
+        },
+        {
+         "w": "with",
+         "s": 2.9,
+         "e": 3.1
+        },
+        {
+         "w": "that",
+         "s": 3.1,
+         "e": 3.31
+        },
+        {
+         "w": "same",
+         "s": 3.31,
+         "e": 3.68
+        },
+        {
+         "w": "quiet",
+         "s": 3.68,
+         "e": 4.16
+        },
+        {
+         "w": "weight",
+         "s": 4.16,
+         "e": 4.5
+        },
+        {
+         "w": "on",
+         "s": 4.5,
+         "e": 4.68
+        },
+        {
+         "w": "their",
+         "s": 4.68,
+         "e": 4.81
+        },
+        {
+         "w": "chest.",
+         "s": 4.81,
+         "e": 5.5
+        }
+       ],
+       "start": 39.156
+      },
+      {
+       "t": "So in the next few minutes, I want to show you where that feeling really comes from,",
+       "pause": 0.3,
+       "file": "voice/8e9b1af101.wav",
+       "dur": 4.8,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "in",
+         "s": 0.33,
+         "e": 0.42
+        },
+        {
+         "w": "the",
+         "s": 0.42,
+         "e": 0.5
+        },
+        {
+         "w": "next",
+         "s": 0.5,
+         "e": 0.78
+        },
+        {
+         "w": "few",
+         "s": 0.78,
+         "e": 1.0
+        },
+        {
+         "w": "minutes,",
+         "s": 1.0,
+         "e": 1.48
+        },
+        {
+         "w": "I",
+         "s": 1.89,
+         "e": 1.98
+        },
+        {
+         "w": "want",
+         "s": 1.98,
+         "e": 2.24
+        },
+        {
+         "w": "to",
+         "s": 2.24,
+         "e": 2.3
+        },
+        {
+         "w": "show",
+         "s": 2.3,
+         "e": 2.62
+        },
+        {
+         "w": "you",
+         "s": 2.62,
+         "e": 2.77
+        },
+        {
+         "w": "where",
+         "s": 2.77,
+         "e": 2.99
+        },
+        {
+         "w": "that",
+         "s": 2.99,
+         "e": 3.21
+        },
+        {
+         "w": "feeling",
+         "s": 3.21,
+         "e": 3.69
+        },
+        {
+         "w": "really",
+         "s": 3.69,
+         "e": 4.0
+        },
+        {
+         "w": "comes",
+         "s": 4.0,
+         "e": 4.41
+        },
+        {
+         "w": "from,",
+         "s": 4.41,
+         "e": 4.8
+        }
+       ],
+       "start": 45.356
+      },
+      {
+       "t": "why it lies to you,",
+       "pause": 0.3,
+       "file": "voice/737ab904a8.wav",
+       "dur": 1.388,
+       "words": [
+        {
+         "w": "why",
+         "s": 0.0,
+         "e": 0.31
+        },
+        {
+         "w": "it",
+         "s": 0.31,
+         "e": 0.45
+        },
+        {
+         "w": "lies",
+         "s": 0.45,
+         "e": 0.85
+        },
+        {
+         "w": "to",
+         "s": 0.85,
+         "e": 0.97
+        },
+        {
+         "w": "you,",
+         "s": 0.97,
+         "e": 1.39
+        }
+       ],
+       "start": 50.456
+      },
+      {
+       "t": "and why you're not nearly as far behind as you think.",
+       "pause": 1.2,
+       "file": "voice/1ac85182d8.wav",
+       "dur": 3.402,
+       "words": [
+        {
+         "w": "and",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "why",
+         "s": 0.18,
+         "e": 0.61
+        },
+        {
+         "w": "you're",
+         "s": 0.75,
+         "e": 0.84
+        },
+        {
+         "w": "not",
+         "s": 0.84,
+         "e": 1.09
+        },
+        {
+         "w": "nearly",
+         "s": 1.09,
+         "e": 1.53
+        },
+        {
+         "w": "as",
+         "s": 1.53,
+         "e": 1.68
+        },
+        {
+         "w": "far",
+         "s": 1.68,
+         "e": 1.99
+        },
+        {
+         "w": "behind",
+         "s": 1.99,
+         "e": 2.57
+        },
+        {
+         "w": "as",
+         "s": 2.57,
+         "e": 2.71
+        },
+        {
+         "w": "you",
+         "s": 2.71,
+         "e": 2.83
+        },
+        {
+         "w": "think.",
+         "s": 2.83,
+         "e": 3.4
+        }
+       ],
+       "start": 52.144
+      }
+     ],
+     "start": 24.823,
+     "end": 57.446
+    }
+   ],
+   "start": 0.6,
+   "end": 57.446
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Part 1",
+    "The clock nobody gave you"
+   ],
+   "scenes": [
+    {
+     "scene": "Timeline",
+     "lines": [
+      {
+       "t": "Somewhere along the way, every one of us was handed a timeline.",
+       "pause": 0.5,
+       "file": "voice/7ca93d9c07.wav",
+       "dur": 4.184,
+       "words": [
+        {
+         "w": "Somewhere",
+         "s": 0.0,
+         "e": 0.52
+        },
+        {
+         "w": "along",
+         "s": 0.52,
+         "e": 0.92
+        },
+        {
+         "w": "the",
+         "s": 0.92,
+         "e": 0.98
+        },
+        {
+         "w": "way,",
+         "s": 0.98,
+         "e": 1.45
+        },
+        {
+         "w": "every",
+         "s": 1.87,
+         "e": 2.12
+        },
+        {
+         "w": "one",
+         "s": 2.12,
+         "e": 2.3
+        },
+        {
+         "w": "of",
+         "s": 2.3,
+         "e": 2.43
+        },
+        {
+         "w": "us",
+         "s": 2.43,
+         "e": 2.58
+        },
+        {
+         "w": "was",
+         "s": 2.58,
+         "e": 2.77
+        },
+        {
+         "w": "handed",
+         "s": 2.77,
+         "e": 3.28
+        },
+        {
+         "w": "a",
+         "s": 3.28,
+         "e": 3.31
+        },
+        {
+         "w": "timeline.",
+         "s": 3.31,
+         "e": 4.17
+        }
+       ],
+       "start": 62.146
+      },
+      {
+       "t": "Nobody sat you down and explained it. But somehow, you know it by heart.",
+       "pause": 0.6,
+       "file": "voice/166ac35d95.wav",
+       "dur": 5.099,
+       "words": [
+        {
+         "w": "Nobody",
+         "s": 0.0,
+         "e": 0.49
+        },
+        {
+         "w": "sat",
+         "s": 0.49,
+         "e": 0.79
+        },
+        {
+         "w": "you",
+         "s": 0.79,
+         "e": 0.98
+        },
+        {
+         "w": "down",
+         "s": 0.98,
+         "e": 1.38
+        },
+        {
+         "w": "and",
+         "s": 1.38,
+         "e": 1.47
+        },
+        {
+         "w": "explained",
+         "s": 1.47,
+         "e": 2.13
+        },
+        {
+         "w": "it.",
+         "s": 2.13,
+         "e": 2.27
+        },
+        {
+         "w": "But",
+         "s": 2.69,
+         "e": 2.87
+        },
+        {
+         "w": "somehow,",
+         "s": 2.87,
+         "e": 3.52
+        },
+        {
+         "w": "you",
+         "s": 3.79,
+         "e": 3.91
+        },
+        {
+         "w": "know",
+         "s": 3.91,
+         "e": 4.16
+        },
+        {
+         "w": "it",
+         "s": 4.16,
+         "e": 4.24
+        },
+        {
+         "w": "by",
+         "s": 4.24,
+         "e": 4.47
+        },
+        {
+         "w": "heart.",
+         "s": 4.47,
+         "e": 5.1
+        }
+       ],
+       "start": 66.83
+      },
+      {
+       "t": "Finish school by twenty-two.",
+       "pause": 0.4,
+       "file": "voice/3d39fba709.wav",
+       "dur": 1.818,
+       "words": [
+        {
+         "w": "Finish",
+         "s": 0.0,
+         "e": 0.38
+        },
+        {
+         "w": "school",
+         "s": 0.38,
+         "e": 0.74
+        },
+        {
+         "w": "by",
+         "s": 0.74,
+         "e": 0.93
+        },
+        {
+         "w": "twenty-two.",
+         "s": 0.93,
+         "e": 1.82
+        }
+       ],
+       "start": 72.529
+      },
+      {
+       "t": "A good job by twenty-five.",
+       "pause": 0.4,
+       "file": "voice/fbce967452.wav",
+       "dur": 2.022,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "good",
+         "s": 0.12,
+         "e": 0.37
+        },
+        {
+         "w": "job",
+         "s": 0.37,
+         "e": 0.87
+        },
+        {
+         "w": "by",
+         "s": 0.87,
+         "e": 1.05
+        },
+        {
+         "w": "twenty-five.",
+         "s": 1.05,
+         "e": 2.02
+        }
+       ],
+       "start": 74.747
+      },
+      {
+       "t": "Married by twenty-eight. A house by thirty.",
+       "pause": 0.4,
+       "file": "voice/1097eef5ee.wav",
+       "dur": 3.044,
+       "words": [
+        {
+         "w": "Married",
+         "s": 0.0,
+         "e": 0.46
+        },
+        {
+         "w": "by",
+         "s": 0.46,
+         "e": 0.64
+        },
+        {
+         "w": "twenty-eight.",
+         "s": 0.64,
+         "e": 1.33
+        },
+        {
+         "w": "A",
+         "s": 1.33,
+         "e": 1.38
+        },
+        {
+         "w": "house",
+         "s": 1.75,
+         "e": 2.17
+        },
+        {
+         "w": "by",
+         "s": 2.17,
+         "e": 2.38
+        },
+        {
+         "w": "thirty.",
+         "s": 2.38,
+         "e": 3.04
+        }
+       ],
+       "start": 77.169
+      },
+      {
+       "t": "Kids, savings, success. All of it, before forty.",
+       "pause": 0.6,
+       "file": "voice/a15a448b03.wav",
+       "dur": 3.627,
+       "words": [
+        {
+         "w": "Kids,",
+         "s": 0.0,
+         "e": 0.43
+        },
+        {
+         "w": "savings,",
+         "s": 0.43,
+         "e": 0.97
+        },
+        {
+         "w": "success.",
+         "s": 0.97,
+         "e": 1.65
+        },
+        {
+         "w": "All",
+         "s": 2.08,
+         "e": 2.35
+        },
+        {
+         "w": "of",
+         "s": 2.35,
+         "e": 2.45
+        },
+        {
+         "w": "it,",
+         "s": 2.45,
+         "e": 2.56
+        },
+        {
+         "w": "before",
+         "s": 2.56,
+         "e": 2.91
+        },
+        {
+         "w": "forty.",
+         "s": 2.91,
+         "e": 3.63
+        }
+       ],
+       "start": 80.613
+      },
+      {
+       "t": "And every year, you quietly check yourself against it. Like a train schedule you're always late for.",
+       "pause": 0.9,
+       "file": "voice/d2b1c67c4b.wav",
+       "dur": 6.455,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "every",
+         "s": 0.18,
+         "e": 0.51
+        },
+        {
+         "w": "year,",
+         "s": 0.51,
+         "e": 1.0
+        },
+        {
+         "w": "you",
+         "s": 1.27,
+         "e": 1.4
+        },
+        {
+         "w": "quietly",
+         "s": 1.4,
+         "e": 1.97
+        },
+        {
+         "w": "check",
+         "s": 1.97,
+         "e": 2.29
+        },
+        {
+         "w": "yourself",
+         "s": 2.29,
+         "e": 2.73
+        },
+        {
+         "w": "against",
+         "s": 2.73,
+         "e": 3.17
+        },
+        {
+         "w": "it.",
+         "s": 3.17,
+         "e": 3.31
+        },
+        {
+         "w": "Like",
+         "s": 3.87,
+         "e": 4.07
+        },
+        {
+         "w": "a",
+         "s": 4.07,
+         "e": 4.13
+        },
+        {
+         "w": "train",
+         "s": 4.13,
+         "e": 4.53
+        },
+        {
+         "w": "schedule",
+         "s": 4.53,
+         "e": 5.11
+        },
+        {
+         "w": "you're",
+         "s": 5.11,
+         "e": 5.27
+        },
+        {
+         "w": "always",
+         "s": 5.27,
+         "e": 5.75
+        },
+        {
+         "w": "late",
+         "s": 5.75,
+         "e": 6.0
+        },
+        {
+         "w": "for.",
+         "s": 6.0,
+         "e": 6.45
+        }
+       ],
+       "start": 84.84
+      }
+     ],
+     "start": 61.046,
+     "end": 92.895
+    },
+    {
+     "scene": "WhoWrote",
+     "lines": [
+      {
+       "t": "But stop for a second, and ask. Who actually wrote this timeline?",
+       "pause": 0.7,
+       "file": "voice/c7e04a34da.wav",
+       "dur": 4.287,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "stop",
+         "s": 0.18,
+         "e": 0.54
+        },
+        {
+         "w": "for",
+         "s": 0.54,
+         "e": 0.68
+        },
+        {
+         "w": "a",
+         "s": 0.68,
+         "e": 0.71
+        },
+        {
+         "w": "second,",
+         "s": 0.71,
+         "e": 1.15
+        },
+        {
+         "w": "and",
+         "s": 1.15,
+         "e": 1.26
+        },
+        {
+         "w": "ask.",
+         "s": 1.26,
+         "e": 1.89
+        },
+        {
+         "w": "Who",
+         "s": 2.26,
+         "e": 2.41
+        },
+        {
+         "w": "actually",
+         "s": 2.41,
+         "e": 2.89
+        },
+        {
+         "w": "wrote",
+         "s": 2.89,
+         "e": 3.17
+        },
+        {
+         "w": "this",
+         "s": 3.17,
+         "e": 3.4
+        },
+        {
+         "w": "timeline?",
+         "s": 3.4,
+         "e": 4.29
+        }
+       ],
+       "start": 93.995
+      },
+      {
+       "t": "It wasn't you. It got stitched together from your parents' generation, from movies, and from relatives at family dinners asking, so, when are you getting married?",
+       "pause": 0.7,
+       "file": "voice/6e869f238e.wav",
+       "dur": 10.772,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "wasn't",
+         "s": 0.12,
+         "e": 0.5
+        },
+        {
+         "w": "you.",
+         "s": 0.5,
+         "e": 0.93
+        },
+        {
+         "w": "It",
+         "s": 1.51,
+         "e": 1.65
+        },
+        {
+         "w": "got",
+         "s": 1.65,
+         "e": 1.88
+        },
+        {
+         "w": "stitched",
+         "s": 1.88,
+         "e": 2.3
+        },
+        {
+         "w": "together",
+         "s": 2.3,
+         "e": 2.69
+        },
+        {
+         "w": "from",
+         "s": 2.69,
+         "e": 2.9
+        },
+        {
+         "w": "your",
+         "s": 2.9,
+         "e": 3.04
+        },
+        {
+         "w": "parents'",
+         "s": 3.04,
+         "e": 3.52
+        },
+        {
+         "w": "generation,",
+         "s": 3.52,
+         "e": 4.47
+        },
+        {
+         "w": "from",
+         "s": 4.47,
+         "e": 4.67
+        },
+        {
+         "w": "movies,",
+         "s": 4.67,
+         "e": 5.38
+        },
+        {
+         "w": "and",
+         "s": 5.71,
+         "e": 5.86
+        },
+        {
+         "w": "from",
+         "s": 5.86,
+         "e": 6.09
+        },
+        {
+         "w": "relatives",
+         "s": 6.09,
+         "e": 6.76
+        },
+        {
+         "w": "at",
+         "s": 6.76,
+         "e": 6.86
+        },
+        {
+         "w": "family",
+         "s": 6.86,
+         "e": 7.4
+        },
+        {
+         "w": "dinners",
+         "s": 7.4,
+         "e": 7.88
+        },
+        {
+         "w": "asking,",
+         "s": 7.88,
+         "e": 8.47
+        },
+        {
+         "w": "so,",
+         "s": 8.47,
+         "e": 8.97
+        },
+        {
+         "w": "when",
+         "s": 9.38,
+         "e": 9.58
+        },
+        {
+         "w": "are",
+         "s": 9.58,
+         "e": 9.67
+        },
+        {
+         "w": "you",
+         "s": 9.67,
+         "e": 9.82
+        },
+        {
+         "w": "getting",
+         "s": 9.82,
+         "e": 10.11
+        },
+        {
+         "w": "married?",
+         "s": 10.11,
+         "e": 10.77
+        }
+       ],
+       "start": 98.982
+      },
+      {
+       "t": "It was built for a world where a house cost far less compared to what people earned, and one job could last a whole lifetime.",
+       "pause": 0.6,
+       "file": "voice/e12c535569.wav",
+       "dur": 8.315,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "was",
+         "s": 0.11,
+         "e": 0.29
+        },
+        {
+         "w": "built",
+         "s": 0.29,
+         "e": 0.56
+        },
+        {
+         "w": "for",
+         "s": 0.56,
+         "e": 0.79
+        },
+        {
+         "w": "a",
+         "s": 0.79,
+         "e": 0.82
+        },
+        {
+         "w": "world",
+         "s": 0.82,
+         "e": 1.45
+        },
+        {
+         "w": "where",
+         "s": 1.45,
+         "e": 1.76
+        },
+        {
+         "w": "a",
+         "s": 1.76,
+         "e": 1.79
+        },
+        {
+         "w": "house",
+         "s": 1.79,
+         "e": 2.25
+        },
+        {
+         "w": "cost",
+         "s": 2.25,
+         "e": 2.65
+        },
+        {
+         "w": "far",
+         "s": 2.65,
+         "e": 3.04
+        },
+        {
+         "w": "less",
+         "s": 3.04,
+         "e": 3.29
+        },
+        {
+         "w": "compared",
+         "s": 3.29,
+         "e": 3.83
+        },
+        {
+         "w": "to",
+         "s": 3.83,
+         "e": 3.93
+        },
+        {
+         "w": "what",
+         "s": 3.93,
+         "e": 4.13
+        },
+        {
+         "w": "people",
+         "s": 4.13,
+         "e": 4.56
+        },
+        {
+         "w": "earned,",
+         "s": 4.56,
+         "e": 5.05
+        },
+        {
+         "w": "and",
+         "s": 5.51,
+         "e": 5.72
+        },
+        {
+         "w": "one",
+         "s": 5.72,
+         "e": 5.94
+        },
+        {
+         "w": "job",
+         "s": 5.94,
+         "e": 6.38
+        },
+        {
+         "w": "could",
+         "s": 6.38,
+         "e": 6.56
+        },
+        {
+         "w": "last",
+         "s": 6.56,
+         "e": 7.0
+        },
+        {
+         "w": "a",
+         "s": 7.0,
+         "e": 7.06
+        },
+        {
+         "w": "whole",
+         "s": 7.06,
+         "e": 7.48
+        },
+        {
+         "w": "lifetime.",
+         "s": 7.48,
+         "e": 8.31
+        }
+       ],
+       "start": 110.454
+      },
+      {
+       "t": "That world has changed. The timeline didn't.",
+       "pause": 0.6,
+       "file": "voice/a398b2de95.wav",
+       "dur": 3.11,
+       "words": [
+        {
+         "w": "That",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "world",
+         "s": 0.21,
+         "e": 0.55
+        },
+        {
+         "w": "has",
+         "s": 0.55,
+         "e": 0.71
+        },
+        {
+         "w": "changed.",
+         "s": 0.71,
+         "e": 1.38
+        },
+        {
+         "w": "The",
+         "s": 1.71,
+         "e": 1.79
+        },
+        {
+         "w": "timeline",
+         "s": 1.79,
+         "e": 2.54
+        },
+        {
+         "w": "didn't.",
+         "s": 2.54,
+         "e": 3.11
+        }
+       ],
+       "start": 119.369
+      },
+      {
+       "t": "So you're measuring a brand new life, with an old, broken ruler.",
+       "pause": 1.3,
+       "file": "voice/1b3e02fee8.wav",
+       "dur": 4.33,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "you're",
+         "s": 0.17,
+         "e": 0.31
+        },
+        {
+         "w": "measuring",
+         "s": 0.31,
+         "e": 0.8
+        },
+        {
+         "w": "a",
+         "s": 0.8,
+         "e": 0.84
+        },
+        {
+         "w": "brand",
+         "s": 0.84,
+         "e": 1.25
+        },
+        {
+         "w": "new",
+         "s": 1.25,
+         "e": 1.43
+        },
+        {
+         "w": "life,",
+         "s": 1.43,
+         "e": 1.95
+        },
+        {
+         "w": "with",
+         "s": 2.3,
+         "e": 2.46
+        },
+        {
+         "w": "an",
+         "s": 2.46,
+         "e": 2.55
+        },
+        {
+         "w": "old,",
+         "s": 2.55,
+         "e": 3.14
+        },
+        {
+         "w": "broken",
+         "s": 3.14,
+         "e": 3.74
+        },
+        {
+         "w": "ruler.",
+         "s": 3.74,
+         "e": 4.33
+        }
+       ],
+       "start": 123.079
+      }
+     ],
+     "start": 92.895,
+     "end": 129.409
+    }
+   ],
+   "start": 57.446,
+   "cardEnd": 61.046,
+   "end": 129.409
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Part 2",
+    "The highlight reel"
+   ],
+   "scenes": [
+    {
+     "scene": "Phone",
+     "lines": [
+      {
+       "t": "Now, let's talk about the place where this feeling grows the fastest.",
+       "pause": 0.4,
+       "file": "voice/cc7f35a263.wav",
+       "dur": 4.091,
+       "words": [
+        {
+         "w": "Now,",
+         "s": 0.0,
+         "e": 0.6
+        },
+        {
+         "w": "let's",
+         "s": 0.6,
+         "e": 0.87
+        },
+        {
+         "w": "talk",
+         "s": 0.87,
+         "e": 1.15
+        },
+        {
+         "w": "about",
+         "s": 1.15,
+         "e": 1.37
+        },
+        {
+         "w": "the",
+         "s": 1.37,
+         "e": 1.44
+        },
+        {
+         "w": "place",
+         "s": 1.44,
+         "e": 1.85
+        },
+        {
+         "w": "where",
+         "s": 1.85,
+         "e": 2.0
+        },
+        {
+         "w": "this",
+         "s": 2.0,
+         "e": 2.21
+        },
+        {
+         "w": "feeling",
+         "s": 2.21,
+         "e": 2.69
+        },
+        {
+         "w": "grows",
+         "s": 2.69,
+         "e": 3.11
+        },
+        {
+         "w": "the",
+         "s": 3.11,
+         "e": 3.2
+        },
+        {
+         "w": "fastest.",
+         "s": 3.2,
+         "e": 4.09
+        }
+       ],
+       "start": 134.109
+      },
+      {
+       "t": "Your phone.",
+       "pause": 0.8,
+       "speed": 0.85,
+       "file": "voice/fddde9d088.wav",
+       "dur": 1.035,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "phone.",
+         "s": 0.26,
+         "e": 1.03
+        }
+       ],
+       "start": 138.6
+      },
+      {
+       "t": "Most of us check it dozens of times a day. And every check is a tiny chance to feel like we're losing.",
+       "pause": 0.6,
+       "file": "voice/cd589214a6.wav",
+       "dur": 6.912,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.37
+        },
+        {
+         "w": "of",
+         "s": 0.37,
+         "e": 0.47
+        },
+        {
+         "w": "us",
+         "s": 0.47,
+         "e": 0.65
+        },
+        {
+         "w": "check",
+         "s": 0.65,
+         "e": 0.97
+        },
+        {
+         "w": "it",
+         "s": 0.97,
+         "e": 1.08
+        },
+        {
+         "w": "dozens",
+         "s": 1.08,
+         "e": 1.63
+        },
+        {
+         "w": "of",
+         "s": 1.63,
+         "e": 1.73
+        },
+        {
+         "w": "times",
+         "s": 1.73,
+         "e": 2.21
+        },
+        {
+         "w": "a",
+         "s": 2.21,
+         "e": 2.27
+        },
+        {
+         "w": "day.",
+         "s": 2.27,
+         "e": 2.76
+        },
+        {
+         "w": "And",
+         "s": 3.26,
+         "e": 3.41
+        },
+        {
+         "w": "every",
+         "s": 3.41,
+         "e": 3.74
+        },
+        {
+         "w": "check",
+         "s": 3.74,
+         "e": 4.19
+        },
+        {
+         "w": "is",
+         "s": 4.19,
+         "e": 4.31
+        },
+        {
+         "w": "a",
+         "s": 4.31,
+         "e": 4.4
+        },
+        {
+         "w": "tiny",
+         "s": 4.4,
+         "e": 4.88
+        },
+        {
+         "w": "chance",
+         "s": 4.88,
+         "e": 5.31
+        },
+        {
+         "w": "to",
+         "s": 5.31,
+         "e": 5.41
+        },
+        {
+         "w": "feel",
+         "s": 5.41,
+         "e": 5.83
+        },
+        {
+         "w": "like",
+         "s": 5.83,
+         "e": 6.09
+        },
+        {
+         "w": "we're",
+         "s": 6.09,
+         "e": 6.21
+        },
+        {
+         "w": "losing.",
+         "s": 6.21,
+         "e": 6.91
+        }
+       ],
+       "start": 140.435
+      },
+      {
+       "t": "When you scroll, you're not seeing people's lives. You're seeing their best moments. Cut, filtered, and carefully chosen.",
+       "pause": 0.6,
+       "file": "voice/f9ed3835d2.wav",
+       "dur": 8.005,
+       "words": [
+        {
+         "w": "When",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "you",
+         "s": 0.17,
+         "e": 0.28
+        },
+        {
+         "w": "scroll,",
+         "s": 0.28,
+         "e": 0.89
+        },
+        {
+         "w": "you're",
+         "s": 0.89,
+         "e": 1.03
+        },
+        {
+         "w": "not",
+         "s": 1.03,
+         "e": 1.29
+        },
+        {
+         "w": "seeing",
+         "s": 1.29,
+         "e": 1.66
+        },
+        {
+         "w": "people's",
+         "s": 1.66,
+         "e": 2.08
+        },
+        {
+         "w": "lives.",
+         "s": 2.08,
+         "e": 2.78
+        },
+        {
+         "w": "You're",
+         "s": 3.2,
+         "e": 3.39
+        },
+        {
+         "w": "seeing",
+         "s": 3.39,
+         "e": 3.79
+        },
+        {
+         "w": "their",
+         "s": 3.79,
+         "e": 3.94
+        },
+        {
+         "w": "best",
+         "s": 3.94,
+         "e": 4.31
+        },
+        {
+         "w": "moments.",
+         "s": 4.31,
+         "e": 4.95
+        },
+        {
+         "w": "Cut,",
+         "s": 5.41,
+         "e": 5.82
+        },
+        {
+         "w": "filtered,",
+         "s": 5.82,
+         "e": 6.5
+        },
+        {
+         "w": "and",
+         "s": 6.5,
+         "e": 6.68
+        },
+        {
+         "w": "carefully",
+         "s": 6.68,
+         "e": 7.18
+        },
+        {
+         "w": "chosen.",
+         "s": 7.18,
+         "e": 8.0
+        }
+       ],
+       "start": 147.947
+      }
+     ],
+     "start": 133.009,
+     "end": 157.252
+    },
+    {
+     "scene": "Stage",
+     "lines": [
+      {
+       "t": "You see the promotion, but not the panic before it.",
+       "pause": 0.3,
+       "file": "voice/781c49dff2.wav",
+       "dur": 3.164,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "see",
+         "s": 0.18,
+         "e": 0.42
+        },
+        {
+         "w": "the",
+         "s": 0.42,
+         "e": 0.5
+        },
+        {
+         "w": "promotion,",
+         "s": 0.5,
+         "e": 1.38
+        },
+        {
+         "w": "but",
+         "s": 1.38,
+         "e": 1.57
+        },
+        {
+         "w": "not",
+         "s": 1.57,
+         "e": 1.91
+        },
+        {
+         "w": "the",
+         "s": 1.91,
+         "e": 2.0
+        },
+        {
+         "w": "panic",
+         "s": 2.0,
+         "e": 2.45
+        },
+        {
+         "w": "before",
+         "s": 2.45,
+         "e": 2.99
+        },
+        {
+         "w": "it.",
+         "s": 2.99,
+         "e": 3.16
+        }
+       ],
+       "start": 158.352
+      },
+      {
+       "t": "The wedding photos, but not the arguments.",
+       "pause": 0.3,
+       "file": "voice/107d6f0edf.wav",
+       "dur": 2.916,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "wedding",
+         "s": 0.11,
+         "e": 0.48
+        },
+        {
+         "w": "photos,",
+         "s": 0.48,
+         "e": 1.22
+        },
+        {
+         "w": "but",
+         "s": 1.36,
+         "e": 1.54
+        },
+        {
+         "w": "not",
+         "s": 1.54,
+         "e": 1.81
+        },
+        {
+         "w": "the",
+         "s": 1.81,
+         "e": 1.96
+        },
+        {
+         "w": "arguments.",
+         "s": 1.96,
+         "e": 2.92
+        }
+       ],
+       "start": 161.816
+      },
+      {
+       "t": "The beach holiday, but not the credit card bill.",
+       "pause": 0.6,
+       "file": "voice/1a09f75c93.wav",
+       "dur": 3.328,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "beach",
+         "s": 0.14,
+         "e": 0.51
+        },
+        {
+         "w": "holiday,",
+         "s": 0.51,
+         "e": 1.21
+        },
+        {
+         "w": "but",
+         "s": 1.45,
+         "e": 1.62
+        },
+        {
+         "w": "not",
+         "s": 1.62,
+         "e": 1.94
+        },
+        {
+         "w": "the",
+         "s": 1.94,
+         "e": 2.03
+        },
+        {
+         "w": "credit",
+         "s": 2.03,
+         "e": 2.41
+        },
+        {
+         "w": "card",
+         "s": 2.41,
+         "e": 2.84
+        },
+        {
+         "w": "bill.",
+         "s": 2.84,
+         "e": 3.33
+        }
+       ],
+       "start": 165.032
+      },
+      {
+       "t": "Meanwhile, you see every single part of your own life. The boring days. The doubts. The worries at three in the morning.",
+       "pause": 0.6,
+       "file": "voice/5b794fc1b1.wav",
+       "dur": 8.271,
+       "words": [
+        {
+         "w": "Meanwhile,",
+         "s": 0.0,
+         "e": 0.71
+        },
+        {
+         "w": "you",
+         "s": 0.71,
+         "e": 0.85
+        },
+        {
+         "w": "see",
+         "s": 0.85,
+         "e": 1.14
+        },
+        {
+         "w": "every",
+         "s": 1.14,
+         "e": 1.44
+        },
+        {
+         "w": "single",
+         "s": 1.44,
+         "e": 1.87
+        },
+        {
+         "w": "part",
+         "s": 1.87,
+         "e": 2.16
+        },
+        {
+         "w": "of",
+         "s": 2.16,
+         "e": 2.24
+        },
+        {
+         "w": "your",
+         "s": 2.24,
+         "e": 2.41
+        },
+        {
+         "w": "own",
+         "s": 2.41,
+         "e": 2.61
+        },
+        {
+         "w": "life.",
+         "s": 2.61,
+         "e": 3.14
+        },
+        {
+         "w": "The",
+         "s": 3.58,
+         "e": 3.67
+        },
+        {
+         "w": "boring",
+         "s": 3.67,
+         "e": 4.23
+        },
+        {
+         "w": "days.",
+         "s": 4.23,
+         "e": 4.84
+        },
+        {
+         "w": "The",
+         "s": 5.12,
+         "e": 5.22
+        },
+        {
+         "w": "doubts.",
+         "s": 5.22,
+         "e": 5.87
+        },
+        {
+         "w": "The",
+         "s": 6.18,
+         "e": 6.32
+        },
+        {
+         "w": "worries",
+         "s": 6.32,
+         "e": 6.89
+        },
+        {
+         "w": "at",
+         "s": 6.89,
+         "e": 6.99
+        },
+        {
+         "w": "three",
+         "s": 6.99,
+         "e": 7.45
+        },
+        {
+         "w": "in",
+         "s": 7.45,
+         "e": 7.57
+        },
+        {
+         "w": "the",
+         "s": 7.57,
+         "e": 7.63
+        },
+        {
+         "w": "morning.",
+         "s": 7.63,
+         "e": 8.27
+        }
+       ],
+       "start": 168.96
+      },
+      {
+       "t": "So you end up comparing your behind the scenes, to everyone else's highlight reel.",
+       "pause": 1.1,
+       "file": "voice/8a4db70cd0.wav",
+       "dur": 5.252,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "you",
+         "s": 0.17,
+         "e": 0.36
+        },
+        {
+         "w": "end",
+         "s": 0.36,
+         "e": 0.54
+        },
+        {
+         "w": "up",
+         "s": 0.54,
+         "e": 0.7
+        },
+        {
+         "w": "comparing",
+         "s": 0.7,
+         "e": 1.28
+        },
+        {
+         "w": "your",
+         "s": 1.28,
+         "e": 1.4
+        },
+        {
+         "w": "behind",
+         "s": 1.4,
+         "e": 1.81
+        },
+        {
+         "w": "the",
+         "s": 1.81,
+         "e": 1.87
+        },
+        {
+         "w": "scenes,",
+         "s": 1.87,
+         "e": 2.58
+        },
+        {
+         "w": "to",
+         "s": 2.96,
+         "e": 3.13
+        },
+        {
+         "w": "everyone",
+         "s": 3.13,
+         "e": 3.62
+        },
+        {
+         "w": "else's",
+         "s": 3.62,
+         "e": 4.13
+        },
+        {
+         "w": "highlight",
+         "s": 4.13,
+         "e": 4.69
+        },
+        {
+         "w": "reel.",
+         "s": 4.69,
+         "e": 5.25
+        }
+       ],
+       "start": 177.831
+      }
+     ],
+     "start": 157.252,
+     "end": 184.883
+    },
+    {
+     "scene": "Frankenstein",
+     "lines": [
+      {
+       "t": "And there's a sneaky math problem hiding in there too.",
+       "pause": 0.4,
+       "file": "voice/451a25eec0.wav",
+       "dur": 3.158,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "there's",
+         "s": 0.15,
+         "e": 0.35
+        },
+        {
+         "w": "a",
+         "s": 0.35,
+         "e": 0.39
+        },
+        {
+         "w": "sneaky",
+         "s": 0.39,
+         "e": 0.9
+        },
+        {
+         "w": "math",
+         "s": 0.9,
+         "e": 1.26
+        },
+        {
+         "w": "problem",
+         "s": 1.26,
+         "e": 1.96
+        },
+        {
+         "w": "hiding",
+         "s": 1.96,
+         "e": 2.37
+        },
+        {
+         "w": "in",
+         "s": 2.37,
+         "e": 2.48
+        },
+        {
+         "w": "there",
+         "s": 2.48,
+         "e": 2.63
+        },
+        {
+         "w": "too.",
+         "s": 2.63,
+         "e": 3.16
+        }
+       ],
+       "start": 185.983
+      },
+      {
+       "t": "You don't compare yourself to one person. You compare yourself to hundreds.",
+       "pause": 0.5,
+       "file": "voice/17f8ba92b9.wav",
+       "dur": 4.595,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "don't",
+         "s": 0.16,
+         "e": 0.34
+        },
+        {
+         "w": "compare",
+         "s": 0.34,
+         "e": 0.83
+        },
+        {
+         "w": "yourself",
+         "s": 0.83,
+         "e": 1.33
+        },
+        {
+         "w": "to",
+         "s": 1.33,
+         "e": 1.42
+        },
+        {
+         "w": "one",
+         "s": 1.42,
+         "e": 1.72
+        },
+        {
+         "w": "person.",
+         "s": 1.72,
+         "e": 2.28
+        },
+        {
+         "w": "You",
+         "s": 2.68,
+         "e": 2.79
+        },
+        {
+         "w": "compare",
+         "s": 2.79,
+         "e": 3.21
+        },
+        {
+         "w": "yourself",
+         "s": 3.21,
+         "e": 3.68
+        },
+        {
+         "w": "to",
+         "s": 3.68,
+         "e": 3.78
+        },
+        {
+         "w": "hundreds.",
+         "s": 3.78,
+         "e": 4.59
+        }
+       ],
+       "start": 189.541
+      },
+      {
+       "t": "One friend's career. Another friend's body. A stranger's travel photos. Someone else's relationship.",
+       "pause": 0.5,
+       "file": "voice/6b78de40e1.wav",
+       "dur": 7.426,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "friend's",
+         "s": 0.28,
+         "e": 0.68
+        },
+        {
+         "w": "career.",
+         "s": 0.68,
+         "e": 1.33
+        },
+        {
+         "w": "Another",
+         "s": 1.7,
+         "e": 2.01
+        },
+        {
+         "w": "friend's",
+         "s": 2.01,
+         "e": 2.42
+        },
+        {
+         "w": "body.",
+         "s": 2.42,
+         "e": 2.97
+        },
+        {
+         "w": "A",
+         "s": 3.33,
+         "e": 3.39
+        },
+        {
+         "w": "stranger's",
+         "s": 3.39,
+         "e": 4.13
+        },
+        {
+         "w": "travel",
+         "s": 4.13,
+         "e": 4.55
+        },
+        {
+         "w": "photos.",
+         "s": 4.55,
+         "e": 5.39
+        },
+        {
+         "w": "Someone",
+         "s": 5.39,
+         "e": 5.85
+        },
+        {
+         "w": "else's",
+         "s": 5.85,
+         "e": 6.36
+        },
+        {
+         "w": "relationship.",
+         "s": 6.36,
+         "e": 7.43
+        }
+       ],
+       "start": 194.636
+      },
+      {
+       "t": "Your brain quietly stitches all of their best parts together, into one perfect, imaginary person,",
+       "pause": 0.3,
+       "file": "voice/1178f75fe7.wav",
+       "dur": 7.137,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "brain",
+         "s": 0.21,
+         "e": 0.67
+        },
+        {
+         "w": "quietly",
+         "s": 0.67,
+         "e": 1.21
+        },
+        {
+         "w": "stitches",
+         "s": 1.21,
+         "e": 1.75
+        },
+        {
+         "w": "all",
+         "s": 1.75,
+         "e": 2.1
+        },
+        {
+         "w": "of",
+         "s": 2.1,
+         "e": 2.19
+        },
+        {
+         "w": "their",
+         "s": 2.19,
+         "e": 2.33
+        },
+        {
+         "w": "best",
+         "s": 2.33,
+         "e": 2.69
+        },
+        {
+         "w": "parts",
+         "s": 2.69,
+         "e": 3.05
+        },
+        {
+         "w": "together,",
+         "s": 3.05,
+         "e": 3.54
+        },
+        {
+         "w": "into",
+         "s": 3.93,
+         "e": 4.18
+        },
+        {
+         "w": "one",
+         "s": 4.18,
+         "e": 4.61
+        },
+        {
+         "w": "perfect,",
+         "s": 4.61,
+         "e": 5.3
+        },
+        {
+         "w": "imaginary",
+         "s": 5.67,
+         "e": 6.47
+        },
+        {
+         "w": "person,",
+         "s": 6.47,
+         "e": 7.14
+        }
+       ],
+       "start": 202.562
+      },
+      {
+       "t": "and then asks you why you're not them.",
+       "pause": 0.6,
+       "file": "voice/bff65df43a.wav",
+       "dur": 2.098,
+       "words": [
+        {
+         "w": "and",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "then",
+         "s": 0.15,
+         "e": 0.31
+        },
+        {
+         "w": "asks",
+         "s": 0.31,
+         "e": 0.84
+        },
+        {
+         "w": "you",
+         "s": 0.84,
+         "e": 0.98
+        },
+        {
+         "w": "why",
+         "s": 0.98,
+         "e": 1.27
+        },
+        {
+         "w": "you're",
+         "s": 1.27,
+         "e": 1.41
+        },
+        {
+         "w": "not",
+         "s": 1.41,
+         "e": 1.71
+        },
+        {
+         "w": "them.",
+         "s": 1.71,
+         "e": 2.1
+        }
+       ],
+       "start": 209.999
+      },
+      {
+       "t": "Nobody can win that race. Because that person doesn't exist.",
+       "pause": 1.3,
+       "file": "voice/0ee0e3cc68.wav",
+       "dur": 4.203,
+       "words": [
+        {
+         "w": "Nobody",
+         "s": 0.0,
+         "e": 0.62
+        },
+        {
+         "w": "can",
+         "s": 0.62,
+         "e": 0.79
+        },
+        {
+         "w": "win",
+         "s": 0.79,
+         "e": 1.1
+        },
+        {
+         "w": "that",
+         "s": 1.1,
+         "e": 1.28
+        },
+        {
+         "w": "race.",
+         "s": 1.28,
+         "e": 1.81
+        },
+        {
+         "w": "Because",
+         "s": 2.14,
+         "e": 2.49
+        },
+        {
+         "w": "that",
+         "s": 2.49,
+         "e": 2.7
+        },
+        {
+         "w": "person",
+         "s": 2.7,
+         "e": 3.19
+        },
+        {
+         "w": "doesn't",
+         "s": 3.19,
+         "e": 3.47
+        },
+        {
+         "w": "exist.",
+         "s": 3.47,
+         "e": 4.2
+        }
+       ],
+       "start": 212.697
+      }
+     ],
+     "start": 184.883,
+     "end": 218.9
+    }
+   ],
+   "start": 129.409,
+   "cardEnd": 133.009,
+   "end": 218.9
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Part 3",
+    "The finish line that moves"
+   ],
+   "scenes": [
+    {
+     "scene": "FinishLine",
+     "lines": [
+      {
+       "t": "Here's something people who have made it will quietly admit.",
+       "pause": 0.4,
+       "file": "voice/bb6b1cddb4.wav",
+       "dur": 3.216,
+       "words": [
+        {
+         "w": "Here's",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "something",
+         "s": 0.28,
+         "e": 0.71
+        },
+        {
+         "w": "people",
+         "s": 0.71,
+         "e": 1.16
+        },
+        {
+         "w": "who",
+         "s": 1.16,
+         "e": 1.39
+        },
+        {
+         "w": "have",
+         "s": 1.39,
+         "e": 1.52
+        },
+        {
+         "w": "made",
+         "s": 1.52,
+         "e": 1.77
+        },
+        {
+         "w": "it",
+         "s": 1.77,
+         "e": 1.84
+        },
+        {
+         "w": "will",
+         "s": 1.84,
+         "e": 2.03
+        },
+        {
+         "w": "quietly",
+         "s": 2.03,
+         "e": 2.64
+        },
+        {
+         "w": "admit.",
+         "s": 2.64,
+         "e": 3.21
+        }
+       ],
+       "start": 223.6
+      },
+      {
+       "t": "The feeling of being behind doesn't go away when you arrive.",
+       "pause": 0.6,
+       "file": "voice/b6bc7a0a39.wav",
+       "dur": 3.858,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "feeling",
+         "s": 0.1,
+         "e": 0.61
+        },
+        {
+         "w": "of",
+         "s": 0.61,
+         "e": 0.71
+        },
+        {
+         "w": "being",
+         "s": 0.71,
+         "e": 1.04
+        },
+        {
+         "w": "behind",
+         "s": 1.04,
+         "e": 1.86
+        },
+        {
+         "w": "doesn't",
+         "s": 1.86,
+         "e": 2.15
+        },
+        {
+         "w": "go",
+         "s": 2.15,
+         "e": 2.39
+        },
+        {
+         "w": "away",
+         "s": 2.39,
+         "e": 2.82
+        },
+        {
+         "w": "when",
+         "s": 2.82,
+         "e": 3.01
+        },
+        {
+         "w": "you",
+         "s": 3.01,
+         "e": 3.15
+        },
+        {
+         "w": "arrive.",
+         "s": 3.15,
+         "e": 3.86
+        }
+       ],
+       "start": 227.216
+      },
+      {
+       "t": "You think, once I get that job, I'll finally feel okay. And you get the job. And for a few weeks, it feels amazing.",
+       "pause": 0.4,
+       "file": "voice/ca156a1de1.wav",
+       "dur": 8.294,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "think,",
+         "s": 0.17,
+         "e": 0.53
+        },
+        {
+         "w": "once",
+         "s": 0.53,
+         "e": 0.83
+        },
+        {
+         "w": "I",
+         "s": 0.83,
+         "e": 0.93
+        },
+        {
+         "w": "get",
+         "s": 0.93,
+         "e": 1.16
+        },
+        {
+         "w": "that",
+         "s": 1.16,
+         "e": 1.38
+        },
+        {
+         "w": "job,",
+         "s": 1.38,
+         "e": 1.95
+        },
+        {
+         "w": "I'll",
+         "s": 1.95,
+         "e": 2.14
+        },
+        {
+         "w": "finally",
+         "s": 2.14,
+         "e": 2.71
+        },
+        {
+         "w": "feel",
+         "s": 2.71,
+         "e": 3.04
+        },
+        {
+         "w": "okay.",
+         "s": 3.04,
+         "e": 3.75
+        },
+        {
+         "w": "And",
+         "s": 4.24,
+         "e": 4.38
+        },
+        {
+         "w": "you",
+         "s": 4.38,
+         "e": 4.49
+        },
+        {
+         "w": "get",
+         "s": 4.49,
+         "e": 4.69
+        },
+        {
+         "w": "the",
+         "s": 4.69,
+         "e": 4.79
+        },
+        {
+         "w": "job.",
+         "s": 4.79,
+         "e": 5.5
+        },
+        {
+         "w": "And",
+         "s": 5.89,
+         "e": 6.02
+        },
+        {
+         "w": "for",
+         "s": 6.02,
+         "e": 6.2
+        },
+        {
+         "w": "a",
+         "s": 6.2,
+         "e": 6.23
+        },
+        {
+         "w": "few",
+         "s": 6.23,
+         "e": 6.52
+        },
+        {
+         "w": "weeks,",
+         "s": 6.52,
+         "e": 6.93
+        },
+        {
+         "w": "it",
+         "s": 6.93,
+         "e": 7.06
+        },
+        {
+         "w": "feels",
+         "s": 7.06,
+         "e": 7.5
+        },
+        {
+         "w": "amazing.",
+         "s": 7.5,
+         "e": 8.29
+        }
+       ],
+       "start": 231.674
+      },
+      {
+       "t": "You tell your friends. You celebrate. You finally exhale.",
+       "pause": 0.6,
+       "file": "voice/c8fcee9795.wav",
+       "dur": 3.514,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "tell",
+         "s": 0.15,
+         "e": 0.41
+        },
+        {
+         "w": "your",
+         "s": 0.41,
+         "e": 0.53
+        },
+        {
+         "w": "friends.",
+         "s": 0.53,
+         "e": 1.16
+        },
+        {
+         "w": "You",
+         "s": 1.16,
+         "e": 1.3
+        },
+        {
+         "w": "celebrate.",
+         "s": 1.3,
+         "e": 2.14
+        },
+        {
+         "w": "You",
+         "s": 2.14,
+         "e": 2.26
+        },
+        {
+         "w": "finally",
+         "s": 2.26,
+         "e": 2.8
+        },
+        {
+         "w": "exhale.",
+         "s": 2.8,
+         "e": 3.51
+        }
+       ],
+       "start": 240.368
+      },
+      {
+       "t": "Then slowly, the feeling wears off. And the finish line moves.",
+       "pause": 0.6,
+       "file": "voice/3a5bc7cf06.wav",
+       "dur": 4.245,
+       "words": [
+        {
+         "w": "Then",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "slowly,",
+         "s": 0.19,
+         "e": 0.79
+        },
+        {
+         "w": "the",
+         "s": 0.79,
+         "e": 0.88
+        },
+        {
+         "w": "feeling",
+         "s": 0.88,
+         "e": 1.37
+        },
+        {
+         "w": "wears",
+         "s": 1.37,
+         "e": 1.7
+        },
+        {
+         "w": "off.",
+         "s": 1.7,
+         "e": 2.12
+        },
+        {
+         "w": "And",
+         "s": 2.49,
+         "e": 2.63
+        },
+        {
+         "w": "the",
+         "s": 2.63,
+         "e": 2.69
+        },
+        {
+         "w": "finish",
+         "s": 2.69,
+         "e": 3.13
+        },
+        {
+         "w": "line",
+         "s": 3.13,
+         "e": 3.55
+        },
+        {
+         "w": "moves.",
+         "s": 3.55,
+         "e": 4.24
+        }
+       ],
+       "start": 244.482
+      },
+      {
+       "t": "Now it's the next title. The bigger salary. The nicer apartment.",
+       "pause": 0.7,
+       "file": "voice/4567975fb5.wav",
+       "dur": 4.337,
+       "words": [
+        {
+         "w": "Now",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "it's",
+         "s": 0.41,
+         "e": 0.59
+        },
+        {
+         "w": "the",
+         "s": 0.59,
+         "e": 0.68
+        },
+        {
+         "w": "next",
+         "s": 0.68,
+         "e": 0.95
+        },
+        {
+         "w": "title.",
+         "s": 0.95,
+         "e": 1.49
+        },
+        {
+         "w": "The",
+         "s": 1.66,
+         "e": 1.75
+        },
+        {
+         "w": "bigger",
+         "s": 1.75,
+         "e": 2.12
+        },
+        {
+         "w": "salary.",
+         "s": 2.12,
+         "e": 2.84
+        },
+        {
+         "w": "The",
+         "s": 2.84,
+         "e": 3.09
+        },
+        {
+         "w": "nicer",
+         "s": 3.09,
+         "e": 3.6
+        },
+        {
+         "w": "apartment.",
+         "s": 3.6,
+         "e": 4.34
+        }
+       ],
+       "start": 249.327
+      }
+     ],
+     "start": 222.5,
+     "end": 255.064
+    },
+    {
+     "scene": "Treadmill",
+     "lines": [
+      {
+       "t": "Psychologists have a name for this. The hedonic treadmill.",
+       "pause": 0.5,
+       "file": "voice/470f4a4306.wav",
+       "dur": 3.838,
+       "words": [
+        {
+         "w": "Psychologists",
+         "s": 0.0,
+         "e": 1.02
+        },
+        {
+         "w": "have",
+         "s": 1.02,
+         "e": 1.21
+        },
+        {
+         "w": "a",
+         "s": 1.21,
+         "e": 1.24
+        },
+        {
+         "w": "name",
+         "s": 1.24,
+         "e": 1.57
+        },
+        {
+         "w": "for",
+         "s": 1.57,
+         "e": 1.72
+        },
+        {
+         "w": "this.",
+         "s": 1.72,
+         "e": 2.14
+        },
+        {
+         "w": "The",
+         "s": 2.45,
+         "e": 2.62
+        },
+        {
+         "w": "hedonic",
+         "s": 2.62,
+         "e": 3.19
+        },
+        {
+         "w": "treadmill.",
+         "s": 3.19,
+         "e": 3.84
+        }
+       ],
+       "start": 256.164
+      },
+      {
+       "t": "We get used to whatever we gain, and our eyes drift to the next thing.",
+       "pause": 0.5,
+       "file": "voice/810fd22990.wav",
+       "dur": 4.414,
+       "words": [
+        {
+         "w": "We",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "get",
+         "s": 0.15,
+         "e": 0.33
+        },
+        {
+         "w": "used",
+         "s": 0.33,
+         "e": 0.72
+        },
+        {
+         "w": "to",
+         "s": 0.72,
+         "e": 0.79
+        },
+        {
+         "w": "whatever",
+         "s": 0.79,
+         "e": 1.2
+        },
+        {
+         "w": "we",
+         "s": 1.2,
+         "e": 1.39
+        },
+        {
+         "w": "gain,",
+         "s": 1.39,
+         "e": 1.98
+        },
+        {
+         "w": "and",
+         "s": 2.38,
+         "e": 2.51
+        },
+        {
+         "w": "our",
+         "s": 2.51,
+         "e": 2.74
+        },
+        {
+         "w": "eyes",
+         "s": 2.74,
+         "e": 3.19
+        },
+        {
+         "w": "drift",
+         "s": 3.19,
+         "e": 3.49
+        },
+        {
+         "w": "to",
+         "s": 3.49,
+         "e": 3.6
+        },
+        {
+         "w": "the",
+         "s": 3.6,
+         "e": 3.7
+        },
+        {
+         "w": "next",
+         "s": 3.7,
+         "e": 3.98
+        },
+        {
+         "w": "thing.",
+         "s": 3.98,
+         "e": 4.41
+        }
+       ],
+       "start": 260.502
+      },
+      {
+       "t": "That's why a millionaire can feel behind a billionaire. And why someone at the very top can still lie awake at night, comparing.",
+       "pause": 0.8,
+       "file": "voice/2f3f3a4c6f.wav",
+       "dur": 8.422,
+       "words": [
+        {
+         "w": "That's",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "why",
+         "s": 0.33,
+         "e": 0.65
+        },
+        {
+         "w": "a",
+         "s": 0.65,
+         "e": 0.73
+        },
+        {
+         "w": "millionaire",
+         "s": 0.73,
+         "e": 1.46
+        },
+        {
+         "w": "can",
+         "s": 1.46,
+         "e": 1.66
+        },
+        {
+         "w": "feel",
+         "s": 1.66,
+         "e": 2.05
+        },
+        {
+         "w": "behind",
+         "s": 2.05,
+         "e": 2.49
+        },
+        {
+         "w": "a",
+         "s": 2.49,
+         "e": 2.53
+        },
+        {
+         "w": "billionaire.",
+         "s": 2.53,
+         "e": 3.37
+        },
+        {
+         "w": "And",
+         "s": 3.89,
+         "e": 4.05
+        },
+        {
+         "w": "why",
+         "s": 4.05,
+         "e": 4.23
+        },
+        {
+         "w": "someone",
+         "s": 4.23,
+         "e": 4.71
+        },
+        {
+         "w": "at",
+         "s": 4.71,
+         "e": 4.82
+        },
+        {
+         "w": "the",
+         "s": 4.82,
+         "e": 4.9
+        },
+        {
+         "w": "very",
+         "s": 4.9,
+         "e": 5.25
+        },
+        {
+         "w": "top",
+         "s": 5.25,
+         "e": 5.74
+        },
+        {
+         "w": "can",
+         "s": 5.74,
+         "e": 5.91
+        },
+        {
+         "w": "still",
+         "s": 5.91,
+         "e": 6.3
+        },
+        {
+         "w": "lie",
+         "s": 6.3,
+         "e": 6.64
+        },
+        {
+         "w": "awake",
+         "s": 6.64,
+         "e": 7.07
+        },
+        {
+         "w": "at",
+         "s": 7.07,
+         "e": 7.18
+        },
+        {
+         "w": "night,",
+         "s": 7.18,
+         "e": 7.68
+        },
+        {
+         "w": "comparing.",
+         "s": 7.68,
+         "e": 8.42
+        }
+       ],
+       "start": 265.416
+      },
+      {
+       "t": "So if behind is a feeling that follows you no matter how far you run,",
+       "pause": 0.3,
+       "file": "voice/6fd1b37553.wav",
+       "dur": 4.777,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "if",
+         "s": 0.25,
+         "e": 0.33
+        },
+        {
+         "w": "behind",
+         "s": 0.33,
+         "e": 0.91
+        },
+        {
+         "w": "is",
+         "s": 0.91,
+         "e": 1.04
+        },
+        {
+         "w": "a",
+         "s": 1.04,
+         "e": 1.07
+        },
+        {
+         "w": "feeling",
+         "s": 1.07,
+         "e": 1.7
+        },
+        {
+         "w": "that",
+         "s": 1.7,
+         "e": 1.88
+        },
+        {
+         "w": "follows",
+         "s": 1.88,
+         "e": 2.42
+        },
+        {
+         "w": "you",
+         "s": 2.42,
+         "e": 2.62
+        },
+        {
+         "w": "no",
+         "s": 2.86,
+         "e": 3.1
+        },
+        {
+         "w": "matter",
+         "s": 3.1,
+         "e": 3.52
+        },
+        {
+         "w": "how",
+         "s": 3.52,
+         "e": 3.82
+        },
+        {
+         "w": "far",
+         "s": 3.82,
+         "e": 4.18
+        },
+        {
+         "w": "you",
+         "s": 4.18,
+         "e": 4.36
+        },
+        {
+         "w": "run,",
+         "s": 4.36,
+         "e": 4.78
+        }
+       ],
+       "start": 274.638
+      },
+      {
+       "t": "then maybe the problem isn't where you are.",
+       "pause": 0.4,
+       "file": "voice/6f6594d9d9.wav",
+       "dur": 2.75,
+       "words": [
+        {
+         "w": "then",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "maybe",
+         "s": 0.28,
+         "e": 0.66
+        },
+        {
+         "w": "the",
+         "s": 0.66,
+         "e": 0.74
+        },
+        {
+         "w": "problem",
+         "s": 0.74,
+         "e": 1.37
+        },
+        {
+         "w": "isn't",
+         "s": 1.56,
+         "e": 1.84
+        },
+        {
+         "w": "where",
+         "s": 1.84,
+         "e": 2.08
+        },
+        {
+         "w": "you",
+         "s": 2.08,
+         "e": 2.33
+        },
+        {
+         "w": "are.",
+         "s": 2.33,
+         "e": 2.75
+        }
+       ],
+       "start": 279.715
+      },
+      {
+       "t": "Maybe it's the way you're measuring.",
+       "pause": 1.3,
+       "file": "voice/f2b17fc19d.wav",
+       "dur": 1.943,
+       "words": [
+        {
+         "w": "Maybe",
+         "s": 0.0,
+         "e": 0.55
+        },
+        {
+         "w": "it's",
+         "s": 0.55,
+         "e": 0.74
+        },
+        {
+         "w": "the",
+         "s": 0.74,
+         "e": 0.82
+        },
+        {
+         "w": "way",
+         "s": 0.82,
+         "e": 1.1
+        },
+        {
+         "w": "you're",
+         "s": 1.1,
+         "e": 1.29
+        },
+        {
+         "w": "measuring.",
+         "s": 1.29,
+         "e": 1.94
+        }
+       ],
+       "start": 282.865
+      }
+     ],
+     "start": 255.064,
+     "end": 286.808
+    }
+   ],
+   "start": 218.9,
+   "cardEnd": 222.5,
+   "end": 286.808
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Part 4",
+    "Everyone is running a different race"
+   ],
+   "scenes": [
+    {
+     "scene": "Lanes",
+     "lines": [
+      {
+       "t": "Picture a running track. But not a normal one.",
+       "pause": 0.5,
+       "file": "voice/9582c1e5ee.wav",
+       "dur": 3.168,
+       "words": [
+        {
+         "w": "Picture",
+         "s": 0.0,
+         "e": 0.46
+        },
+        {
+         "w": "a",
+         "s": 0.46,
+         "e": 0.49
+        },
+        {
+         "w": "running",
+         "s": 0.49,
+         "e": 0.93
+        },
+        {
+         "w": "track.",
+         "s": 0.93,
+         "e": 1.47
+        },
+        {
+         "w": "But",
+         "s": 1.68,
+         "e": 1.87
+        },
+        {
+         "w": "not",
+         "s": 1.87,
+         "e": 2.2
+        },
+        {
+         "w": "a",
+         "s": 2.2,
+         "e": 2.26
+        },
+        {
+         "w": "normal",
+         "s": 2.26,
+         "e": 2.8
+        },
+        {
+         "w": "one.",
+         "s": 2.8,
+         "e": 3.17
+        }
+       ],
+       "start": 291.508
+      },
+      {
+       "t": "In this race, everyone started at a different time, from a different place.",
+       "pause": 0.5,
+       "file": "voice/4ed3119fb5.wav",
+       "dur": 4.733,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "this",
+         "s": 0.17,
+         "e": 0.38
+        },
+        {
+         "w": "race,",
+         "s": 0.38,
+         "e": 0.92
+        },
+        {
+         "w": "everyone",
+         "s": 0.92,
+         "e": 1.44
+        },
+        {
+         "w": "started",
+         "s": 1.44,
+         "e": 1.95
+        },
+        {
+         "w": "at",
+         "s": 1.95,
+         "e": 2.09
+        },
+        {
+         "w": "a",
+         "s": 2.09,
+         "e": 2.13
+        },
+        {
+         "w": "different",
+         "s": 2.13,
+         "e": 2.56
+        },
+        {
+         "w": "time,",
+         "s": 2.56,
+         "e": 3.11
+        },
+        {
+         "w": "from",
+         "s": 3.44,
+         "e": 3.61
+        },
+        {
+         "w": "a",
+         "s": 3.61,
+         "e": 3.66
+        },
+        {
+         "w": "different",
+         "s": 3.66,
+         "e": 4.06
+        },
+        {
+         "w": "place.",
+         "s": 4.06,
+         "e": 4.73
+        }
+       ],
+       "start": 295.176
+      },
+      {
+       "t": "Some started with a head start. Family money, the right connections, good health, a calm home.",
+       "pause": 0.5,
+       "file": "voice/394029ea58.wav",
+       "dur": 6.163,
+       "words": [
+        {
+         "w": "Some",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "started",
+         "s": 0.3,
+         "e": 0.66
+        },
+        {
+         "w": "with",
+         "s": 0.66,
+         "e": 0.83
+        },
+        {
+         "w": "a",
+         "s": 0.83,
+         "e": 0.86
+        },
+        {
+         "w": "head",
+         "s": 0.86,
+         "e": 1.11
+        },
+        {
+         "w": "start.",
+         "s": 1.11,
+         "e": 1.61
+        },
+        {
+         "w": "Family",
+         "s": 2.08,
+         "e": 2.56
+        },
+        {
+         "w": "money,",
+         "s": 2.56,
+         "e": 3.06
+        },
+        {
+         "w": "the",
+         "s": 3.06,
+         "e": 3.18
+        },
+        {
+         "w": "right",
+         "s": 3.18,
+         "e": 3.5
+        },
+        {
+         "w": "connections,",
+         "s": 3.5,
+         "e": 4.17
+        },
+        {
+         "w": "good",
+         "s": 4.17,
+         "e": 4.45
+        },
+        {
+         "w": "health,",
+         "s": 4.45,
+         "e": 5.03
+        },
+        {
+         "w": "a",
+         "s": 5.03,
+         "e": 5.09
+        },
+        {
+         "w": "calm",
+         "s": 5.09,
+         "e": 5.56
+        },
+        {
+         "w": "home.",
+         "s": 5.56,
+         "e": 6.16
+        }
+       ],
+       "start": 300.409
+      },
+      {
+       "t": "Some started late, because life knocked them down before the race even began.",
+       "pause": 0.4,
+       "file": "voice/aae9233d35.wav",
+       "dur": 5.13,
+       "words": [
+        {
+         "w": "Some",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "started",
+         "s": 0.28,
+         "e": 0.73
+        },
+        {
+         "w": "late,",
+         "s": 0.73,
+         "e": 1.15
+        },
+        {
+         "w": "because",
+         "s": 1.52,
+         "e": 1.91
+        },
+        {
+         "w": "life",
+         "s": 1.91,
+         "e": 2.36
+        },
+        {
+         "w": "knocked",
+         "s": 2.36,
+         "e": 2.76
+        },
+        {
+         "w": "them",
+         "s": 2.76,
+         "e": 2.95
+        },
+        {
+         "w": "down",
+         "s": 2.95,
+         "e": 3.35
+        },
+        {
+         "w": "before",
+         "s": 3.35,
+         "e": 3.61
+        },
+        {
+         "w": "the",
+         "s": 3.61,
+         "e": 3.7
+        },
+        {
+         "w": "race",
+         "s": 3.7,
+         "e": 4.11
+        },
+        {
+         "w": "even",
+         "s": 4.11,
+         "e": 4.48
+        },
+        {
+         "w": "began.",
+         "s": 4.48,
+         "e": 5.13
+        }
+       ],
+       "start": 307.072
+      },
+      {
+       "t": "And some started carrying heavy bags that nobody else could see.",
+       "pause": 0.6,
+       "file": "voice/2d52281285.wav",
+       "dur": 3.997,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "some",
+         "s": 0.16,
+         "e": 0.4
+        },
+        {
+         "w": "started",
+         "s": 0.4,
+         "e": 0.82
+        },
+        {
+         "w": "carrying",
+         "s": 0.82,
+         "e": 1.26
+        },
+        {
+         "w": "heavy",
+         "s": 1.26,
+         "e": 1.61
+        },
+        {
+         "w": "bags",
+         "s": 1.61,
+         "e": 2.35
+        },
+        {
+         "w": "that",
+         "s": 2.35,
+         "e": 2.52
+        },
+        {
+         "w": "nobody",
+         "s": 2.52,
+         "e": 3.14
+        },
+        {
+         "w": "else",
+         "s": 3.14,
+         "e": 3.38
+        },
+        {
+         "w": "could",
+         "s": 3.38,
+         "e": 3.57
+        },
+        {
+         "w": "see.",
+         "s": 3.57,
+         "e": 4.0
+        }
+       ],
+       "start": 312.602
+      },
+      {
+       "t": "And here's the strangest part. Everyone is running toward a different finish line.",
+       "pause": 0.6,
+       "file": "voice/4e9a0b35de.wav",
+       "dur": 5.426,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "here's",
+         "s": 0.18,
+         "e": 0.49
+        },
+        {
+         "w": "the",
+         "s": 0.49,
+         "e": 0.58
+        },
+        {
+         "w": "strangest",
+         "s": 0.58,
+         "e": 1.38
+        },
+        {
+         "w": "part.",
+         "s": 1.38,
+         "e": 1.88
+        },
+        {
+         "w": "Everyone",
+         "s": 2.36,
+         "e": 2.88
+        },
+        {
+         "w": "is",
+         "s": 2.88,
+         "e": 3.02
+        },
+        {
+         "w": "running",
+         "s": 3.02,
+         "e": 3.45
+        },
+        {
+         "w": "toward",
+         "s": 3.45,
+         "e": 3.81
+        },
+        {
+         "w": "a",
+         "s": 3.81,
+         "e": 3.87
+        },
+        {
+         "w": "different",
+         "s": 3.87,
+         "e": 4.35
+        },
+        {
+         "w": "finish",
+         "s": 4.35,
+         "e": 4.85
+        },
+        {
+         "w": "line.",
+         "s": 4.85,
+         "e": 5.43
+        }
+       ],
+       "start": 317.199
+      },
+      {
+       "t": "So when you look across and think, they're ahead of me,",
+       "pause": 0.3,
+       "file": "voice/b36f85df4c.wav",
+       "dur": 3.241,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "when",
+         "s": 0.22,
+         "e": 0.42
+        },
+        {
+         "w": "you",
+         "s": 0.42,
+         "e": 0.54
+        },
+        {
+         "w": "look",
+         "s": 0.54,
+         "e": 0.75
+        },
+        {
+         "w": "across",
+         "s": 0.75,
+         "e": 1.36
+        },
+        {
+         "w": "and",
+         "s": 1.36,
+         "e": 1.51
+        },
+        {
+         "w": "think,",
+         "s": 1.51,
+         "e": 2.0
+        },
+        {
+         "w": "they're",
+         "s": 2.0,
+         "e": 2.47
+        },
+        {
+         "w": "ahead",
+         "s": 2.47,
+         "e": 2.76
+        },
+        {
+         "w": "of",
+         "s": 2.76,
+         "e": 2.87
+        },
+        {
+         "w": "me,",
+         "s": 2.87,
+         "e": 3.24
+        }
+       ],
+       "start": 323.225
+      },
+      {
+       "t": "ahead in what? On whose track? Toward which finish line?",
+       "pause": 1.0,
+       "file": "voice/8fc15aedc9.wav",
+       "dur": 3.418,
+       "words": [
+        {
+         "w": "ahead",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "in",
+         "s": 0.33,
+         "e": 0.45
+        },
+        {
+         "w": "what?",
+         "s": 0.45,
+         "e": 0.93
+        },
+        {
+         "w": "On",
+         "s": 0.93,
+         "e": 1.15
+        },
+        {
+         "w": "whose",
+         "s": 1.15,
+         "e": 1.39
+        },
+        {
+         "w": "track?",
+         "s": 1.39,
+         "e": 1.94
+        },
+        {
+         "w": "Toward",
+         "s": 1.94,
+         "e": 2.33
+        },
+        {
+         "w": "which",
+         "s": 2.33,
+         "e": 2.52
+        },
+        {
+         "w": "finish",
+         "s": 2.52,
+         "e": 2.85
+        },
+        {
+         "w": "line?",
+         "s": 2.85,
+         "e": 3.42
+        }
+       ],
+       "start": 326.766
+      }
+     ],
+     "start": 290.408,
+     "end": 331.884
+    },
+    {
+     "scene": "LateBloomers",
+     "lines": [
+      {
+       "t": "History is full of people who would have looked behind at thirty.",
+       "pause": 0.5,
+       "file": "voice/570065f664.wav",
+       "dur": 3.792,
+       "words": [
+        {
+         "w": "History",
+         "s": 0.0,
+         "e": 0.73
+        },
+        {
+         "w": "is",
+         "s": 0.73,
+         "e": 0.89
+        },
+        {
+         "w": "full",
+         "s": 0.89,
+         "e": 1.19
+        },
+        {
+         "w": "of",
+         "s": 1.19,
+         "e": 1.27
+        },
+        {
+         "w": "people",
+         "s": 1.27,
+         "e": 1.94
+        },
+        {
+         "w": "who",
+         "s": 1.94,
+         "e": 2.01
+        },
+        {
+         "w": "would",
+         "s": 2.01,
+         "e": 2.16
+        },
+        {
+         "w": "have",
+         "s": 2.16,
+         "e": 2.25
+        },
+        {
+         "w": "looked",
+         "s": 2.25,
+         "e": 2.48
+        },
+        {
+         "w": "behind",
+         "s": 2.48,
+         "e": 3.05
+        },
+        {
+         "w": "at",
+         "s": 3.05,
+         "e": 3.17
+        },
+        {
+         "w": "thirty.",
+         "s": 3.17,
+         "e": 3.79
+        }
+       ],
+       "start": 332.984
+      },
+      {
+       "t": "Vera Wang didn't start designing wedding dresses until she was forty.",
+       "pause": 0.4,
+       "file": "voice/84ea9ac2ec.wav",
+       "dur": 4.843,
+       "words": [
+        {
+         "w": "Vera",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "Wang",
+         "s": 0.4,
+         "e": 0.81
+        },
+        {
+         "w": "didn't",
+         "s": 0.81,
+         "e": 1.17
+        },
+        {
+         "w": "start",
+         "s": 1.17,
+         "e": 1.56
+        },
+        {
+         "w": "designing",
+         "s": 1.56,
+         "e": 2.22
+        },
+        {
+         "w": "wedding",
+         "s": 2.22,
+         "e": 2.55
+        },
+        {
+         "w": "dresses",
+         "s": 2.55,
+         "e": 3.2
+        },
+        {
+         "w": "until",
+         "s": 3.56,
+         "e": 3.85
+        },
+        {
+         "w": "she",
+         "s": 3.85,
+         "e": 4.02
+        },
+        {
+         "w": "was",
+         "s": 4.02,
+         "e": 4.22
+        },
+        {
+         "w": "forty.",
+         "s": 4.22,
+         "e": 4.84
+        }
+       ],
+       "start": 337.276
+      },
+      {
+       "t": "Julia Child published her first cookbook at forty-nine.",
+       "pause": 0.4,
+       "file": "voice/56475dad04.wav",
+       "dur": 3.692,
+       "words": [
+        {
+         "w": "Julia",
+         "s": 0.0,
+         "e": 0.51
+        },
+        {
+         "w": "Child",
+         "s": 0.51,
+         "e": 1.1
+        },
+        {
+         "w": "published",
+         "s": 1.1,
+         "e": 1.57
+        },
+        {
+         "w": "her",
+         "s": 1.57,
+         "e": 1.66
+        },
+        {
+         "w": "first",
+         "s": 1.66,
+         "e": 2.08
+        },
+        {
+         "w": "cookbook",
+         "s": 2.08,
+         "e": 2.55
+        },
+        {
+         "w": "at",
+         "s": 2.55,
+         "e": 2.71
+        },
+        {
+         "w": "forty-nine.",
+         "s": 2.71,
+         "e": 3.69
+        }
+       ],
+       "start": 342.519
+      },
+      {
+       "t": "Colonel Sanders started franchising his chicken at sixty-two.",
+       "pause": 0.4,
+       "file": "voice/1b178bdde8.wav",
+       "dur": 4.093,
+       "words": [
+        {
+         "w": "Colonel",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "Sanders",
+         "s": 0.34,
+         "e": 0.9
+        },
+        {
+         "w": "started",
+         "s": 0.9,
+         "e": 1.29
+        },
+        {
+         "w": "franchising",
+         "s": 1.29,
+         "e": 2.08
+        },
+        {
+         "w": "his",
+         "s": 2.08,
+         "e": 2.23
+        },
+        {
+         "w": "chicken",
+         "s": 2.23,
+         "e": 2.93
+        },
+        {
+         "w": "at",
+         "s": 2.93,
+         "e": 3.1
+        },
+        {
+         "w": "sixty-two.",
+         "s": 3.1,
+         "e": 4.09
+        }
+       ],
+       "start": 346.611
+      },
+      {
+       "t": "And Toni Morrison published her first novel at thirty-nine, and went on to win the Nobel Prize.",
+       "pause": 0.6,
+       "file": "voice/dcdea7b3c5.wav",
+       "dur": 6.601,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "Toni",
+         "s": 0.19,
+         "e": 0.56
+        },
+        {
+         "w": "Morrison",
+         "s": 0.56,
+         "e": 1.25
+        },
+        {
+         "w": "published",
+         "s": 1.25,
+         "e": 1.71
+        },
+        {
+         "w": "her",
+         "s": 1.71,
+         "e": 1.79
+        },
+        {
+         "w": "first",
+         "s": 1.79,
+         "e": 2.26
+        },
+        {
+         "w": "novel",
+         "s": 2.26,
+         "e": 2.72
+        },
+        {
+         "w": "at",
+         "s": 2.72,
+         "e": 2.82
+        },
+        {
+         "w": "thirty-nine,",
+         "s": 2.82,
+         "e": 3.74
+        },
+        {
+         "w": "and",
+         "s": 4.2,
+         "e": 4.35
+        },
+        {
+         "w": "went",
+         "s": 4.35,
+         "e": 4.5
+        },
+        {
+         "w": "on",
+         "s": 4.5,
+         "e": 4.76
+        },
+        {
+         "w": "to",
+         "s": 4.76,
+         "e": 4.87
+        },
+        {
+         "w": "win",
+         "s": 4.87,
+         "e": 5.16
+        },
+        {
+         "w": "the",
+         "s": 5.16,
+         "e": 5.24
+        },
+        {
+         "w": "Nobel",
+         "s": 5.24,
+         "e": 5.76
+        },
+        {
+         "w": "Prize.",
+         "s": 5.76,
+         "e": 6.6
+        }
+       ],
+       "start": 351.104
+      },
+      {
+       "t": "None of them were late. They were just running on their own clock.",
+       "pause": 1.3,
+       "file": "voice/8928d0a12f.wav",
+       "dur": 3.9,
+       "words": [
+        {
+         "w": "None",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "of",
+         "s": 0.32,
+         "e": 0.45
+        },
+        {
+         "w": "them",
+         "s": 0.45,
+         "e": 0.65
+        },
+        {
+         "w": "were",
+         "s": 0.65,
+         "e": 0.74
+        },
+        {
+         "w": "late.",
+         "s": 0.74,
+         "e": 1.26
+        },
+        {
+         "w": "They",
+         "s": 1.65,
+         "e": 1.75
+        },
+        {
+         "w": "were",
+         "s": 1.75,
+         "e": 1.85
+        },
+        {
+         "w": "just",
+         "s": 1.85,
+         "e": 2.19
+        },
+        {
+         "w": "running",
+         "s": 2.19,
+         "e": 2.64
+        },
+        {
+         "w": "on",
+         "s": 2.64,
+         "e": 2.76
+        },
+        {
+         "w": "their",
+         "s": 2.76,
+         "e": 2.94
+        },
+        {
+         "w": "own",
+         "s": 2.94,
+         "e": 3.2
+        },
+        {
+         "w": "clock.",
+         "s": 3.2,
+         "e": 3.9
+        }
+       ],
+       "start": 358.305
+      }
+     ],
+     "start": 331.884,
+     "end": 364.205
+    }
+   ],
+   "start": 286.808,
+   "cardEnd": 290.408,
+   "end": 364.205
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Part 5",
+    "The progress you don't count"
+   ],
+   "scenes": [
+    {
+     "scene": "Seed",
+     "lines": [
+      {
+       "t": "There's another reason you feel behind. You only count the progress you can see.",
+       "pause": 0.6,
+       "file": "voice/0f90aaf338.wav",
+       "dur": 5.146,
+       "words": [
+        {
+         "w": "There's",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "another",
+         "s": 0.32,
+         "e": 0.67
+        },
+        {
+         "w": "reason",
+         "s": 0.67,
+         "e": 1.17
+        },
+        {
+         "w": "you",
+         "s": 1.17,
+         "e": 1.3
+        },
+        {
+         "w": "feel",
+         "s": 1.3,
+         "e": 1.61
+        },
+        {
+         "w": "behind.",
+         "s": 1.61,
+         "e": 2.35
+        },
+        {
+         "w": "You",
+         "s": 2.79,
+         "e": 2.94
+        },
+        {
+         "w": "only",
+         "s": 2.94,
+         "e": 3.26
+        },
+        {
+         "w": "count",
+         "s": 3.26,
+         "e": 3.62
+        },
+        {
+         "w": "the",
+         "s": 3.62,
+         "e": 3.69
+        },
+        {
+         "w": "progress",
+         "s": 3.69,
+         "e": 4.29
+        },
+        {
+         "w": "you",
+         "s": 4.29,
+         "e": 4.41
+        },
+        {
+         "w": "can",
+         "s": 4.41,
+         "e": 4.58
+        },
+        {
+         "w": "see.",
+         "s": 4.58,
+         "e": 5.15
+        }
+       ],
+       "start": 368.905
+      },
+      {
+       "t": "Think about a seed. For a long time, nothing seems to happen above the ground.",
+       "pause": 0.5,
+       "file": "voice/eebaf9500a.wav",
+       "dur": 5.138,
+       "words": [
+        {
+         "w": "Think",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "about",
+         "s": 0.22,
+         "e": 0.48
+        },
+        {
+         "w": "a",
+         "s": 0.48,
+         "e": 0.52
+        },
+        {
+         "w": "seed.",
+         "s": 0.52,
+         "e": 1.21
+        },
+        {
+         "w": "For",
+         "s": 1.72,
+         "e": 1.92
+        },
+        {
+         "w": "a",
+         "s": 1.92,
+         "e": 1.95
+        },
+        {
+         "w": "long",
+         "s": 1.95,
+         "e": 2.33
+        },
+        {
+         "w": "time,",
+         "s": 2.33,
+         "e": 2.89
+        },
+        {
+         "w": "nothing",
+         "s": 2.89,
+         "e": 3.24
+        },
+        {
+         "w": "seems",
+         "s": 3.24,
+         "e": 3.59
+        },
+        {
+         "w": "to",
+         "s": 3.59,
+         "e": 3.69
+        },
+        {
+         "w": "happen",
+         "s": 3.69,
+         "e": 4.1
+        },
+        {
+         "w": "above",
+         "s": 4.1,
+         "e": 4.39
+        },
+        {
+         "w": "the",
+         "s": 4.39,
+         "e": 4.47
+        },
+        {
+         "w": "ground.",
+         "s": 4.47,
+         "e": 5.14
+        }
+       ],
+       "start": 374.651
+      },
+      {
+       "t": "If you only looked at the surface, you'd say it's failing.",
+       "pause": 0.5,
+       "file": "voice/6eac431065.wav",
+       "dur": 3.423,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "you",
+         "s": 0.16,
+         "e": 0.34
+        },
+        {
+         "w": "only",
+         "s": 0.34,
+         "e": 0.65
+        },
+        {
+         "w": "looked",
+         "s": 0.65,
+         "e": 0.91
+        },
+        {
+         "w": "at",
+         "s": 0.91,
+         "e": 1.0
+        },
+        {
+         "w": "the",
+         "s": 1.0,
+         "e": 1.08
+        },
+        {
+         "w": "surface,",
+         "s": 1.08,
+         "e": 1.78
+        },
+        {
+         "w": "you'd",
+         "s": 2.07,
+         "e": 2.27
+        },
+        {
+         "w": "say",
+         "s": 2.27,
+         "e": 2.53
+        },
+        {
+         "w": "it's",
+         "s": 2.53,
+         "e": 2.73
+        },
+        {
+         "w": "failing.",
+         "s": 2.73,
+         "e": 3.42
+        }
+       ],
+       "start": 380.289
+      },
+      {
+       "t": "But underneath, it's growing roots. Deep, quiet, invisible roots.",
+       "pause": 0.6,
+       "file": "voice/d5ccbac56a.wav",
+       "dur": 4.631,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "underneath,",
+         "s": 0.13,
+         "e": 0.78
+        },
+        {
+         "w": "it's",
+         "s": 0.78,
+         "e": 0.99
+        },
+        {
+         "w": "growing",
+         "s": 0.99,
+         "e": 1.46
+        },
+        {
+         "w": "roots.",
+         "s": 1.46,
+         "e": 1.93
+        },
+        {
+         "w": "Deep,",
+         "s": 2.36,
+         "e": 2.74
+        },
+        {
+         "w": "quiet,",
+         "s": 2.74,
+         "e": 3.39
+        },
+        {
+         "w": "invisible",
+         "s": 3.39,
+         "e": 4.05
+        },
+        {
+         "w": "roots.",
+         "s": 4.05,
+         "e": 4.63
+        }
+       ],
+       "start": 384.212
+      },
+      {
+       "t": "And then one day it breaks through, and everyone says, wow, that was fast.",
+       "pause": 1.0,
+       "file": "voice/16a76a133c.wav",
+       "dur": 4.803,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "then",
+         "s": 0.14,
+         "e": 0.26
+        },
+        {
+         "w": "one",
+         "s": 0.26,
+         "e": 0.55
+        },
+        {
+         "w": "day",
+         "s": 0.55,
+         "e": 0.72
+        },
+        {
+         "w": "it",
+         "s": 0.72,
+         "e": 0.85
+        },
+        {
+         "w": "breaks",
+         "s": 0.85,
+         "e": 1.23
+        },
+        {
+         "w": "through,",
+         "s": 1.23,
+         "e": 1.7
+        },
+        {
+         "w": "and",
+         "s": 1.99,
+         "e": 2.17
+        },
+        {
+         "w": "everyone",
+         "s": 2.17,
+         "e": 2.67
+        },
+        {
+         "w": "says,",
+         "s": 2.67,
+         "e": 3.2
+        },
+        {
+         "w": "wow,",
+         "s": 3.2,
+         "e": 3.72
+        },
+        {
+         "w": "that",
+         "s": 3.72,
+         "e": 3.95
+        },
+        {
+         "w": "was",
+         "s": 3.95,
+         "e": 4.12
+        },
+        {
+         "w": "fast.",
+         "s": 4.12,
+         "e": 4.8
+        }
+       ],
+       "start": 389.443
+      }
+     ],
+     "start": 367.805,
+     "end": 395.946
+    },
+    {
+     "scene": "Roots",
+     "lines": [
+      {
+       "t": "You have roots too. You just never count them.",
+       "pause": 0.5,
+       "file": "voice/b2b6115c96.wav",
+       "dur": 2.924,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "have",
+         "s": 0.2,
+         "e": 0.43
+        },
+        {
+         "w": "roots",
+         "s": 0.43,
+         "e": 0.75
+        },
+        {
+         "w": "too.",
+         "s": 0.75,
+         "e": 1.43
+        },
+        {
+         "w": "You",
+         "s": 1.43,
+         "e": 1.58
+        },
+        {
+         "w": "just",
+         "s": 1.58,
+         "e": 1.85
+        },
+        {
+         "w": "never",
+         "s": 1.85,
+         "e": 2.12
+        },
+        {
+         "w": "count",
+         "s": 2.12,
+         "e": 2.53
+        },
+        {
+         "w": "them.",
+         "s": 2.53,
+         "e": 2.92
+        }
+       ],
+       "start": 397.046
+      },
+      {
+       "t": "The hard year you got through. The habit you finally broke. The skill you picked up without even noticing.",
+       "pause": 0.5,
+       "file": "voice/8eb9dfd545.wav",
+       "dur": 7.067,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "hard",
+         "s": 0.13,
+         "e": 0.6
+        },
+        {
+         "w": "year",
+         "s": 0.6,
+         "e": 0.84
+        },
+        {
+         "w": "you",
+         "s": 0.84,
+         "e": 0.99
+        },
+        {
+         "w": "got",
+         "s": 0.99,
+         "e": 1.25
+        },
+        {
+         "w": "through.",
+         "s": 1.25,
+         "e": 1.78
+        },
+        {
+         "w": "The",
+         "s": 2.13,
+         "e": 2.24
+        },
+        {
+         "w": "habit",
+         "s": 2.24,
+         "e": 2.69
+        },
+        {
+         "w": "you",
+         "s": 2.69,
+         "e": 2.84
+        },
+        {
+         "w": "finally",
+         "s": 2.84,
+         "e": 3.41
+        },
+        {
+         "w": "broke.",
+         "s": 3.41,
+         "e": 3.97
+        },
+        {
+         "w": "The",
+         "s": 4.38,
+         "e": 4.47
+        },
+        {
+         "w": "skill",
+         "s": 4.47,
+         "e": 4.93
+        },
+        {
+         "w": "you",
+         "s": 4.93,
+         "e": 5.1
+        },
+        {
+         "w": "picked",
+         "s": 5.1,
+         "e": 5.45
+        },
+        {
+         "w": "up",
+         "s": 5.45,
+         "e": 5.67
+        },
+        {
+         "w": "without",
+         "s": 5.67,
+         "e": 6.01
+        },
+        {
+         "w": "even",
+         "s": 6.01,
+         "e": 6.37
+        },
+        {
+         "w": "noticing.",
+         "s": 6.37,
+         "e": 7.07
+        }
+       ],
+       "start": 400.47
+      },
+      {
+       "t": "The times you kept going, when you really wanted to quit.",
+       "pause": 0.5,
+       "file": "voice/0b2932fbbe.wav",
+       "dur": 3.64,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "times",
+         "s": 0.13,
+         "e": 0.66
+        },
+        {
+         "w": "you",
+         "s": 0.66,
+         "e": 0.77
+        },
+        {
+         "w": "kept",
+         "s": 0.77,
+         "e": 1.06
+        },
+        {
+         "w": "going,",
+         "s": 1.06,
+         "e": 1.65
+        },
+        {
+         "w": "when",
+         "s": 1.86,
+         "e": 2.1
+        },
+        {
+         "w": "you",
+         "s": 2.1,
+         "e": 2.27
+        },
+        {
+         "w": "really",
+         "s": 2.27,
+         "e": 2.66
+        },
+        {
+         "w": "wanted",
+         "s": 2.66,
+         "e": 2.96
+        },
+        {
+         "w": "to",
+         "s": 2.96,
+         "e": 3.04
+        },
+        {
+         "w": "quit.",
+         "s": 3.04,
+         "e": 3.64
+        }
+       ],
+       "start": 408.037
+      },
+      {
+       "t": "Think about the things that scared you five years ago, that you handle easily now.",
+       "pause": 0.6,
+       "file": "voice/339cb66f0a.wav",
+       "dur": 5.252,
+       "words": [
+        {
+         "w": "Think",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "about",
+         "s": 0.22,
+         "e": 0.46
+        },
+        {
+         "w": "the",
+         "s": 0.46,
+         "e": 0.55
+        },
+        {
+         "w": "things",
+         "s": 0.55,
+         "e": 1.09
+        },
+        {
+         "w": "that",
+         "s": 1.09,
+         "e": 1.26
+        },
+        {
+         "w": "scared",
+         "s": 1.26,
+         "e": 1.71
+        },
+        {
+         "w": "you",
+         "s": 1.71,
+         "e": 1.83
+        },
+        {
+         "w": "five",
+         "s": 1.83,
+         "e": 2.25
+        },
+        {
+         "w": "years",
+         "s": 2.25,
+         "e": 2.56
+        },
+        {
+         "w": "ago,",
+         "s": 2.56,
+         "e": 3.01
+        },
+        {
+         "w": "that",
+         "s": 3.36,
+         "e": 3.51
+        },
+        {
+         "w": "you",
+         "s": 3.51,
+         "e": 3.67
+        },
+        {
+         "w": "handle",
+         "s": 3.67,
+         "e": 4.25
+        },
+        {
+         "w": "easily",
+         "s": 4.25,
+         "e": 4.73
+        },
+        {
+         "w": "now.",
+         "s": 4.73,
+         "e": 5.25
+        }
+       ],
+       "start": 412.177
+      },
+      {
+       "t": "None of that gets posted. None of it gets likes. But all of it counts.",
+       "pause": 1.3,
+       "file": "voice/3384b09220.wav",
+       "dur": 4.694,
+       "words": [
+        {
+         "w": "None",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "of",
+         "s": 0.3,
+         "e": 0.4
+        },
+        {
+         "w": "that",
+         "s": 0.4,
+         "e": 0.62
+        },
+        {
+         "w": "gets",
+         "s": 0.62,
+         "e": 0.91
+        },
+        {
+         "w": "posted.",
+         "s": 0.91,
+         "e": 1.56
+        },
+        {
+         "w": "None",
+         "s": 1.95,
+         "e": 2.18
+        },
+        {
+         "w": "of",
+         "s": 2.18,
+         "e": 2.27
+        },
+        {
+         "w": "it",
+         "s": 2.27,
+         "e": 2.38
+        },
+        {
+         "w": "gets",
+         "s": 2.38,
+         "e": 2.71
+        },
+        {
+         "w": "likes.",
+         "s": 2.71,
+         "e": 3.15
+        },
+        {
+         "w": "But",
+         "s": 3.26,
+         "e": 3.44
+        },
+        {
+         "w": "all",
+         "s": 3.44,
+         "e": 3.78
+        },
+        {
+         "w": "of",
+         "s": 3.78,
+         "e": 3.87
+        },
+        {
+         "w": "it",
+         "s": 3.87,
+         "e": 3.99
+        },
+        {
+         "w": "counts.",
+         "s": 3.99,
+         "e": 4.69
+        }
+       ],
+       "start": 418.029
+      }
+     ],
+     "start": 395.946,
+     "end": 424.723
+    }
+   ],
+   "start": 364.205,
+   "cardEnd": 367.805,
+   "end": 424.723
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Part 6",
+    "Behind... compared to who?"
+   ],
+   "scenes": [
+    {
+     "scene": "Question",
+     "lines": [
+      {
+       "t": "So let's go back to that voice. I'm behind.",
+       "pause": 0.5,
+       "file": "voice/7bc7729823.wav",
+       "dur": 3.11,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "let's",
+         "s": 0.22,
+         "e": 0.49
+        },
+        {
+         "w": "go",
+         "s": 0.49,
+         "e": 0.66
+        },
+        {
+         "w": "back",
+         "s": 0.66,
+         "e": 0.92
+        },
+        {
+         "w": "to",
+         "s": 0.92,
+         "e": 1.06
+        },
+        {
+         "w": "that",
+         "s": 1.06,
+         "e": 1.26
+        },
+        {
+         "w": "voice.",
+         "s": 1.26,
+         "e": 1.8
+        },
+        {
+         "w": "I'm",
+         "s": 2.13,
+         "e": 2.31
+        },
+        {
+         "w": "behind.",
+         "s": 2.31,
+         "e": 3.11
+        }
+       ],
+       "start": 429.423
+      },
+      {
+       "t": "Next time you hear it, ask it one simple question.",
+       "pause": 0.5,
+       "file": "voice/4f3408fa74.wav",
+       "dur": 3.431,
+       "words": [
+        {
+         "w": "Next",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "time",
+         "s": 0.34,
+         "e": 0.65
+        },
+        {
+         "w": "you",
+         "s": 0.65,
+         "e": 0.78
+        },
+        {
+         "w": "hear",
+         "s": 0.78,
+         "e": 1.1
+        },
+        {
+         "w": "it,",
+         "s": 1.1,
+         "e": 1.23
+        },
+        {
+         "w": "ask",
+         "s": 1.55,
+         "e": 1.9
+        },
+        {
+         "w": "it",
+         "s": 1.9,
+         "e": 1.99
+        },
+        {
+         "w": "one",
+         "s": 1.99,
+         "e": 2.32
+        },
+        {
+         "w": "simple",
+         "s": 2.32,
+         "e": 2.74
+        },
+        {
+         "w": "question.",
+         "s": 2.74,
+         "e": 3.43
+        }
+       ],
+       "start": 433.033
+      },
+      {
+       "t": "Behind, compared to who?",
+       "pause": 1.0,
+       "speed": 0.82,
+       "file": "voice/a9775497fd.wav",
+       "dur": 1.8,
+       "words": [
+        {
+         "w": "Behind,",
+         "s": 0.0,
+         "e": 0.72
+        },
+        {
+         "w": "compared",
+         "s": 0.72,
+         "e": 1.16
+        },
+        {
+         "w": "to",
+         "s": 1.16,
+         "e": 1.26
+        },
+        {
+         "w": "who?",
+         "s": 1.26,
+         "e": 1.8
+        }
+       ],
+       "start": 436.964
+      },
+      {
+       "t": "If the answer is them, people with a different start, a different race, and a filtered life,",
+       "pause": 0.3,
+       "file": "voice/2ab26dc286.wav",
+       "dur": 5.668,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "the",
+         "s": 0.18,
+         "e": 0.35
+        },
+        {
+         "w": "answer",
+         "s": 0.35,
+         "e": 0.85
+        },
+        {
+         "w": "is",
+         "s": 0.85,
+         "e": 1.06
+        },
+        {
+         "w": "them,",
+         "s": 1.06,
+         "e": 1.38
+        },
+        {
+         "w": "people",
+         "s": 1.65,
+         "e": 2.01
+        },
+        {
+         "w": "with",
+         "s": 2.01,
+         "e": 2.18
+        },
+        {
+         "w": "a",
+         "s": 2.18,
+         "e": 2.22
+        },
+        {
+         "w": "different",
+         "s": 2.22,
+         "e": 2.6
+        },
+        {
+         "w": "start,",
+         "s": 2.6,
+         "e": 3.23
+        },
+        {
+         "w": "a",
+         "s": 3.23,
+         "e": 3.3
+        },
+        {
+         "w": "different",
+         "s": 3.3,
+         "e": 3.66
+        },
+        {
+         "w": "race,",
+         "s": 3.66,
+         "e": 4.19
+        },
+        {
+         "w": "and",
+         "s": 4.3,
+         "e": 4.45
+        },
+        {
+         "w": "a",
+         "s": 4.45,
+         "e": 4.49
+        },
+        {
+         "w": "filtered",
+         "s": 4.49,
+         "e": 5.05
+        },
+        {
+         "w": "life,",
+         "s": 5.05,
+         "e": 5.67
+        }
+       ],
+       "start": 439.764
+      },
+      {
+       "t": "that's not a fair comparison. It's not even a real one.",
+       "pause": 0.8,
+       "file": "voice/e72fde42bf.wav",
+       "dur": 3.827,
+       "words": [
+        {
+         "w": "that's",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "not",
+         "s": 0.34,
+         "e": 0.55
+        },
+        {
+         "w": "a",
+         "s": 0.55,
+         "e": 0.59
+        },
+        {
+         "w": "fair",
+         "s": 0.59,
+         "e": 0.99
+        },
+        {
+         "w": "comparison.",
+         "s": 0.99,
+         "e": 1.82
+        },
+        {
+         "w": "It's",
+         "s": 2.2,
+         "e": 2.37
+        },
+        {
+         "w": "not",
+         "s": 2.37,
+         "e": 2.61
+        },
+        {
+         "w": "even",
+         "s": 2.61,
+         "e": 2.89
+        },
+        {
+         "w": "a",
+         "s": 2.89,
+         "e": 2.92
+        },
+        {
+         "w": "real",
+         "s": 2.92,
+         "e": 3.42
+        },
+        {
+         "w": "one.",
+         "s": 3.42,
+         "e": 3.83
+        }
+       ],
+       "start": 445.732
+      }
+     ],
+     "start": 428.323,
+     "end": 451.059
+    },
+    {
+     "scene": "PastSelf",
+     "lines": [
+      {
+       "t": "There's only one comparison that's actually fair.",
+       "pause": 0.5,
+       "file": "voice/3ea2ae8252.wav",
+       "dur": 3.0,
+       "words": [
+        {
+         "w": "There's",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "only",
+         "s": 0.25,
+         "e": 0.58
+        },
+        {
+         "w": "one",
+         "s": 0.58,
+         "e": 0.88
+        },
+        {
+         "w": "comparison",
+         "s": 0.88,
+         "e": 1.67
+        },
+        {
+         "w": "that's",
+         "s": 1.67,
+         "e": 1.91
+        },
+        {
+         "w": "actually",
+         "s": 1.91,
+         "e": 2.43
+        },
+        {
+         "w": "fair.",
+         "s": 2.43,
+         "e": 3.0
+        }
+       ],
+       "start": 452.159
+      },
+      {
+       "t": "Who you were a year ago.",
+       "pause": 0.9,
+       "speed": 0.84,
+       "file": "voice/9215a7c0df.wav",
+       "dur": 1.686,
+       "words": [
+        {
+         "w": "Who",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "you",
+         "s": 0.3,
+         "e": 0.51
+        },
+        {
+         "w": "were",
+         "s": 0.51,
+         "e": 0.74
+        },
+        {
+         "w": "a",
+         "s": 0.74,
+         "e": 0.81
+        },
+        {
+         "w": "year",
+         "s": 0.81,
+         "e": 1.17
+        },
+        {
+         "w": "ago.",
+         "s": 1.17,
+         "e": 1.69
+        }
+       ],
+       "start": 455.659
+      },
+      {
+       "t": "Are you a little wiser? A little stronger? Do you understand yourself a bit better?",
+       "pause": 0.6,
+       "file": "voice/d8c619ea46.wav",
+       "dur": 5.231,
+       "words": [
+        {
+         "w": "Are",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "you",
+         "s": 0.17,
+         "e": 0.43
+        },
+        {
+         "w": "a",
+         "s": 0.43,
+         "e": 0.46
+        },
+        {
+         "w": "little",
+         "s": 0.46,
+         "e": 0.7
+        },
+        {
+         "w": "wiser?",
+         "s": 0.7,
+         "e": 1.41
+        },
+        {
+         "w": "A",
+         "s": 1.75,
+         "e": 1.8
+        },
+        {
+         "w": "little",
+         "s": 1.8,
+         "e": 2.03
+        },
+        {
+         "w": "stronger?",
+         "s": 2.03,
+         "e": 2.79
+        },
+        {
+         "w": "Do",
+         "s": 3.13,
+         "e": 3.22
+        },
+        {
+         "w": "you",
+         "s": 3.22,
+         "e": 3.39
+        },
+        {
+         "w": "understand",
+         "s": 3.39,
+         "e": 4.0
+        },
+        {
+         "w": "yourself",
+         "s": 4.0,
+         "e": 4.42
+        },
+        {
+         "w": "a",
+         "s": 4.42,
+         "e": 4.47
+        },
+        {
+         "w": "bit",
+         "s": 4.47,
+         "e": 4.66
+        },
+        {
+         "w": "better?",
+         "s": 4.66,
+         "e": 5.23
+        }
+       ],
+       "start": 458.245
+      },
+      {
+       "t": "Not the version of you on somebody else's timeline. Just you, on yours.",
+       "pause": 0.6,
+       "file": "voice/4d8ef21768.wav",
+       "dur": 5.373,
+       "words": [
+        {
+         "w": "Not",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "the",
+         "s": 0.26,
+         "e": 0.34
+        },
+        {
+         "w": "version",
+         "s": 0.34,
+         "e": 0.83
+        },
+        {
+         "w": "of",
+         "s": 0.83,
+         "e": 0.97
+        },
+        {
+         "w": "you",
+         "s": 0.97,
+         "e": 1.16
+        },
+        {
+         "w": "on",
+         "s": 1.16,
+         "e": 1.33
+        },
+        {
+         "w": "somebody",
+         "s": 1.33,
+         "e": 1.85
+        },
+        {
+         "w": "else's",
+         "s": 1.85,
+         "e": 2.28
+        },
+        {
+         "w": "timeline.",
+         "s": 2.28,
+         "e": 3.1
+        },
+        {
+         "w": "Just",
+         "s": 3.59,
+         "e": 3.92
+        },
+        {
+         "w": "you,",
+         "s": 3.92,
+         "e": 4.44
+        },
+        {
+         "w": "on",
+         "s": 4.44,
+         "e": 4.64
+        },
+        {
+         "w": "yours.",
+         "s": 4.64,
+         "e": 5.37
+        }
+       ],
+       "start": 464.076
+      },
+      {
+       "t": "If the answer is even slightly yes, then you're not behind. You're moving.",
+       "pause": 1.3,
+       "file": "voice/62cb1e6ee0.wav",
+       "dur": 4.93,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "the",
+         "s": 0.17,
+         "e": 0.35
+        },
+        {
+         "w": "answer",
+         "s": 0.35,
+         "e": 0.84
+        },
+        {
+         "w": "is",
+         "s": 0.84,
+         "e": 0.97
+        },
+        {
+         "w": "even",
+         "s": 0.97,
+         "e": 1.28
+        },
+        {
+         "w": "slightly",
+         "s": 1.28,
+         "e": 1.84
+        },
+        {
+         "w": "yes,",
+         "s": 1.84,
+         "e": 2.29
+        },
+        {
+         "w": "then",
+         "s": 2.29,
+         "e": 2.6
+        },
+        {
+         "w": "you're",
+         "s": 2.6,
+         "e": 2.72
+        },
+        {
+         "w": "not",
+         "s": 2.72,
+         "e": 2.95
+        },
+        {
+         "w": "behind.",
+         "s": 2.95,
+         "e": 3.67
+        },
+        {
+         "w": "You're",
+         "s": 4.11,
+         "e": 4.27
+        },
+        {
+         "w": "moving.",
+         "s": 4.27,
+         "e": 4.93
+        }
+       ],
+       "start": 470.049
+      }
+     ],
+     "start": 451.059,
+     "end": 476.979
+    }
+   ],
+   "start": 424.723,
+   "cardEnd": 428.323,
+   "end": 476.979
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Part 7",
+    "Three small things that help"
+   ],
+   "scenes": [
+    {
+     "scene": "StepOne",
+     "lines": [
+      {
+       "t": "So what do you actually do with all this? Here are three small things that help.",
+       "pause": 0.6,
+       "file": "voice/271b7b4d90.wav",
+       "dur": 4.889,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "what",
+         "s": 0.19,
+         "e": 0.36
+        },
+        {
+         "w": "do",
+         "s": 0.36,
+         "e": 0.42
+        },
+        {
+         "w": "you",
+         "s": 0.42,
+         "e": 0.6
+        },
+        {
+         "w": "actually",
+         "s": 0.6,
+         "e": 1.08
+        },
+        {
+         "w": "do",
+         "s": 1.08,
+         "e": 1.32
+        },
+        {
+         "w": "with",
+         "s": 1.32,
+         "e": 1.49
+        },
+        {
+         "w": "all",
+         "s": 1.49,
+         "e": 1.68
+        },
+        {
+         "w": "this?",
+         "s": 1.68,
+         "e": 2.09
+        },
+        {
+         "w": "Here",
+         "s": 2.56,
+         "e": 2.79
+        },
+        {
+         "w": "are",
+         "s": 2.79,
+         "e": 2.89
+        },
+        {
+         "w": "three",
+         "s": 2.89,
+         "e": 3.29
+        },
+        {
+         "w": "small",
+         "s": 3.29,
+         "e": 3.75
+        },
+        {
+         "w": "things",
+         "s": 3.75,
+         "e": 4.24
+        },
+        {
+         "w": "that",
+         "s": 4.24,
+         "e": 4.38
+        },
+        {
+         "w": "help.",
+         "s": 4.38,
+         "e": 4.89
+        }
+       ],
+       "start": 481.679
+      },
+      {
+       "t": "One. Notice the timeline.",
+       "pause": 0.5,
+       "file": "voice/89647a84f2.wav",
+       "dur": 1.804,
+       "words": [
+        {
+         "w": "One.",
+         "s": 0.0,
+         "e": 0.47
+        },
+        {
+         "w": "Notice",
+         "s": 0.47,
+         "e": 0.91
+        },
+        {
+         "w": "the",
+         "s": 0.91,
+         "e": 0.99
+        },
+        {
+         "w": "timeline.",
+         "s": 0.99,
+         "e": 1.8
+        }
+       ],
+       "start": 487.168
+      },
+      {
+       "t": "When that I'm behind feeling shows up, catch it, and ask. Whose deadline is this? Mine? Or one I was handed?",
+       "pause": 0.8,
+       "file": "voice/15d4c616b5.wav",
+       "dur": 7.612,
+       "words": [
+        {
+         "w": "When",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "that",
+         "s": 0.15,
+         "e": 0.29
+        },
+        {
+         "w": "I'm",
+         "s": 0.29,
+         "e": 0.53
+        },
+        {
+         "w": "behind",
+         "s": 0.53,
+         "e": 1.0
+        },
+        {
+         "w": "feeling",
+         "s": 1.0,
+         "e": 1.42
+        },
+        {
+         "w": "shows",
+         "s": 1.42,
+         "e": 1.83
+        },
+        {
+         "w": "up,",
+         "s": 1.83,
+         "e": 2.05
+        },
+        {
+         "w": "catch",
+         "s": 2.05,
+         "e": 2.58
+        },
+        {
+         "w": "it,",
+         "s": 2.58,
+         "e": 2.72
+        },
+        {
+         "w": "and",
+         "s": 2.72,
+         "e": 2.83
+        },
+        {
+         "w": "ask.",
+         "s": 2.83,
+         "e": 3.45
+        },
+        {
+         "w": "Whose",
+         "s": 3.83,
+         "e": 4.03
+        },
+        {
+         "w": "deadline",
+         "s": 4.03,
+         "e": 4.65
+        },
+        {
+         "w": "is",
+         "s": 4.65,
+         "e": 4.81
+        },
+        {
+         "w": "this?",
+         "s": 4.81,
+         "e": 5.2
+        },
+        {
+         "w": "Mine?",
+         "s": 5.57,
+         "e": 6.29
+        },
+        {
+         "w": "Or",
+         "s": 6.29,
+         "e": 6.46
+        },
+        {
+         "w": "one",
+         "s": 6.46,
+         "e": 6.71
+        },
+        {
+         "w": "I",
+         "s": 6.71,
+         "e": 6.79
+        },
+        {
+         "w": "was",
+         "s": 6.79,
+         "e": 6.99
+        },
+        {
+         "w": "handed?",
+         "s": 6.99,
+         "e": 7.61
+        }
+       ],
+       "start": 489.472
+      }
+     ],
+     "start": 480.579,
+     "end": 498.584
+    },
+    {
+     "scene": "StepTwo",
+     "lines": [
+      {
+       "t": "Two. Clean up your feed.",
+       "pause": 0.5,
+       "file": "voice/e9195f9e62.wav",
+       "dur": 1.59,
+       "words": [
+        {
+         "w": "Two.",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "Clean",
+         "s": 0.4,
+         "e": 0.68
+        },
+        {
+         "w": "up",
+         "s": 0.68,
+         "e": 0.82
+        },
+        {
+         "w": "your",
+         "s": 0.82,
+         "e": 0.92
+        },
+        {
+         "w": "feed.",
+         "s": 0.92,
+         "e": 1.59
+        }
+       ],
+       "start": 499.684
+      },
+      {
+       "t": "If certain accounts make you feel small every single time, you're allowed to mute them.",
+       "pause": 0.4,
+       "file": "voice/7eb9255a8d.wav",
+       "dur": 5.41,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "certain",
+         "s": 0.16,
+         "e": 0.58
+        },
+        {
+         "w": "accounts",
+         "s": 0.58,
+         "e": 1.11
+        },
+        {
+         "w": "make",
+         "s": 1.11,
+         "e": 1.36
+        },
+        {
+         "w": "you",
+         "s": 1.36,
+         "e": 1.47
+        },
+        {
+         "w": "feel",
+         "s": 1.47,
+         "e": 1.76
+        },
+        {
+         "w": "small",
+         "s": 1.76,
+         "e": 2.35
+        },
+        {
+         "w": "every",
+         "s": 2.35,
+         "e": 2.68
+        },
+        {
+         "w": "single",
+         "s": 2.68,
+         "e": 3.14
+        },
+        {
+         "w": "time,",
+         "s": 3.14,
+         "e": 3.71
+        },
+        {
+         "w": "you're",
+         "s": 4.11,
+         "e": 4.31
+        },
+        {
+         "w": "allowed",
+         "s": 4.31,
+         "e": 4.67
+        },
+        {
+         "w": "to",
+         "s": 4.67,
+         "e": 4.75
+        },
+        {
+         "w": "mute",
+         "s": 4.75,
+         "e": 5.08
+        },
+        {
+         "w": "them.",
+         "s": 5.08,
+         "e": 5.41
+        }
+       ],
+       "start": 501.774
+      },
+      {
+       "t": "That's not jealousy. That's protecting your peace.",
+       "pause": 0.8,
+       "file": "voice/e7b7a07f74.wav",
+       "dur": 3.171,
+       "words": [
+        {
+         "w": "That's",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "not",
+         "s": 0.29,
+         "e": 0.57
+        },
+        {
+         "w": "jealousy.",
+         "s": 0.57,
+         "e": 1.29
+        },
+        {
+         "w": "That's",
+         "s": 1.57,
+         "e": 1.81
+        },
+        {
+         "w": "protecting",
+         "s": 1.81,
+         "e": 2.35
+        },
+        {
+         "w": "your",
+         "s": 2.35,
+         "e": 2.51
+        },
+        {
+         "w": "peace.",
+         "s": 2.51,
+         "e": 3.17
+        }
+       ],
+       "start": 507.584
+      }
+     ],
+     "start": 498.584,
+     "end": 512.255
+    },
+    {
+     "scene": "StepThree",
+     "lines": [
+      {
+       "t": "Three. Keep a progress list.",
+       "pause": 0.5,
+       "file": "voice/a410a2a36c.wav",
+       "dur": 1.901,
+       "words": [
+        {
+         "w": "Three.",
+         "s": 0.0,
+         "e": 0.52
+        },
+        {
+         "w": "Keep",
+         "s": 0.52,
+         "e": 0.74
+        },
+        {
+         "w": "a",
+         "s": 0.74,
+         "e": 0.8
+        },
+        {
+         "w": "progress",
+         "s": 0.8,
+         "e": 1.37
+        },
+        {
+         "w": "list.",
+         "s": 1.37,
+         "e": 1.9
+        }
+       ],
+       "start": 513.355
+      },
+      {
+       "t": "Once a week, write down three things you did, learned, or survived.",
+       "pause": 0.4,
+       "file": "voice/6ca300872b.wav",
+       "dur": 4.538,
+       "words": [
+        {
+         "w": "Once",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "a",
+         "s": 0.32,
+         "e": 0.36
+        },
+        {
+         "w": "week,",
+         "s": 0.36,
+         "e": 0.9
+        },
+        {
+         "w": "write",
+         "s": 1.26,
+         "e": 1.54
+        },
+        {
+         "w": "down",
+         "s": 1.54,
+         "e": 1.8
+        },
+        {
+         "w": "three",
+         "s": 1.8,
+         "e": 2.07
+        },
+        {
+         "w": "things",
+         "s": 2.07,
+         "e": 2.42
+        },
+        {
+         "w": "you",
+         "s": 2.42,
+         "e": 2.55
+        },
+        {
+         "w": "did,",
+         "s": 2.55,
+         "e": 2.96
+        },
+        {
+         "w": "learned,",
+         "s": 2.96,
+         "e": 3.56
+        },
+        {
+         "w": "or",
+         "s": 3.56,
+         "e": 3.68
+        },
+        {
+         "w": "survived.",
+         "s": 3.68,
+         "e": 4.54
+        }
+       ],
+       "start": 515.756
+      },
+      {
+       "t": "Small things count. Especially the small things.",
+       "pause": 0.5,
+       "file": "voice/78cb3c8814.wav",
+       "dur": 3.522,
+       "words": [
+        {
+         "w": "Small",
+         "s": 0.0,
+         "e": 0.42
+        },
+        {
+         "w": "things",
+         "s": 0.42,
+         "e": 0.76
+        },
+        {
+         "w": "count.",
+         "s": 0.76,
+         "e": 1.29
+        },
+        {
+         "w": "Especially",
+         "s": 1.61,
+         "e": 2.31
+        },
+        {
+         "w": "the",
+         "s": 2.31,
+         "e": 2.41
+        },
+        {
+         "w": "small",
+         "s": 2.41,
+         "e": 2.82
+        },
+        {
+         "w": "things.",
+         "s": 2.82,
+         "e": 3.52
+        }
+       ],
+       "start": 520.694
+      },
+      {
+       "t": "And on the days you feel behind, read it back.",
+       "pause": 0.5,
+       "file": "voice/2c2d7f9310.wav",
+       "dur": 3.036,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "on",
+         "s": 0.16,
+         "e": 0.31
+        },
+        {
+         "w": "the",
+         "s": 0.31,
+         "e": 0.38
+        },
+        {
+         "w": "days",
+         "s": 0.38,
+         "e": 0.8
+        },
+        {
+         "w": "you",
+         "s": 0.8,
+         "e": 0.89
+        },
+        {
+         "w": "feel",
+         "s": 0.89,
+         "e": 1.19
+        },
+        {
+         "w": "behind,",
+         "s": 1.19,
+         "e": 2.12
+        },
+        {
+         "w": "read",
+         "s": 2.12,
+         "e": 2.37
+        },
+        {
+         "w": "it",
+         "s": 2.37,
+         "e": 2.48
+        },
+        {
+         "w": "back.",
+         "s": 2.48,
+         "e": 3.04
+        }
+       ],
+       "start": 524.716
+      },
+      {
+       "t": "Over time, that list becomes proof. Proof that you're not standing still.",
+       "pause": 1.2,
+       "file": "voice/a02171c47e.wav",
+       "dur": 4.779,
+       "words": [
+        {
+         "w": "Over",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "time,",
+         "s": 0.29,
+         "e": 0.84
+        },
+        {
+         "w": "that",
+         "s": 0.84,
+         "e": 1.04
+        },
+        {
+         "w": "list",
+         "s": 1.04,
+         "e": 1.33
+        },
+        {
+         "w": "becomes",
+         "s": 1.33,
+         "e": 1.75
+        },
+        {
+         "w": "proof.",
+         "s": 1.75,
+         "e": 2.35
+        },
+        {
+         "w": "Proof",
+         "s": 2.77,
+         "e": 3.12
+        },
+        {
+         "w": "that",
+         "s": 3.12,
+         "e": 3.29
+        },
+        {
+         "w": "you're",
+         "s": 3.29,
+         "e": 3.41
+        },
+        {
+         "w": "not",
+         "s": 3.41,
+         "e": 3.68
+        },
+        {
+         "w": "standing",
+         "s": 3.68,
+         "e": 4.19
+        },
+        {
+         "w": "still.",
+         "s": 4.19,
+         "e": 4.78
+        }
+       ],
+       "start": 528.252
+      }
+     ],
+     "start": 512.255,
+     "end": 534.931
+    }
+   ],
+   "start": 476.979,
+   "cardEnd": 480.579,
+   "end": 534.931
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "Paths",
+     "lines": [
+      {
+       "t": "Life isn't a race with one track and one finish line.",
+       "pause": 0.5,
+       "file": "voice/b985bee2cd.wav",
+       "dur": 3.879,
+       "words": [
+        {
+         "w": "Life",
+         "s": 0.0,
+         "e": 0.42
+        },
+        {
+         "w": "isn't",
+         "s": 0.42,
+         "e": 0.67
+        },
+        {
+         "w": "a",
+         "s": 0.67,
+         "e": 0.7
+        },
+        {
+         "w": "race",
+         "s": 0.7,
+         "e": 1.18
+        },
+        {
+         "w": "with",
+         "s": 1.18,
+         "e": 1.38
+        },
+        {
+         "w": "one",
+         "s": 1.38,
+         "e": 1.59
+        },
+        {
+         "w": "track",
+         "s": 1.59,
+         "e": 2.12
+        },
+        {
+         "w": "and",
+         "s": 2.42,
+         "e": 2.67
+        },
+        {
+         "w": "one",
+         "s": 2.67,
+         "e": 2.88
+        },
+        {
+         "w": "finish",
+         "s": 2.88,
+         "e": 3.32
+        },
+        {
+         "w": "line.",
+         "s": 3.32,
+         "e": 3.88
+        }
+       ],
+       "start": 536.031
+      },
+      {
+       "t": "It's more like a long walk. Everyone on their own path, at their own pace, toward their own place.",
+       "pause": 0.6,
+       "file": "voice/d4548b1c36.wav",
+       "dur": 6.445,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "more",
+         "s": 0.19,
+         "e": 0.44
+        },
+        {
+         "w": "like",
+         "s": 0.44,
+         "e": 0.66
+        },
+        {
+         "w": "a",
+         "s": 0.66,
+         "e": 0.71
+        },
+        {
+         "w": "long",
+         "s": 0.71,
+         "e": 1.27
+        },
+        {
+         "w": "walk.",
+         "s": 1.27,
+         "e": 1.77
+        },
+        {
+         "w": "Everyone",
+         "s": 2.27,
+         "e": 2.77
+        },
+        {
+         "w": "on",
+         "s": 2.77,
+         "e": 2.94
+        },
+        {
+         "w": "their",
+         "s": 2.94,
+         "e": 3.09
+        },
+        {
+         "w": "own",
+         "s": 3.09,
+         "e": 3.36
+        },
+        {
+         "w": "path,",
+         "s": 3.36,
+         "e": 3.85
+        },
+        {
+         "w": "at",
+         "s": 3.85,
+         "e": 3.95
+        },
+        {
+         "w": "their",
+         "s": 3.95,
+         "e": 4.14
+        },
+        {
+         "w": "own",
+         "s": 4.14,
+         "e": 4.39
+        },
+        {
+         "w": "pace,",
+         "s": 4.39,
+         "e": 4.84
+        },
+        {
+         "w": "toward",
+         "s": 5.07,
+         "e": 5.43
+        },
+        {
+         "w": "their",
+         "s": 5.43,
+         "e": 5.62
+        },
+        {
+         "w": "own",
+         "s": 5.62,
+         "e": 5.87
+        },
+        {
+         "w": "place.",
+         "s": 5.87,
+         "e": 6.44
+        }
+       ],
+       "start": 540.41
+      },
+      {
+       "t": "Some people bloom at twenty. Some at forty. Some at sixty.",
+       "pause": 0.6,
+       "file": "voice/0df0dd4880.wav",
+       "dur": 4.22,
+       "words": [
+        {
+         "w": "Some",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "people",
+         "s": 0.33,
+         "e": 0.68
+        },
+        {
+         "w": "bloom",
+         "s": 0.68,
+         "e": 1.05
+        },
+        {
+         "w": "at",
+         "s": 1.05,
+         "e": 1.16
+        },
+        {
+         "w": "twenty.",
+         "s": 1.16,
+         "e": 1.71
+        },
+        {
+         "w": "Some",
+         "s": 1.94,
+         "e": 2.14
+        },
+        {
+         "w": "at",
+         "s": 2.14,
+         "e": 2.23
+        },
+        {
+         "w": "forty.",
+         "s": 2.23,
+         "e": 2.88
+        },
+        {
+         "w": "Some",
+         "s": 3.13,
+         "e": 3.39
+        },
+        {
+         "w": "at",
+         "s": 3.39,
+         "e": 3.5
+        },
+        {
+         "w": "sixty.",
+         "s": 3.5,
+         "e": 4.22
+        }
+       ],
+       "start": 547.455
+      },
+      {
+       "t": "And the view from your path is something nobody else will ever get to see.",
+       "pause": 0.8,
+       "file": "voice/75e68bfef7.wav",
+       "dur": 4.596,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "the",
+         "s": 0.15,
+         "e": 0.21
+        },
+        {
+         "w": "view",
+         "s": 0.21,
+         "e": 0.5
+        },
+        {
+         "w": "from",
+         "s": 0.5,
+         "e": 0.71
+        },
+        {
+         "w": "your",
+         "s": 0.71,
+         "e": 0.82
+        },
+        {
+         "w": "path",
+         "s": 0.82,
+         "e": 1.38
+        },
+        {
+         "w": "is",
+         "s": 1.64,
+         "e": 1.77
+        },
+        {
+         "w": "something",
+         "s": 1.77,
+         "e": 2.4
+        },
+        {
+         "w": "nobody",
+         "s": 2.4,
+         "e": 2.99
+        },
+        {
+         "w": "else",
+         "s": 2.99,
+         "e": 3.32
+        },
+        {
+         "w": "will",
+         "s": 3.32,
+         "e": 3.54
+        },
+        {
+         "w": "ever",
+         "s": 3.54,
+         "e": 3.8
+        },
+        {
+         "w": "get",
+         "s": 3.8,
+         "e": 3.97
+        },
+        {
+         "w": "to",
+         "s": 3.97,
+         "e": 4.07
+        },
+        {
+         "w": "see.",
+         "s": 4.07,
+         "e": 4.6
+        }
+       ],
+       "start": 552.275
+      },
+      {
+       "t": "So if you're feeling behind tonight, take a breath.",
+       "pause": 1.0,
+       "file": "voice/46ee9b29fa.wav",
+       "dur": 2.925,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.27
+        },
+        {
+         "w": "if",
+         "s": 0.27,
+         "e": 0.37
+        },
+        {
+         "w": "you're",
+         "s": 0.37,
+         "e": 0.5
+        },
+        {
+         "w": "feeling",
+         "s": 0.5,
+         "e": 0.99
+        },
+        {
+         "w": "behind",
+         "s": 0.99,
+         "e": 1.41
+        },
+        {
+         "w": "tonight,",
+         "s": 1.41,
+         "e": 1.83
+        },
+        {
+         "w": "take",
+         "s": 2.01,
+         "e": 2.25
+        },
+        {
+         "w": "a",
+         "s": 2.25,
+         "e": 2.3
+        },
+        {
+         "w": "breath.",
+         "s": 2.3,
+         "e": 2.92
+        }
+       ],
+       "start": 557.671
+      }
+     ],
+     "start": 534.931,
+     "end": 562.296
+    },
+    {
+     "scene": "Ending",
+     "lines": [
+      {
+       "t": "You're not late.",
+       "pause": 0.8,
+       "speed": 0.84,
+       "file": "voice/48ad8f762b.wav",
+       "dur": 1.264,
+       "words": [
+        {
+         "w": "You're",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "not",
+         "s": 0.26,
+         "e": 0.58
+        },
+        {
+         "w": "late.",
+         "s": 0.58,
+         "e": 1.26
+        }
+       ],
+       "start": 563.396
+      },
+      {
+       "t": "You're not behind.",
+       "pause": 1.0,
+       "speed": 0.84,
+       "file": "voice/a4b8861bcd.wav",
+       "dur": 1.396,
+       "words": [
+        {
+         "w": "You're",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "not",
+         "s": 0.24,
+         "e": 0.53
+        },
+        {
+         "w": "behind.",
+         "s": 0.53,
+         "e": 1.4
+        }
+       ],
+       "start": 565.46
+      },
+      {
+       "t": "You're just early in your own story.",
+       "pause": 2.0,
+       "speed": 0.82,
+       "file": "voice/a477b0aa92.wav",
+       "dur": 2.395,
+       "words": [
+        {
+         "w": "You're",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "just",
+         "s": 0.2,
+         "e": 0.59
+        },
+        {
+         "w": "early",
+         "s": 0.59,
+         "e": 1.16
+        },
+        {
+         "w": "in",
+         "s": 1.16,
+         "e": 1.25
+        },
+        {
+         "w": "your",
+         "s": 1.25,
+         "e": 1.42
+        },
+        {
+         "w": "own",
+         "s": 1.42,
+         "e": 1.63
+        },
+        {
+         "w": "story.",
+         "s": 1.63,
+         "e": 2.39
+        }
+       ],
+       "start": 567.856
+      }
+     ],
+     "start": 562.296,
+     "end": 572.951
+    }
+   ],
+   "start": 534.931,
+   "end": 572.951
+  }
+ ],
+ "outroStart": 572.951,
+ "total": 581.951
+}

@@ -1,0 +1,600 @@
+{
+ "title": "Why You Feel Behind in Life (And Why You're Not)",
+ "voice": "am_michael",
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "BedScroll",
+     "lines": [
+      {
+       "t": "It's late. You should be asleep. But instead, you're lying in bed, scrolling.",
+       "pause": 0.7
+      },
+      {
+       "t": "Someone from school just got engaged. Someone else bought a house.",
+       "pause": 0.6
+      },
+      {
+       "t": "A guy you used to sit next to in class is now running his own business.",
+       "pause": 0.6
+      },
+      {
+       "t": "You put the phone down, stare at the ceiling, and think the same thing you always think.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "scene": "ImBehind",
+     "lines": [
+      {
+       "t": "I'm behind.",
+       "pause": 1.2,
+       "speed": 0.8
+      },
+      {
+       "t": "Behind on money. Behind on love. Behind on my career. Behind on, everything.",
+       "pause": 0.9
+      },
+      {
+       "t": "If that feeling sounds familiar, you're definitely not alone.",
+       "pause": 0.5
+      },
+      {
+       "t": "Millions of people go to sleep every night with that same quiet weight on their chest.",
+       "pause": 0.7
+      },
+      {
+       "t": "So in the next few minutes, I want to show you where that feeling really comes from,",
+       "pause": 0.3
+      },
+      {
+       "t": "why it lies to you,",
+       "pause": 0.3
+      },
+      {
+       "t": "and why you're not nearly as far behind as you think.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Part 1",
+    "The clock nobody gave you"
+   ],
+   "scenes": [
+    {
+     "scene": "Timeline",
+     "lines": [
+      {
+       "t": "Somewhere along the way, every one of us was handed a timeline.",
+       "pause": 0.5
+      },
+      {
+       "t": "Nobody sat you down and explained it. But somehow, you know it by heart.",
+       "pause": 0.6
+      },
+      {
+       "t": "Finish school by twenty-two.",
+       "pause": 0.4
+      },
+      {
+       "t": "A good job by twenty-five.",
+       "pause": 0.4
+      },
+      {
+       "t": "Married by twenty-eight. A house by thirty.",
+       "pause": 0.4
+      },
+      {
+       "t": "Kids, savings, success. All of it, before forty.",
+       "pause": 0.6
+      },
+      {
+       "t": "And every year, you quietly check yourself against it. Like a train schedule you're always late for.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "scene": "WhoWrote",
+     "lines": [
+      {
+       "t": "But stop for a second, and ask. Who actually wrote this timeline?",
+       "pause": 0.7
+      },
+      {
+       "t": "It wasn't you. It got stitched together from your parents' generation, from movies, and from relatives at family dinners asking, so, when are you getting married?",
+       "pause": 0.7
+      },
+      {
+       "t": "It was built for a world where a house cost far less compared to what people earned, and one job could last a whole lifetime.",
+       "pause": 0.6
+      },
+      {
+       "t": "That world has changed. The timeline didn't.",
+       "pause": 0.6
+      },
+      {
+       "t": "So you're measuring a brand new life, with an old, broken ruler.",
+       "pause": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Part 2",
+    "The highlight reel"
+   ],
+   "scenes": [
+    {
+     "scene": "Phone",
+     "lines": [
+      {
+       "t": "Now, let's talk about the place where this feeling grows the fastest.",
+       "pause": 0.4
+      },
+      {
+       "t": "Your phone.",
+       "pause": 0.8,
+       "speed": 0.85
+      },
+      {
+       "t": "Most of us check it dozens of times a day. And every check is a tiny chance to feel like we're losing.",
+       "pause": 0.6
+      },
+      {
+       "t": "When you scroll, you're not seeing people's lives. You're seeing their best moments. Cut, filtered, and carefully chosen.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "scene": "Stage",
+     "lines": [
+      {
+       "t": "You see the promotion, but not the panic before it.",
+       "pause": 0.3
+      },
+      {
+       "t": "The wedding photos, but not the arguments.",
+       "pause": 0.3
+      },
+      {
+       "t": "The beach holiday, but not the credit card bill.",
+       "pause": 0.6
+      },
+      {
+       "t": "Meanwhile, you see every single part of your own life. The boring days. The doubts. The worries at three in the morning.",
+       "pause": 0.6
+      },
+      {
+       "t": "So you end up comparing your behind the scenes, to everyone else's highlight reel.",
+       "pause": 1.1
+      }
+     ]
+    },
+    {
+     "scene": "Frankenstein",
+     "lines": [
+      {
+       "t": "And there's a sneaky math problem hiding in there too.",
+       "pause": 0.4
+      },
+      {
+       "t": "You don't compare yourself to one person. You compare yourself to hundreds.",
+       "pause": 0.5
+      },
+      {
+       "t": "One friend's career. Another friend's body. A stranger's travel photos. Someone else's relationship.",
+       "pause": 0.5
+      },
+      {
+       "t": "Your brain quietly stitches all of their best parts together, into one perfect, imaginary person,",
+       "pause": 0.3
+      },
+      {
+       "t": "and then asks you why you're not them.",
+       "pause": 0.6
+      },
+      {
+       "t": "Nobody can win that race. Because that person doesn't exist.",
+       "pause": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Part 3",
+    "The finish line that moves"
+   ],
+   "scenes": [
+    {
+     "scene": "FinishLine",
+     "lines": [
+      {
+       "t": "Here's something people who have made it will quietly admit.",
+       "pause": 0.4
+      },
+      {
+       "t": "The feeling of being behind doesn't go away when you arrive.",
+       "pause": 0.6
+      },
+      {
+       "t": "You think, once I get that job, I'll finally feel okay. And you get the job. And for a few weeks, it feels amazing.",
+       "pause": 0.4
+      },
+      {
+       "t": "You tell your friends. You celebrate. You finally exhale.",
+       "pause": 0.6
+      },
+      {
+       "t": "Then slowly, the feeling wears off. And the finish line moves.",
+       "pause": 0.6
+      },
+      {
+       "t": "Now it's the next title. The bigger salary. The nicer apartment.",
+       "pause": 0.7
+      }
+     ]
+    },
+    {
+     "scene": "Treadmill",
+     "lines": [
+      {
+       "t": "Psychologists have a name for this. The hedonic treadmill.",
+       "pause": 0.5
+      },
+      {
+       "t": "We get used to whatever we gain, and our eyes drift to the next thing.",
+       "pause": 0.5
+      },
+      {
+       "t": "That's why a millionaire can feel behind a billionaire. And why someone at the very top can still lie awake at night, comparing.",
+       "pause": 0.8
+      },
+      {
+       "t": "So if behind is a feeling that follows you no matter how far you run,",
+       "pause": 0.3
+      },
+      {
+       "t": "then maybe the problem isn't where you are.",
+       "pause": 0.4
+      },
+      {
+       "t": "Maybe it's the way you're measuring.",
+       "pause": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Part 4",
+    "Everyone is running a different race"
+   ],
+   "scenes": [
+    {
+     "scene": "Lanes",
+     "lines": [
+      {
+       "t": "Picture a running track. But not a normal one.",
+       "pause": 0.5
+      },
+      {
+       "t": "In this race, everyone started at a different time, from a different place.",
+       "pause": 0.5
+      },
+      {
+       "t": "Some started with a head start. Family money, the right connections, good health, a calm home.",
+       "pause": 0.5
+      },
+      {
+       "t": "Some started late, because life knocked them down before the race even began.",
+       "pause": 0.4
+      },
+      {
+       "t": "And some started carrying heavy bags that nobody else could see.",
+       "pause": 0.6
+      },
+      {
+       "t": "And here's the strangest part. Everyone is running toward a different finish line.",
+       "pause": 0.6
+      },
+      {
+       "t": "So when you look across and think, they're ahead of me,",
+       "pause": 0.3
+      },
+      {
+       "t": "ahead in what? On whose track? Toward which finish line?",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "LateBloomers",
+     "lines": [
+      {
+       "t": "History is full of people who would have looked behind at thirty.",
+       "pause": 0.5
+      },
+      {
+       "t": "Vera Wang didn't start designing wedding dresses until she was forty.",
+       "pause": 0.4
+      },
+      {
+       "t": "Julia Child published her first cookbook at forty-nine.",
+       "pause": 0.4
+      },
+      {
+       "t": "Colonel Sanders started franchising his chicken at sixty-two.",
+       "pause": 0.4
+      },
+      {
+       "t": "And Toni Morrison published her first novel at thirty-nine, and went on to win the Nobel Prize.",
+       "pause": 0.6
+      },
+      {
+       "t": "None of them were late. They were just running on their own clock.",
+       "pause": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Part 5",
+    "The progress you don't count"
+   ],
+   "scenes": [
+    {
+     "scene": "Seed",
+     "lines": [
+      {
+       "t": "There's another reason you feel behind. You only count the progress you can see.",
+       "pause": 0.6
+      },
+      {
+       "t": "Think about a seed. For a long time, nothing seems to happen above the ground.",
+       "pause": 0.5
+      },
+      {
+       "t": "If you only looked at the surface, you'd say it's failing.",
+       "pause": 0.5
+      },
+      {
+       "t": "But underneath, it's growing roots. Deep, quiet, invisible roots.",
+       "pause": 0.6
+      },
+      {
+       "t": "And then one day it breaks through, and everyone says, wow, that was fast.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "Roots",
+     "lines": [
+      {
+       "t": "You have roots too. You just never count them.",
+       "pause": 0.5
+      },
+      {
+       "t": "The hard year you got through. The habit you finally broke. The skill you picked up without even noticing.",
+       "pause": 0.5
+      },
+      {
+       "t": "The times you kept going, when you really wanted to quit.",
+       "pause": 0.5
+      },
+      {
+       "t": "Think about the things that scared you five years ago, that you handle easily now.",
+       "pause": 0.6
+      },
+      {
+       "t": "None of that gets posted. None of it gets likes. But all of it counts.",
+       "pause": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Part 6",
+    "Behind... compared to who?"
+   ],
+   "scenes": [
+    {
+     "scene": "Question",
+     "lines": [
+      {
+       "t": "So let's go back to that voice. I'm behind.",
+       "pause": 0.5
+      },
+      {
+       "t": "Next time you hear it, ask it one simple question.",
+       "pause": 0.5
+      },
+      {
+       "t": "Behind, compared to who?",
+       "pause": 1.0,
+       "speed": 0.82
+      },
+      {
+       "t": "If the answer is them, people with a different start, a different race, and a filtered life,",
+       "pause": 0.3
+      },
+      {
+       "t": "that's not a fair comparison. It's not even a real one.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "scene": "PastSelf",
+     "lines": [
+      {
+       "t": "There's only one comparison that's actually fair.",
+       "pause": 0.5
+      },
+      {
+       "t": "Who you were a year ago.",
+       "pause": 0.9,
+       "speed": 0.84
+      },
+      {
+       "t": "Are you a little wiser? A little stronger? Do you understand yourself a bit better?",
+       "pause": 0.6
+      },
+      {
+       "t": "Not the version of you on somebody else's timeline. Just you, on yours.",
+       "pause": 0.6
+      },
+      {
+       "t": "If the answer is even slightly yes, then you're not behind. You're moving.",
+       "pause": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Part 7",
+    "Three small things that help"
+   ],
+   "scenes": [
+    {
+     "scene": "StepOne",
+     "lines": [
+      {
+       "t": "So what do you actually do with all this? Here are three small things that help.",
+       "pause": 0.6
+      },
+      {
+       "t": "One. Notice the timeline.",
+       "pause": 0.5
+      },
+      {
+       "t": "When that I'm behind feeling shows up, catch it, and ask. Whose deadline is this? Mine? Or one I was handed?",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "scene": "StepTwo",
+     "lines": [
+      {
+       "t": "Two. Clean up your feed.",
+       "pause": 0.5
+      },
+      {
+       "t": "If certain accounts make you feel small every single time, you're allowed to mute them.",
+       "pause": 0.4
+      },
+      {
+       "t": "That's not jealousy. That's protecting your peace.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "scene": "StepThree",
+     "lines": [
+      {
+       "t": "Three. Keep a progress list.",
+       "pause": 0.5
+      },
+      {
+       "t": "Once a week, write down three things you did, learned, or survived.",
+       "pause": 0.4
+      },
+      {
+       "t": "Small things count. Especially the small things.",
+       "pause": 0.5
+      },
+      {
+       "t": "And on the days you feel behind, read it back.",
+       "pause": 0.5
+      },
+      {
+       "t": "Over time, that list becomes proof. Proof that you're not standing still.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "Paths",
+     "lines": [
+      {
+       "t": "Life isn't a race with one track and one finish line.",
+       "pause": 0.5
+      },
+      {
+       "t": "It's more like a long walk. Everyone on their own path, at their own pace, toward their own place.",
+       "pause": 0.6
+      },
+      {
+       "t": "Some people bloom at twenty. Some at forty. Some at sixty.",
+       "pause": 0.6
+      },
+      {
+       "t": "And the view from your path is something nobody else will ever get to see.",
+       "pause": 0.8
+      },
+      {
+       "t": "So if you're feeling behind tonight, take a breath.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "Ending",
+     "lines": [
+      {
+       "t": "You're not late.",
+       "pause": 0.8,
+       "speed": 0.84
+      },
+      {
+       "t": "You're not behind.",
+       "pause": 1.0,
+       "speed": 0.84
+      },
+      {
+       "t": "You're just early in your own story.",
+       "pause": 2.0,
+       "speed": 0.82
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
