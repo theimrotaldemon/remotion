@@ -1,0 +1,424 @@
+{
+ "title": "Give Me 5 Minutes, and I'll Change Your Life",
+ "chapters": [
+  {
+   "id": "open",
+   "scene": "clock",
+   "label": null,
+   "lines": [
+    {
+     "t": "Give me five minutes.",
+     "big": "Give me five minutes.",
+     "pause": 1.4,
+     "file": "voice/00_00.wav",
+     "dur": 1.498,
+     "start": 3.0
+    },
+    {
+     "t": "Not five hours. Not five days. Just five minutes.",
+     "pause": 1.0,
+     "file": "voice/00_01.wav",
+     "dur": 3.956,
+     "start": 6.458
+    },
+    {
+     "t": "Because in the next five minutes, I'm going to show you something most people never see... until it's too late.",
+     "pause": 2.0,
+     "file": "voice/00_02.wav",
+     "dur": 6.846,
+     "start": 11.814
+    }
+   ],
+   "start": 3.0,
+   "cardEnd": 3.0,
+   "end": 21.46
+  },
+  {
+   "id": "time",
+   "scene": "weeks",
+   "label": "I. The Clock",
+   "lines": [
+    {
+     "t": "Right now, as you're watching this, a clock is running.",
+     "pause": 0.8,
+     "file": "voice/01_00.wav",
+     "dur": 3.428,
+     "start": 25.46
+    },
+    {
+     "t": "It started the day you were born. And it has never stopped. Not once.",
+     "pause": 1.0,
+     "file": "voice/01_01.wav",
+     "dur": 4.692,
+     "start": 30.008
+    },
+    {
+     "t": "If you live to eighty, you get about four thousand weeks.",
+     "big": "4,000 weeks",
+     "pause": 0.6,
+     "file": "voice/01_02.wav",
+     "dur": 3.718,
+     "start": 36.1
+    },
+    {
+     "t": "That's it. Four thousand.",
+     "pause": 1.0,
+     "file": "voice/01_03.wav",
+     "dur": 1.662,
+     "start": 40.658
+    },
+    {
+     "t": "And if you're watching this, a big part of them are already gone.",
+     "pause": 1.2,
+     "file": "voice/01_04.wav",
+     "dur": 4.056,
+     "start": 43.72
+    },
+    {
+     "t": "So here's the question nobody wants to ask. Where did they go?",
+     "big": "Where did they go?",
+     "pause": 2.0,
+     "file": "voice/01_05.wav",
+     "dur": 4.251,
+     "start": 49.456
+    }
+   ],
+   "start": 21.46,
+   "cardEnd": 25.46,
+   "end": 56.507
+  },
+  {
+   "id": "trap",
+   "scene": "city",
+   "label": "II. Someday",
+   "lines": [
+    {
+     "t": "Most of us don't waste our lives in one big moment.",
+     "pause": 0.6,
+     "file": "voice/02_00.wav",
+     "dur": 3.446,
+     "start": 60.507
+    },
+    {
+     "t": "We waste them quietly. One scroll at a time. One, I'll do it tomorrow, at a time.",
+     "pause": 1.0,
+     "file": "voice/02_01.wav",
+     "dur": 5.964,
+     "start": 64.793
+    },
+    {
+     "t": "We tell ourselves we're waiting for the right moment. More money. More confidence. More time.",
+     "pause": 1.0,
+     "file": "voice/02_02.wav",
+     "dur": 6.284,
+     "start": 72.157
+    },
+    {
+     "t": "But someday is not a day of the week.",
+     "big": "Someday is not a day of the week.",
+     "pause": 1.4,
+     "file": "voice/02_03.wav",
+     "dur": 2.369,
+     "start": 79.841
+    },
+    {
+     "t": "The perfect moment you're waiting for... is the one you're sitting in right now.",
+     "pause": 2.0,
+     "file": "voice/02_04.wav",
+     "dur": 4.555,
+     "start": 84.17
+    }
+   ],
+   "start": 56.507,
+   "cardEnd": 60.507,
+   "end": 91.525
+  },
+  {
+   "id": "discipline",
+   "scene": "mountains",
+   "label": "III. Discipline",
+   "lines": [
+    {
+     "t": "Motivation is a feeling. It comes, and it goes.",
+     "pause": 0.6,
+     "file": "voice/03_00.wav",
+     "dur": 3.643,
+     "start": 95.525
+    },
+    {
+     "t": "It shows up on a Monday morning, and disappears by Wednesday night.",
+     "pause": 1.0,
+     "file": "voice/03_01.wav",
+     "dur": 4.269,
+     "start": 100.008
+    },
+    {
+     "t": "Discipline is different. Discipline is a decision you make before the feeling arrives.",
+     "big": "Discipline is a decision.",
+     "pause": 1.0,
+     "file": "voice/03_02.wav",
+     "dur": 5.781,
+     "start": 105.677
+    },
+    {
+     "t": "It's getting up when the alarm rings, even when your body begs you to stay.",
+     "pause": 0.6,
+     "file": "voice/03_03.wav",
+     "dur": 4.773,
+     "start": 112.858
+    },
+    {
+     "t": "It's doing the work on the days nobody is watching. Especially on those days.",
+     "pause": 1.0,
+     "file": "voice/03_04.wav",
+     "dur": 5.443,
+     "start": 118.471
+    },
+    {
+     "t": "Because the people you admire aren't more motivated than you. They just stopped negotiating with themselves.",
+     "pause": 2.0,
+     "file": "voice/03_05.wav",
+     "dur": 7.316,
+     "start": 125.314
+    }
+   ],
+   "start": 91.525,
+   "cardEnd": 95.525,
+   "end": 135.43
+  },
+  {
+   "id": "compound",
+   "scene": "graph",
+   "label": "IV. One Percent",
+   "lines": [
+    {
+     "t": "Here's something that sounds too simple to matter.",
+     "pause": 0.6,
+     "file": "voice/04_00.wav",
+     "dur": 2.72,
+     "start": 139.43
+    },
+    {
+     "t": "If you get just one percent better every day, for one year...",
+     "pause": 0.6,
+     "file": "voice/04_01.wav",
+     "dur": 3.798,
+     "start": 142.99
+    },
+    {
+     "t": "you don't end up one percent better. You end up thirty seven times better.",
+     "big": "37x",
+     "pause": 1.0,
+     "file": "voice/04_02.wav",
+     "dur": 4.664,
+     "start": 147.628
+    },
+    {
+     "t": "And if you get one percent worse every day? You slowly drift toward almost nothing.",
+     "pause": 1.2,
+     "file": "voice/04_03.wav",
+     "dur": 5.525,
+     "start": 153.692
+    },
+    {
+     "t": "Small choices don't look important on the day you make them.",
+     "pause": 0.6,
+     "file": "voice/04_04.wav",
+     "dur": 3.783,
+     "start": 160.897
+    },
+    {
+     "t": "But they add up. Quietly. Relentlessly. Until one day, they become your life.",
+     "pause": 1.0,
+     "file": "voice/04_05.wav",
+     "dur": 5.4,
+     "start": 165.52
+    },
+    {
+     "t": "A book is written one page at a time. A body is built one workout at a time. And a future is built one decision at a time.",
+     "big": "One decision at a time.",
+     "pause": 2.0,
+     "file": "voice/04_06.wav",
+     "dur": 9.021,
+     "start": 172.32
+    }
+   ],
+   "start": 135.43,
+   "cardEnd": 139.43,
+   "end": 184.141
+  },
+  {
+   "id": "responsibility",
+   "scene": "rain",
+   "label": "V. The Hard Truth",
+   "lines": [
+    {
+     "t": "There's a hard truth in all of this.",
+     "pause": 0.8,
+     "file": "voice/05_00.wav",
+     "dur": 2.231,
+     "start": 188.141
+    },
+    {
+     "t": "Nobody is coming to save you.",
+     "big": "Nobody is coming to save you.",
+     "pause": 1.2,
+     "file": "voice/05_01.wav",
+     "dur": 2.134,
+     "start": 191.492
+    },
+    {
+     "t": "Not your boss. Not your family. Not luck.",
+     "pause": 1.0,
+     "file": "voice/05_02.wav",
+     "dur": 2.682,
+     "start": 195.306
+    },
+    {
+     "t": "Your past may explain where you are. But it doesn't get to decide where you go.",
+     "pause": 1.0,
+     "file": "voice/05_03.wav",
+     "dur": 5.039,
+     "start": 199.388
+    },
+    {
+     "t": "The moment you take full responsibility for your life... is the moment you get the power to change it.",
+     "pause": 2.0,
+     "file": "voice/05_04.wav",
+     "dur": 6.476,
+     "start": 205.827
+    }
+   ],
+   "start": 184.141,
+   "cardEnd": 188.141,
+   "end": 215.103
+  },
+  {
+   "id": "mirror",
+   "scene": "road",
+   "label": "VI. The Mirror",
+   "lines": [
+    {
+     "t": "So let me ask you.",
+     "pause": 0.8,
+     "file": "voice/06_00.wav",
+     "dur": 1.423,
+     "start": 219.103
+    },
+    {
+     "t": "If you kept living exactly the way you lived this past week... where would you be in five years?",
+     "big": "Where will you be in five years?",
+     "pause": 1.4,
+     "file": "voice/06_01.wav",
+     "dur": 5.921,
+     "start": 221.646
+    },
+    {
+     "t": "Be honest. Would you be proud of that person?",
+     "pause": 1.4,
+     "file": "voice/06_02.wav",
+     "dur": 2.952,
+     "start": 229.527
+    },
+    {
+     "t": "Because that future is not a mystery. You are building it right now. Every single day.",
+     "pause": 2.0,
+     "file": "voice/06_03.wav",
+     "dur": 5.84,
+     "start": 234.439
+    }
+   ],
+   "start": 215.103,
+   "cardEnd": 219.103,
+   "end": 243.079
+  },
+  {
+   "id": "action",
+   "scene": "sunrise",
+   "label": "VII. Begin",
+   "lines": [
+    {
+     "t": "You don't need a new year. You don't need a Monday. You don't need permission.",
+     "pause": 0.8,
+     "file": "voice/07_00.wav",
+     "dur": 4.331,
+     "start": 247.079
+    },
+    {
+     "t": "You need one small action. Today.",
+     "big": "One small action. Today.",
+     "pause": 1.0,
+     "file": "voice/07_01.wav",
+     "dur": 2.52,
+     "start": 252.53
+    },
+    {
+     "t": "Read ten pages. Go for that walk. Make that call. Write that first line.",
+     "pause": 0.8,
+     "file": "voice/07_02.wav",
+     "dur": 5.212,
+     "start": 256.45
+    },
+    {
+     "t": "Start so small it feels almost ridiculous. And then... don't stop.",
+     "pause": 1.0,
+     "file": "voice/07_03.wav",
+     "dur": 4.739,
+     "start": 262.782
+    },
+    {
+     "t": "Because a year from now, you'll wish you had started today.",
+     "pause": 2.0,
+     "file": "voice/07_04.wav",
+     "dur": 3.622,
+     "start": 268.921
+    }
+   ],
+   "start": 243.079,
+   "cardEnd": 247.079,
+   "end": 275.343
+  },
+  {
+   "id": "close",
+   "scene": "summit",
+   "label": null,
+   "lines": [
+    {
+     "t": "I asked you for five minutes. And you gave them to me.",
+     "pause": 0.8,
+     "file": "voice/08_00.wav",
+     "dur": 3.45,
+     "start": 275.343
+    },
+    {
+     "t": "Now give the next five to yourself.",
+     "big": "Give the next five to yourself.",
+     "pause": 1.0,
+     "file": "voice/08_01.wav",
+     "dur": 2.146,
+     "start": 279.913
+    },
+    {
+     "t": "Close this video. And go do the thing you've been putting off.",
+     "pause": 1.0,
+     "file": "voice/08_02.wav",
+     "dur": 3.712,
+     "start": 283.459
+    },
+    {
+     "t": "Your life is waiting.",
+     "big": "Your life is waiting.",
+     "pause": 4.0,
+     "file": "voice/08_03.wav",
+     "dur": 1.476,
+     "start": 288.571
+    }
+   ],
+   "start": 275.343,
+   "cardEnd": 275.343,
+   "end": 295.647
+  }
+ ],
+ "outroStart": 295.647,
+ "total": 304.647
+}

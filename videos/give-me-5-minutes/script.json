@@ -1,0 +1,69 @@
+{
+  "title": "Give Me 5 Minutes, and I'll Change Your Life",
+  "voice": "am_michael",
+  "chapters": [
+    {"id": "open", "scene": "clock", "label": null, "lines": [
+      {"t": "Give me five minutes.", "big": "Give me five minutes.", "pause": 1.4},
+      {"t": "Not five hours. Not five days. Just five minutes.", "pause": 1.0},
+      {"t": "Because in the next five minutes, I'm going to show you something most people never see... until it's too late.", "pause": 2.0}
+    ]},
+    {"id": "time", "scene": "weeks", "label": "I. The Clock", "lines": [
+      {"t": "Right now, as you're watching this, a clock is running.", "pause": 0.8},
+      {"t": "It started the day you were born. And it has never stopped. Not once.", "pause": 1.0},
+      {"t": "If you live to eighty, you get about four thousand weeks.", "big": "4,000 weeks", "pause": 0.6},
+      {"t": "That's it. Four thousand.", "pause": 1.0},
+      {"t": "And if you're watching this, a big part of them are already gone.", "pause": 1.2},
+      {"t": "So here's the question nobody wants to ask. Where did they go?", "big": "Where did they go?", "pause": 2.0}
+    ]},
+    {"id": "trap", "scene": "city", "label": "II. Someday", "lines": [
+      {"t": "Most of us don't waste our lives in one big moment.", "pause": 0.6},
+      {"t": "We waste them quietly. One scroll at a time. One, I'll do it tomorrow, at a time.", "pause": 1.0},
+      {"t": "We tell ourselves we're waiting for the right moment. More money. More confidence. More time.", "pause": 1.0},
+      {"t": "But someday is not a day of the week.", "big": "Someday is not a day of the week.", "pause": 1.4},
+      {"t": "The perfect moment you're waiting for... is the one you're sitting in right now.", "pause": 2.0}
+    ]},
+    {"id": "discipline", "scene": "mountains", "label": "III. Discipline", "lines": [
+      {"t": "Motivation is a feeling. It comes, and it goes.", "pause": 0.6},
+      {"t": "It shows up on a Monday morning, and disappears by Wednesday night.", "pause": 1.0},
+      {"t": "Discipline is different. Discipline is a decision you make before the feeling arrives.", "big": "Discipline is a decision.", "pause": 1.0},
+      {"t": "It's getting up when the alarm rings, even when your body begs you to stay.", "pause": 0.6},
+      {"t": "It's doing the work on the days nobody is watching. Especially on those days.", "pause": 1.0},
+      {"t": "Because the people you admire aren't more motivated than you. They just stopped negotiating with themselves.", "pause": 2.0}
+    ]},
+    {"id": "compound", "scene": "graph", "label": "IV. One Percent", "lines": [
+      {"t": "Here's something that sounds too simple to matter.", "pause": 0.6},
+      {"t": "If you get just one percent better every day, for one year...", "pause": 0.6},
+      {"t": "you don't end up one percent better. You end up thirty seven times better.", "big": "37x", "pause": 1.0},
+      {"t": "And if you get one percent worse every day? You slowly drift toward almost nothing.", "pause": 1.2},
+      {"t": "Small choices don't look important on the day you make them.", "pause": 0.6},
+      {"t": "But they add up. Quietly. Relentlessly. Until one day, they become your life.", "pause": 1.0},
+      {"t": "A book is written one page at a time. A body is built one workout at a time. And a future is built one decision at a time.", "big": "One decision at a time.", "pause": 2.0}
+    ]},
+    {"id": "responsibility", "scene": "rain", "label": "V. The Hard Truth", "lines": [
+      {"t": "There's a hard truth in all of this.", "pause": 0.8},
+      {"t": "Nobody is coming to save you.", "big": "Nobody is coming to save you.", "pause": 1.2},
+      {"t": "Not your boss. Not your family. Not luck.", "pause": 1.0},
+      {"t": "Your past may explain where you are. But it doesn't get to decide where you go.", "pause": 1.0},
+      {"t": "The moment you take full responsibility for your life... is the moment you get the power to change it.", "pause": 2.0}
+    ]},
+    {"id": "mirror", "scene": "road", "label": "VI. The Mirror", "lines": [
+      {"t": "So let me ask you.", "pause": 0.8},
+      {"t": "If you kept living exactly the way you lived this past week... where would you be in five years?", "big": "Where will you be in five years?", "pause": 1.4},
+      {"t": "Be honest. Would you be proud of that person?", "pause": 1.4},
+      {"t": "Because that future is not a mystery. You are building it right now. Every single day.", "pause": 2.0}
+    ]},
+    {"id": "action", "scene": "sunrise", "label": "VII. Begin", "lines": [
+      {"t": "You don't need a new year. You don't need a Monday. You don't need permission.", "pause": 0.8},
+      {"t": "You need one small action. Today.", "big": "One small action. Today.", "pause": 1.0},
+      {"t": "Read ten pages. Go for that walk. Make that call. Write that first line.", "pause": 0.8},
+      {"t": "Start so small it feels almost ridiculous. And then... don't stop.", "pause": 1.0},
+      {"t": "Because a year from now, you'll wish you had started today.", "pause": 2.0}
+    ]},
+    {"id": "close", "scene": "summit", "label": null, "lines": [
+      {"t": "I asked you for five minutes. And you gave them to me.", "pause": 0.8},
+      {"t": "Now give the next five to yourself.", "big": "Give the next five to yourself.", "pause": 1.0},
+      {"t": "Close this video. And go do the thing you've been putting off.", "pause": 1.0},
+      {"t": "Your life is waiting.", "big": "Your life is waiting.", "pause": 4.0}
+    ]}
+  ]
+}
