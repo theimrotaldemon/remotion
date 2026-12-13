@@ -1,0 +1,457 @@
+{
+ "title": "You Are Not Lazy, You Are Lost",
+ "chapters": [
+  {
+   "id": "open",
+   "scene": "lamppost",
+   "label": null,
+   "lines": [
+    {
+     "t": "You wake up and promise yourself that today will be different.",
+     "pause": 0.8,
+     "file": "voice/00_00.wav",
+     "dur": 3.52,
+     "start": 2.5
+    },
+    {
+     "t": "Then the hours slip away. The phone. The couch. The quiet guilt.",
+     "pause": 0.9,
+     "file": "voice/00_01.wav",
+     "dur": 4.436,
+     "start": 7.14
+    },
+    {
+     "t": "You scroll. You nap. You plan to start tomorrow. And tomorrow looks exactly the same.",
+     "pause": 0.8,
+     "file": "voice/00_02.wav",
+     "dur": 5.757,
+     "start": 12.836
+    },
+    {
+     "t": "And by night, the same voice is waiting for you. You're just lazy.",
+     "pause": 1.1,
+     "file": "voice/00_03.wav",
+     "dur": 4.406,
+     "start": 19.713
+    },
+    {
+     "t": "But what if that voice is wrong?",
+     "pause": 1.0,
+     "speed": 0.84,
+     "file": "voice/00_04.wav",
+     "dur": 1.922,
+     "start": 25.659
+    },
+    {
+     "t": "What if you're not lazy at all... you're just lost.",
+     "big": "Not lazy. Lost.",
+     "pause": 1.7,
+     "speed": 0.82,
+     "file": "voice/00_05.wav",
+     "dur": 3.281,
+     "start": 28.981
+    }
+   ],
+   "start": 2.5,
+   "cardEnd": 2.5,
+   "end": 34.642
+  },
+  {
+   "id": "p1",
+   "scene": "match",
+   "label": "I. The Lie Called Laziness",
+   "lines": [
+    {
+     "t": "Think about the last time something truly mattered to you.",
+     "pause": 0.6,
+     "file": "voice/01_00.wav",
+     "dur": 3.387,
+     "start": 37.842
+    },
+    {
+     "t": "A trip you couldn't wait for. A person you wanted to see. A game you played until three in the morning.",
+     "pause": 0.7,
+     "file": "voice/01_01.wav",
+     "dur": 6.704,
+     "start": 42.069
+    },
+    {
+     "t": "Nobody had to push you. You found the energy. You found the time.",
+     "pause": 0.9,
+     "file": "voice/01_02.wav",
+     "dur": 4.312,
+     "start": 49.753
+    },
+    {
+     "t": "You didn't need an alarm, a coach, or a motivational speech. The reason was enough.",
+     "pause": 0.8,
+     "file": "voice/01_03.wav",
+     "dur": 5.95,
+     "start": 55.325
+    },
+    {
+     "t": "Laziness doesn't explain that. Direction does.",
+     "big": "Direction is energy.",
+     "pause": 1.0,
+     "speed": 0.85,
+     "file": "voice/01_04.wav",
+     "dur": 3.594,
+     "start": 62.395
+    },
+    {
+     "t": "Most people who call themselves lazy aren't missing discipline. They're missing a reason.",
+     "pause": 1.1,
+     "file": "voice/01_05.wav",
+     "dur": 5.736,
+     "start": 67.389
+    }
+   ],
+   "start": 34.642,
+   "cardEnd": 37.842,
+   "end": 74.665
+  },
+  {
+   "id": "p2",
+   "scene": "maze",
+   "label": "II. Running Without a Map",
+   "lines": [
+    {
+     "t": "Imagine being dropped into a maze. No map. No exit. No idea why you're even there.",
+     "pause": 0.7,
+     "file": "voice/02_00.wav",
+     "dur": 6.665,
+     "start": 77.865
+    },
+    {
+     "t": "How long would you keep running? A minute? Ten?",
+     "pause": 0.8,
+     "file": "voice/02_01.wav",
+     "dur": 2.975,
+     "start": 85.51
+    },
+    {
+     "t": "At first you'd sprint. Then you'd jog. Then you'd walk in circles, past the same walls, again and again.",
+     "pause": 0.8,
+     "file": "voice/02_02.wav",
+     "dur": 7.324,
+     "start": 89.605
+    },
+    {
+     "t": "Eventually, you'd sit down. Not because you're weak. Because every direction feels pointless.",
+     "pause": 0.8,
+     "file": "voice/02_03.wav",
+     "dur": 6.331,
+     "start": 98.049
+    },
+    {
+     "t": "That is what it feels like to wake up without a purpose.",
+     "pause": 0.7,
+     "file": "voice/02_04.wav",
+     "dur": 3.237,
+     "start": 105.5
+    },
+    {
+     "t": "Your body isn't refusing to move. It's refusing to move for nothing.",
+     "big": "It won't move for nothing.",
+     "pause": 1.1,
+     "speed": 0.86,
+     "file": "voice/02_05.wav",
+     "dur": 4.917,
+     "start": 109.717
+    }
+   ],
+   "start": 74.665,
+   "cardEnd": 77.865,
+   "end": 116.174
+  },
+  {
+   "id": "p3",
+   "scene": "drift",
+   "label": "III. The Borrowed Map",
+   "lines": [
+    {
+     "t": "Sometimes we do have a map. It just isn't ours.",
+     "pause": 0.7,
+     "file": "voice/03_00.wav",
+     "dur": 3.438,
+     "start": 119.374
+    },
+    {
+     "t": "The career your parents picked. The life your friends keep posting. The kind of success someone else defined.",
+     "pause": 0.8,
+     "file": "voice/03_01.wav",
+     "dur": 7.208,
+     "start": 123.792
+    },
+    {
+     "t": "You follow it for years, and wonder why every step feels so heavy.",
+     "pause": 0.7,
+     "file": "voice/03_02.wav",
+     "dur": 4.501,
+     "start": 132.12
+    },
+    {
+     "t": "Not because you're weak. But because some part of you knows this was never your choice.",
+     "pause": 0.7,
+     "file": "voice/03_03.wav",
+     "dur": 5.248,
+     "start": 137.601
+    },
+    {
+     "t": "It's heavy because it was never your road.",
+     "big": "It was never your road.",
+     "pause": 0.9,
+     "speed": 0.85,
+     "file": "voice/03_04.wav",
+     "dur": 2.766,
+     "start": 143.829
+    },
+    {
+     "t": "You will never find yourself on someone else's map.",
+     "pause": 1.1,
+     "file": "voice/03_05.wav",
+     "dur": 3.218,
+     "start": 147.855
+    }
+   ],
+   "start": 116.174,
+   "cardEnd": 119.374,
+   "end": 152.613
+  },
+  {
+   "id": "p4",
+   "scene": "stones",
+   "label": "IV. Stop Waiting for Your Destiny",
+   "lines": [
+    {
+     "t": "So you go looking for your passion. Your calling. The one big answer.",
+     "pause": 0.7,
+     "file": "voice/04_00.wav",
+     "dur": 4.556,
+     "start": 155.813
+    },
+    {
+     "t": "And when it doesn't arrive, you freeze.",
+     "pause": 0.8,
+     "file": "voice/04_01.wav",
+     "dur": 2.15,
+     "start": 161.349
+    },
+    {
+     "t": "You tell yourself you'll start once you know exactly what you want. But that day never comes.",
+     "pause": 0.8,
+     "file": "voice/04_02.wav",
+     "dur": 5.988,
+     "start": 164.619
+    },
+    {
+     "t": "But clarity rarely comes from thinking. It comes from moving.",
+     "big": "Clarity comes from moving.",
+     "pause": 0.9,
+     "speed": 0.86,
+     "file": "voice/04_03.wav",
+     "dur": 4.112,
+     "start": 171.727
+    },
+    {
+     "t": "You don't need to see the whole path. You only need the next stone to step on.",
+     "pause": 0.7,
+     "file": "voice/04_04.wav",
+     "dur": 4.681,
+     "start": 177.099
+    },
+    {
+     "t": "Take one small step... and the next one appears.",
+     "pause": 1.1,
+     "file": "voice/04_05.wav",
+     "dur": 3.066,
+     "start": 182.76
+    }
+   ],
+   "start": 152.613,
+   "cardEnd": 155.813,
+   "end": 187.366
+  },
+  {
+   "id": "p5",
+   "scene": "fireflies",
+   "label": "V. Follow the Quiet Pull",
+   "lines": [
+    {
+     "t": "Pay attention to what pulls you, even a little.",
+     "pause": 0.7,
+     "file": "voice/05_00.wav",
+     "dur": 2.977,
+     "start": 190.566
+    },
+    {
+     "t": "The topic you keep reading about. The problem you can't stop thinking about. The work that makes the hours disappear.",
+     "pause": 0.8,
+     "file": "voice/05_01.wav",
+     "dur": 7.509,
+     "start": 194.523
+    },
+    {
+     "t": "That isn't a distraction. That's a clue.",
+     "big": "That's a clue.",
+     "pause": 0.9,
+     "speed": 0.85,
+     "file": "voice/05_02.wav",
+     "dur": 2.776,
+     "start": 203.152
+    },
+    {
+     "t": "Passion is rarely found. It's built, slowly, out of small things you kept coming back to.",
+     "pause": 0.8,
+     "file": "voice/05_03.wav",
+     "dur": 6.016,
+     "start": 207.188
+    },
+    {
+     "t": "Follow it for a week. Then a month. Curiosity is a compass, if you let it point.",
+     "pause": 1.1,
+     "file": "voice/05_04.wav",
+     "dur": 5.8,
+     "start": 214.324
+    }
+   ],
+   "start": 187.366,
+   "cardEnd": 190.566,
+   "end": 221.664
+  },
+  {
+   "id": "p6",
+   "scene": "bench",
+   "label": "VI. Be Gentle With the Lost",
+   "lines": [
+    {
+     "t": "And while you search, stop calling yourself lazy.",
+     "pause": 0.7,
+     "file": "voice/06_00.wav",
+     "dur": 3.134,
+     "start": 224.864
+    },
+    {
+     "t": "Shame has never given anyone direction. It only makes the fog thicker.",
+     "pause": 0.8,
+     "file": "voice/06_01.wav",
+     "dur": 4.953,
+     "start": 228.978
+    },
+    {
+     "t": "You wouldn't shout at a lost child for not knowing the way home. So why do it to yourself?",
+     "pause": 0.8,
+     "file": "voice/06_02.wav",
+     "dur": 5.903,
+     "start": 235.051
+    },
+    {
+     "t": "Speak to yourself like someone who is finding their way. Because you are.",
+     "pause": 0.8,
+     "file": "voice/06_03.wav",
+     "dur": 4.615,
+     "start": 242.074
+    },
+    {
+     "t": "Rest when you're tired. But don't quit just because you can't see the end yet.",
+     "pause": 1.2,
+     "file": "voice/06_04.wav",
+     "dur": 4.821,
+     "start": 247.809
+    }
+   ],
+   "start": 221.664,
+   "cardEnd": 224.864,
+   "end": 254.31
+  },
+  {
+   "id": "p7",
+   "scene": "compass",
+   "label": "VII. Choose a Direction",
+   "lines": [
+    {
+     "t": "You don't need to know where you'll end up. You only need to know which way you're facing.",
+     "pause": 0.8,
+     "file": "voice/07_00.wav",
+     "dur": 4.981,
+     "start": 257.51
+    },
+    {
+     "t": "Healthier. Kinder. Braver. More creative. Pick one direction that feels true.",
+     "pause": 0.8,
+     "file": "voice/07_01.wav",
+     "dur": 5.448,
+     "start": 263.611
+    },
+    {
+     "t": "Then ask one simple question every morning. What is one thing I can do today that points that way?",
+     "pause": 0.9,
+     "file": "voice/07_02.wav",
+     "dur": 6.868,
+     "start": 270.179
+    },
+    {
+     "t": "Direction turns a wasted day into a step. And steps, given enough time, become a life.",
+     "big": "Steps become a life.",
+     "pause": 1.2,
+     "speed": 0.86,
+     "file": "voice/07_03.wav",
+     "dur": 6.674,
+     "start": 278.307
+    }
+   ],
+   "start": 254.31,
+   "cardEnd": 257.51,
+   "end": 286.661
+  },
+  {
+   "id": "close",
+   "scene": "constellation",
+   "label": null,
+   "lines": [
+    {
+     "t": "One day, you'll look back, and the dots will connect.",
+     "pause": 0.7,
+     "file": "voice/08_00.wav",
+     "dur": 3.22,
+     "start": 286.661
+    },
+    {
+     "t": "The detours. The doubts. The years you thought you were wasting.",
+     "pause": 0.8,
+     "file": "voice/08_01.wav",
+     "dur": 3.776,
+     "start": 290.861
+    },
+    {
+     "t": "They were never wasted. They were showing you where not to go.",
+     "pause": 0.9,
+     "file": "voice/08_02.wav",
+     "dur": 3.679,
+     "start": 295.757
+    },
+    {
+     "t": "So the next time that voice calls you lazy, answer it.",
+     "pause": 0.9,
+     "file": "voice/08_03.wav",
+     "dur": 3.368,
+     "start": 300.696
+    },
+    {
+     "t": "I'm not lazy. I'm finding my way.",
+     "big": "I'm finding my way.",
+     "pause": 1.8,
+     "speed": 0.82,
+     "file": "voice/08_04.wav",
+     "dur": 2.905,
+     "start": 305.324
+    }
+   ],
+   "start": 286.661,
+   "cardEnd": 286.661,
+   "end": 310.749
+  }
+ ],
+ "outroStart": 310.749,
+ "total": 319.749
+}

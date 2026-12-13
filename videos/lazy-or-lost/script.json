@@ -1,0 +1,282 @@
+{
+ "title": "You Are Not Lazy, You Are Lost",
+ "voice": "am_michael",
+ "chapters": [
+  {
+   "id": "open",
+   "scene": "lamppost",
+   "label": null,
+   "lines": [
+    {
+     "t": "You wake up and promise yourself that today will be different.",
+     "pause": 0.8
+    },
+    {
+     "t": "Then the hours slip away. The phone. The couch. The quiet guilt.",
+     "pause": 0.9
+    },
+    {
+     "t": "You scroll. You nap. You plan to start tomorrow. And tomorrow looks exactly the same.",
+     "pause": 0.8
+    },
+    {
+     "t": "And by night, the same voice is waiting for you. You're just lazy.",
+     "pause": 1.1
+    },
+    {
+     "t": "But what if that voice is wrong?",
+     "pause": 1.0,
+     "speed": 0.84
+    },
+    {
+     "t": "What if you're not lazy at all... you're just lost.",
+     "big": "Not lazy. Lost.",
+     "pause": 1.7,
+     "speed": 0.82
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "scene": "match",
+   "label": "I. The Lie Called Laziness",
+   "lines": [
+    {
+     "t": "Think about the last time something truly mattered to you.",
+     "pause": 0.6
+    },
+    {
+     "t": "A trip you couldn't wait for. A person you wanted to see. A game you played until three in the morning.",
+     "pause": 0.7
+    },
+    {
+     "t": "Nobody had to push you. You found the energy. You found the time.",
+     "pause": 0.9
+    },
+    {
+     "t": "You didn't need an alarm, a coach, or a motivational speech. The reason was enough.",
+     "pause": 0.8
+    },
+    {
+     "t": "Laziness doesn't explain that. Direction does.",
+     "big": "Direction is energy.",
+     "pause": 1.0,
+     "speed": 0.85
+    },
+    {
+     "t": "Most people who call themselves lazy aren't missing discipline. They're missing a reason.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "scene": "maze",
+   "label": "II. Running Without a Map",
+   "lines": [
+    {
+     "t": "Imagine being dropped into a maze. No map. No exit. No idea why you're even there.",
+     "pause": 0.7
+    },
+    {
+     "t": "How long would you keep running? A minute? Ten?",
+     "pause": 0.8
+    },
+    {
+     "t": "At first you'd sprint. Then you'd jog. Then you'd walk in circles, past the same walls, again and again.",
+     "pause": 0.8
+    },
+    {
+     "t": "Eventually, you'd sit down. Not because you're weak. Because every direction feels pointless.",
+     "pause": 0.8
+    },
+    {
+     "t": "That is what it feels like to wake up without a purpose.",
+     "pause": 0.7
+    },
+    {
+     "t": "Your body isn't refusing to move. It's refusing to move for nothing.",
+     "big": "It won't move for nothing.",
+     "pause": 1.1,
+     "speed": 0.86
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "scene": "drift",
+   "label": "III. The Borrowed Map",
+   "lines": [
+    {
+     "t": "Sometimes we do have a map. It just isn't ours.",
+     "pause": 0.7
+    },
+    {
+     "t": "The career your parents picked. The life your friends keep posting. The kind of success someone else defined.",
+     "pause": 0.8
+    },
+    {
+     "t": "You follow it for years, and wonder why every step feels so heavy.",
+     "pause": 0.7
+    },
+    {
+     "t": "Not because you're weak. But because some part of you knows this was never your choice.",
+     "pause": 0.7
+    },
+    {
+     "t": "It's heavy because it was never your road.",
+     "big": "It was never your road.",
+     "pause": 0.9,
+     "speed": 0.85
+    },
+    {
+     "t": "You will never find yourself on someone else's map.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "scene": "stones",
+   "label": "IV. Stop Waiting for Your Destiny",
+   "lines": [
+    {
+     "t": "So you go looking for your passion. Your calling. The one big answer.",
+     "pause": 0.7
+    },
+    {
+     "t": "And when it doesn't arrive, you freeze.",
+     "pause": 0.8
+    },
+    {
+     "t": "You tell yourself you'll start once you know exactly what you want. But that day never comes.",
+     "pause": 0.8
+    },
+    {
+     "t": "But clarity rarely comes from thinking. It comes from moving.",
+     "big": "Clarity comes from moving.",
+     "pause": 0.9,
+     "speed": 0.86
+    },
+    {
+     "t": "You don't need to see the whole path. You only need the next stone to step on.",
+     "pause": 0.7
+    },
+    {
+     "t": "Take one small step... and the next one appears.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "scene": "fireflies",
+   "label": "V. Follow the Quiet Pull",
+   "lines": [
+    {
+     "t": "Pay attention to what pulls you, even a little.",
+     "pause": 0.7
+    },
+    {
+     "t": "The topic you keep reading about. The problem you can't stop thinking about. The work that makes the hours disappear.",
+     "pause": 0.8
+    },
+    {
+     "t": "That isn't a distraction. That's a clue.",
+     "big": "That's a clue.",
+     "pause": 0.9,
+     "speed": 0.85
+    },
+    {
+     "t": "Passion is rarely found. It's built, slowly, out of small things you kept coming back to.",
+     "pause": 0.8
+    },
+    {
+     "t": "Follow it for a week. Then a month. Curiosity is a compass, if you let it point.",
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "scene": "bench",
+   "label": "VI. Be Gentle With the Lost",
+   "lines": [
+    {
+     "t": "And while you search, stop calling yourself lazy.",
+     "pause": 0.7
+    },
+    {
+     "t": "Shame has never given anyone direction. It only makes the fog thicker.",
+     "pause": 0.8
+    },
+    {
+     "t": "You wouldn't shout at a lost child for not knowing the way home. So why do it to yourself?",
+     "pause": 0.8
+    },
+    {
+     "t": "Speak to yourself like someone who is finding their way. Because you are.",
+     "pause": 0.8
+    },
+    {
+     "t": "Rest when you're tired. But don't quit just because you can't see the end yet.",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "scene": "compass",
+   "label": "VII. Choose a Direction",
+   "lines": [
+    {
+     "t": "You don't need to know where you'll end up. You only need to know which way you're facing.",
+     "pause": 0.8
+    },
+    {
+     "t": "Healthier. Kinder. Braver. More creative. Pick one direction that feels true.",
+     "pause": 0.8
+    },
+    {
+     "t": "Then ask one simple question every morning. What is one thing I can do today that points that way?",
+     "pause": 0.9
+    },
+    {
+     "t": "Direction turns a wasted day into a step. And steps, given enough time, become a life.",
+     "big": "Steps become a life.",
+     "pause": 1.2,
+     "speed": 0.86
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "scene": "constellation",
+   "label": null,
+   "lines": [
+    {
+     "t": "One day, you'll look back, and the dots will connect.",
+     "pause": 0.7
+    },
+    {
+     "t": "The detours. The doubts. The years you thought you were wasting.",
+     "pause": 0.8
+    },
+    {
+     "t": "They were never wasted. They were showing you where not to go.",
+     "pause": 0.9
+    },
+    {
+     "t": "So the next time that voice calls you lazy, answer it.",
+     "pause": 0.9
+    },
+    {
+     "t": "I'm not lazy. I'm finding my way.",
+     "big": "I'm finding my way.",
+     "pause": 1.8,
+     "speed": 0.82
+    }
+   ]
+  }
+ ]
+}
