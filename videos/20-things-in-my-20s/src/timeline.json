@@ -1,0 +1,567 @@
+{
+ "title": "20 Things I Wish I Knew in My 20s",
+ "chapters": [
+  {
+   "id": "open",
+   "scene": "candle",
+   "label": null,
+   "lines": [
+    {
+     "t": "Nobody hands you a manual for your twenties.",
+     "pause": 0.8,
+     "file": "voice/00_00.wav",
+     "dur": 3.196,
+     "start": 2.5
+    },
+    {
+     "t": "You just wake up one day... and you're supposed to be an adult.",
+     "pause": 1.0,
+     "file": "voice/00_01.wav",
+     "dur": 3.704,
+     "start": 6.816
+    },
+    {
+     "t": "So here are twenty things I wish someone had told me. Before I learned them the hard way.",
+     "big": "20 things I wish I knew.",
+     "pause": 1.6,
+     "file": "voice/00_02.wav",
+     "dur": 5.817,
+     "start": 11.92
+    }
+   ],
+   "start": 2.5,
+   "cardEnd": 2.5,
+   "end": 19.977
+  },
+  {
+   "id": "l01",
+   "scene": "stars",
+   "label": "01. Nobody Has It Figured Out",
+   "lines": [
+    {
+     "t": "Everyone around you is guessing. Your parents guessed. Your boss is guessing right now.",
+     "pause": 0.6,
+     "file": "voice/01_00.wav",
+     "dur": 5.758,
+     "start": 23.177
+    },
+    {
+     "t": "Stop waiting to feel ready. Nobody ever does.",
+     "pause": 1.0,
+     "file": "voice/01_01.wav",
+     "dur": 3.349,
+     "start": 29.775
+    }
+   ],
+   "start": 19.977,
+   "cardEnd": 23.177,
+   "end": 34.524
+  },
+  {
+   "id": "l02",
+   "scene": "weeks",
+   "label": "02. Time Is the Real Currency",
+   "lines": [
+    {
+     "t": "You can always make more money. You will never make more time.",
+     "big": "You will never make more time.",
+     "pause": 0.8,
+     "file": "voice/02_00.wav",
+     "dur": 3.934,
+     "start": 37.724
+    },
+    {
+     "t": "Spend your hours like they cost something. Because they do.",
+     "pause": 1.0,
+     "file": "voice/02_01.wav",
+     "dur": 3.763,
+     "start": 42.778
+    }
+   ],
+   "start": 34.524,
+   "cardEnd": 37.724,
+   "end": 47.941
+  },
+  {
+   "id": "l03",
+   "scene": "graph",
+   "label": "03. Start Saving Now",
+   "lines": [
+    {
+     "t": "A small amount saved at twenty two beats a big amount saved at forty.",
+     "pause": 0.6,
+     "file": "voice/03_00.wav",
+     "dur": 5.043,
+     "start": 51.141
+    },
+    {
+     "t": "Compound interest is quiet. But over time, it becomes the loudest thing in your bank account.",
+     "pause": 1.0,
+     "file": "voice/03_01.wav",
+     "dur": 6.467,
+     "start": 57.024
+    }
+   ],
+   "start": 47.941,
+   "cardEnd": 51.141,
+   "end": 64.891
+  },
+  {
+   "id": "l04",
+   "scene": "forest",
+   "label": "04. Your Body Keeps the Score",
+   "lines": [
+    {
+     "t": "Your body forgives almost everything in your twenties. Then one day, it sends the bill.",
+     "pause": 0.6,
+     "file": "voice/04_00.wav",
+     "dur": 5.694,
+     "start": 68.091
+    },
+    {
+     "t": "Sleep. Move. Drink water. Your future self is counting on you.",
+     "pause": 1.0,
+     "file": "voice/04_01.wav",
+     "dur": 4.286,
+     "start": 74.625
+    }
+   ],
+   "start": 64.891,
+   "cardEnd": 68.091,
+   "end": 80.311
+  },
+  {
+   "id": "l05",
+   "scene": "city",
+   "label": "05. Comparison Steals Your Joy",
+   "lines": [
+    {
+     "t": "You're comparing your behind the scenes to everyone else's highlight reel.",
+     "pause": 0.6,
+     "file": "voice/05_00.wav",
+     "dur": 4.562,
+     "start": 83.511
+    },
+    {
+     "t": "The only person you need to beat is who you were yesterday.",
+     "big": "Beat who you were yesterday.",
+     "pause": 1.0,
+     "file": "voice/05_01.wav",
+     "dur": 3.777,
+     "start": 88.913
+    }
+   ],
+   "start": 80.311,
+   "cardEnd": 83.511,
+   "end": 94.09
+  },
+  {
+   "id": "l06",
+   "scene": "lamp",
+   "label": "06. Your Circle Becomes You",
+   "lines": [
+    {
+     "t": "Show me your five closest friends, and I'll show you your future.",
+     "pause": 0.6,
+     "file": "voice/06_00.wav",
+     "dur": 4.124,
+     "start": 97.29
+    },
+    {
+     "t": "Choose people who make you better. And quietly let go of the ones who drag you down.",
+     "pause": 1.0,
+     "file": "voice/06_01.wav",
+     "dur": 5.255,
+     "start": 102.254
+    }
+   ],
+   "start": 94.09,
+   "cardEnd": 97.29,
+   "end": 108.909
+  },
+  {
+   "id": "l07",
+   "scene": "mountains",
+   "label": "07. Discomfort Means Growth",
+   "lines": [
+    {
+     "t": "Every time you feel uncomfortable, you're standing at the edge of who you could become.",
+     "pause": 0.6,
+     "file": "voice/07_00.wav",
+     "dur": 5.446,
+     "start": 112.109
+    },
+    {
+     "t": "Comfort feels good. But nothing grows there.",
+     "big": "Nothing grows in comfort.",
+     "pause": 1.0,
+     "file": "voice/07_01.wav",
+     "dur": 2.884,
+     "start": 118.395
+    }
+   ],
+   "start": 108.909,
+   "cardEnd": 112.109,
+   "end": 122.679
+  },
+  {
+   "id": "l08",
+   "scene": "ocean",
+   "label": "08. Learn to Be Alone",
+   "lines": [
+    {
+     "t": "If you can't sit in silence with yourself, you'll fill your life with the wrong people.",
+     "pause": 0.6,
+     "file": "voice/08_00.wav",
+     "dur": 5.275,
+     "start": 125.879
+    },
+    {
+     "t": "Being alone is not the same as being lonely. Learn the difference.",
+     "pause": 1.0,
+     "file": "voice/08_01.wav",
+     "dur": 4.395,
+     "start": 131.994
+    }
+   ],
+   "start": 122.679,
+   "cardEnd": 125.879,
+   "end": 137.789
+  },
+  {
+   "id": "l09",
+   "scene": "clock",
+   "label": "09. Small Habits, Big Life",
+   "lines": [
+    {
+     "t": "You don't rise to the level of your goals. You fall to the level of your habits.",
+     "pause": 0.6,
+     "file": "voice/09_00.wav",
+     "dur": 5.056,
+     "start": 140.989
+    },
+    {
+     "t": "Ten minutes a day, every day, will quietly change everything.",
+     "pause": 1.0,
+     "file": "voice/09_01.wav",
+     "dur": 3.952,
+     "start": 146.885
+    }
+   ],
+   "start": 137.789,
+   "cardEnd": 140.989,
+   "end": 152.237
+  },
+  {
+   "id": "l10",
+   "scene": "rain",
+   "label": "10. Failure Is Tuition",
+   "lines": [
+    {
+     "t": "Every failure is a lesson you paid for. Don't waste it by quitting.",
+     "big": "Failure is tuition.",
+     "pause": 0.6,
+     "file": "voice/10_00.wav",
+     "dur": 4.443,
+     "start": 155.437
+    },
+    {
+     "t": "The people who win aren't the ones who never fall. They're the ones who get back up.",
+     "pause": 1.0,
+     "file": "voice/10_01.wav",
+     "dur": 5.062,
+     "start": 160.72
+    }
+   ],
+   "start": 152.237,
+   "cardEnd": 155.437,
+   "end": 167.182
+  },
+  {
+   "id": "l11",
+   "scene": "candle",
+   "label": "11. Your Parents Are Getting Older",
+   "lines": [
+    {
+     "t": "One day, you'll realize your parents have become old. And it will happen faster than you think.",
+     "pause": 0.8,
+     "file": "voice/11_00.wav",
+     "dur": 6.076,
+     "start": 170.382
+    },
+    {
+     "t": "Call them. Visit them. Ask about their lives while you still can.",
+     "pause": 1.2,
+     "file": "voice/11_01.wav",
+     "dur": 4.274,
+     "start": 177.578
+    }
+   ],
+   "start": 167.182,
+   "cardEnd": 170.382,
+   "end": 183.532
+  },
+  {
+   "id": "l12",
+   "scene": "road",
+   "label": "12. Nobody Is Thinking About You",
+   "lines": [
+    {
+     "t": "That embarrassing moment you still replay at night? Nobody else remembers it.",
+     "pause": 0.6,
+     "file": "voice/12_00.wav",
+     "dur": 4.885,
+     "start": 186.732
+    },
+    {
+     "t": "People are too busy worrying about themselves. So go ahead. Take the risk.",
+     "pause": 1.0,
+     "file": "voice/12_01.wav",
+     "dur": 5.205,
+     "start": 192.457
+    }
+   ],
+   "start": 183.532,
+   "cardEnd": 186.732,
+   "end": 199.062
+  },
+  {
+   "id": "l13",
+   "scene": "hourglass",
+   "label": "13. Read More Books",
+   "lines": [
+    {
+     "t": "A book is someone's entire lifetime of lessons, for the price of a coffee.",
+     "pause": 0.6,
+     "file": "voice/13_00.wav",
+     "dur": 5.091,
+     "start": 202.262
+    },
+    {
+     "t": "Read twenty pages a day, and you'll finish a dozen books a year.",
+     "big": "Twenty pages a day.",
+     "pause": 1.0,
+     "file": "voice/13_01.wav",
+     "dur": 4.386,
+     "start": 208.193
+    }
+   ],
+   "start": 199.062,
+   "cardEnd": 202.262,
+   "end": 213.979
+  },
+  {
+   "id": "l14",
+   "scene": "sunrise",
+   "label": "14. Mornings Shape Your Day",
+   "lines": [
+    {
+     "t": "Win the first hour, and you'll win most of the day.",
+     "pause": 0.6,
+     "file": "voice/14_00.wav",
+     "dur": 3.18,
+     "start": 217.179
+    },
+    {
+     "t": "Don't hand your morning to your phone before you've given it to yourself.",
+     "pause": 1.0,
+     "file": "voice/14_01.wav",
+     "dur": 4.543,
+     "start": 221.199
+    }
+   ],
+   "start": 213.979,
+   "cardEnd": 217.179,
+   "end": 227.142
+  },
+  {
+   "id": "l15",
+   "scene": "stars",
+   "label": "15. It's Okay to Change Your Mind",
+   "lines": [
+    {
+     "t": "The career you picked at eighteen does not have to be your life sentence.",
+     "pause": 0.6,
+     "file": "voice/15_00.wav",
+     "dur": 4.552,
+     "start": 230.342
+    },
+    {
+     "t": "Changing direction is not failure. It's wisdom.",
+     "big": "Changing direction is wisdom.",
+     "pause": 1.0,
+     "file": "voice/15_01.wav",
+     "dur": 3.391,
+     "start": 235.734
+    }
+   ],
+   "start": 227.142,
+   "cardEnd": 230.342,
+   "end": 240.525
+  },
+  {
+   "id": "l16",
+   "scene": "lamp",
+   "label": "16. Learn to Say No",
+   "lines": [
+    {
+     "t": "Every yes to something you don't care about is a no to something you do.",
+     "pause": 0.6,
+     "file": "voice/16_00.wav",
+     "dur": 4.616,
+     "start": 243.725
+    },
+    {
+     "t": "Protect your time. No is a complete sentence.",
+     "big": "No is a complete sentence.",
+     "pause": 1.0,
+     "file": "voice/16_01.wav",
+     "dur": 3.179,
+     "start": 249.181
+    }
+   ],
+   "start": 240.525,
+   "cardEnd": 243.725,
+   "end": 253.76
+  },
+  {
+   "id": "l17",
+   "scene": "forest",
+   "label": "17. Mental Health Is Health",
+   "lines": [
+    {
+     "t": "You'd see a doctor for a broken arm. A broken mind deserves the same care.",
+     "pause": 0.6,
+     "file": "voice/17_00.wav",
+     "dur": 5.376,
+     "start": 256.96
+    },
+    {
+     "t": "Asking for help is not weakness. It's one of the strongest things you can do.",
+     "pause": 1.0,
+     "file": "voice/17_01.wav",
+     "dur": 5.08,
+     "start": 263.176
+    }
+   ],
+   "start": 253.76,
+   "cardEnd": 256.96,
+   "end": 269.656
+  },
+  {
+   "id": "l18",
+   "scene": "ocean",
+   "label": "18. Experiences Over Things",
+   "lines": [
+    {
+     "t": "Nobody remembers the phone they had at twenty three.",
+     "pause": 0.6,
+     "file": "voice/18_00.wav",
+     "dur": 3.32,
+     "start": 272.856
+    },
+    {
+     "t": "But you'll never forget the road trip, the sunrise, the night you laughed until you cried.",
+     "pause": 1.0,
+     "file": "voice/18_01.wav",
+     "dur": 5.66,
+     "start": 277.016
+    }
+   ],
+   "start": 269.656,
+   "cardEnd": 272.856,
+   "end": 284.076
+  },
+  {
+   "id": "l19",
+   "scene": "hourglass",
+   "label": "19. Done Beats Perfect",
+   "lines": [
+    {
+     "t": "Perfectionism is just fear wearing a nicer outfit.",
+     "big": "Done beats perfect.",
+     "pause": 0.6,
+     "file": "voice/19_00.wav",
+     "dur": 3.646,
+     "start": 287.276
+    },
+    {
+     "t": "Ship it. Post it. Start it. You can fix it later. You can't fix what doesn't exist.",
+     "pause": 1.0,
+     "file": "voice/19_01.wav",
+     "dur": 5.607,
+     "start": 291.762
+    }
+   ],
+   "start": 284.076,
+   "cardEnd": 287.276,
+   "end": 298.769
+  },
+  {
+   "id": "l20",
+   "scene": "summit",
+   "label": "20. You Are Not Behind",
+   "lines": [
+    {
+     "t": "There is no timeline you're supposed to follow. No age where it's too late.",
+     "pause": 0.8,
+     "file": "voice/20_00.wav",
+     "dur": 4.99,
+     "start": 301.969
+    },
+    {
+     "t": "You are not behind. You are exactly where your story begins.",
+     "big": "You are not behind.",
+     "pause": 1.4,
+     "file": "voice/20_01.wav",
+     "dur": 4.171,
+     "start": 308.079
+    }
+   ],
+   "start": 298.769,
+   "cardEnd": 301.969,
+   "end": 314.21
+  },
+  {
+   "id": "close",
+   "scene": "sunrise",
+   "label": null,
+   "lines": [
+    {
+     "t": "Your twenties aren't about having all the answers.",
+     "pause": 0.8,
+     "file": "voice/21_00.wav",
+     "dur": 3.203,
+     "start": 314.21
+    },
+    {
+     "t": "They're about building the person who will find them.",
+     "pause": 1.0,
+     "file": "voice/21_01.wav",
+     "dur": 2.819,
+     "start": 318.533
+    },
+    {
+     "t": "So take what you need from this. Leave the rest.",
+     "pause": 0.8,
+     "file": "voice/21_02.wav",
+     "dur": 3.154,
+     "start": 322.752
+    },
+    {
+     "t": "And go live the life you'll be proud to remember.",
+     "big": "Live a life you'll be proud to remember.",
+     "pause": 4.0,
+     "file": "voice/21_03.wav",
+     "dur": 3.036,
+     "start": 327.026
+    }
+   ],
+   "start": 314.21,
+   "cardEnd": 314.21,
+   "end": 335.662
+  }
+ ],
+ "outroStart": 335.662,
+ "total": 344.662
+}

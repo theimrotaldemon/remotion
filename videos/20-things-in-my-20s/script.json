@@ -1,0 +1,97 @@
+{
+  "title": "20 Things I Wish I Knew in My 20s",
+  "voice": "am_michael",
+  "chapters": [
+    {"id": "open", "scene": "candle", "label": null, "lines": [
+      {"t": "Nobody hands you a manual for your twenties.", "pause": 0.8},
+      {"t": "You just wake up one day... and you're supposed to be an adult.", "pause": 1.0},
+      {"t": "So here are twenty things I wish someone had told me. Before I learned them the hard way.", "big": "20 things I wish I knew.", "pause": 1.6}
+    ]},
+    {"id": "l01", "scene": "stars", "label": "01. Nobody Has It Figured Out", "lines": [
+      {"t": "Everyone around you is guessing. Your parents guessed. Your boss is guessing right now.", "pause": 0.6},
+      {"t": "Stop waiting to feel ready. Nobody ever does.", "pause": 1.0}
+    ]},
+    {"id": "l02", "scene": "weeks", "label": "02. Time Is the Real Currency", "lines": [
+      {"t": "You can always make more money. You will never make more time.", "big": "You will never make more time.", "pause": 0.8},
+      {"t": "Spend your hours like they cost something. Because they do.", "pause": 1.0}
+    ]},
+    {"id": "l03", "scene": "graph", "label": "03. Start Saving Now", "lines": [
+      {"t": "A small amount saved at twenty two beats a big amount saved at forty.", "pause": 0.6},
+      {"t": "Compound interest is quiet. But over time, it becomes the loudest thing in your bank account.", "pause": 1.0}
+    ]},
+    {"id": "l04", "scene": "forest", "label": "04. Your Body Keeps the Score", "lines": [
+      {"t": "Your body forgives almost everything in your twenties. Then one day, it sends the bill.", "pause": 0.6},
+      {"t": "Sleep. Move. Drink water. Your future self is counting on you.", "pause": 1.0}
+    ]},
+    {"id": "l05", "scene": "city", "label": "05. Comparison Steals Your Joy", "lines": [
+      {"t": "You're comparing your behind the scenes to everyone else's highlight reel.", "pause": 0.6},
+      {"t": "The only person you need to beat is who you were yesterday.", "big": "Beat who you were yesterday.", "pause": 1.0}
+    ]},
+    {"id": "l06", "scene": "lamp", "label": "06. Your Circle Becomes You", "lines": [
+      {"t": "Show me your five closest friends, and I'll show you your future.", "pause": 0.6},
+      {"t": "Choose people who make you better. And quietly let go of the ones who drag you down.", "pause": 1.0}
+    ]},
+    {"id": "l07", "scene": "mountains", "label": "07. Discomfort Means Growth", "lines": [
+      {"t": "Every time you feel uncomfortable, you're standing at the edge of who you could become.", "pause": 0.6},
+      {"t": "Comfort feels good. But nothing grows there.", "big": "Nothing grows in comfort.", "pause": 1.0}
+    ]},
+    {"id": "l08", "scene": "ocean", "label": "08. Learn to Be Alone", "lines": [
+      {"t": "If you can't sit in silence with yourself, you'll fill your life with the wrong people.", "pause": 0.6},
+      {"t": "Being alone is not the same as being lonely. Learn the difference.", "pause": 1.0}
+    ]},
+    {"id": "l09", "scene": "clock", "label": "09. Small Habits, Big Life", "lines": [
+      {"t": "You don't rise to the level of your goals. You fall to the level of your habits.", "pause": 0.6},
+      {"t": "Ten minutes a day, every day, will quietly change everything.", "pause": 1.0}
+    ]},
+    {"id": "l10", "scene": "rain", "label": "10. Failure Is Tuition", "lines": [
+      {"t": "Every failure is a lesson you paid for. Don't waste it by quitting.", "big": "Failure is tuition.", "pause": 0.6},
+      {"t": "The people who win aren't the ones who never fall. They're the ones who get back up.", "pause": 1.0}
+    ]},
+    {"id": "l11", "scene": "candle", "label": "11. Your Parents Are Getting Older", "lines": [
+      {"t": "One day, you'll realize your parents have become old. And it will happen faster than you think.", "pause": 0.8},
+      {"t": "Call them. Visit them. Ask about their lives while you still can.", "pause": 1.2}
+    ]},
+    {"id": "l12", "scene": "road", "label": "12. Nobody Is Thinking About You", "lines": [
+      {"t": "That embarrassing moment you still replay at night? Nobody else remembers it.", "pause": 0.6},
+      {"t": "People are too busy worrying about themselves. So go ahead. Take the risk.", "pause": 1.0}
+    ]},
+    {"id": "l13", "scene": "hourglass", "label": "13. Read More Books", "lines": [
+      {"t": "A book is someone's entire lifetime of lessons, for the price of a coffee.", "pause": 0.6},
+      {"t": "Read twenty pages a day, and you'll finish a dozen books a year.", "big": "Twenty pages a day.", "pause": 1.0}
+    ]},
+    {"id": "l14", "scene": "sunrise", "label": "14. Mornings Shape Your Day", "lines": [
+      {"t": "Win the first hour, and you'll win most of the day.", "pause": 0.6},
+      {"t": "Don't hand your morning to your phone before you've given it to yourself.", "pause": 1.0}
+    ]},
+    {"id": "l15", "scene": "stars", "label": "15. It's Okay to Change Your Mind", "lines": [
+      {"t": "The career you picked at eighteen does not have to be your life sentence.", "pause": 0.6},
+      {"t": "Changing direction is not failure. It's wisdom.", "big": "Changing direction is wisdom.", "pause": 1.0}
+    ]},
+    {"id": "l16", "scene": "lamp", "label": "16. Learn to Say No", "lines": [
+      {"t": "Every yes to something you don't care about is a no to something you do.", "pause": 0.6},
+      {"t": "Protect your time. No is a complete sentence.", "big": "No is a complete sentence.", "pause": 1.0}
+    ]},
+    {"id": "l17", "scene": "forest", "label": "17. Mental Health Is Health", "lines": [
+      {"t": "You'd see a doctor for a broken arm. A broken mind deserves the same care.", "pause": 0.6},
+      {"t": "Asking for help is not weakness. It's one of the strongest things you can do.", "pause": 1.0}
+    ]},
+    {"id": "l18", "scene": "ocean", "label": "18. Experiences Over Things", "lines": [
+      {"t": "Nobody remembers the phone they had at twenty three.", "pause": 0.6},
+      {"t": "But you'll never forget the road trip, the sunrise, the night you laughed until you cried.", "pause": 1.0}
+    ]},
+    {"id": "l19", "scene": "hourglass", "label": "19. Done Beats Perfect", "lines": [
+      {"t": "Perfectionism is just fear wearing a nicer outfit.", "big": "Done beats perfect.", "pause": 0.6},
+      {"t": "Ship it. Post it. Start it. You can fix it later. You can't fix what doesn't exist.", "pause": 1.0}
+    ]},
+    {"id": "l20", "scene": "summit", "label": "20. You Are Not Behind", "lines": [
+      {"t": "There is no timeline you're supposed to follow. No age where it's too late.", "pause": 0.8},
+      {"t": "You are not behind. You are exactly where your story begins.", "big": "You are not behind.", "pause": 1.4}
+    ]},
+    {"id": "close", "scene": "sunrise", "label": null, "lines": [
+      {"t": "Your twenties aren't about having all the answers.", "pause": 0.8},
+      {"t": "They're about building the person who will find them.", "pause": 1.0},
+      {"t": "So take what you need from this. Leave the rest.", "pause": 0.8},
+      {"t": "And go live the life you'll be proud to remember.", "big": "Live a life you'll be proud to remember.", "pause": 4.0}
+    ]}
+  ]
+}
