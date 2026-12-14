@@ -1,0 +1,6837 @@
+{
+ "title": "The Art of War: 7 Lessons for the Battles You Actually Fight",
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "Morning",
+     "lines": [
+      {
+       "t": "Your alarm goes off. And before your feet even touch the floor, the battle has already started.",
+       "pause": 0.6,
+       "file": "voice/49cdd55278.wav",
+       "dur": 6.381,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "alarm",
+         "s": 0.24,
+         "e": 0.71
+        },
+        {
+         "w": "goes",
+         "s": 0.71,
+         "e": 1.03
+        },
+        {
+         "w": "off.",
+         "s": 1.03,
+         "e": 1.47
+        },
+        {
+         "w": "And",
+         "s": 1.92,
+         "e": 2.06
+        },
+        {
+         "w": "before",
+         "s": 2.06,
+         "e": 2.41
+        },
+        {
+         "w": "your",
+         "s": 2.41,
+         "e": 2.54
+        },
+        {
+         "w": "feet",
+         "s": 2.54,
+         "e": 2.96
+        },
+        {
+         "w": "even",
+         "s": 2.96,
+         "e": 3.3
+        },
+        {
+         "w": "touch",
+         "s": 3.3,
+         "e": 3.64
+        },
+        {
+         "w": "the",
+         "s": 3.64,
+         "e": 3.72
+        },
+        {
+         "w": "floor,",
+         "s": 3.72,
+         "e": 4.5
+        },
+        {
+         "w": "the",
+         "s": 4.5,
+         "e": 4.58
+        },
+        {
+         "w": "battle",
+         "s": 4.58,
+         "e": 5.04
+        },
+        {
+         "w": "has",
+         "s": 5.04,
+         "e": 5.24
+        },
+        {
+         "w": "already",
+         "s": 5.24,
+         "e": 5.66
+        },
+        {
+         "w": "started.",
+         "s": 5.66,
+         "e": 6.38
+        }
+       ],
+       "start": 1.7
+      },
+      {
+       "t": "Snooze, or get up. Phone, or focus. The easy thing, or the right thing.",
+       "pause": 0.6,
+       "file": "voice/ffacdfe4e7.wav",
+       "dur": 5.144,
+       "words": [
+        {
+         "w": "Snooze,",
+         "s": 0.0,
+         "e": 0.59
+        },
+        {
+         "w": "or",
+         "s": 0.59,
+         "e": 0.69
+        },
+        {
+         "w": "get",
+         "s": 0.69,
+         "e": 0.87
+        },
+        {
+         "w": "up.",
+         "s": 0.87,
+         "e": 1.38
+        },
+        {
+         "w": "Phone,",
+         "s": 1.38,
+         "e": 1.9
+        },
+        {
+         "w": "or",
+         "s": 1.9,
+         "e": 2.04
+        },
+        {
+         "w": "focus.",
+         "s": 2.04,
+         "e": 2.75
+        },
+        {
+         "w": "The",
+         "s": 3.09,
+         "e": 3.32
+        },
+        {
+         "w": "easy",
+         "s": 3.32,
+         "e": 3.62
+        },
+        {
+         "w": "thing,",
+         "s": 3.62,
+         "e": 4.06
+        },
+        {
+         "w": "or",
+         "s": 4.06,
+         "e": 4.24
+        },
+        {
+         "w": "the",
+         "s": 4.24,
+         "e": 4.34
+        },
+        {
+         "w": "right",
+         "s": 4.34,
+         "e": 4.67
+        },
+        {
+         "w": "thing.",
+         "s": 4.67,
+         "e": 5.14
+        }
+       ],
+       "start": 8.681
+      },
+      {
+       "t": "Most days, we lose that battle before we even know we're in it.",
+       "pause": 0.9,
+       "file": "voice/b62d2acabd.wav",
+       "dur": 3.978,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.1,
+         "e": 0.322
+        },
+        {
+         "w": "days,",
+         "s": 0.322,
+         "e": 0.544
+        },
+        {
+         "w": "we",
+         "s": 0.544,
+         "e": 0.767
+        },
+        {
+         "w": "lose",
+         "s": 0.767,
+         "e": 1.137
+        },
+        {
+         "w": "that",
+         "s": 1.137,
+         "e": 1.359
+        },
+        {
+         "w": "battle",
+         "s": 1.359,
+         "e": 1.73
+        },
+        {
+         "w": "before",
+         "s": 1.73,
+         "e": 2.248
+        },
+        {
+         "w": "we",
+         "s": 2.248,
+         "e": 2.471
+        },
+        {
+         "w": "even",
+         "s": 2.471,
+         "e": 2.841
+        },
+        {
+         "w": "know",
+         "s": 2.841,
+         "e": 3.063
+        },
+        {
+         "w": "we're",
+         "s": 3.063,
+         "e": 3.434
+        },
+        {
+         "w": "in",
+         "s": 3.434,
+         "e": 3.656
+        },
+        {
+         "w": "it.",
+         "s": 3.656,
+         "e": 3.878
+        }
+       ],
+       "start": 14.425
+      }
+     ],
+     "start": 0.6,
+     "end": 20.003
+    },
+    {
+     "scene": "Book",
+     "lines": [
+      {
+       "t": "About two and a half thousand years ago, in ancient China, a short book was written about how to win.",
+       "pause": 0.5,
+       "file": "voice/80be75cb32.wav",
+       "dur": 6.684,
+       "words": [
+        {
+         "w": "About",
+         "s": 0.0,
+         "e": 0.37
+        },
+        {
+         "w": "two",
+         "s": 0.37,
+         "e": 0.63
+        },
+        {
+         "w": "and",
+         "s": 0.63,
+         "e": 0.72
+        },
+        {
+         "w": "a",
+         "s": 0.72,
+         "e": 0.75
+        },
+        {
+         "w": "half",
+         "s": 0.75,
+         "e": 1.1
+        },
+        {
+         "w": "thousand",
+         "s": 1.1,
+         "e": 1.61
+        },
+        {
+         "w": "years",
+         "s": 1.61,
+         "e": 1.9
+        },
+        {
+         "w": "ago,",
+         "s": 1.9,
+         "e": 2.35
+        },
+        {
+         "w": "in",
+         "s": 2.63,
+         "e": 2.75
+        },
+        {
+         "w": "ancient",
+         "s": 2.75,
+         "e": 3.13
+        },
+        {
+         "w": "China,",
+         "s": 3.13,
+         "e": 3.67
+        },
+        {
+         "w": "a",
+         "s": 4.14,
+         "e": 4.19
+        },
+        {
+         "w": "short",
+         "s": 4.19,
+         "e": 4.68
+        },
+        {
+         "w": "book",
+         "s": 4.68,
+         "e": 5.02
+        },
+        {
+         "w": "was",
+         "s": 5.02,
+         "e": 5.17
+        },
+        {
+         "w": "written",
+         "s": 5.17,
+         "e": 5.55
+        },
+        {
+         "w": "about",
+         "s": 5.55,
+         "e": 5.84
+        },
+        {
+         "w": "how",
+         "s": 5.84,
+         "e": 6.06
+        },
+        {
+         "w": "to",
+         "s": 6.06,
+         "e": 6.17
+        },
+        {
+         "w": "win.",
+         "s": 6.17,
+         "e": 6.68
+        }
+       ],
+       "start": 21.103
+      },
+      {
+       "t": "It's called The Art of War. It's attributed to a general known as Sun Tzu, which simply means, Master Sun.",
+       "pause": 0.5,
+       "file": "voice/509b1e6227.wav",
+       "dur": 7.545,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "called",
+         "s": 0.19,
+         "e": 0.52
+        },
+        {
+         "w": "The",
+         "s": 0.52,
+         "e": 0.65
+        },
+        {
+         "w": "Art",
+         "s": 0.65,
+         "e": 0.95
+        },
+        {
+         "w": "of",
+         "s": 0.95,
+         "e": 1.08
+        },
+        {
+         "w": "War.",
+         "s": 1.08,
+         "e": 1.65
+        },
+        {
+         "w": "It's",
+         "s": 2.16,
+         "e": 2.31
+        },
+        {
+         "w": "attributed",
+         "s": 2.31,
+         "e": 2.94
+        },
+        {
+         "w": "to",
+         "s": 2.94,
+         "e": 3.11
+        },
+        {
+         "w": "a",
+         "s": 3.11,
+         "e": 3.16
+        },
+        {
+         "w": "general",
+         "s": 3.16,
+         "e": 3.67
+        },
+        {
+         "w": "known",
+         "s": 3.67,
+         "e": 4.14
+        },
+        {
+         "w": "as",
+         "s": 4.14,
+         "e": 4.28
+        },
+        {
+         "w": "Sun",
+         "s": 4.28,
+         "e": 4.67
+        },
+        {
+         "w": "Tzu,",
+         "s": 4.67,
+         "e": 5.18
+        },
+        {
+         "w": "which",
+         "s": 5.39,
+         "e": 5.65
+        },
+        {
+         "w": "simply",
+         "s": 5.65,
+         "e": 6.06
+        },
+        {
+         "w": "means,",
+         "s": 6.06,
+         "e": 6.59
+        },
+        {
+         "w": "Master",
+         "s": 6.59,
+         "e": 7.04
+        },
+        {
+         "w": "Sun.",
+         "s": 7.04,
+         "e": 7.54
+        }
+       ],
+       "start": 28.287
+      },
+      {
+       "t": "Historians still argue about who he really was, and whether one man wrote it all.",
+       "pause": 0.5,
+       "file": "voice/5643f56598.wav",
+       "dur": 5.505,
+       "words": [
+        {
+         "w": "Historians",
+         "s": 0.0,
+         "e": 0.76
+        },
+        {
+         "w": "still",
+         "s": 0.76,
+         "e": 1.16
+        },
+        {
+         "w": "argue",
+         "s": 1.16,
+         "e": 1.67
+        },
+        {
+         "w": "about",
+         "s": 1.67,
+         "e": 1.98
+        },
+        {
+         "w": "who",
+         "s": 1.98,
+         "e": 2.12
+        },
+        {
+         "w": "he",
+         "s": 2.12,
+         "e": 2.26
+        },
+        {
+         "w": "really",
+         "s": 2.26,
+         "e": 2.67
+        },
+        {
+         "w": "was,",
+         "s": 2.67,
+         "e": 3.27
+        },
+        {
+         "w": "and",
+         "s": 3.65,
+         "e": 3.84
+        },
+        {
+         "w": "whether",
+         "s": 3.84,
+         "e": 4.06
+        },
+        {
+         "w": "one",
+         "s": 4.06,
+         "e": 4.4
+        },
+        {
+         "w": "man",
+         "s": 4.4,
+         "e": 4.81
+        },
+        {
+         "w": "wrote",
+         "s": 4.81,
+         "e": 5.05
+        },
+        {
+         "w": "it",
+         "s": 5.05,
+         "e": 5.14
+        },
+        {
+         "w": "all.",
+         "s": 5.14,
+         "e": 5.5
+        }
+       ],
+       "start": 36.332
+      },
+      {
+       "t": "But the book itself survived. Thirteen short chapters, about six thousand characters long.",
+       "pause": 0.5,
+       "file": "voice/3eb9d3dd41.wav",
+       "dur": 6.272,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "the",
+         "s": 0.13,
+         "e": 0.21
+        },
+        {
+         "w": "book",
+         "s": 0.21,
+         "e": 0.46
+        },
+        {
+         "w": "itself",
+         "s": 0.46,
+         "e": 0.87
+        },
+        {
+         "w": "survived.",
+         "s": 0.87,
+         "e": 1.73
+        },
+        {
+         "w": "Thirteen",
+         "s": 2.15,
+         "e": 2.64
+        },
+        {
+         "w": "short",
+         "s": 2.64,
+         "e": 3.0
+        },
+        {
+         "w": "chapters,",
+         "s": 3.0,
+         "e": 3.68
+        },
+        {
+         "w": "about",
+         "s": 3.86,
+         "e": 4.21
+        },
+        {
+         "w": "six",
+         "s": 4.21,
+         "e": 4.64
+        },
+        {
+         "w": "thousand",
+         "s": 4.64,
+         "e": 5.14
+        },
+        {
+         "w": "characters",
+         "s": 5.14,
+         "e": 5.73
+        },
+        {
+         "w": "long.",
+         "s": 5.73,
+         "e": 6.27
+        }
+       ],
+       "start": 42.337
+      },
+      {
+       "t": "Generals studied it. Then business leaders, coaches, and athletes.",
+       "pause": 0.5,
+       "file": "voice/6649446eaa.wav",
+       "dur": 4.628,
+       "words": [
+        {
+         "w": "Generals",
+         "s": 0.0,
+         "e": 0.56
+        },
+        {
+         "w": "studied",
+         "s": 0.56,
+         "e": 1.02
+        },
+        {
+         "w": "it.",
+         "s": 1.02,
+         "e": 1.19
+        },
+        {
+         "w": "Then",
+         "s": 1.64,
+         "e": 1.89
+        },
+        {
+         "w": "business",
+         "s": 1.89,
+         "e": 2.35
+        },
+        {
+         "w": "leaders,",
+         "s": 2.35,
+         "e": 2.92
+        },
+        {
+         "w": "coaches,",
+         "s": 2.92,
+         "e": 3.66
+        },
+        {
+         "w": "and",
+         "s": 3.66,
+         "e": 3.77
+        },
+        {
+         "w": "athletes.",
+         "s": 3.77,
+         "e": 4.63
+        }
+       ],
+       "start": 49.109
+      },
+      {
+       "t": "And here's the thing. Almost none of its best advice is really about fighting.",
+       "pause": 0.5,
+       "file": "voice/13dd6a70d0.wav",
+       "dur": 5.17,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "here's",
+         "s": 0.17,
+         "e": 0.49
+        },
+        {
+         "w": "the",
+         "s": 0.49,
+         "e": 0.57
+        },
+        {
+         "w": "thing.",
+         "s": 0.57,
+         "e": 1.07
+        },
+        {
+         "w": "Almost",
+         "s": 1.57,
+         "e": 2.0
+        },
+        {
+         "w": "none",
+         "s": 2.0,
+         "e": 2.21
+        },
+        {
+         "w": "of",
+         "s": 2.21,
+         "e": 2.3
+        },
+        {
+         "w": "its",
+         "s": 2.3,
+         "e": 2.45
+        },
+        {
+         "w": "best",
+         "s": 2.45,
+         "e": 2.8
+        },
+        {
+         "w": "advice",
+         "s": 2.8,
+         "e": 3.37
+        },
+        {
+         "w": "is",
+         "s": 3.37,
+         "e": 3.58
+        },
+        {
+         "w": "really",
+         "s": 3.58,
+         "e": 4.08
+        },
+        {
+         "w": "about",
+         "s": 4.08,
+         "e": 4.39
+        },
+        {
+         "w": "fighting.",
+         "s": 4.39,
+         "e": 5.17
+        }
+       ],
+       "start": 54.237
+      },
+      {
+       "t": "It's about thinking clearly, under pressure. Which is exactly what most of us struggle with every day.",
+       "pause": 0.6,
+       "file": "voice/b590a37478.wav",
+       "dur": 6.281,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "about",
+         "s": 0.18,
+         "e": 0.45
+        },
+        {
+         "w": "thinking",
+         "s": 0.45,
+         "e": 0.86
+        },
+        {
+         "w": "clearly,",
+         "s": 0.86,
+         "e": 1.66
+        },
+        {
+         "w": "under",
+         "s": 1.66,
+         "e": 1.87
+        },
+        {
+         "w": "pressure.",
+         "s": 1.87,
+         "e": 2.51
+        },
+        {
+         "w": "Which",
+         "s": 3.02,
+         "e": 3.22
+        },
+        {
+         "w": "is",
+         "s": 3.22,
+         "e": 3.37
+        },
+        {
+         "w": "exactly",
+         "s": 3.37,
+         "e": 4.05
+        },
+        {
+         "w": "what",
+         "s": 4.05,
+         "e": 4.25
+        },
+        {
+         "w": "most",
+         "s": 4.25,
+         "e": 4.59
+        },
+        {
+         "w": "of",
+         "s": 4.59,
+         "e": 4.7
+        },
+        {
+         "w": "us",
+         "s": 4.7,
+         "e": 4.83
+        },
+        {
+         "w": "struggle",
+         "s": 4.83,
+         "e": 5.3
+        },
+        {
+         "w": "with",
+         "s": 5.3,
+         "e": 5.47
+        },
+        {
+         "w": "every",
+         "s": 5.47,
+         "e": 5.8
+        },
+        {
+         "w": "day.",
+         "s": 5.8,
+         "e": 6.28
+        }
+       ],
+       "start": 59.907
+      },
+      {
+       "t": "So here are seven lessons from The Art of War, for the battles you actually fight.",
+       "pause": 1.2,
+       "file": "voice/a9cc5a3305.wav",
+       "dur": 5.438,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "here",
+         "s": 0.3,
+         "e": 0.64
+        },
+        {
+         "w": "are",
+         "s": 0.64,
+         "e": 0.76
+        },
+        {
+         "w": "seven",
+         "s": 0.76,
+         "e": 1.2
+        },
+        {
+         "w": "lessons",
+         "s": 1.2,
+         "e": 1.71
+        },
+        {
+         "w": "from",
+         "s": 1.71,
+         "e": 1.91
+        },
+        {
+         "w": "The",
+         "s": 1.91,
+         "e": 2.07
+        },
+        {
+         "w": "Art",
+         "s": 2.07,
+         "e": 2.3
+        },
+        {
+         "w": "of",
+         "s": 2.3,
+         "e": 2.42
+        },
+        {
+         "w": "War,",
+         "s": 2.42,
+         "e": 2.92
+        },
+        {
+         "w": "for",
+         "s": 3.34,
+         "e": 3.45
+        },
+        {
+         "w": "the",
+         "s": 3.45,
+         "e": 3.54
+        },
+        {
+         "w": "battles",
+         "s": 3.54,
+         "e": 4.14
+        },
+        {
+         "w": "you",
+         "s": 4.14,
+         "e": 4.32
+        },
+        {
+         "w": "actually",
+         "s": 4.32,
+         "e": 4.82
+        },
+        {
+         "w": "fight.",
+         "s": 4.82,
+         "e": 5.44
+        }
+       ],
+       "start": 66.788
+      }
+     ],
+     "start": 20.003,
+     "end": 74.126
+    }
+   ],
+   "start": 0.6,
+   "end": 74.126
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Lesson 1",
+    "Win before the battle"
+   ],
+   "scenes": [
+    {
+     "scene": "Temple",
+     "lines": [
+      {
+       "t": "Sun Tzu wrote that the general who wins makes many calculations in his temple, before the battle is fought.",
+       "pause": 0.6,
+       "file": "voice/693950840c.wav",
+       "dur": 7.168,
+       "words": [
+        {
+         "w": "Sun",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "Tzu",
+         "s": 0.39,
+         "e": 0.85
+        },
+        {
+         "w": "wrote",
+         "s": 0.85,
+         "e": 1.13
+        },
+        {
+         "w": "that",
+         "s": 1.13,
+         "e": 1.34
+        },
+        {
+         "w": "the",
+         "s": 1.34,
+         "e": 1.44
+        },
+        {
+         "w": "general",
+         "s": 1.44,
+         "e": 1.96
+        },
+        {
+         "w": "who",
+         "s": 1.96,
+         "e": 2.12
+        },
+        {
+         "w": "wins",
+         "s": 2.12,
+         "e": 2.64
+        },
+        {
+         "w": "makes",
+         "s": 2.64,
+         "e": 3.02
+        },
+        {
+         "w": "many",
+         "s": 3.02,
+         "e": 3.44
+        },
+        {
+         "w": "calculations",
+         "s": 3.44,
+         "e": 4.44
+        },
+        {
+         "w": "in",
+         "s": 4.44,
+         "e": 4.53
+        },
+        {
+         "w": "his",
+         "s": 4.53,
+         "e": 4.69
+        },
+        {
+         "w": "temple,",
+         "s": 4.69,
+         "e": 5.19
+        },
+        {
+         "w": "before",
+         "s": 5.59,
+         "e": 5.89
+        },
+        {
+         "w": "the",
+         "s": 5.89,
+         "e": 5.99
+        },
+        {
+         "w": "battle",
+         "s": 5.99,
+         "e": 6.48
+        },
+        {
+         "w": "is",
+         "s": 6.48,
+         "e": 6.61
+        },
+        {
+         "w": "fought.",
+         "s": 6.61,
+         "e": 7.17
+        }
+       ],
+       "start": 78.826
+      },
+      {
+       "t": "In other words, victory is mostly decided before anyone steps onto the field.",
+       "pause": 0.5,
+       "file": "voice/67d6f0918e.wav",
+       "dur": 5.579,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "other",
+         "s": 0.15,
+         "e": 0.39
+        },
+        {
+         "w": "words,",
+         "s": 0.39,
+         "e": 0.92
+        },
+        {
+         "w": "victory",
+         "s": 1.29,
+         "e": 1.91
+        },
+        {
+         "w": "is",
+         "s": 1.91,
+         "e": 2.05
+        },
+        {
+         "w": "mostly",
+         "s": 2.05,
+         "e": 2.49
+        },
+        {
+         "w": "decided",
+         "s": 2.49,
+         "e": 3.15
+        },
+        {
+         "w": "before",
+         "s": 3.15,
+         "e": 3.6
+        },
+        {
+         "w": "anyone",
+         "s": 3.6,
+         "e": 4.09
+        },
+        {
+         "w": "steps",
+         "s": 4.09,
+         "e": 4.53
+        },
+        {
+         "w": "onto",
+         "s": 4.53,
+         "e": 4.8
+        },
+        {
+         "w": "the",
+         "s": 4.8,
+         "e": 4.89
+        },
+        {
+         "w": "field.",
+         "s": 4.89,
+         "e": 5.58
+        }
+       ],
+       "start": 86.594
+      },
+      {
+       "t": "The winner has already studied the ground, counted the supplies, and thought about what could go wrong.",
+       "pause": 0.5,
+       "file": "voice/5cef994f1e.wav",
+       "dur": 6.17,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "winner",
+         "s": 0.12,
+         "e": 0.51
+        },
+        {
+         "w": "has",
+         "s": 0.51,
+         "e": 0.7
+        },
+        {
+         "w": "already",
+         "s": 0.7,
+         "e": 1.12
+        },
+        {
+         "w": "studied",
+         "s": 1.12,
+         "e": 1.53
+        },
+        {
+         "w": "the",
+         "s": 1.53,
+         "e": 1.6
+        },
+        {
+         "w": "ground,",
+         "s": 1.6,
+         "e": 2.19
+        },
+        {
+         "w": "counted",
+         "s": 2.57,
+         "e": 3.02
+        },
+        {
+         "w": "the",
+         "s": 3.02,
+         "e": 3.1
+        },
+        {
+         "w": "supplies,",
+         "s": 3.1,
+         "e": 4.01
+        },
+        {
+         "w": "and",
+         "s": 4.33,
+         "e": 4.5
+        },
+        {
+         "w": "thought",
+         "s": 4.5,
+         "e": 4.82
+        },
+        {
+         "w": "about",
+         "s": 4.82,
+         "e": 5.07
+        },
+        {
+         "w": "what",
+         "s": 5.07,
+         "e": 5.25
+        },
+        {
+         "w": "could",
+         "s": 5.25,
+         "e": 5.43
+        },
+        {
+         "w": "go",
+         "s": 5.43,
+         "e": 5.64
+        },
+        {
+         "w": "wrong.",
+         "s": 5.64,
+         "e": 6.17
+        }
+       ],
+       "start": 92.673
+      },
+      {
+       "t": "The loser just shows up, and hopes.",
+       "pause": 1.0,
+       "file": "voice/e49c211638.wav",
+       "dur": 2.22,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "loser",
+         "s": 0.12,
+         "e": 0.5
+        },
+        {
+         "w": "just",
+         "s": 0.5,
+         "e": 0.77
+        },
+        {
+         "w": "shows",
+         "s": 0.77,
+         "e": 1.12
+        },
+        {
+         "w": "up,",
+         "s": 1.12,
+         "e": 1.36
+        },
+        {
+         "w": "and",
+         "s": 1.36,
+         "e": 1.55
+        },
+        {
+         "w": "hopes.",
+         "s": 1.55,
+         "e": 2.22
+        }
+       ],
+       "start": 99.343
+      }
+     ],
+     "start": 77.726,
+     "end": 103.263
+    },
+    {
+     "scene": "NightBefore",
+     "lines": [
+      {
+       "t": "Most of us live like the second general.",
+       "pause": 0.4,
+       "file": "voice/6852b638b2.wav",
+       "dur": 2.682,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "of",
+         "s": 0.41,
+         "e": 0.52
+        },
+        {
+         "w": "us",
+         "s": 0.52,
+         "e": 0.72
+        },
+        {
+         "w": "live",
+         "s": 0.72,
+         "e": 1.3
+        },
+        {
+         "w": "like",
+         "s": 1.3,
+         "e": 1.51
+        },
+        {
+         "w": "the",
+         "s": 1.51,
+         "e": 1.6
+        },
+        {
+         "w": "second",
+         "s": 1.6,
+         "e": 2.07
+        },
+        {
+         "w": "general.",
+         "s": 2.07,
+         "e": 2.68
+        }
+       ],
+       "start": 104.363
+      },
+      {
+       "t": "We wake up and let the day decide what happens to us.",
+       "pause": 0.5,
+       "file": "voice/ab442aab71.wav",
+       "dur": 3.432,
+       "words": [
+        {
+         "w": "We",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "wake",
+         "s": 0.14,
+         "e": 0.44
+        },
+        {
+         "w": "up",
+         "s": 0.44,
+         "e": 0.83
+        },
+        {
+         "w": "and",
+         "s": 0.83,
+         "e": 0.94
+        },
+        {
+         "w": "let",
+         "s": 0.94,
+         "e": 1.13
+        },
+        {
+         "w": "the",
+         "s": 1.13,
+         "e": 1.22
+        },
+        {
+         "w": "day",
+         "s": 1.22,
+         "e": 1.56
+        },
+        {
+         "w": "decide",
+         "s": 1.56,
+         "e": 2.18
+        },
+        {
+         "w": "what",
+         "s": 2.18,
+         "e": 2.35
+        },
+        {
+         "w": "happens",
+         "s": 2.35,
+         "e": 2.83
+        },
+        {
+         "w": "to",
+         "s": 2.83,
+         "e": 3.06
+        },
+        {
+         "w": "us.",
+         "s": 3.06,
+         "e": 3.43
+        }
+       ],
+       "start": 107.445
+      },
+      {
+       "t": "But the person who lays out their gym clothes the night before has already won the morning.",
+       "pause": 0.5,
+       "file": "voice/3cb010d774.wav",
+       "dur": 5.62,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "the",
+         "s": 0.14,
+         "e": 0.22
+        },
+        {
+         "w": "person",
+         "s": 0.22,
+         "e": 0.74
+        },
+        {
+         "w": "who",
+         "s": 0.74,
+         "e": 0.92
+        },
+        {
+         "w": "lays",
+         "s": 0.92,
+         "e": 1.27
+        },
+        {
+         "w": "out",
+         "s": 1.27,
+         "e": 1.5
+        },
+        {
+         "w": "their",
+         "s": 1.5,
+         "e": 1.69
+        },
+        {
+         "w": "gym",
+         "s": 1.69,
+         "e": 2.21
+        },
+        {
+         "w": "clothes",
+         "s": 2.47,
+         "e": 2.93
+        },
+        {
+         "w": "the",
+         "s": 2.93,
+         "e": 3.03
+        },
+        {
+         "w": "night",
+         "s": 3.03,
+         "e": 3.41
+        },
+        {
+         "w": "before",
+         "s": 3.41,
+         "e": 4.03
+        },
+        {
+         "w": "has",
+         "s": 4.03,
+         "e": 4.3
+        },
+        {
+         "w": "already",
+         "s": 4.3,
+         "e": 4.78
+        },
+        {
+         "w": "won",
+         "s": 4.78,
+         "e": 5.01
+        },
+        {
+         "w": "the",
+         "s": 5.01,
+         "e": 5.07
+        },
+        {
+         "w": "morning.",
+         "s": 5.07,
+         "e": 5.62
+        }
+       ],
+       "start": 111.377
+      },
+      {
+       "t": "The student who reviews a little every day doesn't need to panic the night before the exam.",
+       "pause": 0.5,
+       "file": "voice/1871689111.wav",
+       "dur": 5.695,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.09
+        },
+        {
+         "w": "student",
+         "s": 0.09,
+         "e": 0.65
+        },
+        {
+         "w": "who",
+         "s": 0.65,
+         "e": 0.79
+        },
+        {
+         "w": "reviews",
+         "s": 0.79,
+         "e": 1.41
+        },
+        {
+         "w": "a",
+         "s": 1.41,
+         "e": 1.45
+        },
+        {
+         "w": "little",
+         "s": 1.45,
+         "e": 1.78
+        },
+        {
+         "w": "every",
+         "s": 1.78,
+         "e": 2.13
+        },
+        {
+         "w": "day",
+         "s": 2.13,
+         "e": 2.6
+        },
+        {
+         "w": "doesn't",
+         "s": 2.99,
+         "e": 3.26
+        },
+        {
+         "w": "need",
+         "s": 3.26,
+         "e": 3.49
+        },
+        {
+         "w": "to",
+         "s": 3.49,
+         "e": 3.58
+        },
+        {
+         "w": "panic",
+         "s": 3.58,
+         "e": 4.06
+        },
+        {
+         "w": "the",
+         "s": 4.06,
+         "e": 4.16
+        },
+        {
+         "w": "night",
+         "s": 4.16,
+         "e": 4.53
+        },
+        {
+         "w": "before",
+         "s": 4.53,
+         "e": 4.9
+        },
+        {
+         "w": "the",
+         "s": 4.9,
+         "e": 5.05
+        },
+        {
+         "w": "exam.",
+         "s": 5.05,
+         "e": 5.69
+        }
+       ],
+       "start": 117.497
+      },
+      {
+       "t": "As Sun Tzu put it, the victorious strategist only seeks battle after the victory has been won.",
+       "pause": 0.5,
+       "file": "voice/ef4fbbcdec.wav",
+       "dur": 6.395,
+       "words": [
+        {
+         "w": "As",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "Sun",
+         "s": 0.19,
+         "e": 0.53
+        },
+        {
+         "w": "Tzu",
+         "s": 0.53,
+         "e": 0.84
+        },
+        {
+         "w": "put",
+         "s": 0.84,
+         "e": 1.14
+        },
+        {
+         "w": "it,",
+         "s": 1.14,
+         "e": 1.24
+        },
+        {
+         "w": "the",
+         "s": 1.71,
+         "e": 1.79
+        },
+        {
+         "w": "victorious",
+         "s": 1.79,
+         "e": 2.55
+        },
+        {
+         "w": "strategist",
+         "s": 2.55,
+         "e": 3.26
+        },
+        {
+         "w": "only",
+         "s": 3.26,
+         "e": 3.66
+        },
+        {
+         "w": "seeks",
+         "s": 3.66,
+         "e": 4.03
+        },
+        {
+         "w": "battle",
+         "s": 4.03,
+         "e": 4.53
+        },
+        {
+         "w": "after",
+         "s": 4.53,
+         "e": 4.83
+        },
+        {
+         "w": "the",
+         "s": 4.83,
+         "e": 4.94
+        },
+        {
+         "w": "victory",
+         "s": 4.94,
+         "e": 5.48
+        },
+        {
+         "w": "has",
+         "s": 5.48,
+         "e": 5.72
+        },
+        {
+         "w": "been",
+         "s": 5.72,
+         "e": 5.94
+        },
+        {
+         "w": "won.",
+         "s": 5.94,
+         "e": 6.39
+        }
+       ],
+       "start": 123.692
+      },
+      {
+       "t": "Ten minutes of planning tonight can win tomorrow before it even begins.",
+       "pause": 1.2,
+       "file": "voice/5ced3f9452.wav",
+       "dur": 4.44,
+       "words": [
+        {
+         "w": "Ten",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "minutes",
+         "s": 0.3,
+         "e": 0.63
+        },
+        {
+         "w": "of",
+         "s": 0.63,
+         "e": 0.74
+        },
+        {
+         "w": "planning",
+         "s": 0.74,
+         "e": 1.24
+        },
+        {
+         "w": "tonight",
+         "s": 1.24,
+         "e": 1.64
+        },
+        {
+         "w": "can",
+         "s": 1.64,
+         "e": 1.86
+        },
+        {
+         "w": "win",
+         "s": 1.86,
+         "e": 2.13
+        },
+        {
+         "w": "tomorrow",
+         "s": 2.13,
+         "e": 2.81
+        },
+        {
+         "w": "before",
+         "s": 2.81,
+         "e": 3.28
+        },
+        {
+         "w": "it",
+         "s": 3.28,
+         "e": 3.38
+        },
+        {
+         "w": "even",
+         "s": 3.38,
+         "e": 3.69
+        },
+        {
+         "w": "begins.",
+         "s": 3.69,
+         "e": 4.44
+        }
+       ],
+       "start": 130.587
+      }
+     ],
+     "start": 103.263,
+     "end": 136.927
+    }
+   ],
+   "start": 74.126,
+   "cardEnd": 77.726,
+   "end": 136.927
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Lesson 2",
+    "Know yourself"
+   ],
+   "scenes": [
+    {
+     "scene": "KnowQuote",
+     "lines": [
+      {
+       "t": "This is the most famous line in the whole book.",
+       "pause": 0.5,
+       "file": "voice/e5a770f226.wav",
+       "dur": 2.748,
+       "words": [
+        {
+         "w": "This",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "is",
+         "s": 0.3,
+         "e": 0.45
+        },
+        {
+         "w": "the",
+         "s": 0.45,
+         "e": 0.52
+        },
+        {
+         "w": "most",
+         "s": 0.52,
+         "e": 0.79
+        },
+        {
+         "w": "famous",
+         "s": 0.79,
+         "e": 1.33
+        },
+        {
+         "w": "line",
+         "s": 1.33,
+         "e": 1.77
+        },
+        {
+         "w": "in",
+         "s": 1.77,
+         "e": 1.87
+        },
+        {
+         "w": "the",
+         "s": 1.87,
+         "e": 1.95
+        },
+        {
+         "w": "whole",
+         "s": 1.95,
+         "e": 2.23
+        },
+        {
+         "w": "book.",
+         "s": 2.23,
+         "e": 2.75
+        }
+       ],
+       "start": 141.627
+      },
+      {
+       "t": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+       "pause": 0.7,
+       "speed": 0.85,
+       "file": "voice/5b07b03c0d.wav",
+       "dur": 6.428,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "you",
+         "s": 0.18,
+         "e": 0.32
+        },
+        {
+         "w": "know",
+         "s": 0.32,
+         "e": 0.56
+        },
+        {
+         "w": "the",
+         "s": 0.56,
+         "e": 0.77
+        },
+        {
+         "w": "enemy",
+         "s": 0.77,
+         "e": 1.33
+        },
+        {
+         "w": "and",
+         "s": 1.33,
+         "e": 1.53
+        },
+        {
+         "w": "know",
+         "s": 1.53,
+         "e": 1.77
+        },
+        {
+         "w": "yourself,",
+         "s": 1.77,
+         "e": 2.58
+        },
+        {
+         "w": "you",
+         "s": 3.07,
+         "e": 3.2
+        },
+        {
+         "w": "need",
+         "s": 3.2,
+         "e": 3.43
+        },
+        {
+         "w": "not",
+         "s": 3.43,
+         "e": 3.67
+        },
+        {
+         "w": "fear",
+         "s": 3.67,
+         "e": 4.13
+        },
+        {
+         "w": "the",
+         "s": 4.13,
+         "e": 4.24
+        },
+        {
+         "w": "result",
+         "s": 4.24,
+         "e": 4.97
+        },
+        {
+         "w": "of",
+         "s": 4.97,
+         "e": 5.09
+        },
+        {
+         "w": "a",
+         "s": 5.09,
+         "e": 5.13
+        },
+        {
+         "w": "hundred",
+         "s": 5.13,
+         "e": 5.64
+        },
+        {
+         "w": "battles.",
+         "s": 5.64,
+         "e": 6.43
+        }
+       ],
+       "start": 144.875
+      },
+      {
+       "t": "But it goes on. If you know yourself but not the enemy, for every victory, you'll also suffer a defeat.",
+       "pause": 0.4,
+       "file": "voice/d1d35accf4.wav",
+       "dur": 7.069,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "it",
+         "s": 0.14,
+         "e": 0.21
+        },
+        {
+         "w": "goes",
+         "s": 0.21,
+         "e": 0.6
+        },
+        {
+         "w": "on.",
+         "s": 0.6,
+         "e": 1.09
+        },
+        {
+         "w": "If",
+         "s": 1.57,
+         "e": 1.69
+        },
+        {
+         "w": "you",
+         "s": 1.69,
+         "e": 1.8
+        },
+        {
+         "w": "know",
+         "s": 1.8,
+         "e": 2.04
+        },
+        {
+         "w": "yourself",
+         "s": 2.04,
+         "e": 2.67
+        },
+        {
+         "w": "but",
+         "s": 2.67,
+         "e": 2.82
+        },
+        {
+         "w": "not",
+         "s": 2.82,
+         "e": 3.09
+        },
+        {
+         "w": "the",
+         "s": 3.09,
+         "e": 3.26
+        },
+        {
+         "w": "enemy,",
+         "s": 3.26,
+         "e": 3.74
+        },
+        {
+         "w": "for",
+         "s": 3.91,
+         "e": 4.11
+        },
+        {
+         "w": "every",
+         "s": 4.11,
+         "e": 4.43
+        },
+        {
+         "w": "victory,",
+         "s": 4.43,
+         "e": 5.01
+        },
+        {
+         "w": "you'll",
+         "s": 5.21,
+         "e": 5.4
+        },
+        {
+         "w": "also",
+         "s": 5.4,
+         "e": 5.81
+        },
+        {
+         "w": "suffer",
+         "s": 5.81,
+         "e": 6.31
+        },
+        {
+         "w": "a",
+         "s": 6.31,
+         "e": 6.34
+        },
+        {
+         "w": "defeat.",
+         "s": 6.34,
+         "e": 7.07
+        }
+       ],
+       "start": 152.003
+      },
+      {
+       "t": "And if you know neither, you'll lose every single battle.",
+       "pause": 1.0,
+       "file": "voice/441139ede4.wav",
+       "dur": 3.455,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "if",
+         "s": 0.15,
+         "e": 0.26
+        },
+        {
+         "w": "you",
+         "s": 0.26,
+         "e": 0.4
+        },
+        {
+         "w": "know",
+         "s": 0.4,
+         "e": 0.62
+        },
+        {
+         "w": "neither,",
+         "s": 0.62,
+         "e": 1.07
+        },
+        {
+         "w": "you'll",
+         "s": 1.42,
+         "e": 1.65
+        },
+        {
+         "w": "lose",
+         "s": 1.65,
+         "e": 2.15
+        },
+        {
+         "w": "every",
+         "s": 2.15,
+         "e": 2.45
+        },
+        {
+         "w": "single",
+         "s": 2.45,
+         "e": 2.89
+        },
+        {
+         "w": "battle.",
+         "s": 2.89,
+         "e": 3.45
+        }
+       ],
+       "start": 159.472
+      }
+     ],
+     "start": 140.527,
+     "end": 164.627
+    },
+    {
+     "scene": "Mirror",
+     "lines": [
+      {
+       "t": "So who is the enemy in your everyday life?",
+       "pause": 0.5,
+       "file": "voice/7cb98fc06c.wav",
+       "dur": 2.963,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "who",
+         "s": 0.3,
+         "e": 0.58
+        },
+        {
+         "w": "is",
+         "s": 0.58,
+         "e": 0.7
+        },
+        {
+         "w": "the",
+         "s": 0.7,
+         "e": 0.88
+        },
+        {
+         "w": "enemy",
+         "s": 0.88,
+         "e": 1.47
+        },
+        {
+         "w": "in",
+         "s": 1.47,
+         "e": 1.58
+        },
+        {
+         "w": "your",
+         "s": 1.58,
+         "e": 1.86
+        },
+        {
+         "w": "everyday",
+         "s": 1.86,
+         "e": 2.29
+        },
+        {
+         "w": "life?",
+         "s": 2.29,
+         "e": 2.96
+        }
+       ],
+       "start": 165.727
+      },
+      {
+       "t": "Usually, it isn't a person. It's the late night scrolling. The excuse that sounds reasonable. The voice that says, I'll start Monday.",
+       "pause": 0.6,
+       "file": "voice/558a853b9a.wav",
+       "dur": 9.28,
+       "words": [
+        {
+         "w": "Usually,",
+         "s": 0.0,
+         "e": 0.68
+        },
+        {
+         "w": "it",
+         "s": 0.68,
+         "e": 0.8
+        },
+        {
+         "w": "isn't",
+         "s": 0.8,
+         "e": 1.03
+        },
+        {
+         "w": "a",
+         "s": 1.03,
+         "e": 1.07
+        },
+        {
+         "w": "person.",
+         "s": 1.07,
+         "e": 1.73
+        },
+        {
+         "w": "It's",
+         "s": 2.15,
+         "e": 2.33
+        },
+        {
+         "w": "the",
+         "s": 2.33,
+         "e": 2.42
+        },
+        {
+         "w": "late",
+         "s": 2.42,
+         "e": 2.7
+        },
+        {
+         "w": "night",
+         "s": 2.7,
+         "e": 3.0
+        },
+        {
+         "w": "scrolling.",
+         "s": 3.0,
+         "e": 3.8
+        },
+        {
+         "w": "The",
+         "s": 4.19,
+         "e": 4.32
+        },
+        {
+         "w": "excuse",
+         "s": 4.32,
+         "e": 4.92
+        },
+        {
+         "w": "that",
+         "s": 4.92,
+         "e": 5.09
+        },
+        {
+         "w": "sounds",
+         "s": 5.09,
+         "e": 5.57
+        },
+        {
+         "w": "reasonable.",
+         "s": 5.57,
+         "e": 6.41
+        },
+        {
+         "w": "The",
+         "s": 6.77,
+         "e": 6.85
+        },
+        {
+         "w": "voice",
+         "s": 6.85,
+         "e": 7.33
+        },
+        {
+         "w": "that",
+         "s": 7.33,
+         "e": 7.55
+        },
+        {
+         "w": "says,",
+         "s": 7.55,
+         "e": 8.11
+        },
+        {
+         "w": "I'll",
+         "s": 8.11,
+         "e": 8.31
+        },
+        {
+         "w": "start",
+         "s": 8.31,
+         "e": 8.68
+        },
+        {
+         "w": "Monday.",
+         "s": 8.68,
+         "e": 9.28
+        }
+       ],
+       "start": 169.19
+      },
+      {
+       "t": "And knowing yourself means being honest about when you're strong, and when you're weak.",
+       "pause": 0.5,
+       "file": "voice/54c81cc2cb.wav",
+       "dur": 4.981,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "knowing",
+         "s": 0.18,
+         "e": 0.52
+        },
+        {
+         "w": "yourself",
+         "s": 0.52,
+         "e": 1.12
+        },
+        {
+         "w": "means",
+         "s": 1.12,
+         "e": 1.52
+        },
+        {
+         "w": "being",
+         "s": 1.52,
+         "e": 1.81
+        },
+        {
+         "w": "honest",
+         "s": 1.81,
+         "e": 2.36
+        },
+        {
+         "w": "about",
+         "s": 2.36,
+         "e": 2.64
+        },
+        {
+         "w": "when",
+         "s": 2.64,
+         "e": 2.75
+        },
+        {
+         "w": "you're",
+         "s": 2.75,
+         "e": 2.88
+        },
+        {
+         "w": "strong,",
+         "s": 2.88,
+         "e": 3.55
+        },
+        {
+         "w": "and",
+         "s": 3.97,
+         "e": 4.13
+        },
+        {
+         "w": "when",
+         "s": 4.13,
+         "e": 4.27
+        },
+        {
+         "w": "you're",
+         "s": 4.27,
+         "e": 4.39
+        },
+        {
+         "w": "weak.",
+         "s": 4.39,
+         "e": 4.98
+        }
+       ],
+       "start": 179.07
+      },
+      {
+       "t": "Maybe your mind is sharpest in the morning. Maybe you always cave when you're tired, or hungry, or alone with your phone.",
+       "pause": 0.6,
+       "file": "voice/754db0f2eb.wav",
+       "dur": 8.398,
+       "words": [
+        {
+         "w": "Maybe",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "your",
+         "s": 0.34,
+         "e": 0.5
+        },
+        {
+         "w": "mind",
+         "s": 0.5,
+         "e": 1.01
+        },
+        {
+         "w": "is",
+         "s": 1.01,
+         "e": 1.16
+        },
+        {
+         "w": "sharpest",
+         "s": 1.16,
+         "e": 1.87
+        },
+        {
+         "w": "in",
+         "s": 1.87,
+         "e": 1.98
+        },
+        {
+         "w": "the",
+         "s": 1.98,
+         "e": 2.04
+        },
+        {
+         "w": "morning.",
+         "s": 2.04,
+         "e": 2.63
+        },
+        {
+         "w": "Maybe",
+         "s": 3.18,
+         "e": 3.42
+        },
+        {
+         "w": "you",
+         "s": 3.42,
+         "e": 3.59
+        },
+        {
+         "w": "always",
+         "s": 3.59,
+         "e": 4.01
+        },
+        {
+         "w": "cave",
+         "s": 4.01,
+         "e": 4.5
+        },
+        {
+         "w": "when",
+         "s": 4.5,
+         "e": 4.62
+        },
+        {
+         "w": "you're",
+         "s": 4.62,
+         "e": 4.75
+        },
+        {
+         "w": "tired,",
+         "s": 4.75,
+         "e": 5.47
+        },
+        {
+         "w": "or",
+         "s": 5.47,
+         "e": 5.69
+        },
+        {
+         "w": "hungry,",
+         "s": 5.69,
+         "e": 6.37
+        },
+        {
+         "w": "or",
+         "s": 6.74,
+         "e": 6.95
+        },
+        {
+         "w": "alone",
+         "s": 6.95,
+         "e": 7.51
+        },
+        {
+         "w": "with",
+         "s": 7.51,
+         "e": 7.67
+        },
+        {
+         "w": "your",
+         "s": 7.67,
+         "e": 7.77
+        },
+        {
+         "w": "phone.",
+         "s": 7.77,
+         "e": 8.4
+        }
+       ],
+       "start": 184.551
+      },
+      {
+       "t": "You can't beat an enemy you refuse to look at. Write your patterns down. Study yourself, like a general studies a map.",
+       "pause": 1.2,
+       "file": "voice/354e0f29f9.wav",
+       "dur": 8.407,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "can't",
+         "s": 0.15,
+         "e": 0.49
+        },
+        {
+         "w": "beat",
+         "s": 0.49,
+         "e": 0.85
+        },
+        {
+         "w": "an",
+         "s": 0.85,
+         "e": 0.97
+        },
+        {
+         "w": "enemy",
+         "s": 0.97,
+         "e": 1.48
+        },
+        {
+         "w": "you",
+         "s": 1.48,
+         "e": 1.63
+        },
+        {
+         "w": "refuse",
+         "s": 1.63,
+         "e": 2.23
+        },
+        {
+         "w": "to",
+         "s": 2.23,
+         "e": 2.32
+        },
+        {
+         "w": "look",
+         "s": 2.32,
+         "e": 2.59
+        },
+        {
+         "w": "at.",
+         "s": 2.59,
+         "e": 2.86
+        },
+        {
+         "w": "Write",
+         "s": 3.42,
+         "e": 3.68
+        },
+        {
+         "w": "your",
+         "s": 3.68,
+         "e": 3.82
+        },
+        {
+         "w": "patterns",
+         "s": 3.82,
+         "e": 4.43
+        },
+        {
+         "w": "down.",
+         "s": 4.43,
+         "e": 5.03
+        },
+        {
+         "w": "Study",
+         "s": 5.43,
+         "e": 5.8
+        },
+        {
+         "w": "yourself,",
+         "s": 5.8,
+         "e": 6.52
+        },
+        {
+         "w": "like",
+         "s": 6.52,
+         "e": 6.73
+        },
+        {
+         "w": "a",
+         "s": 6.73,
+         "e": 6.79
+        },
+        {
+         "w": "general",
+         "s": 6.79,
+         "e": 7.28
+        },
+        {
+         "w": "studies",
+         "s": 7.28,
+         "e": 7.76
+        },
+        {
+         "w": "a",
+         "s": 7.76,
+         "e": 7.82
+        },
+        {
+         "w": "map.",
+         "s": 7.82,
+         "e": 8.41
+        }
+       ],
+       "start": 193.549
+      }
+     ],
+     "start": 164.627,
+     "end": 203.856
+    }
+   ],
+   "start": 136.927,
+   "cardEnd": 140.527,
+   "end": 203.856
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Lesson 3",
+    "Choose your battles"
+   ],
+   "scenes": [
+    {
+     "scene": "Battles",
+     "lines": [
+      {
+       "t": "Sun Tzu wrote, he will win who knows when to fight, and when not to fight.",
+       "pause": 0.6,
+       "file": "voice/8d5e86036e.wav",
+       "dur": 4.744,
+       "words": [
+        {
+         "w": "Sun",
+         "s": 0.0,
+         "e": 0.38
+        },
+        {
+         "w": "Tzu",
+         "s": 0.38,
+         "e": 0.73
+        },
+        {
+         "w": "wrote,",
+         "s": 0.73,
+         "e": 1.13
+        },
+        {
+         "w": "he",
+         "s": 1.48,
+         "e": 1.6
+        },
+        {
+         "w": "will",
+         "s": 1.6,
+         "e": 1.75
+        },
+        {
+         "w": "win",
+         "s": 1.75,
+         "e": 2.03
+        },
+        {
+         "w": "who",
+         "s": 2.03,
+         "e": 2.2
+        },
+        {
+         "w": "knows",
+         "s": 2.2,
+         "e": 2.65
+        },
+        {
+         "w": "when",
+         "s": 2.65,
+         "e": 2.84
+        },
+        {
+         "w": "to",
+         "s": 2.84,
+         "e": 2.94
+        },
+        {
+         "w": "fight,",
+         "s": 2.94,
+         "e": 3.48
+        },
+        {
+         "w": "and",
+         "s": 3.48,
+         "e": 3.62
+        },
+        {
+         "w": "when",
+         "s": 3.62,
+         "e": 3.81
+        },
+        {
+         "w": "not",
+         "s": 3.81,
+         "e": 4.07
+        },
+        {
+         "w": "to",
+         "s": 4.07,
+         "e": 4.16
+        },
+        {
+         "w": "fight.",
+         "s": 4.16,
+         "e": 4.74
+        }
+       ],
+       "start": 208.556
+      },
+      {
+       "t": "Every army has limited soldiers, limited food, and limited time. So do you.",
+       "pause": 0.5,
+       "file": "voice/16bf3e4829.wav",
+       "dur": 5.832,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "army",
+         "s": 0.33,
+         "e": 0.76
+        },
+        {
+         "w": "has",
+         "s": 0.76,
+         "e": 0.99
+        },
+        {
+         "w": "limited",
+         "s": 0.99,
+         "e": 1.4
+        },
+        {
+         "w": "soldiers,",
+         "s": 1.4,
+         "e": 2.21
+        },
+        {
+         "w": "limited",
+         "s": 2.48,
+         "e": 2.86
+        },
+        {
+         "w": "food,",
+         "s": 2.86,
+         "e": 3.38
+        },
+        {
+         "w": "and",
+         "s": 3.38,
+         "e": 3.52
+        },
+        {
+         "w": "limited",
+         "s": 3.52,
+         "e": 3.91
+        },
+        {
+         "w": "time.",
+         "s": 3.91,
+         "e": 4.47
+        },
+        {
+         "w": "So",
+         "s": 4.91,
+         "e": 5.16
+        },
+        {
+         "w": "do",
+         "s": 5.16,
+         "e": 5.4
+        },
+        {
+         "w": "you.",
+         "s": 5.4,
+         "e": 5.83
+        }
+       ],
+       "start": 213.9
+      },
+      {
+       "t": "You have a limited amount of energy, attention, and patience every single day.",
+       "pause": 0.5,
+       "file": "voice/6f03b355af.wav",
+       "dur": 5.087,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "have",
+         "s": 0.18,
+         "e": 0.38
+        },
+        {
+         "w": "a",
+         "s": 0.38,
+         "e": 0.42
+        },
+        {
+         "w": "limited",
+         "s": 0.42,
+         "e": 0.87
+        },
+        {
+         "w": "amount",
+         "s": 0.87,
+         "e": 1.24
+        },
+        {
+         "w": "of",
+         "s": 1.24,
+         "e": 1.45
+        },
+        {
+         "w": "energy,",
+         "s": 1.45,
+         "e": 2.04
+        },
+        {
+         "w": "attention,",
+         "s": 2.44,
+         "e": 3.1
+        },
+        {
+         "w": "and",
+         "s": 3.1,
+         "e": 3.29
+        },
+        {
+         "w": "patience",
+         "s": 3.29,
+         "e": 3.84
+        },
+        {
+         "w": "every",
+         "s": 3.84,
+         "e": 4.17
+        },
+        {
+         "w": "single",
+         "s": 4.17,
+         "e": 4.65
+        },
+        {
+         "w": "day.",
+         "s": 4.65,
+         "e": 5.09
+        }
+       ],
+       "start": 220.232
+      },
+      {
+       "t": "And yet, we spend it on battles that don't matter.",
+       "pause": 0.4,
+       "file": "voice/4434f95846.wav",
+       "dur": 2.915,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "yet,",
+         "s": 0.18,
+         "e": 0.57
+        },
+        {
+         "w": "we",
+         "s": 0.57,
+         "e": 0.74
+        },
+        {
+         "w": "spend",
+         "s": 0.74,
+         "e": 1.16
+        },
+        {
+         "w": "it",
+         "s": 1.16,
+         "e": 1.31
+        },
+        {
+         "w": "on",
+         "s": 1.31,
+         "e": 1.53
+        },
+        {
+         "w": "battles",
+         "s": 1.53,
+         "e": 2.04
+        },
+        {
+         "w": "that",
+         "s": 2.04,
+         "e": 2.19
+        },
+        {
+         "w": "don't",
+         "s": 2.19,
+         "e": 2.41
+        },
+        {
+         "w": "matter.",
+         "s": 2.41,
+         "e": 2.91
+        }
+       ],
+       "start": 225.819
+      },
+      {
+       "t": "An argument with a stranger online. A rude driver in traffic. Proving a point to someone who will never change their mind.",
+       "pause": 1.0,
+       "file": "voice/8eec098ed6.wav",
+       "dur": 9.115,
+       "words": [
+        {
+         "w": "An",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "argument",
+         "s": 0.14,
+         "e": 0.89
+        },
+        {
+         "w": "with",
+         "s": 0.89,
+         "e": 1.07
+        },
+        {
+         "w": "a",
+         "s": 1.07,
+         "e": 1.1
+        },
+        {
+         "w": "stranger",
+         "s": 1.1,
+         "e": 1.8
+        },
+        {
+         "w": "online.",
+         "s": 1.8,
+         "e": 2.57
+        },
+        {
+         "w": "A",
+         "s": 3.05,
+         "e": 3.2
+        },
+        {
+         "w": "rude",
+         "s": 3.2,
+         "e": 3.77
+        },
+        {
+         "w": "driver",
+         "s": 3.77,
+         "e": 4.37
+        },
+        {
+         "w": "in",
+         "s": 4.37,
+         "e": 4.5
+        },
+        {
+         "w": "traffic.",
+         "s": 4.5,
+         "e": 5.22
+        },
+        {
+         "w": "Proving",
+         "s": 5.67,
+         "e": 6.05
+        },
+        {
+         "w": "a",
+         "s": 6.05,
+         "e": 6.1
+        },
+        {
+         "w": "point",
+         "s": 6.1,
+         "e": 6.51
+        },
+        {
+         "w": "to",
+         "s": 6.51,
+         "e": 6.61
+        },
+        {
+         "w": "someone",
+         "s": 6.61,
+         "e": 7.08
+        },
+        {
+         "w": "who",
+         "s": 7.08,
+         "e": 7.22
+        },
+        {
+         "w": "will",
+         "s": 7.22,
+         "e": 7.39
+        },
+        {
+         "w": "never",
+         "s": 7.39,
+         "e": 7.7
+        },
+        {
+         "w": "change",
+         "s": 7.7,
+         "e": 8.25
+        },
+        {
+         "w": "their",
+         "s": 8.25,
+         "e": 8.41
+        },
+        {
+         "w": "mind.",
+         "s": 8.41,
+         "e": 9.11
+        }
+       ],
+       "start": 229.134
+      }
+     ],
+     "start": 207.456,
+     "end": 239.949
+    },
+    {
+     "scene": "LongWar",
+     "lines": [
+      {
+       "t": "He also warned that no country has ever benefited from a long war.",
+       "pause": 0.5,
+       "file": "voice/b89097b566.wav",
+       "dur": 4.756,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "also",
+         "s": 0.17,
+         "e": 0.51
+        },
+        {
+         "w": "warned",
+         "s": 0.51,
+         "e": 1.11
+        },
+        {
+         "w": "that",
+         "s": 1.11,
+         "e": 1.47
+        },
+        {
+         "w": "no",
+         "s": 1.47,
+         "e": 1.74
+        },
+        {
+         "w": "country",
+         "s": 1.74,
+         "e": 2.29
+        },
+        {
+         "w": "has",
+         "s": 2.29,
+         "e": 2.61
+        },
+        {
+         "w": "ever",
+         "s": 2.61,
+         "e": 2.86
+        },
+        {
+         "w": "benefited",
+         "s": 2.86,
+         "e": 3.49
+        },
+        {
+         "w": "from",
+         "s": 3.49,
+         "e": 3.71
+        },
+        {
+         "w": "a",
+         "s": 3.71,
+         "e": 3.74
+        },
+        {
+         "w": "long",
+         "s": 3.74,
+         "e": 4.24
+        },
+        {
+         "w": "war.",
+         "s": 4.24,
+         "e": 4.76
+        }
+       ],
+       "start": 241.049
+      },
+      {
+       "t": "Grudges are long wars. Endless comparison is a long war. Holding on to an old argument is a long war.",
+       "pause": 0.5,
+       "file": "voice/c431fc5a7c.wav",
+       "dur": 8.551,
+       "words": [
+        {
+         "w": "Grudges",
+         "s": 0.0,
+         "e": 0.7
+        },
+        {
+         "w": "are",
+         "s": 0.7,
+         "e": 0.89
+        },
+        {
+         "w": "long",
+         "s": 0.89,
+         "e": 1.43
+        },
+        {
+         "w": "wars.",
+         "s": 1.43,
+         "e": 2.09
+        },
+        {
+         "w": "Endless",
+         "s": 2.58,
+         "e": 2.95
+        },
+        {
+         "w": "comparison",
+         "s": 2.95,
+         "e": 3.75
+        },
+        {
+         "w": "is",
+         "s": 3.75,
+         "e": 3.93
+        },
+        {
+         "w": "a",
+         "s": 3.93,
+         "e": 4.01
+        },
+        {
+         "w": "long",
+         "s": 4.01,
+         "e": 4.52
+        },
+        {
+         "w": "war.",
+         "s": 4.52,
+         "e": 4.94
+        },
+        {
+         "w": "Holding",
+         "s": 5.4,
+         "e": 5.79
+        },
+        {
+         "w": "on",
+         "s": 5.79,
+         "e": 6.07
+        },
+        {
+         "w": "to",
+         "s": 6.07,
+         "e": 6.24
+        },
+        {
+         "w": "an",
+         "s": 6.24,
+         "e": 6.31
+        },
+        {
+         "w": "old",
+         "s": 6.31,
+         "e": 6.65
+        },
+        {
+         "w": "argument",
+         "s": 6.65,
+         "e": 7.32
+        },
+        {
+         "w": "is",
+         "s": 7.32,
+         "e": 7.48
+        },
+        {
+         "w": "a",
+         "s": 7.48,
+         "e": 7.55
+        },
+        {
+         "w": "long",
+         "s": 7.55,
+         "e": 8.06
+        },
+        {
+         "w": "war.",
+         "s": 8.06,
+         "e": 8.55
+        }
+       ],
+       "start": 246.305
+      },
+      {
+       "t": "They quietly drain your supplies, until you have nothing left for the battles that actually matter.",
+       "pause": 0.5,
+       "file": "voice/d446be1580.wav",
+       "dur": 6.028,
+       "words": [
+        {
+         "w": "They",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "quietly",
+         "s": 0.17,
+         "e": 0.8
+        },
+        {
+         "w": "drain",
+         "s": 0.8,
+         "e": 1.24
+        },
+        {
+         "w": "your",
+         "s": 1.24,
+         "e": 1.38
+        },
+        {
+         "w": "supplies,",
+         "s": 1.38,
+         "e": 2.24
+        },
+        {
+         "w": "until",
+         "s": 2.67,
+         "e": 2.91
+        },
+        {
+         "w": "you",
+         "s": 2.91,
+         "e": 3.07
+        },
+        {
+         "w": "have",
+         "s": 3.07,
+         "e": 3.25
+        },
+        {
+         "w": "nothing",
+         "s": 3.25,
+         "e": 3.66
+        },
+        {
+         "w": "left",
+         "s": 3.66,
+         "e": 4.01
+        },
+        {
+         "w": "for",
+         "s": 4.01,
+         "e": 4.14
+        },
+        {
+         "w": "the",
+         "s": 4.14,
+         "e": 4.22
+        },
+        {
+         "w": "battles",
+         "s": 4.22,
+         "e": 4.81
+        },
+        {
+         "w": "that",
+         "s": 4.81,
+         "e": 4.95
+        },
+        {
+         "w": "actually",
+         "s": 4.95,
+         "e": 5.48
+        },
+        {
+         "w": "matter.",
+         "s": 5.48,
+         "e": 6.03
+        }
+       ],
+       "start": 255.356
+      },
+      {
+       "t": "Your health. Your goals. The people you love.",
+       "pause": 0.6,
+       "file": "voice/05d59d3b4b.wav",
+       "dur": 2.843,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "health.",
+         "s": 0.22,
+         "e": 0.6
+        },
+        {
+         "w": "Your",
+         "s": 0.6,
+         "e": 0.74
+        },
+        {
+         "w": "goals.",
+         "s": 0.74,
+         "e": 1.34
+        },
+        {
+         "w": "The",
+         "s": 1.52,
+         "e": 1.62
+        },
+        {
+         "w": "people",
+         "s": 1.62,
+         "e": 2.0
+        },
+        {
+         "w": "you",
+         "s": 2.0,
+         "e": 2.23
+        },
+        {
+         "w": "love.",
+         "s": 2.23,
+         "e": 2.84
+        }
+       ],
+       "start": 261.884
+      },
+      {
+       "t": "Saying no to a fight isn't weakness. It's strategy.",
+       "pause": 1.2,
+       "file": "voice/426c02191b.wav",
+       "dur": 3.624,
+       "words": [
+        {
+         "w": "Saying",
+         "s": 0.0,
+         "e": 0.45
+        },
+        {
+         "w": "no",
+         "s": 0.45,
+         "e": 0.69
+        },
+        {
+         "w": "to",
+         "s": 0.69,
+         "e": 0.87
+        },
+        {
+         "w": "a",
+         "s": 0.87,
+         "e": 0.9
+        },
+        {
+         "w": "fight",
+         "s": 0.9,
+         "e": 1.33
+        },
+        {
+         "w": "isn't",
+         "s": 1.33,
+         "e": 1.64
+        },
+        {
+         "w": "weakness.",
+         "s": 1.64,
+         "e": 2.24
+        },
+        {
+         "w": "It's",
+         "s": 2.6,
+         "e": 2.77
+        },
+        {
+         "w": "strategy.",
+         "s": 2.77,
+         "e": 3.62
+        }
+       ],
+       "start": 265.327
+      }
+     ],
+     "start": 239.949,
+     "end": 270.851
+    }
+   ],
+   "start": 203.856,
+   "cardEnd": 207.456,
+   "end": 270.851
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Lesson 4",
+    "First, make yourself unbeatable"
+   ],
+   "scenes": [
+    {
+     "scene": "Fortress",
+     "lines": [
+      {
+       "t": "The good fighters of old, Sun Tzu said, first put themselves beyond the possibility of defeat.",
+       "pause": 0.5,
+       "file": "voice/da36d87572.wav",
+       "dur": 6.571,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "good",
+         "s": 0.11,
+         "e": 0.33
+        },
+        {
+         "w": "fighters",
+         "s": 0.33,
+         "e": 0.99
+        },
+        {
+         "w": "of",
+         "s": 0.99,
+         "e": 1.1
+        },
+        {
+         "w": "old,",
+         "s": 1.1,
+         "e": 1.84
+        },
+        {
+         "w": "Sun",
+         "s": 1.84,
+         "e": 2.11
+        },
+        {
+         "w": "Tzu",
+         "s": 2.11,
+         "e": 2.42
+        },
+        {
+         "w": "said,",
+         "s": 2.42,
+         "e": 2.84
+        },
+        {
+         "w": "first",
+         "s": 3.26,
+         "e": 3.6
+        },
+        {
+         "w": "put",
+         "s": 3.6,
+         "e": 3.79
+        },
+        {
+         "w": "themselves",
+         "s": 3.79,
+         "e": 4.4
+        },
+        {
+         "w": "beyond",
+         "s": 4.4,
+         "e": 4.78
+        },
+        {
+         "w": "the",
+         "s": 4.78,
+         "e": 4.84
+        },
+        {
+         "w": "possibility",
+         "s": 4.84,
+         "e": 5.74
+        },
+        {
+         "w": "of",
+         "s": 5.74,
+         "e": 5.86
+        },
+        {
+         "w": "defeat.",
+         "s": 5.86,
+         "e": 6.57
+        }
+       ],
+       "start": 275.551
+      },
+      {
+       "t": "Then they waited for an opportunity.",
+       "pause": 0.5,
+       "file": "voice/c4cb3f962a.wav",
+       "dur": 2.085,
+       "words": [
+        {
+         "w": "Then",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "they",
+         "s": 0.3,
+         "e": 0.42
+        },
+        {
+         "w": "waited",
+         "s": 0.42,
+         "e": 0.89
+        },
+        {
+         "w": "for",
+         "s": 0.89,
+         "e": 1.12
+        },
+        {
+         "w": "an",
+         "s": 1.12,
+         "e": 1.19
+        },
+        {
+         "w": "opportunity.",
+         "s": 1.19,
+         "e": 2.08
+        }
+       ],
+       "start": 282.622
+      },
+      {
+       "t": "Because protecting yourself from defeat is in your own hands. But the opportunity to win, is provided by the enemy.",
+       "pause": 0.7,
+       "file": "voice/8bd2881dbc.wav",
+       "dur": 8.07,
+       "words": [
+        {
+         "w": "Because",
+         "s": 0.0,
+         "e": 0.35
+        },
+        {
+         "w": "protecting",
+         "s": 0.35,
+         "e": 0.95
+        },
+        {
+         "w": "yourself",
+         "s": 0.95,
+         "e": 1.42
+        },
+        {
+         "w": "from",
+         "s": 1.42,
+         "e": 1.66
+        },
+        {
+         "w": "defeat",
+         "s": 1.66,
+         "e": 2.21
+        },
+        {
+         "w": "is",
+         "s": 2.21,
+         "e": 2.44
+        },
+        {
+         "w": "in",
+         "s": 2.44,
+         "e": 2.57
+        },
+        {
+         "w": "your",
+         "s": 2.57,
+         "e": 2.78
+        },
+        {
+         "w": "own",
+         "s": 2.78,
+         "e": 3.07
+        },
+        {
+         "w": "hands.",
+         "s": 3.07,
+         "e": 3.78
+        },
+        {
+         "w": "But",
+         "s": 4.28,
+         "e": 4.45
+        },
+        {
+         "w": "the",
+         "s": 4.45,
+         "e": 4.59
+        },
+        {
+         "w": "opportunity",
+         "s": 4.59,
+         "e": 5.3
+        },
+        {
+         "w": "to",
+         "s": 5.3,
+         "e": 5.42
+        },
+        {
+         "w": "win,",
+         "s": 5.42,
+         "e": 5.99
+        },
+        {
+         "w": "is",
+         "s": 6.33,
+         "e": 6.45
+        },
+        {
+         "w": "provided",
+         "s": 6.45,
+         "e": 7.08
+        },
+        {
+         "w": "by",
+         "s": 7.08,
+         "e": 7.34
+        },
+        {
+         "w": "the",
+         "s": 7.34,
+         "e": 7.54
+        },
+        {
+         "w": "enemy.",
+         "s": 7.54,
+         "e": 8.07
+        }
+       ],
+       "start": 285.207
+      },
+      {
+       "t": "You can't control when the right job opens up, or when luck finally turns your way.",
+       "pause": 0.5,
+       "file": "voice/a779f34bd0.wav",
+       "dur": 5.668,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "can't",
+         "s": 0.15,
+         "e": 0.44
+        },
+        {
+         "w": "control",
+         "s": 0.44,
+         "e": 1.12
+        },
+        {
+         "w": "when",
+         "s": 1.12,
+         "e": 1.26
+        },
+        {
+         "w": "the",
+         "s": 1.26,
+         "e": 1.33
+        },
+        {
+         "w": "right",
+         "s": 1.33,
+         "e": 1.65
+        },
+        {
+         "w": "job",
+         "s": 1.65,
+         "e": 2.04
+        },
+        {
+         "w": "opens",
+         "s": 2.04,
+         "e": 2.55
+        },
+        {
+         "w": "up,",
+         "s": 2.55,
+         "e": 2.86
+        },
+        {
+         "w": "or",
+         "s": 3.27,
+         "e": 3.44
+        },
+        {
+         "w": "when",
+         "s": 3.44,
+         "e": 3.67
+        },
+        {
+         "w": "luck",
+         "s": 3.67,
+         "e": 4.0
+        },
+        {
+         "w": "finally",
+         "s": 4.0,
+         "e": 4.62
+        },
+        {
+         "w": "turns",
+         "s": 4.62,
+         "e": 5.03
+        },
+        {
+         "w": "your",
+         "s": 5.03,
+         "e": 5.16
+        },
+        {
+         "w": "way.",
+         "s": 5.16,
+         "e": 5.67
+        }
+       ],
+       "start": 293.977
+      },
+      {
+       "t": "But you can control whether you're ready when it does.",
+       "pause": 1.0,
+       "file": "voice/d485cf3018.wav",
+       "dur": 2.955,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "you",
+         "s": 0.19,
+         "e": 0.3
+        },
+        {
+         "w": "can",
+         "s": 0.3,
+         "e": 0.48
+        },
+        {
+         "w": "control",
+         "s": 0.48,
+         "e": 1.28
+        },
+        {
+         "w": "whether",
+         "s": 1.28,
+         "e": 1.52
+        },
+        {
+         "w": "you're",
+         "s": 1.52,
+         "e": 1.74
+        },
+        {
+         "w": "ready",
+         "s": 1.74,
+         "e": 2.09
+        },
+        {
+         "w": "when",
+         "s": 2.09,
+         "e": 2.27
+        },
+        {
+         "w": "it",
+         "s": 2.27,
+         "e": 2.38
+        },
+        {
+         "w": "does.",
+         "s": 2.38,
+         "e": 2.95
+        }
+       ],
+       "start": 300.145
+      }
+     ],
+     "start": 274.451,
+     "end": 304.8
+    },
+    {
+     "scene": "Foundations",
+     "lines": [
+      {
+       "t": "In real life, that looks boring. And that's the point.",
+       "pause": 0.4,
+       "file": "voice/f9e108458b.wav",
+       "dur": 3.519,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "real",
+         "s": 0.21,
+         "e": 0.58
+        },
+        {
+         "w": "life,",
+         "s": 0.58,
+         "e": 1.01
+        },
+        {
+         "w": "that",
+         "s": 1.01,
+         "e": 1.2
+        },
+        {
+         "w": "looks",
+         "s": 1.2,
+         "e": 1.45
+        },
+        {
+         "w": "boring.",
+         "s": 1.45,
+         "e": 2.05
+        },
+        {
+         "w": "And",
+         "s": 2.37,
+         "e": 2.53
+        },
+        {
+         "w": "that's",
+         "s": 2.53,
+         "e": 2.8
+        },
+        {
+         "w": "the",
+         "s": 2.8,
+         "e": 2.88
+        },
+        {
+         "w": "point.",
+         "s": 2.88,
+         "e": 3.52
+        }
+       ],
+       "start": 305.9
+      },
+      {
+       "t": "Sleep, so one bad night doesn't knock you over.",
+       "pause": 0.4,
+       "file": "voice/e401752bd2.wav",
+       "dur": 2.891,
+       "words": [
+        {
+         "w": "Sleep,",
+         "s": 0.0,
+         "e": 0.63
+        },
+        {
+         "w": "so",
+         "s": 0.63,
+         "e": 0.77
+        },
+        {
+         "w": "one",
+         "s": 0.77,
+         "e": 1.04
+        },
+        {
+         "w": "bad",
+         "s": 1.04,
+         "e": 1.38
+        },
+        {
+         "w": "night",
+         "s": 1.38,
+         "e": 1.67
+        },
+        {
+         "w": "doesn't",
+         "s": 1.67,
+         "e": 1.96
+        },
+        {
+         "w": "knock",
+         "s": 1.96,
+         "e": 2.29
+        },
+        {
+         "w": "you",
+         "s": 2.29,
+         "e": 2.51
+        },
+        {
+         "w": "over.",
+         "s": 2.51,
+         "e": 2.89
+        }
+       ],
+       "start": 309.819
+      },
+      {
+       "t": "A small savings fund, so one surprise bill doesn't become a crisis.",
+       "pause": 0.4,
+       "file": "voice/e67fbbe243.wav",
+       "dur": 4.977,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.09
+        },
+        {
+         "w": "small",
+         "s": 0.09,
+         "e": 0.52
+        },
+        {
+         "w": "savings",
+         "s": 0.52,
+         "e": 1.06
+        },
+        {
+         "w": "fund,",
+         "s": 1.06,
+         "e": 1.56
+        },
+        {
+         "w": "so",
+         "s": 1.96,
+         "e": 2.11
+        },
+        {
+         "w": "one",
+         "s": 2.11,
+         "e": 2.44
+        },
+        {
+         "w": "surprise",
+         "s": 2.44,
+         "e": 3.06
+        },
+        {
+         "w": "bill",
+         "s": 3.06,
+         "e": 3.44
+        },
+        {
+         "w": "doesn't",
+         "s": 3.44,
+         "e": 3.73
+        },
+        {
+         "w": "become",
+         "s": 3.73,
+         "e": 4.07
+        },
+        {
+         "w": "a",
+         "s": 4.07,
+         "e": 4.11
+        },
+        {
+         "w": "crisis.",
+         "s": 4.11,
+         "e": 4.98
+        }
+       ],
+       "start": 313.11
+      },
+      {
+       "t": "Your health, your skills, and a few people you can really count on.",
+       "pause": 0.5,
+       "file": "voice/7b339b7180.wav",
+       "dur": 4.045,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "health,",
+         "s": 0.22,
+         "e": 0.71
+        },
+        {
+         "w": "your",
+         "s": 0.71,
+         "e": 0.91
+        },
+        {
+         "w": "skills,",
+         "s": 0.91,
+         "e": 1.6
+        },
+        {
+         "w": "and",
+         "s": 1.9,
+         "e": 2.04
+        },
+        {
+         "w": "a",
+         "s": 2.04,
+         "e": 2.07
+        },
+        {
+         "w": "few",
+         "s": 2.07,
+         "e": 2.28
+        },
+        {
+         "w": "people",
+         "s": 2.28,
+         "e": 2.64
+        },
+        {
+         "w": "you",
+         "s": 2.64,
+         "e": 2.79
+        },
+        {
+         "w": "can",
+         "s": 2.79,
+         "e": 3.0
+        },
+        {
+         "w": "really",
+         "s": 3.0,
+         "e": 3.27
+        },
+        {
+         "w": "count",
+         "s": 3.27,
+         "e": 3.61
+        },
+        {
+         "w": "on.",
+         "s": 3.61,
+         "e": 4.04
+        }
+       ],
+       "start": 318.487
+      },
+      {
+       "t": "These are your walls. Build them in peaceful times, because you can't build them in the middle of a storm.",
+       "pause": 1.2,
+       "file": "voice/2a14093ad4.wav",
+       "dur": 6.688,
+       "words": [
+        {
+         "w": "These",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "are",
+         "s": 0.41,
+         "e": 0.54
+        },
+        {
+         "w": "your",
+         "s": 0.54,
+         "e": 0.71
+        },
+        {
+         "w": "walls.",
+         "s": 0.71,
+         "e": 1.46
+        },
+        {
+         "w": "Build",
+         "s": 1.91,
+         "e": 2.24
+        },
+        {
+         "w": "them",
+         "s": 2.24,
+         "e": 2.43
+        },
+        {
+         "w": "in",
+         "s": 2.43,
+         "e": 2.59
+        },
+        {
+         "w": "peaceful",
+         "s": 2.59,
+         "e": 3.05
+        },
+        {
+         "w": "times,",
+         "s": 3.05,
+         "e": 3.67
+        },
+        {
+         "w": "because",
+         "s": 3.67,
+         "e": 4.07
+        },
+        {
+         "w": "you",
+         "s": 4.07,
+         "e": 4.25
+        },
+        {
+         "w": "can't",
+         "s": 4.25,
+         "e": 4.6
+        },
+        {
+         "w": "build",
+         "s": 4.6,
+         "e": 5.0
+        },
+        {
+         "w": "them",
+         "s": 5.0,
+         "e": 5.24
+        },
+        {
+         "w": "in",
+         "s": 5.24,
+         "e": 5.36
+        },
+        {
+         "w": "the",
+         "s": 5.36,
+         "e": 5.43
+        },
+        {
+         "w": "middle",
+         "s": 5.43,
+         "e": 5.81
+        },
+        {
+         "w": "of",
+         "s": 5.81,
+         "e": 5.92
+        },
+        {
+         "w": "a",
+         "s": 5.92,
+         "e": 5.95
+        },
+        {
+         "w": "storm.",
+         "s": 5.95,
+         "e": 6.69
+        }
+       ],
+       "start": 323.032
+      }
+     ],
+     "start": 304.8,
+     "end": 331.62
+    }
+   ],
+   "start": 270.851,
+   "cardEnd": 274.451,
+   "end": 331.62
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Lesson 5",
+    "Be like water"
+   ],
+   "scenes": [
+    {
+     "scene": "Water",
+     "lines": [
+      {
+       "t": "One of the most beautiful ideas in the book is about water.",
+       "pause": 0.5,
+       "file": "voice/de8666b900.wav",
+       "dur": 3.849,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "of",
+         "s": 0.22,
+         "e": 0.31
+        },
+        {
+         "w": "the",
+         "s": 0.31,
+         "e": 0.38
+        },
+        {
+         "w": "most",
+         "s": 0.38,
+         "e": 0.67
+        },
+        {
+         "w": "beautiful",
+         "s": 0.67,
+         "e": 1.41
+        },
+        {
+         "w": "ideas",
+         "s": 1.41,
+         "e": 1.99
+        },
+        {
+         "w": "in",
+         "s": 1.99,
+         "e": 2.09
+        },
+        {
+         "w": "the",
+         "s": 2.09,
+         "e": 2.16
+        },
+        {
+         "w": "book",
+         "s": 2.16,
+         "e": 2.59
+        },
+        {
+         "w": "is",
+         "s": 2.81,
+         "e": 2.95
+        },
+        {
+         "w": "about",
+         "s": 2.95,
+         "e": 3.28
+        },
+        {
+         "w": "water.",
+         "s": 3.28,
+         "e": 3.85
+        }
+       ],
+       "start": 336.32
+      },
+      {
+       "t": "Water shapes its course according to the ground it flows over.",
+       "pause": 0.4,
+       "file": "voice/813f55d4d8.wav",
+       "dur": 4.088,
+       "words": [
+        {
+         "w": "Water",
+         "s": 0.0,
+         "e": 0.38
+        },
+        {
+         "w": "shapes",
+         "s": 0.38,
+         "e": 0.82
+        },
+        {
+         "w": "its",
+         "s": 0.82,
+         "e": 0.98
+        },
+        {
+         "w": "course",
+         "s": 0.98,
+         "e": 1.61
+        },
+        {
+         "w": "according",
+         "s": 1.95,
+         "e": 2.4
+        },
+        {
+         "w": "to",
+         "s": 2.4,
+         "e": 2.5
+        },
+        {
+         "w": "the",
+         "s": 2.5,
+         "e": 2.58
+        },
+        {
+         "w": "ground",
+         "s": 2.58,
+         "e": 3.06
+        },
+        {
+         "w": "it",
+         "s": 3.06,
+         "e": 3.15
+        },
+        {
+         "w": "flows",
+         "s": 3.15,
+         "e": 3.61
+        },
+        {
+         "w": "over.",
+         "s": 3.61,
+         "e": 4.09
+        }
+       ],
+       "start": 340.669
+      },
+      {
+       "t": "It doesn't fight the rock. It goes around it. And over time, it carves through stone.",
+       "pause": 0.6,
+       "file": "voice/4d85d68e37.wav",
+       "dur": 5.793,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "doesn't",
+         "s": 0.14,
+         "e": 0.43
+        },
+        {
+         "w": "fight",
+         "s": 0.43,
+         "e": 0.78
+        },
+        {
+         "w": "the",
+         "s": 0.78,
+         "e": 0.88
+        },
+        {
+         "w": "rock.",
+         "s": 0.88,
+         "e": 1.48
+        },
+        {
+         "w": "It",
+         "s": 1.81,
+         "e": 1.9
+        },
+        {
+         "w": "goes",
+         "s": 1.9,
+         "e": 2.23
+        },
+        {
+         "w": "around",
+         "s": 2.23,
+         "e": 2.69
+        },
+        {
+         "w": "it.",
+         "s": 2.69,
+         "e": 2.87
+        },
+        {
+         "w": "And",
+         "s": 3.24,
+         "e": 3.38
+        },
+        {
+         "w": "over",
+         "s": 3.38,
+         "e": 3.58
+        },
+        {
+         "w": "time,",
+         "s": 3.58,
+         "e": 4.08
+        },
+        {
+         "w": "it",
+         "s": 4.08,
+         "e": 4.18
+        },
+        {
+         "w": "carves",
+         "s": 4.18,
+         "e": 4.79
+        },
+        {
+         "w": "through",
+         "s": 4.79,
+         "e": 5.04
+        },
+        {
+         "w": "stone.",
+         "s": 5.04,
+         "e": 5.79
+        }
+       ],
+       "start": 345.157
+      },
+      {
+       "t": "Sun Tzu wrote, just as water retains no constant shape, so in war there are no constant conditions.",
+       "pause": 1.0,
+       "file": "voice/844b472dac.wav",
+       "dur": 7.701,
+       "words": [
+        {
+         "w": "Sun",
+         "s": 0.0,
+         "e": 0.42
+        },
+        {
+         "w": "Tzu",
+         "s": 0.42,
+         "e": 0.79
+        },
+        {
+         "w": "wrote,",
+         "s": 0.79,
+         "e": 1.19
+        },
+        {
+         "w": "just",
+         "s": 1.6,
+         "e": 1.94
+        },
+        {
+         "w": "as",
+         "s": 1.94,
+         "e": 2.1
+        },
+        {
+         "w": "water",
+         "s": 2.1,
+         "e": 2.49
+        },
+        {
+         "w": "retains",
+         "s": 2.49,
+         "e": 3.07
+        },
+        {
+         "w": "no",
+         "s": 3.07,
+         "e": 3.3
+        },
+        {
+         "w": "constant",
+         "s": 3.3,
+         "e": 3.88
+        },
+        {
+         "w": "shape,",
+         "s": 3.88,
+         "e": 4.39
+        },
+        {
+         "w": "so",
+         "s": 4.79,
+         "e": 5.03
+        },
+        {
+         "w": "in",
+         "s": 5.03,
+         "e": 5.12
+        },
+        {
+         "w": "war",
+         "s": 5.12,
+         "e": 5.63
+        },
+        {
+         "w": "there",
+         "s": 5.63,
+         "e": 5.83
+        },
+        {
+         "w": "are",
+         "s": 5.83,
+         "e": 5.91
+        },
+        {
+         "w": "no",
+         "s": 5.91,
+         "e": 6.19
+        },
+        {
+         "w": "constant",
+         "s": 6.19,
+         "e": 6.79
+        },
+        {
+         "w": "conditions.",
+         "s": 6.79,
+         "e": 7.7
+        }
+       ],
+       "start": 351.55
+      }
+     ],
+     "start": 335.22,
+     "end": 360.951
+    },
+    {
+     "scene": "Adapt",
+     "lines": [
+      {
+       "t": "Life will rarely go according to plan. You'll lose a job, a plan will fall apart, something you counted on will disappear.",
+       "pause": 0.6,
+       "file": "voice/3d4e0d7b40.wav",
+       "dur": 8.839,
+       "words": [
+        {
+         "w": "Life",
+         "s": 0.0,
+         "e": 0.45
+        },
+        {
+         "w": "will",
+         "s": 0.45,
+         "e": 0.58
+        },
+        {
+         "w": "rarely",
+         "s": 0.58,
+         "e": 1.06
+        },
+        {
+         "w": "go",
+         "s": 1.06,
+         "e": 1.33
+        },
+        {
+         "w": "according",
+         "s": 1.33,
+         "e": 1.78
+        },
+        {
+         "w": "to",
+         "s": 1.78,
+         "e": 1.89
+        },
+        {
+         "w": "plan.",
+         "s": 1.89,
+         "e": 2.52
+        },
+        {
+         "w": "You'll",
+         "s": 3.09,
+         "e": 3.28
+        },
+        {
+         "w": "lose",
+         "s": 3.28,
+         "e": 3.59
+        },
+        {
+         "w": "a",
+         "s": 3.59,
+         "e": 3.66
+        },
+        {
+         "w": "job,",
+         "s": 3.66,
+         "e": 4.49
+        },
+        {
+         "w": "a",
+         "s": 4.49,
+         "e": 4.56
+        },
+        {
+         "w": "plan",
+         "s": 4.56,
+         "e": 5.07
+        },
+        {
+         "w": "will",
+         "s": 5.07,
+         "e": 5.18
+        },
+        {
+         "w": "fall",
+         "s": 5.18,
+         "e": 5.6
+        },
+        {
+         "w": "apart,",
+         "s": 5.6,
+         "e": 6.13
+        },
+        {
+         "w": "something",
+         "s": 6.46,
+         "e": 6.92
+        },
+        {
+         "w": "you",
+         "s": 6.92,
+         "e": 7.07
+        },
+        {
+         "w": "counted",
+         "s": 7.07,
+         "e": 7.57
+        },
+        {
+         "w": "on",
+         "s": 7.57,
+         "e": 7.87
+        },
+        {
+         "w": "will",
+         "s": 7.87,
+         "e": 8.02
+        },
+        {
+         "w": "disappear.",
+         "s": 8.02,
+         "e": 8.84
+        }
+       ],
+       "start": 362.051
+      },
+      {
+       "t": "The rigid person breaks, because they keep pushing the exact same way.",
+       "pause": 0.5,
+       "file": "voice/ef2c277f04.wav",
+       "dur": 4.453,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "rigid",
+         "s": 0.1,
+         "e": 0.53
+        },
+        {
+         "w": "person",
+         "s": 0.53,
+         "e": 0.97
+        },
+        {
+         "w": "breaks,",
+         "s": 0.97,
+         "e": 1.5
+        },
+        {
+         "w": "because",
+         "s": 1.77,
+         "e": 2.09
+        },
+        {
+         "w": "they",
+         "s": 2.09,
+         "e": 2.26
+        },
+        {
+         "w": "keep",
+         "s": 2.26,
+         "e": 2.63
+        },
+        {
+         "w": "pushing",
+         "s": 2.63,
+         "e": 3.0
+        },
+        {
+         "w": "the",
+         "s": 3.0,
+         "e": 3.11
+        },
+        {
+         "w": "exact",
+         "s": 3.11,
+         "e": 3.64
+        },
+        {
+         "w": "same",
+         "s": 3.64,
+         "e": 4.01
+        },
+        {
+         "w": "way.",
+         "s": 4.01,
+         "e": 4.45
+        }
+       ],
+       "start": 371.49
+      },
+      {
+       "t": "Sun Tzu even warned, do not repeat the tactics which have gained you one victory.",
+       "pause": 0.5,
+       "file": "voice/ac42d3adb8.wav",
+       "dur": 5.577,
+       "words": [
+        {
+         "w": "Sun",
+         "s": 0.0,
+         "e": 0.43
+        },
+        {
+         "w": "Tzu",
+         "s": 0.43,
+         "e": 0.77
+        },
+        {
+         "w": "even",
+         "s": 0.77,
+         "e": 1.08
+        },
+        {
+         "w": "warned,",
+         "s": 1.08,
+         "e": 1.82
+        },
+        {
+         "w": "do",
+         "s": 2.26,
+         "e": 2.37
+        },
+        {
+         "w": "not",
+         "s": 2.37,
+         "e": 2.68
+        },
+        {
+         "w": "repeat",
+         "s": 2.68,
+         "e": 3.05
+        },
+        {
+         "w": "the",
+         "s": 3.05,
+         "e": 3.16
+        },
+        {
+         "w": "tactics",
+         "s": 3.16,
+         "e": 3.76
+        },
+        {
+         "w": "which",
+         "s": 3.76,
+         "e": 3.92
+        },
+        {
+         "w": "have",
+         "s": 3.92,
+         "e": 4.04
+        },
+        {
+         "w": "gained",
+         "s": 4.04,
+         "e": 4.42
+        },
+        {
+         "w": "you",
+         "s": 4.42,
+         "e": 4.6
+        },
+        {
+         "w": "one",
+         "s": 4.6,
+         "e": 4.9
+        },
+        {
+         "w": "victory.",
+         "s": 4.9,
+         "e": 5.58
+        }
+       ],
+       "start": 376.443
+      },
+      {
+       "t": "What worked yesterday might not work today. So stay curious. Adjust. Try another path.",
+       "pause": 0.5,
+       "file": "voice/d81afe1718.wav",
+       "dur": 6.431,
+       "words": [
+        {
+         "w": "What",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "worked",
+         "s": 0.19,
+         "e": 0.57
+        },
+        {
+         "w": "yesterday",
+         "s": 0.57,
+         "e": 1.14
+        },
+        {
+         "w": "might",
+         "s": 1.14,
+         "e": 1.38
+        },
+        {
+         "w": "not",
+         "s": 1.38,
+         "e": 1.63
+        },
+        {
+         "w": "work",
+         "s": 1.63,
+         "e": 1.92
+        },
+        {
+         "w": "today.",
+         "s": 1.92,
+         "e": 2.4
+        },
+        {
+         "w": "So",
+         "s": 2.64,
+         "e": 2.8
+        },
+        {
+         "w": "stay",
+         "s": 2.8,
+         "e": 3.07
+        },
+        {
+         "w": "curious.",
+         "s": 3.07,
+         "e": 3.86
+        },
+        {
+         "w": "Adjust.",
+         "s": 4.24,
+         "e": 4.92
+        },
+        {
+         "w": "Try",
+         "s": 5.13,
+         "e": 5.46
+        },
+        {
+         "w": "another",
+         "s": 5.46,
+         "e": 5.8
+        },
+        {
+         "w": "path.",
+         "s": 5.8,
+         "e": 6.43
+        }
+       ],
+       "start": 382.52
+      },
+      {
+       "t": "Be firm about where you're going, but flexible about how you get there.",
+       "pause": 1.2,
+       "file": "voice/338fd7877b.wav",
+       "dur": 4.454,
+       "words": [
+        {
+         "w": "Be",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "firm",
+         "s": 0.18,
+         "e": 0.6
+        },
+        {
+         "w": "about",
+         "s": 0.6,
+         "e": 0.94
+        },
+        {
+         "w": "where",
+         "s": 0.94,
+         "e": 1.08
+        },
+        {
+         "w": "you're",
+         "s": 1.08,
+         "e": 1.23
+        },
+        {
+         "w": "going,",
+         "s": 1.23,
+         "e": 1.87
+        },
+        {
+         "w": "but",
+         "s": 1.87,
+         "e": 2.38
+        },
+        {
+         "w": "flexible",
+         "s": 2.38,
+         "e": 3.21
+        },
+        {
+         "w": "about",
+         "s": 3.21,
+         "e": 3.46
+        },
+        {
+         "w": "how",
+         "s": 3.46,
+         "e": 3.66
+        },
+        {
+         "w": "you",
+         "s": 3.66,
+         "e": 3.82
+        },
+        {
+         "w": "get",
+         "s": 3.82,
+         "e": 4.06
+        },
+        {
+         "w": "there.",
+         "s": 4.06,
+         "e": 4.45
+        }
+       ],
+       "start": 389.451
+      }
+     ],
+     "start": 360.951,
+     "end": 395.805
+    }
+   ],
+   "start": 331.62,
+   "cardEnd": 335.22,
+   "end": 395.805
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Lesson 6",
+    "Win without fighting"
+   ],
+   "scenes": [
+    {
+     "scene": "NoFight",
+     "lines": [
+      {
+       "t": "Here's the idea that surprises most people.",
+       "pause": 0.4,
+       "file": "voice/b30816af01.wav",
+       "dur": 2.858,
+       "words": [
+        {
+         "w": "Here's",
+         "s": 0.0,
+         "e": 0.37
+        },
+        {
+         "w": "the",
+         "s": 0.37,
+         "e": 0.52
+        },
+        {
+         "w": "idea",
+         "s": 0.52,
+         "e": 1.07
+        },
+        {
+         "w": "that",
+         "s": 1.07,
+         "e": 1.26
+        },
+        {
+         "w": "surprises",
+         "s": 1.26,
+         "e": 1.99
+        },
+        {
+         "w": "most",
+         "s": 1.99,
+         "e": 2.25
+        },
+        {
+         "w": "people.",
+         "s": 2.25,
+         "e": 2.86
+        }
+       ],
+       "start": 400.505
+      },
+      {
+       "t": "The book says winning every battle isn't the highest skill.",
+       "pause": 0.4,
+       "file": "voice/801102dc2e.wav",
+       "dur": 3.478,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "book",
+         "s": 0.1,
+         "e": 0.33
+        },
+        {
+         "w": "says",
+         "s": 0.33,
+         "e": 0.75
+        },
+        {
+         "w": "winning",
+         "s": 0.75,
+         "e": 1.25
+        },
+        {
+         "w": "every",
+         "s": 1.32,
+         "e": 1.59
+        },
+        {
+         "w": "battle",
+         "s": 1.59,
+         "e": 2.08
+        },
+        {
+         "w": "isn't",
+         "s": 2.08,
+         "e": 2.32
+        },
+        {
+         "w": "the",
+         "s": 2.32,
+         "e": 2.39
+        },
+        {
+         "w": "highest",
+         "s": 2.39,
+         "e": 2.92
+        },
+        {
+         "w": "skill.",
+         "s": 2.92,
+         "e": 3.48
+        }
+       ],
+       "start": 403.763
+      },
+      {
+       "t": "Supreme excellence, it says, is breaking the enemy's resistance, without fighting at all.",
+       "pause": 0.9,
+       "file": "voice/10a7ad162f.wav",
+       "dur": 6.059,
+       "words": [
+        {
+         "w": "Supreme",
+         "s": 0.0,
+         "e": 0.63
+        },
+        {
+         "w": "excellence,",
+         "s": 0.63,
+         "e": 1.26
+        },
+        {
+         "w": "it",
+         "s": 1.26,
+         "e": 1.39
+        },
+        {
+         "w": "says,",
+         "s": 1.39,
+         "e": 1.88
+        },
+        {
+         "w": "is",
+         "s": 2.24,
+         "e": 2.4
+        },
+        {
+         "w": "breaking",
+         "s": 2.4,
+         "e": 2.85
+        },
+        {
+         "w": "the",
+         "s": 2.85,
+         "e": 3.0
+        },
+        {
+         "w": "enemy's",
+         "s": 3.0,
+         "e": 3.45
+        },
+        {
+         "w": "resistance,",
+         "s": 3.45,
+         "e": 4.21
+        },
+        {
+         "w": "without",
+         "s": 4.49,
+         "e": 4.85
+        },
+        {
+         "w": "fighting",
+         "s": 4.85,
+         "e": 5.39
+        },
+        {
+         "w": "at",
+         "s": 5.39,
+         "e": 5.49
+        },
+        {
+         "w": "all.",
+         "s": 5.49,
+         "e": 6.06
+        }
+       ],
+       "start": 407.641
+      }
+     ],
+     "start": 399.405,
+     "end": 415.3
+    },
+    {
+     "scene": "Environment",
+     "lines": [
+      {
+       "t": "Think about how you usually try to change.",
+       "pause": 0.4,
+       "file": "voice/a792d9d755.wav",
+       "dur": 2.834,
+       "words": [
+        {
+         "w": "Think",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "about",
+         "s": 0.22,
+         "e": 0.53
+        },
+        {
+         "w": "how",
+         "s": 0.53,
+         "e": 0.92
+        },
+        {
+         "w": "you",
+         "s": 0.92,
+         "e": 1.16
+        },
+        {
+         "w": "usually",
+         "s": 1.16,
+         "e": 1.66
+        },
+        {
+         "w": "try",
+         "s": 1.66,
+         "e": 1.92
+        },
+        {
+         "w": "to",
+         "s": 1.92,
+         "e": 2.0
+        },
+        {
+         "w": "change.",
+         "s": 2.0,
+         "e": 2.83
+        }
+       ],
+       "start": 416.4
+      },
+      {
+       "t": "You fight your cravings with willpower, every single day. And willpower runs out.",
+       "pause": 0.6,
+       "file": "voice/e46dde4c72.wav",
+       "dur": 5.31,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "fight",
+         "s": 0.15,
+         "e": 0.48
+        },
+        {
+         "w": "your",
+         "s": 0.48,
+         "e": 0.61
+        },
+        {
+         "w": "cravings",
+         "s": 0.61,
+         "e": 1.16
+        },
+        {
+         "w": "with",
+         "s": 1.16,
+         "e": 1.3
+        },
+        {
+         "w": "willpower,",
+         "s": 1.3,
+         "e": 2.11
+        },
+        {
+         "w": "every",
+         "s": 2.11,
+         "e": 2.38
+        },
+        {
+         "w": "single",
+         "s": 2.38,
+         "e": 2.86
+        },
+        {
+         "w": "day.",
+         "s": 2.86,
+         "e": 3.31
+        },
+        {
+         "w": "And",
+         "s": 3.75,
+         "e": 3.92
+        },
+        {
+         "w": "willpower",
+         "s": 3.92,
+         "e": 4.51
+        },
+        {
+         "w": "runs",
+         "s": 4.51,
+         "e": 4.87
+        },
+        {
+         "w": "out.",
+         "s": 4.87,
+         "e": 5.31
+        }
+       ],
+       "start": 419.634
+      },
+      {
+       "t": "A smarter general wouldn't fight that battle at all.",
+       "pause": 0.4,
+       "file": "voice/c047e2706a.wav",
+       "dur": 3.062,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.08
+        },
+        {
+         "w": "smarter",
+         "s": 0.08,
+         "e": 0.55
+        },
+        {
+         "w": "general",
+         "s": 0.55,
+         "e": 1.19
+        },
+        {
+         "w": "wouldn't",
+         "s": 1.19,
+         "e": 1.44
+        },
+        {
+         "w": "fight",
+         "s": 1.44,
+         "e": 1.81
+        },
+        {
+         "w": "that",
+         "s": 1.81,
+         "e": 2.01
+        },
+        {
+         "w": "battle",
+         "s": 2.01,
+         "e": 2.49
+        },
+        {
+         "w": "at",
+         "s": 2.49,
+         "e": 2.61
+        },
+        {
+         "w": "all.",
+         "s": 2.61,
+         "e": 3.06
+        }
+       ],
+       "start": 425.544
+      },
+      {
+       "t": "Don't keep junk food in the house, and you never have to resist it.",
+       "pause": 0.4,
+       "file": "voice/749c43d428.wav",
+       "dur": 4.064,
+       "words": [
+        {
+         "w": "Don't",
+         "s": 0.1,
+         "e": 0.332
+        },
+        {
+         "w": "keep",
+         "s": 0.332,
+         "e": 0.564
+        },
+        {
+         "w": "junk",
+         "s": 0.564,
+         "e": 0.796
+        },
+        {
+         "w": "food",
+         "s": 0.796,
+         "e": 1.027
+        },
+        {
+         "w": "in",
+         "s": 1.027,
+         "e": 1.259
+        },
+        {
+         "w": "the",
+         "s": 1.259,
+         "e": 1.491
+        },
+        {
+         "w": "house,",
+         "s": 1.491,
+         "e": 1.877
+        },
+        {
+         "w": "and",
+         "s": 1.877,
+         "e": 2.109
+        },
+        {
+         "w": "you",
+         "s": 2.109,
+         "e": 2.341
+        },
+        {
+         "w": "never",
+         "s": 2.341,
+         "e": 2.728
+        },
+        {
+         "w": "have",
+         "s": 2.728,
+         "e": 3.114
+        },
+        {
+         "w": "to",
+         "s": 3.114,
+         "e": 3.346
+        },
+        {
+         "w": "resist",
+         "s": 3.346,
+         "e": 3.732
+        },
+        {
+         "w": "it.",
+         "s": 3.732,
+         "e": 3.964
+        }
+       ],
+       "start": 429.006
+      },
+      {
+       "t": "Leave your phone in another room, and you never have to fight the urge to scroll.",
+       "pause": 0.4,
+       "file": "voice/d35dfdf8e7.wav",
+       "dur": 5.045,
+       "words": [
+        {
+         "w": "Leave",
+         "s": 0.0,
+         "e": 0.35
+        },
+        {
+         "w": "your",
+         "s": 0.35,
+         "e": 0.49
+        },
+        {
+         "w": "phone",
+         "s": 0.49,
+         "e": 1.04
+        },
+        {
+         "w": "in",
+         "s": 1.04,
+         "e": 1.2
+        },
+        {
+         "w": "another",
+         "s": 1.2,
+         "e": 1.56
+        },
+        {
+         "w": "room,",
+         "s": 1.56,
+         "e": 2.06
+        },
+        {
+         "w": "and",
+         "s": 2.46,
+         "e": 2.61
+        },
+        {
+         "w": "you",
+         "s": 2.61,
+         "e": 2.71
+        },
+        {
+         "w": "never",
+         "s": 2.71,
+         "e": 2.99
+        },
+        {
+         "w": "have",
+         "s": 2.99,
+         "e": 3.21
+        },
+        {
+         "w": "to",
+         "s": 3.21,
+         "e": 3.32
+        },
+        {
+         "w": "fight",
+         "s": 3.32,
+         "e": 3.7
+        },
+        {
+         "w": "the",
+         "s": 3.7,
+         "e": 3.88
+        },
+        {
+         "w": "urge",
+         "s": 3.88,
+         "e": 4.24
+        },
+        {
+         "w": "to",
+         "s": 4.24,
+         "e": 4.35
+        },
+        {
+         "w": "scroll.",
+         "s": 4.35,
+         "e": 5.04
+        }
+       ],
+       "start": 433.47
+      },
+      {
+       "t": "Put the book on your pillow, and reading becomes the easy choice.",
+       "pause": 0.5,
+       "file": "voice/ec745880d5.wav",
+       "dur": 4.117,
+       "words": [
+        {
+         "w": "Put",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "the",
+         "s": 0.2,
+         "e": 0.31
+        },
+        {
+         "w": "book",
+         "s": 0.31,
+         "e": 0.57
+        },
+        {
+         "w": "on",
+         "s": 0.57,
+         "e": 0.7
+        },
+        {
+         "w": "your",
+         "s": 0.7,
+         "e": 0.83
+        },
+        {
+         "w": "pillow,",
+         "s": 0.83,
+         "e": 1.41
+        },
+        {
+         "w": "and",
+         "s": 1.69,
+         "e": 1.86
+        },
+        {
+         "w": "reading",
+         "s": 1.86,
+         "e": 2.35
+        },
+        {
+         "w": "becomes",
+         "s": 2.35,
+         "e": 2.8
+        },
+        {
+         "w": "the",
+         "s": 2.8,
+         "e": 2.98
+        },
+        {
+         "w": "easy",
+         "s": 2.98,
+         "e": 3.35
+        },
+        {
+         "w": "choice.",
+         "s": 3.35,
+         "e": 4.12
+        }
+       ],
+       "start": 438.915
+      },
+      {
+       "t": "Design your surroundings so the right choice wins, before a single fight begins.",
+       "pause": 1.2,
+       "file": "voice/e81abebcd9.wav",
+       "dur": 5.542,
+       "words": [
+        {
+         "w": "Design",
+         "s": 0.0,
+         "e": 0.57
+        },
+        {
+         "w": "your",
+         "s": 0.57,
+         "e": 0.73
+        },
+        {
+         "w": "surroundings",
+         "s": 0.73,
+         "e": 1.53
+        },
+        {
+         "w": "so",
+         "s": 1.53,
+         "e": 1.68
+        },
+        {
+         "w": "the",
+         "s": 1.68,
+         "e": 1.77
+        },
+        {
+         "w": "right",
+         "s": 1.77,
+         "e": 2.11
+        },
+        {
+         "w": "choice",
+         "s": 2.11,
+         "e": 2.57
+        },
+        {
+         "w": "wins,",
+         "s": 2.57,
+         "e": 3.17
+        },
+        {
+         "w": "before",
+         "s": 3.55,
+         "e": 3.93
+        },
+        {
+         "w": "a",
+         "s": 3.93,
+         "e": 3.96
+        },
+        {
+         "w": "single",
+         "s": 3.96,
+         "e": 4.44
+        },
+        {
+         "w": "fight",
+         "s": 4.44,
+         "e": 4.81
+        },
+        {
+         "w": "begins.",
+         "s": 4.81,
+         "e": 5.54
+        }
+       ],
+       "start": 443.532
+      }
+     ],
+     "start": 415.3,
+     "end": 450.974
+    }
+   ],
+   "start": 395.805,
+   "cardEnd": 399.405,
+   "end": 450.974
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Lesson 7",
+    "Move quietly, strike decisively"
+   ],
+   "scenes": [
+    {
+     "scene": "Thunder",
+     "lines": [
+      {
+       "t": "Let your plans be dark and impenetrable as night, Sun Tzu wrote, and when you move, fall like a thunderbolt.",
+       "pause": 0.7,
+       "file": "voice/27028e6f99.wav",
+       "dur": 7.571,
+       "words": [
+        {
+         "w": "Let",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "your",
+         "s": 0.2,
+         "e": 0.34
+        },
+        {
+         "w": "plans",
+         "s": 0.34,
+         "e": 0.88
+        },
+        {
+         "w": "be",
+         "s": 0.88,
+         "e": 1.04
+        },
+        {
+         "w": "dark",
+         "s": 1.04,
+         "e": 1.54
+        },
+        {
+         "w": "and",
+         "s": 1.54,
+         "e": 1.66
+        },
+        {
+         "w": "impenetrable",
+         "s": 1.66,
+         "e": 2.49
+        },
+        {
+         "w": "as",
+         "s": 2.49,
+         "e": 2.64
+        },
+        {
+         "w": "night,",
+         "s": 2.64,
+         "e": 3.08
+        },
+        {
+         "w": "Sun",
+         "s": 3.47,
+         "e": 3.76
+        },
+        {
+         "w": "Tzu",
+         "s": 3.76,
+         "e": 4.12
+        },
+        {
+         "w": "wrote,",
+         "s": 4.12,
+         "e": 4.57
+        },
+        {
+         "w": "and",
+         "s": 4.95,
+         "e": 5.14
+        },
+        {
+         "w": "when",
+         "s": 5.14,
+         "e": 5.28
+        },
+        {
+         "w": "you",
+         "s": 5.28,
+         "e": 5.41
+        },
+        {
+         "w": "move,",
+         "s": 5.41,
+         "e": 5.83
+        },
+        {
+         "w": "fall",
+         "s": 5.83,
+         "e": 6.33
+        },
+        {
+         "w": "like",
+         "s": 6.33,
+         "e": 6.53
+        },
+        {
+         "w": "a",
+         "s": 6.53,
+         "e": 6.58
+        },
+        {
+         "w": "thunderbolt.",
+         "s": 6.58,
+         "e": 7.57
+        }
+       ],
+       "start": 455.674
+      },
+      {
+       "t": "Today, we do the opposite. We announce every goal to everyone.",
+       "pause": 0.5,
+       "file": "voice/a5720ff0d3.wav",
+       "dur": 4.151,
+       "words": [
+        {
+         "w": "Today,",
+         "s": 0.0,
+         "e": 0.55
+        },
+        {
+         "w": "we",
+         "s": 0.55,
+         "e": 0.75
+        },
+        {
+         "w": "do",
+         "s": 0.75,
+         "e": 0.9
+        },
+        {
+         "w": "the",
+         "s": 0.9,
+         "e": 1.03
+        },
+        {
+         "w": "opposite.",
+         "s": 1.03,
+         "e": 1.73
+        },
+        {
+         "w": "We",
+         "s": 2.07,
+         "e": 2.29
+        },
+        {
+         "w": "announce",
+         "s": 2.29,
+         "e": 2.77
+        },
+        {
+         "w": "every",
+         "s": 2.77,
+         "e": 3.04
+        },
+        {
+         "w": "goal",
+         "s": 3.04,
+         "e": 3.33
+        },
+        {
+         "w": "to",
+         "s": 3.33,
+         "e": 3.44
+        },
+        {
+         "w": "everyone.",
+         "s": 3.44,
+         "e": 4.15
+        }
+       ],
+       "start": 463.945
+      },
+      {
+       "t": "And studies suggest that telling people about a goal can give you a small hit of satisfaction, as if you'd already done it.",
+       "pause": 0.6,
+       "file": "voice/16c305e045.wav",
+       "dur": 7.916,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.1,
+         "e": 0.349
+        },
+        {
+         "w": "studies",
+         "s": 0.349,
+         "e": 0.764
+        },
+        {
+         "w": "suggest",
+         "s": 0.764,
+         "e": 1.179
+        },
+        {
+         "w": "that",
+         "s": 1.179,
+         "e": 1.427
+        },
+        {
+         "w": "telling",
+         "s": 1.427,
+         "e": 1.842
+        },
+        {
+         "w": "people",
+         "s": 1.842,
+         "e": 2.257
+        },
+        {
+         "w": "about",
+         "s": 2.257,
+         "e": 2.672
+        },
+        {
+         "w": "a",
+         "s": 2.672,
+         "e": 2.921
+        },
+        {
+         "w": "goal",
+         "s": 2.921,
+         "e": 3.17
+        },
+        {
+         "w": "can",
+         "s": 3.17,
+         "e": 3.419
+        },
+        {
+         "w": "give",
+         "s": 3.419,
+         "e": 3.834
+        },
+        {
+         "w": "you",
+         "s": 3.834,
+         "e": 4.082
+        },
+        {
+         "w": "a",
+         "s": 4.082,
+         "e": 4.331
+        },
+        {
+         "w": "small",
+         "s": 4.331,
+         "e": 4.58
+        },
+        {
+         "w": "hit",
+         "s": 4.58,
+         "e": 4.829
+        },
+        {
+         "w": "of",
+         "s": 4.829,
+         "e": 5.078
+        },
+        {
+         "w": "satisfaction,",
+         "s": 5.078,
+         "e": 5.825
+        },
+        {
+         "w": "as",
+         "s": 5.825,
+         "e": 6.074
+        },
+        {
+         "w": "if",
+         "s": 6.074,
+         "e": 6.323
+        },
+        {
+         "w": "you'd",
+         "s": 6.323,
+         "e": 6.571
+        },
+        {
+         "w": "already",
+         "s": 6.571,
+         "e": 7.152
+        },
+        {
+         "w": "done",
+         "s": 7.152,
+         "e": 7.567
+        },
+        {
+         "w": "it.",
+         "s": 7.567,
+         "e": 7.816
+        }
+       ],
+       "start": 468.596
+      },
+      {
+       "t": "So you feel like you're making progress, without making any.",
+       "pause": 0.8,
+       "file": "voice/79e3efc9ff.wav",
+       "dur": 3.818,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "you",
+         "s": 0.21,
+         "e": 0.34
+        },
+        {
+         "w": "feel",
+         "s": 0.34,
+         "e": 0.66
+        },
+        {
+         "w": "like",
+         "s": 0.66,
+         "e": 0.93
+        },
+        {
+         "w": "you're",
+         "s": 0.93,
+         "e": 1.04
+        },
+        {
+         "w": "making",
+         "s": 1.04,
+         "e": 1.5
+        },
+        {
+         "w": "progress,",
+         "s": 1.5,
+         "e": 2.3
+        },
+        {
+         "w": "without",
+         "s": 2.58,
+         "e": 2.94
+        },
+        {
+         "w": "making",
+         "s": 2.94,
+         "e": 3.44
+        },
+        {
+         "w": "any.",
+         "s": 3.44,
+         "e": 3.82
+        }
+       ],
+       "start": 477.112
+      }
+     ],
+     "start": 454.574,
+     "end": 482.43
+    },
+    {
+     "scene": "Quiet",
+     "lines": [
+      {
+       "t": "Instead, work in silence for a while.",
+       "pause": 0.4,
+       "file": "voice/41417b3f5a.wav",
+       "dur": 2.35,
+       "words": [
+        {
+         "w": "Instead,",
+         "s": 0.0,
+         "e": 0.56
+        },
+        {
+         "w": "work",
+         "s": 0.56,
+         "e": 0.9
+        },
+        {
+         "w": "in",
+         "s": 0.9,
+         "e": 1.0
+        },
+        {
+         "w": "silence",
+         "s": 1.0,
+         "e": 1.54
+        },
+        {
+         "w": "for",
+         "s": 1.54,
+         "e": 1.74
+        },
+        {
+         "w": "a",
+         "s": 1.74,
+         "e": 1.87
+        },
+        {
+         "w": "while.",
+         "s": 1.87,
+         "e": 2.35
+        }
+       ],
+       "start": 483.53
+      },
+      {
+       "t": "Train without posting about it. Build without announcing it.",
+       "pause": 0.5,
+       "file": "voice/b7f74b3ac0.wav",
+       "dur": 3.9,
+       "words": [
+        {
+         "w": "Train",
+         "s": 0.0,
+         "e": 0.51
+        },
+        {
+         "w": "without",
+         "s": 0.51,
+         "e": 0.83
+        },
+        {
+         "w": "posting",
+         "s": 0.83,
+         "e": 1.36
+        },
+        {
+         "w": "about",
+         "s": 1.36,
+         "e": 1.75
+        },
+        {
+         "w": "it.",
+         "s": 1.75,
+         "e": 1.87
+        },
+        {
+         "w": "Build",
+         "s": 2.27,
+         "e": 2.76
+        },
+        {
+         "w": "without",
+         "s": 2.76,
+         "e": 3.11
+        },
+        {
+         "w": "announcing",
+         "s": 3.11,
+         "e": 3.7
+        },
+        {
+         "w": "it.",
+         "s": 3.7,
+         "e": 3.9
+        }
+       ],
+       "start": 486.28
+      },
+      {
+       "t": "And when the moment comes, don't hesitate. Apply for the job. Launch the project. Have the honest conversation.",
+       "pause": 0.5,
+       "file": "voice/574bb5695e.wav",
+       "dur": 7.458,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "when",
+         "s": 0.19,
+         "e": 0.33
+        },
+        {
+         "w": "the",
+         "s": 0.33,
+         "e": 0.39
+        },
+        {
+         "w": "moment",
+         "s": 0.39,
+         "e": 0.81
+        },
+        {
+         "w": "comes,",
+         "s": 0.81,
+         "e": 1.29
+        },
+        {
+         "w": "don't",
+         "s": 1.29,
+         "e": 1.58
+        },
+        {
+         "w": "hesitate.",
+         "s": 1.58,
+         "e": 2.24
+        },
+        {
+         "w": "Apply",
+         "s": 2.56,
+         "e": 2.99
+        },
+        {
+         "w": "for",
+         "s": 2.99,
+         "e": 3.15
+        },
+        {
+         "w": "the",
+         "s": 3.15,
+         "e": 3.25
+        },
+        {
+         "w": "job.",
+         "s": 3.25,
+         "e": 3.97
+        },
+        {
+         "w": "Launch",
+         "s": 4.31,
+         "e": 4.71
+        },
+        {
+         "w": "the",
+         "s": 4.71,
+         "e": 4.8
+        },
+        {
+         "w": "project.",
+         "s": 4.8,
+         "e": 5.71
+        },
+        {
+         "w": "Have",
+         "s": 5.71,
+         "e": 5.88
+        },
+        {
+         "w": "the",
+         "s": 5.88,
+         "e": 6.03
+        },
+        {
+         "w": "honest",
+         "s": 6.03,
+         "e": 6.51
+        },
+        {
+         "w": "conversation.",
+         "s": 6.51,
+         "e": 7.46
+        }
+       ],
+       "start": 490.68
+      },
+      {
+       "t": "Patience in the preparation. Speed in the action.",
+       "pause": 1.2,
+       "file": "voice/f3a3379b32.wav",
+       "dur": 3.399,
+       "words": [
+        {
+         "w": "Patience",
+         "s": 0.0,
+         "e": 0.54
+        },
+        {
+         "w": "in",
+         "s": 0.54,
+         "e": 0.67
+        },
+        {
+         "w": "the",
+         "s": 0.67,
+         "e": 0.74
+        },
+        {
+         "w": "preparation.",
+         "s": 0.74,
+         "e": 1.59
+        },
+        {
+         "w": "Speed",
+         "s": 1.91,
+         "e": 2.41
+        },
+        {
+         "w": "in",
+         "s": 2.41,
+         "e": 2.56
+        },
+        {
+         "w": "the",
+         "s": 2.56,
+         "e": 2.67
+        },
+        {
+         "w": "action.",
+         "s": 2.67,
+         "e": 3.4
+        }
+       ],
+       "start": 498.638
+      }
+     ],
+     "start": 482.43,
+     "end": 503.937
+    }
+   ],
+   "start": 450.974,
+   "cardEnd": 454.574,
+   "end": 503.937
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "General",
+     "lines": [
+      {
+       "t": "The Art of War was written for kings and generals.",
+       "pause": 0.5,
+       "file": "voice/6d658bc145.wav",
+       "dur": 3.256,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "Art",
+         "s": 0.16,
+         "e": 0.42
+        },
+        {
+         "w": "of",
+         "s": 0.42,
+         "e": 0.55
+        },
+        {
+         "w": "War",
+         "s": 0.55,
+         "e": 1.1
+        },
+        {
+         "w": "was",
+         "s": 1.1,
+         "e": 1.28
+        },
+        {
+         "w": "written",
+         "s": 1.28,
+         "e": 1.59
+        },
+        {
+         "w": "for",
+         "s": 1.59,
+         "e": 1.74
+        },
+        {
+         "w": "kings",
+         "s": 1.74,
+         "e": 2.36
+        },
+        {
+         "w": "and",
+         "s": 2.36,
+         "e": 2.52
+        },
+        {
+         "w": "generals.",
+         "s": 2.52,
+         "e": 3.26
+        }
+       ],
+       "start": 505.037
+      },
+      {
+       "t": "But every one of us is the general of one army. Our own life.",
+       "pause": 0.6,
+       "file": "voice/e8de849f7e.wav",
+       "dur": 4.395,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "every",
+         "s": 0.17,
+         "e": 0.43
+        },
+        {
+         "w": "one",
+         "s": 0.43,
+         "e": 0.61
+        },
+        {
+         "w": "of",
+         "s": 0.61,
+         "e": 0.73
+        },
+        {
+         "w": "us",
+         "s": 0.73,
+         "e": 0.99
+        },
+        {
+         "w": "is",
+         "s": 0.99,
+         "e": 1.14
+        },
+        {
+         "w": "the",
+         "s": 1.14,
+         "e": 1.23
+        },
+        {
+         "w": "general",
+         "s": 1.23,
+         "e": 1.89
+        },
+        {
+         "w": "of",
+         "s": 1.89,
+         "e": 2.04
+        },
+        {
+         "w": "one",
+         "s": 2.04,
+         "e": 2.29
+        },
+        {
+         "w": "army.",
+         "s": 2.29,
+         "e": 2.93
+        },
+        {
+         "w": "Our",
+         "s": 3.35,
+         "e": 3.53
+        },
+        {
+         "w": "own",
+         "s": 3.53,
+         "e": 3.79
+        },
+        {
+         "w": "life.",
+         "s": 3.79,
+         "e": 4.39
+        }
+       ],
+       "start": 508.793
+      },
+      {
+       "t": "Your habits are your soldiers. Your time is your supply line. Your mind is the battlefield.",
+       "pause": 0.6,
+       "file": "voice/eb32c5e678.wav",
+       "dur": 6.734,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "habits",
+         "s": 0.21,
+         "e": 0.71
+        },
+        {
+         "w": "are",
+         "s": 0.71,
+         "e": 0.82
+        },
+        {
+         "w": "your",
+         "s": 0.82,
+         "e": 0.98
+        },
+        {
+         "w": "soldiers.",
+         "s": 0.98,
+         "e": 1.84
+        },
+        {
+         "w": "Your",
+         "s": 2.22,
+         "e": 2.39
+        },
+        {
+         "w": "time",
+         "s": 2.39,
+         "e": 2.95
+        },
+        {
+         "w": "is",
+         "s": 2.95,
+         "e": 3.1
+        },
+        {
+         "w": "your",
+         "s": 3.1,
+         "e": 3.25
+        },
+        {
+         "w": "supply",
+         "s": 3.25,
+         "e": 3.8
+        },
+        {
+         "w": "line.",
+         "s": 3.8,
+         "e": 4.28
+        },
+        {
+         "w": "Your",
+         "s": 4.68,
+         "e": 4.82
+        },
+        {
+         "w": "mind",
+         "s": 4.82,
+         "e": 5.38
+        },
+        {
+         "w": "is",
+         "s": 5.38,
+         "e": 5.58
+        },
+        {
+         "w": "the",
+         "s": 5.58,
+         "e": 5.67
+        },
+        {
+         "w": "battlefield.",
+         "s": 5.67,
+         "e": 6.73
+        }
+       ],
+       "start": 513.788
+      },
+      {
+       "t": "So win before the battle. Know yourself. Choose your fights. Build your walls. Flow like water. Win without fighting. And move quietly, until it's time to strike.",
+       "pause": 0.8,
+       "file": "voice/55aa1bcc29.wav",
+       "dur": 11.293,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "win",
+         "s": 0.26,
+         "e": 0.57
+        },
+        {
+         "w": "before",
+         "s": 0.57,
+         "e": 0.9
+        },
+        {
+         "w": "the",
+         "s": 0.9,
+         "e": 1.0
+        },
+        {
+         "w": "battle.",
+         "s": 1.0,
+         "e": 1.51
+        },
+        {
+         "w": "Know",
+         "s": 1.99,
+         "e": 2.23
+        },
+        {
+         "w": "yourself.",
+         "s": 2.23,
+         "e": 2.98
+        },
+        {
+         "w": "Choose",
+         "s": 2.98,
+         "e": 3.34
+        },
+        {
+         "w": "your",
+         "s": 3.34,
+         "e": 3.47
+        },
+        {
+         "w": "fights.",
+         "s": 3.47,
+         "e": 4.11
+        },
+        {
+         "w": "Build",
+         "s": 4.45,
+         "e": 4.71
+        },
+        {
+         "w": "your",
+         "s": 4.71,
+         "e": 4.82
+        },
+        {
+         "w": "walls.",
+         "s": 4.82,
+         "e": 5.53
+        },
+        {
+         "w": "Flow",
+         "s": 5.53,
+         "e": 5.86
+        },
+        {
+         "w": "like",
+         "s": 5.86,
+         "e": 6.13
+        },
+        {
+         "w": "water.",
+         "s": 6.13,
+         "e": 6.68
+        },
+        {
+         "w": "Win",
+         "s": 7.1,
+         "e": 7.29
+        },
+        {
+         "w": "without",
+         "s": 7.29,
+         "e": 7.63
+        },
+        {
+         "w": "fighting.",
+         "s": 7.63,
+         "e": 8.32
+        },
+        {
+         "w": "And",
+         "s": 8.53,
+         "e": 8.67
+        },
+        {
+         "w": "move",
+         "s": 8.67,
+         "e": 8.92
+        },
+        {
+         "w": "quietly,",
+         "s": 8.92,
+         "e": 9.65
+        },
+        {
+         "w": "until",
+         "s": 9.65,
+         "e": 10.02
+        },
+        {
+         "w": "it's",
+         "s": 10.02,
+         "e": 10.17
+        },
+        {
+         "w": "time",
+         "s": 10.17,
+         "e": 10.52
+        },
+        {
+         "w": "to",
+         "s": 10.52,
+         "e": 10.63
+        },
+        {
+         "w": "strike.",
+         "s": 10.63,
+         "e": 11.29
+        }
+       ],
+       "start": 521.122
+      }
+     ],
+     "start": 503.937,
+     "end": 533.915
+    },
+    {
+     "scene": "Ending",
+     "lines": [
+      {
+       "t": "Tomorrow morning, when that alarm goes off, the battle will start again.",
+       "pause": 0.8,
+       "file": "voice/17a2296ecc.wav",
+       "dur": 4.69,
+       "words": [
+        {
+         "w": "Tomorrow",
+         "s": 0.0,
+         "e": 0.56
+        },
+        {
+         "w": "morning,",
+         "s": 0.56,
+         "e": 1.13
+        },
+        {
+         "w": "when",
+         "s": 1.13,
+         "e": 1.38
+        },
+        {
+         "w": "that",
+         "s": 1.38,
+         "e": 1.56
+        },
+        {
+         "w": "alarm",
+         "s": 1.56,
+         "e": 2.02
+        },
+        {
+         "w": "goes",
+         "s": 2.02,
+         "e": 2.35
+        },
+        {
+         "w": "off,",
+         "s": 2.35,
+         "e": 2.76
+        },
+        {
+         "w": "the",
+         "s": 3.12,
+         "e": 3.2
+        },
+        {
+         "w": "battle",
+         "s": 3.2,
+         "e": 3.69
+        },
+        {
+         "w": "will",
+         "s": 3.69,
+         "e": 3.83
+        },
+        {
+         "w": "start",
+         "s": 3.83,
+         "e": 4.17
+        },
+        {
+         "w": "again.",
+         "s": 4.17,
+         "e": 4.69
+        }
+       ],
+       "start": 535.015
+      },
+      {
+       "t": "But this time,",
+       "pause": 0.5,
+       "speed": 0.84,
+       "file": "voice/f21a3f1123.wav",
+       "dur": 1.307,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "this",
+         "s": 0.29,
+         "e": 0.56
+        },
+        {
+         "w": "time,",
+         "s": 0.56,
+         "e": 1.31
+        }
+       ],
+       "start": 540.505
+      },
+      {
+       "t": "you'll already know how to win it.",
+       "pause": 2.0,
+       "speed": 0.82,
+       "file": "voice/828cfa19dd.wav",
+       "dur": 2.1,
+       "words": [
+        {
+         "w": "you'll",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "already",
+         "s": 0.26,
+         "e": 0.63
+        },
+        {
+         "w": "know",
+         "s": 0.63,
+         "e": 1.05
+        },
+        {
+         "w": "how",
+         "s": 1.05,
+         "e": 1.32
+        },
+        {
+         "w": "to",
+         "s": 1.32,
+         "e": 1.45
+        },
+        {
+         "w": "win",
+         "s": 1.45,
+         "e": 1.75
+        },
+        {
+         "w": "it.",
+         "s": 1.75,
+         "e": 2.1
+        }
+       ],
+       "start": 542.312
+      }
+     ],
+     "start": 533.915,
+     "end": 547.112
+    }
+   ],
+   "start": 503.937,
+   "end": 547.112
+  }
+ ],
+ "outroStart": 547.112,
+ "total": 556.112
+}

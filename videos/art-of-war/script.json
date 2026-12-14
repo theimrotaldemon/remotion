@@ -1,0 +1,510 @@
+{
+ "title": "The Art of War: 7 Lessons for the Battles You Actually Fight",
+ "voice": "am_michael",
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "Morning",
+     "lines": [
+      {
+       "t": "Your alarm goes off. And before your feet even touch the floor, the battle has already started.",
+       "pause": 0.6
+      },
+      {
+       "t": "Snooze, or get up. Phone, or focus. The easy thing, or the right thing.",
+       "pause": 0.6
+      },
+      {
+       "t": "Most days, we lose that battle before we even know we're in it.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "scene": "Book",
+     "lines": [
+      {
+       "t": "About two and a half thousand years ago, in ancient China, a short book was written about how to win.",
+       "pause": 0.5
+      },
+      {
+       "t": "It's called The Art of War. It's attributed to a general known as Sun Tzu, which simply means, Master Sun.",
+       "pause": 0.5
+      },
+      {
+       "t": "Historians still argue about who he really was, and whether one man wrote it all.",
+       "pause": 0.5
+      },
+      {
+       "t": "But the book itself survived. Thirteen short chapters, about six thousand characters long.",
+       "pause": 0.5
+      },
+      {
+       "t": "Generals studied it. Then business leaders, coaches, and athletes.",
+       "pause": 0.5
+      },
+      {
+       "t": "And here's the thing. Almost none of its best advice is really about fighting.",
+       "pause": 0.5
+      },
+      {
+       "t": "It's about thinking clearly, under pressure. Which is exactly what most of us struggle with every day.",
+       "pause": 0.6
+      },
+      {
+       "t": "So here are seven lessons from The Art of War, for the battles you actually fight.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Lesson 1",
+    "Win before the battle"
+   ],
+   "scenes": [
+    {
+     "scene": "Temple",
+     "lines": [
+      {
+       "t": "Sun Tzu wrote that the general who wins makes many calculations in his temple, before the battle is fought.",
+       "pause": 0.6
+      },
+      {
+       "t": "In other words, victory is mostly decided before anyone steps onto the field.",
+       "pause": 0.5
+      },
+      {
+       "t": "The winner has already studied the ground, counted the supplies, and thought about what could go wrong.",
+       "pause": 0.5
+      },
+      {
+       "t": "The loser just shows up, and hopes.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "NightBefore",
+     "lines": [
+      {
+       "t": "Most of us live like the second general.",
+       "pause": 0.4
+      },
+      {
+       "t": "We wake up and let the day decide what happens to us.",
+       "pause": 0.5
+      },
+      {
+       "t": "But the person who lays out their gym clothes the night before has already won the morning.",
+       "pause": 0.5
+      },
+      {
+       "t": "The student who reviews a little every day doesn't need to panic the night before the exam.",
+       "pause": 0.5
+      },
+      {
+       "t": "As Sun Tzu put it, the victorious strategist only seeks battle after the victory has been won.",
+       "pause": 0.5
+      },
+      {
+       "t": "Ten minutes of planning tonight can win tomorrow before it even begins.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Lesson 2",
+    "Know yourself"
+   ],
+   "scenes": [
+    {
+     "scene": "KnowQuote",
+     "lines": [
+      {
+       "t": "This is the most famous line in the whole book.",
+       "pause": 0.5
+      },
+      {
+       "t": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+       "pause": 0.7,
+       "speed": 0.85
+      },
+      {
+       "t": "But it goes on. If you know yourself but not the enemy, for every victory, you'll also suffer a defeat.",
+       "pause": 0.4
+      },
+      {
+       "t": "And if you know neither, you'll lose every single battle.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "Mirror",
+     "lines": [
+      {
+       "t": "So who is the enemy in your everyday life?",
+       "pause": 0.5
+      },
+      {
+       "t": "Usually, it isn't a person. It's the late night scrolling. The excuse that sounds reasonable. The voice that says, I'll start Monday.",
+       "pause": 0.6
+      },
+      {
+       "t": "And knowing yourself means being honest about when you're strong, and when you're weak.",
+       "pause": 0.5
+      },
+      {
+       "t": "Maybe your mind is sharpest in the morning. Maybe you always cave when you're tired, or hungry, or alone with your phone.",
+       "pause": 0.6
+      },
+      {
+       "t": "You can't beat an enemy you refuse to look at. Write your patterns down. Study yourself, like a general studies a map.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Lesson 3",
+    "Choose your battles"
+   ],
+   "scenes": [
+    {
+     "scene": "Battles",
+     "lines": [
+      {
+       "t": "Sun Tzu wrote, he will win who knows when to fight, and when not to fight.",
+       "pause": 0.6
+      },
+      {
+       "t": "Every army has limited soldiers, limited food, and limited time. So do you.",
+       "pause": 0.5
+      },
+      {
+       "t": "You have a limited amount of energy, attention, and patience every single day.",
+       "pause": 0.5
+      },
+      {
+       "t": "And yet, we spend it on battles that don't matter.",
+       "pause": 0.4
+      },
+      {
+       "t": "An argument with a stranger online. A rude driver in traffic. Proving a point to someone who will never change their mind.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "LongWar",
+     "lines": [
+      {
+       "t": "He also warned that no country has ever benefited from a long war.",
+       "pause": 0.5
+      },
+      {
+       "t": "Grudges are long wars. Endless comparison is a long war. Holding on to an old argument is a long war.",
+       "pause": 0.5
+      },
+      {
+       "t": "They quietly drain your supplies, until you have nothing left for the battles that actually matter.",
+       "pause": 0.5
+      },
+      {
+       "t": "Your health. Your goals. The people you love.",
+       "pause": 0.6
+      },
+      {
+       "t": "Saying no to a fight isn't weakness. It's strategy.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Lesson 4",
+    "First, make yourself unbeatable"
+   ],
+   "scenes": [
+    {
+     "scene": "Fortress",
+     "lines": [
+      {
+       "t": "The good fighters of old, Sun Tzu said, first put themselves beyond the possibility of defeat.",
+       "pause": 0.5
+      },
+      {
+       "t": "Then they waited for an opportunity.",
+       "pause": 0.5
+      },
+      {
+       "t": "Because protecting yourself from defeat is in your own hands. But the opportunity to win, is provided by the enemy.",
+       "pause": 0.7
+      },
+      {
+       "t": "You can't control when the right job opens up, or when luck finally turns your way.",
+       "pause": 0.5
+      },
+      {
+       "t": "But you can control whether you're ready when it does.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "Foundations",
+     "lines": [
+      {
+       "t": "In real life, that looks boring. And that's the point.",
+       "pause": 0.4
+      },
+      {
+       "t": "Sleep, so one bad night doesn't knock you over.",
+       "pause": 0.4
+      },
+      {
+       "t": "A small savings fund, so one surprise bill doesn't become a crisis.",
+       "pause": 0.4
+      },
+      {
+       "t": "Your health, your skills, and a few people you can really count on.",
+       "pause": 0.5
+      },
+      {
+       "t": "These are your walls. Build them in peaceful times, because you can't build them in the middle of a storm.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Lesson 5",
+    "Be like water"
+   ],
+   "scenes": [
+    {
+     "scene": "Water",
+     "lines": [
+      {
+       "t": "One of the most beautiful ideas in the book is about water.",
+       "pause": 0.5
+      },
+      {
+       "t": "Water shapes its course according to the ground it flows over.",
+       "pause": 0.4
+      },
+      {
+       "t": "It doesn't fight the rock. It goes around it. And over time, it carves through stone.",
+       "pause": 0.6
+      },
+      {
+       "t": "Sun Tzu wrote, just as water retains no constant shape, so in war there are no constant conditions.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "scene": "Adapt",
+     "lines": [
+      {
+       "t": "Life will rarely go according to plan. You'll lose a job, a plan will fall apart, something you counted on will disappear.",
+       "pause": 0.6
+      },
+      {
+       "t": "The rigid person breaks, because they keep pushing the exact same way.",
+       "pause": 0.5
+      },
+      {
+       "t": "Sun Tzu even warned, do not repeat the tactics which have gained you one victory.",
+       "pause": 0.5
+      },
+      {
+       "t": "What worked yesterday might not work today. So stay curious. Adjust. Try another path.",
+       "pause": 0.5
+      },
+      {
+       "t": "Be firm about where you're going, but flexible about how you get there.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Lesson 6",
+    "Win without fighting"
+   ],
+   "scenes": [
+    {
+     "scene": "NoFight",
+     "lines": [
+      {
+       "t": "Here's the idea that surprises most people.",
+       "pause": 0.4
+      },
+      {
+       "t": "The book says winning every battle isn't the highest skill.",
+       "pause": 0.4
+      },
+      {
+       "t": "Supreme excellence, it says, is breaking the enemy's resistance, without fighting at all.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "scene": "Environment",
+     "lines": [
+      {
+       "t": "Think about how you usually try to change.",
+       "pause": 0.4
+      },
+      {
+       "t": "You fight your cravings with willpower, every single day. And willpower runs out.",
+       "pause": 0.6
+      },
+      {
+       "t": "A smarter general wouldn't fight that battle at all.",
+       "pause": 0.4
+      },
+      {
+       "t": "Don't keep junk food in the house, and you never have to resist it.",
+       "pause": 0.4
+      },
+      {
+       "t": "Leave your phone in another room, and you never have to fight the urge to scroll.",
+       "pause": 0.4
+      },
+      {
+       "t": "Put the book on your pillow, and reading becomes the easy choice.",
+       "pause": 0.5
+      },
+      {
+       "t": "Design your surroundings so the right choice wins, before a single fight begins.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Lesson 7",
+    "Move quietly, strike decisively"
+   ],
+   "scenes": [
+    {
+     "scene": "Thunder",
+     "lines": [
+      {
+       "t": "Let your plans be dark and impenetrable as night, Sun Tzu wrote, and when you move, fall like a thunderbolt.",
+       "pause": 0.7
+      },
+      {
+       "t": "Today, we do the opposite. We announce every goal to everyone.",
+       "pause": 0.5
+      },
+      {
+       "t": "And studies suggest that telling people about a goal can give you a small hit of satisfaction, as if you'd already done it.",
+       "pause": 0.6
+      },
+      {
+       "t": "So you feel like you're making progress, without making any.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "scene": "Quiet",
+     "lines": [
+      {
+       "t": "Instead, work in silence for a while.",
+       "pause": 0.4
+      },
+      {
+       "t": "Train without posting about it. Build without announcing it.",
+       "pause": 0.5
+      },
+      {
+       "t": "And when the moment comes, don't hesitate. Apply for the job. Launch the project. Have the honest conversation.",
+       "pause": 0.5
+      },
+      {
+       "t": "Patience in the preparation. Speed in the action.",
+       "pause": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "scene": "General",
+     "lines": [
+      {
+       "t": "The Art of War was written for kings and generals.",
+       "pause": 0.5
+      },
+      {
+       "t": "But every one of us is the general of one army. Our own life.",
+       "pause": 0.6
+      },
+      {
+       "t": "Your habits are your soldiers. Your time is your supply line. Your mind is the battlefield.",
+       "pause": 0.6
+      },
+      {
+       "t": "So win before the battle. Know yourself. Choose your fights. Build your walls. Flow like water. Win without fighting. And move quietly, until it's time to strike.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "scene": "Ending",
+     "lines": [
+      {
+       "t": "Tomorrow morning, when that alarm goes off, the battle will start again.",
+       "pause": 0.8
+      },
+      {
+       "t": "But this time,",
+       "pause": 0.5,
+       "speed": 0.84
+      },
+      {
+       "t": "you'll already know how to win it.",
+       "pause": 2.0,
+       "speed": 0.82
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
