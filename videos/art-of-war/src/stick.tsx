@@ -183,6 +183,12 @@ export const Stick: React.FC<{
 					</g>
 				);
 			})()}
+			{look.armor && <>
+				<Limb pts={arm2} seed={seed + 1} color={color} sw={sw + 1.5} />
+				<Limb pts={arm1} seed={seed + 5} color={color} sw={sw + 1.5} />
+				<circle cx={arm2[2][0]} cy={arm2[2][1]} r={10} fill={'#e9dcc4'} stroke={color} strokeWidth={3.5} />
+				<circle cx={arm1[2][0]} cy={arm1[2][1]} r={10} fill={'#e9dcc4'} stroke={color} strokeWidth={3.5} />
+			</>}
 			{look.scarf && <Limb pts={[[neck[0] - 16, neck[1] + 4], [neck[0] + 16, neck[1] + 6]]} seed={seed + 8} color={ACCENT} sw={11} />}
 			<circle cx={head[0]} cy={head[1]} r={hr} fill={PAPER} />
 			{hair === 'long' && <path d={`M${hx - 28} ${hy - 22} Q${hx - 50} ${hy + 30} ${hx - 34} ${hy + 50} L${hx - 10} ${hy + 40}`} fill={color} stroke={color} strokeWidth={4} />}

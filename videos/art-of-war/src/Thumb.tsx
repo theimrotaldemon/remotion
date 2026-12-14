@@ -5,7 +5,7 @@ import {PAPER, INK, ACCENT, GREY, TITLE, R, Mark} from './draw';
 import {Stick, P, HERO, handPos} from './stick';
 import {Banner, Seal, WARRIOR} from './props2';
 
-const SWORD = {lean: -2, head: -4, a1: [128, -40] as [number, number], a2: [-30, 60] as [number, number], l1: [16, 0] as [number, number], l2: [-14, 0] as [number, number], drop: 4};
+const SWORD = {lean: -2, head: -4, a1: [128, -40] as [number, number], a2: [62, 0] as [number, number], l1: [16, 0] as [number, number], l2: [-14, 0] as [number, number], drop: 4};
 
 export const Thumb: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: PAPER}}>
