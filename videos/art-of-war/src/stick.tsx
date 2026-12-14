@@ -78,7 +78,7 @@ export const run = (f: number, speed = 1): Pose => {
 	};
 };
 
-export type Face = 'smile' | 'sad' | 'flat' | 'worry' | 'open' | 'big' | 'none' | 'calm';
+export type Face = 'smile' | 'sad' | 'flat' | 'worry' | 'open' | 'big' | 'none' | 'calm' | 'angry';
 
 const rad = (d: number) => (d * Math.PI) / 180;
 
@@ -89,7 +89,7 @@ const Limb: React.FC<{pts: [number, number][]; seed: number; color: string; sw: 
 	return <>{b.strokes.map((s, i) => <path key={i} d={s.d} stroke={color} strokeWidth={sw} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}</>;
 };
 
-export type Look = {hair?: 'tuft' | 'bun' | 'long' | 'cap' | 'none' | 'spiky' | 'bald' | 'topknot' | 'helmet'; robe?: string; scarf?: boolean; color?: string; tie?: boolean; dress?: boolean; glasses?: boolean; beard?: boolean};
+export type Look = {hair?: 'tuft' | 'bun' | 'long' | 'cap' | 'none' | 'spiky' | 'bald' | 'topknot' | 'helmet' | 'warhelm'; robe?: string; armor?: boolean; scarf?: boolean; color?: string; tie?: boolean; dress?: boolean; glasses?: boolean; beard?: boolean};
 
 export const HERO: Look = {hair: 'tuft', scarf: true};
 
@@ -137,9 +137,10 @@ export const Stick: React.FC<{
 		worry: `M${mx - 11} ${mouthY + 3} Q${mx - 5} ${mouthY - 2} ${mx} ${mouthY + 3} Q${mx + 5} ${mouthY + 7} ${mx + 11} ${mouthY + 2}`,
 		open: `M${mx - 6} ${mouthY} a6 7 0 1 0 12 0 a6 7 0 1 0 -12 0`,
 		calm: `M${mx - 8} ${mouthY} Q${mx} ${mouthY + 5} ${mx + 8} ${mouthY}`,
+		angry: `M${mx - 12} ${mouthY + 6} Q${mx} ${mouthY - 5} ${mx + 12} ${mouthY + 6} M${mx - 7} ${mouthY + 2} L${mx + 7} ${mouthY + 2}`,
 		none: '',
 	};
-	const brows = face === 'sad' || face === 'worry';
+	const brows = face === 'sad' || face === 'worry' || !!look.armor;
 	const hb = build({t: 'circle', a: [Math.round(head[0]), Math.round(head[1]), hr * 2]}, {sw, rough: 0.8, single: true}, boilSeed(f, seed + 4));
 	const hair = look.hair ?? 'none';
 	const hx = head[0], hy = head[1];
@@ -147,6 +148,9 @@ export const Stick: React.FC<{
 		<g transform={`translate(${x} ${y}) rotate(${rot}) scale(${dir * s} ${s})`} opacity={appear * opacity}>
 			{look.scarf && (
 				<Limb pts={[[neck[0] - 6, neck[1] + 6], [neck[0] - 30 - Math.sin(f / 7) * 5, neck[1] + 22], [neck[0] - 46 - Math.sin(f / 7) * 9, neck[1] + 32 + Math.cos(f / 9) * 4]]} seed={seed + 9} color={ACCENT} sw={9} />
+			)}
+			{look.armor && (
+				<path d={`M${neck[0] - 10} ${neck[1] + 4} Q${neck[0] - 70} ${hip[1] + 10} ${hip[0] - 90 - Math.sin(f / 8) * 8} ${hip[1] + 96} L${hip[0] - 10} ${hip[1] + 84} Q${hip[0] - 20} ${hip[1] - 20} ${neck[0] + 10} ${neck[1] + 6} Z`} fill={'#b5332a'} stroke={color} strokeWidth={4} strokeLinejoin="round" />
 			)}
 			<Limb pts={arm2} seed={seed + 1} color={color} sw={sw} />
 			<Limb pts={leg2} seed={seed + 2} color={color} sw={sw} />
@@ -159,11 +163,38 @@ export const Stick: React.FC<{
 			{look.robe && (
 				<path d={`M${neck[0] - 14} ${neck[1] + 8} L${neck[0] + 14} ${neck[1] + 8} L${hip[0] + 40} ${hip[1] + 70} L${hip[0] - 40} ${hip[1] + 70} Z`} fill={look.robe} stroke={color} strokeWidth={4} strokeLinejoin="round" />
 			)}
+			{look.armor && (() => {
+				const top = neck[1] + 10, bot = hip[1] + 34, cx = (neck[0] + hip[0]) / 2;
+				const rows = 6;
+				return (
+					<g>
+						<path d={`M${neck[0] - 30} ${top} L${neck[0] + 30} ${top} L${hip[0] + 36} ${bot} L${hip[0] - 36} ${bot} Z`} fill={'#9c8a6a'} stroke={color} strokeWidth={4} strokeLinejoin="round" />
+						{Array.from({length: rows}).map((_, i) => {
+							const y = top + ((bot - top) * (i + 1)) / (rows + 1);
+							const t = (y - top) / (bot - top);
+							const hw = 30 + 6 * t;
+							const x0 = neck[0] + (hip[0] - neck[0]) * t;
+							return <path key={i} d={`M${x0 - hw} ${y} Q${x0} ${y + 6} ${x0 + hw} ${y}`} stroke={color} strokeWidth={2.5} fill="none" opacity={0.8} />;
+						})}
+						<rect x={hip[0] - 40} y={hip[1] - 6} width={80} height={14} rx={4} fill={'#b5332a'} stroke={color} strokeWidth={3} />
+						<path d={`M${sh[0] - 44} ${sh[1] + 16} Q${sh[0] - 40} ${sh[1] - 16} ${sh[0] - 8} ${sh[1] - 8} L${sh[0] - 14} ${sh[1] + 22} Z`} fill={'#7d6a4f'} stroke={color} strokeWidth={3.5} />
+						<path d={`M${sh[0] + 44} ${sh[1] + 16} Q${sh[0] + 40} ${sh[1] - 16} ${sh[0] + 8} ${sh[1] - 8} L${sh[0] + 14} ${sh[1] + 22} Z`} fill={'#7d6a4f'} stroke={color} strokeWidth={3.5} />
+						<circle cx={cx} cy={top + (bot - top) * 0.3} r={9} fill={'#d4a531'} stroke={color} strokeWidth={2.5} />
+					</g>
+				);
+			})()}
 			{look.scarf && <Limb pts={[[neck[0] - 16, neck[1] + 4], [neck[0] + 16, neck[1] + 6]]} seed={seed + 8} color={ACCENT} sw={11} />}
 			<circle cx={head[0]} cy={head[1]} r={hr} fill={PAPER} />
 			{hair === 'long' && <path d={`M${hx - 28} ${hy - 22} Q${hx - 50} ${hy + 30} ${hx - 34} ${hy + 50} L${hx - 10} ${hy + 40}`} fill={color} stroke={color} strokeWidth={4} />}
 			{hb.strokes.map((p, i) => <path key={i} d={p.d} stroke={color} strokeWidth={sw} fill="none" strokeLinecap="round" />)}
 			{hair === 'topknot' && <><circle cx={hx - 4} cy={hy - hr - 12} r={12} fill={color} /><path d={`M${hx - 16} ${hy - hr - 12} l24 0`} stroke={'#b5332a'} strokeWidth={5} strokeLinecap="round" /><path d={`M${hx - 32} ${hy - 6} Q${hx - 4} ${hy - hr - 10} ${hx + 28} ${hy - 20}`} stroke={color} strokeWidth={7} fill="none" strokeLinecap="round" /></>}
+			{hair === 'warhelm' && <g transform="translate(0 -20)">
+				<path d={`M${hx - 40} ${hy - 4} L${hx - 34} ${hy + 30} L${hx - 50} ${hy + 40} Z`} fill={'#7d6a4f'} stroke={color} strokeWidth={3} />
+				<path d={`M${hx - 40} ${hy - 2} Q${hx - 40} ${hy - hr - 24} ${hx} ${hy - hr - 22} Q${hx + 40} ${hy - hr - 24} ${hx + 40} ${hy - 2} L${hx + 30} ${hy - 12} L${hx - 30} ${hy - 12} Z`} fill={'#9c8a6a'} stroke={color} strokeWidth={4} strokeLinejoin="round" />
+				<path d={`M${hx - 44} ${hy - 4} L${hx + 46} ${hy - 6}`} stroke={color} strokeWidth={6} strokeLinecap="round" />
+				<path d={`M${hx} ${hy - hr - 20} l0 -16`} stroke={'#d4a531'} strokeWidth={6} strokeLinecap="round" />
+				<path d={`M${hx} ${hy - hr - 34} q-20 -26 -54 -6 q30 -4 44 18 q-30 -2 -48 18 q36 -10 58 -30 Z`} fill={'#b5332a'} stroke={color} strokeWidth={3} strokeLinejoin="round" />
+			</g>}
 			{hair === 'helmet' && <><path d={`M${hx - 38} ${hy - 4} Q${hx - 36} ${hy - hr - 20} ${hx} ${hy - hr - 18} Q${hx + 36} ${hy - hr - 20} ${hx + 38} ${hy - 4} Z`} fill={'#7d6a4f'} stroke={color} strokeWidth={4} strokeLinejoin="round" /><path d={`M${hx} ${hy - hr - 18} l0 -18`} stroke={'#b5332a'} strokeWidth={7} strokeLinecap="round" /></>}
 			{hair === 'tuft' && <path d={`M${hx - 4} ${hy - hr + 2} q-2 -16 10 -22 M${hx + 2} ${hy - hr + 2} q4 -12 16 -12`} stroke={color} strokeWidth={5} fill="none" strokeLinecap="round" />}
 			{hair === 'spiky' && <path d={`M${hx - 24} ${hy - 22} l-4 -18 l14 10 l4 -18 l10 14 l8 -16 l4 18 l14 -8 l-6 18`} stroke={color} strokeWidth={4} fill="none" strokeLinejoin="round" />}
@@ -171,8 +202,8 @@ export const Stick: React.FC<{
 			{hair === 'long' && <path d={`M${hx - 32} ${hy - 10} Q${hx - 10} ${hy - hr - 18} ${hx + 30} ${hy - 18}`} stroke={color} strokeWidth={9} fill="none" strokeLinecap="round" />}
 			{hair === 'cap' && <path d={`M${hx - 30} ${hy - 12} Q${hx} ${hy - hr - 22} ${hx + 30} ${hy - 12} Z M${hx + 20} ${hy - 14} l30 4`} fill={color} stroke={color} strokeWidth={5} strokeLinecap="round" />}
 			{look.glasses && <path d={`M${ex - 12} ${ey} a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 M${ex + 2} ${ey} l6 0 M${ex + 8} ${ey} a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0`} stroke={color} strokeWidth={2.5} fill="none" />}
-			{look.beard && hair === 'topknot' && <path d={`M${hx - 2} ${hy + 22} Q${hx + 16} ${hy + 74} ${hx + 10} ${hy + 88} Q${hx + 30} ${hy + 60} ${hx + 30} ${hy + 18}`} fill={'#efe9dc'} stroke={color} strokeWidth={3.5} />}
-			{look.beard && hair !== 'topknot' && <path d={`M${hx - 6} ${hy + 18} Q${hx + 14} ${hy + 44} ${hx + 30} ${hy + 12}`} stroke={color} strokeWidth={7} fill="none" strokeLinecap="round" />}
+			{look.beard && (hair === 'topknot' || hair === 'warhelm') && <path d={`M${hx - 2} ${hy + 26} Q${hx + 16} ${hy + 74} ${hx + 10} ${hy + 88} Q${hx + 30} ${hy + 60} ${hx + 30} ${hy + 24}`} fill={'#efe9dc'} stroke={color} strokeWidth={3.5} />}
+			{look.beard && hair !== 'topknot' && hair !== 'warhelm' && <path d={`M${hx - 6} ${hy + 18} Q${hx + 14} ${hy + 44} ${hx + 30} ${hy + 12}`} stroke={color} strokeWidth={7} fill="none" strokeLinecap="round" />}
 			{face !== 'none' && (
 				<g>
 					{bl ? (
@@ -183,7 +214,8 @@ export const Stick: React.FC<{
 							<ellipse cx={ex + 12} cy={ey} rx={3.6} ry={4.6} fill={color} />
 						</>
 					)}
-					{brows && <path d={`M${ex - 13} ${ey - 13} l10 4 M${ex + 19} ${ey - 13} l-10 4`} stroke={color} strokeWidth={3} strokeLinecap="round" />}
+					{face === 'angry' && <path d={`M${ex - 16} ${ey - 17} l14 8 M${ex + 22} ${ey - 17} l-14 8`} stroke={color} strokeWidth={5.5} strokeLinecap="round" />}
+					{brows && face !== 'angry' && <path d={`M${ex - 13} ${ey - 13} l10 4 M${ex + 19} ${ey - 13} l-10 4`} stroke={color} strokeWidth={3} strokeLinecap="round" />}
 					<path d={mouth[face]} stroke={color} strokeWidth={3.5} fill={face === 'big' ? color : 'none'} strokeLinecap="round" />
 				</g>
 			)}

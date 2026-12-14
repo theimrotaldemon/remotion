@@ -224,3 +224,4 @@ export const Battery: React.FC<PP & {level: number}> = ({x, y, at, s = 1, out, s
 import type {Look} from './stick';
 export const SUNTZU: Look = {hair: 'topknot', beard: true, robe: '#c9a46a'};
 export const SOLDIER: Look = {hair: 'helmet', robe: '#7d6a4f'};
+export const WARRIOR: Look = {hair: 'warhelm', beard: true, armor: true};
