@@ -1,0 +1,4106 @@
+{
+ "slug": "7-lessons-from-genghis-khan",
+ "title": "7 Lessons From Genghis Khan (From Outcast to Conqueror)",
+ "mood": "minor",
+ "cardLook": "GENGHIS",
+ "outro": [
+  "He started with nothing but refused to stay there.",
+  "Take the grit. Leave the cruelty.",
+  "Subscribe for more lessons from history."
+ ],
+ "thumb": {
+  "top": "From outcast to conqueror",
+  "l1": "7 Lessons",
+  "l2": "Genghis Khan",
+  "s2": 175,
+  "ul": 980,
+  "b1": "how a hunted boy built",
+  "b2": "the largest empire",
+  "seal": "7",
+  "figs": [
+   {
+    "x": 1480,
+    "look": "GENGHIS",
+    "pose": "point",
+    "face": "angry",
+    "s": 1.8
+   }
+  ],
+  "props": [
+   {
+    "n": "Horse",
+    "x": 1180,
+    "y": 900,
+    "s": 0.9
+   },
+   {
+    "n": "Banner",
+    "x": 1780,
+    "y": 900,
+    "s": 0.9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Around eleven sixty two, a boy named Temujin was born on the cold steppes of Mongolia.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "PLAIN",
+          "pose": "stand",
+          "face": "calm",
+          "s": 0.75,
+          "kw": "boy"
+         }
+        ],
+        "props": [
+         {
+          "n": "Tent",
+          "s": 1.3,
+          "x": 1300,
+          "y": 860
+         },
+         {
+          "n": "Mountain",
+          "w": 400,
+          "h": 240,
+          "x": 1650,
+          "y": 860
+         }
+        ],
+        "title": "Mongolia, around 1162",
+        "kw": "born"
+       },
+       "file": "voice/59322384fb.wav",
+       "dur": 6.62,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "Around",
+         "s": 0.1,
+         "e": 0.572
+        },
+        {
+         "w": "eleven",
+         "s": 0.572,
+         "e": 1.233
+        },
+        {
+         "w": "sixty",
+         "s": 1.233,
+         "e": 1.705
+        },
+        {
+         "w": "two,",
+         "s": 1.705,
+         "e": 1.988
+        },
+        {
+         "w": "a",
+         "s": 1.988,
+         "e": 2.271
+        },
+        {
+         "w": "boy",
+         "s": 2.271,
+         "e": 2.555
+        },
+        {
+         "w": "named",
+         "s": 2.555,
+         "e": 3.027
+        },
+        {
+         "w": "Temujin",
+         "s": 3.027,
+         "e": 3.688
+        },
+        {
+         "w": "was",
+         "s": 3.688,
+         "e": 3.971
+        },
+        {
+         "w": "born",
+         "s": 3.971,
+         "e": 4.254
+        },
+        {
+         "w": "on",
+         "s": 4.254,
+         "e": 4.537
+        },
+        {
+         "w": "the",
+         "s": 4.537,
+         "e": 4.821
+        },
+        {
+         "w": "cold",
+         "s": 4.821,
+         "e": 5.104
+        },
+        {
+         "w": "steppes",
+         "s": 5.104,
+         "e": 5.576
+        },
+        {
+         "w": "of",
+         "s": 5.576,
+         "e": 5.859
+        },
+        {
+         "w": "Mongolia.",
+         "s": 5.859,
+         "e": 6.52
+        }
+       ]
+      },
+      {
+       "t": "When he was about nine, his father was poisoned. His clan abandoned his family to survive alone.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "look": "GIRL",
+          "pose": "hug",
+          "face": "sad"
+         },
+         {
+          "x": 640,
+          "look": "PLAIN",
+          "pose": "sad",
+          "face": "sad",
+          "s": 0.75
+         },
+         {
+          "x": 1500,
+          "look": "CAP",
+          "walk": -3,
+          "dir": -1,
+          "face": "flat",
+          "kw": "abandoned"
+         },
+         {
+          "x": 1700,
+          "look": "SPIKY",
+          "walk": -3,
+          "dir": -1,
+          "face": "flat",
+          "kw": "abandoned"
+         }
+        ],
+        "title": "abandoned",
+        "kw": "abandoned"
+       },
+       "file": "voice/05aed4d73f.wav",
+       "dur": 6.996,
+       "start": 8.62,
+       "words": [
+        {
+         "w": "When",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "he",
+         "s": 0.15,
+         "e": 0.23
+        },
+        {
+         "w": "was",
+         "s": 0.23,
+         "e": 0.39
+        },
+        {
+         "w": "about",
+         "s": 0.39,
+         "e": 0.69
+        },
+        {
+         "w": "nine,",
+         "s": 0.69,
+         "e": 1.32
+        },
+        {
+         "w": "his",
+         "s": 1.61,
+         "e": 1.78
+        },
+        {
+         "w": "father",
+         "s": 1.78,
+         "e": 2.19
+        },
+        {
+         "w": "was",
+         "s": 2.19,
+         "e": 2.38
+        },
+        {
+         "w": "poisoned.",
+         "s": 2.38,
+         "e": 3.16
+        },
+        {
+         "w": "His",
+         "s": 3.71,
+         "e": 3.88
+        },
+        {
+         "w": "clan",
+         "s": 3.88,
+         "e": 4.4
+        },
+        {
+         "w": "abandoned",
+         "s": 4.4,
+         "e": 4.97
+        },
+        {
+         "w": "his",
+         "s": 4.97,
+         "e": 5.15
+        },
+        {
+         "w": "family",
+         "s": 5.15,
+         "e": 5.68
+        },
+        {
+         "w": "to",
+         "s": 5.68,
+         "e": 5.8
+        },
+        {
+         "w": "survive",
+         "s": 5.8,
+         "e": 6.39
+        },
+        {
+         "w": "alone.",
+         "s": 6.39,
+         "e": 7.0
+        }
+       ]
+      },
+      {
+       "t": "As a teenager he was captured and held as a prisoner. He escaped.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Captured. Escaped.",
+        "look": "PLAIN",
+        "pose": "run",
+        "face": "worry",
+        "kw": "captured",
+        "stamp": {
+         "t": "ESCAPED",
+         "x": 1230,
+         "y": 680,
+         "kw": "escaped"
+        }
+       },
+       "file": "voice/24e2f9b393.wav",
+       "dur": 4.513,
+       "start": 16.016,
+       "words": [
+        {
+         "w": "As",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "a",
+         "s": 0.22,
+         "e": 0.29
+        },
+        {
+         "w": "teenager",
+         "s": 0.29,
+         "e": 0.93
+        },
+        {
+         "w": "he",
+         "s": 0.93,
+         "e": 1.02
+        },
+        {
+         "w": "was",
+         "s": 1.02,
+         "e": 1.2
+        },
+        {
+         "w": "captured",
+         "s": 1.2,
+         "e": 1.82
+        },
+        {
+         "w": "and",
+         "s": 1.82,
+         "e": 1.94
+        },
+        {
+         "w": "held",
+         "s": 1.94,
+         "e": 2.33
+        },
+        {
+         "w": "as",
+         "s": 2.33,
+         "e": 2.45
+        },
+        {
+         "w": "a",
+         "s": 2.45,
+         "e": 2.51
+        },
+        {
+         "w": "prisoner.",
+         "s": 2.51,
+         "e": 3.13
+        },
+        {
+         "w": "He",
+         "s": 3.57,
+         "e": 3.72
+        },
+        {
+         "w": "escaped.",
+         "s": 3.72,
+         "e": 4.51
+        }
+       ]
+      },
+      {
+       "t": "That outcast boy became Genghis Khan, founder of what grew into the largest connected land empire in history.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Genghis Khan",
+        "sub": "founder of the largest connected land empire",
+        "look": "GENGHIS",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "genghis",
+        "p": [
+         {
+          "n": "Banner",
+          "s": 0.8
+         },
+         {
+          "n": "Horse",
+          "s": 0.7
+         }
+        ]
+       },
+       "file": "voice/5c0c7756db.wav",
+       "dur": 7.924,
+       "start": 20.929,
+       "words": [
+        {
+         "w": "That",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "outcast",
+         "s": 0.26,
+         "e": 0.86
+        },
+        {
+         "w": "boy",
+         "s": 0.86,
+         "e": 1.32
+        },
+        {
+         "w": "became",
+         "s": 1.32,
+         "e": 1.77
+        },
+        {
+         "w": "Genghis",
+         "s": 1.77,
+         "e": 2.27
+        },
+        {
+         "w": "Khan,",
+         "s": 2.27,
+         "e": 2.88
+        },
+        {
+         "w": "founder",
+         "s": 3.34,
+         "e": 3.89
+        },
+        {
+         "w": "of",
+         "s": 3.89,
+         "e": 4.02
+        },
+        {
+         "w": "what",
+         "s": 4.02,
+         "e": 4.18
+        },
+        {
+         "w": "grew",
+         "s": 4.18,
+         "e": 4.55
+        },
+        {
+         "w": "into",
+         "s": 4.55,
+         "e": 4.76
+        },
+        {
+         "w": "the",
+         "s": 4.76,
+         "e": 4.87
+        },
+        {
+         "w": "largest",
+         "s": 4.87,
+         "e": 5.62
+        },
+        {
+         "w": "connected",
+         "s": 5.62,
+         "e": 6.1
+        },
+        {
+         "w": "land",
+         "s": 6.1,
+         "e": 6.52
+        },
+        {
+         "w": "empire",
+         "s": 6.52,
+         "e": 7.12
+        },
+        {
+         "w": "in",
+         "s": 7.12,
+         "e": 7.23
+        },
+        {
+         "w": "history.",
+         "s": 7.23,
+         "e": 7.92
+        }
+       ]
+      },
+      {
+       "t": "His conquests were brutal and cost millions of lives. But his rise holds lessons worth knowing. Here are seven.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 lessons",
+        "sub": "from a brutal, brilliant conqueror",
+        "mark": "circle",
+        "kw": "seven",
+        "look": "GENGHIS"
+       },
+       "file": "voice/f2978ba53c.wav",
+       "dur": 7.96,
+       "start": 29.253,
+       "words": [
+        {
+         "w": "His",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "conquests",
+         "s": 0.2,
+         "e": 0.95
+        },
+        {
+         "w": "were",
+         "s": 0.95,
+         "e": 1.09
+        },
+        {
+         "w": "brutal",
+         "s": 1.09,
+         "e": 1.61
+        },
+        {
+         "w": "and",
+         "s": 1.61,
+         "e": 1.73
+        },
+        {
+         "w": "cost",
+         "s": 1.73,
+         "e": 2.12
+        },
+        {
+         "w": "millions",
+         "s": 2.12,
+         "e": 2.7
+        },
+        {
+         "w": "of",
+         "s": 2.7,
+         "e": 2.8
+        },
+        {
+         "w": "lives.",
+         "s": 2.8,
+         "e": 3.52
+        },
+        {
+         "w": "But",
+         "s": 3.91,
+         "e": 4.08
+        },
+        {
+         "w": "his",
+         "s": 4.08,
+         "e": 4.21
+        },
+        {
+         "w": "rise",
+         "s": 4.21,
+         "e": 4.79
+        },
+        {
+         "w": "holds",
+         "s": 4.79,
+         "e": 5.2
+        },
+        {
+         "w": "lessons",
+         "s": 5.2,
+         "e": 5.71
+        },
+        {
+         "w": "worth",
+         "s": 5.71,
+         "e": 6.0
+        },
+        {
+         "w": "knowing.",
+         "s": 6.0,
+         "e": 6.61
+        },
+        {
+         "w": "Here",
+         "s": 7.03,
+         "e": 7.26
+        },
+        {
+         "w": "are",
+         "s": 7.26,
+         "e": 7.35
+        },
+        {
+         "w": "seven.",
+         "s": 7.35,
+         "e": 7.96
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 38.793
+    }
+   ],
+   "start": 0.6,
+   "end": 38.793
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Lesson 1",
+    "Your start doesn't decide your finish"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Temujin had no army, no wealth, and no tribe that wanted him. His family ate roots and small animals to survive.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "He started with",
+        "items": [
+         "no army",
+         "no wealth",
+         "no tribe"
+        ],
+        "mark": "cross",
+        "look": "PLAIN",
+        "kws": [
+         "army",
+         "wealth",
+         "tribe"
+        ]
+       },
+       "file": "voice/7d13687222.wav",
+       "dur": 9.034,
+       "start": 43.093,
+       "words": [
+        {
+         "w": "Temujin",
+         "s": 0.1,
+         "e": 0.811
+        },
+        {
+         "w": "had",
+         "s": 0.811,
+         "e": 1.115
+        },
+        {
+         "w": "no",
+         "s": 1.115,
+         "e": 1.42
+        },
+        {
+         "w": "army,",
+         "s": 1.42,
+         "e": 1.928
+        },
+        {
+         "w": "no",
+         "s": 1.928,
+         "e": 2.232
+        },
+        {
+         "w": "wealth,",
+         "s": 2.232,
+         "e": 2.537
+        },
+        {
+         "w": "and",
+         "s": 2.537,
+         "e": 2.842
+        },
+        {
+         "w": "no",
+         "s": 2.842,
+         "e": 3.146
+        },
+        {
+         "w": "tribe",
+         "s": 3.146,
+         "e": 3.654
+        },
+        {
+         "w": "that",
+         "s": 3.654,
+         "e": 3.959
+        },
+        {
+         "w": "wanted",
+         "s": 3.959,
+         "e": 4.466
+        },
+        {
+         "w": "him.",
+         "s": 4.466,
+         "e": 4.771
+        },
+        {
+         "w": "His",
+         "s": 4.771,
+         "e": 5.075
+        },
+        {
+         "w": "family",
+         "s": 5.075,
+         "e": 5.786
+        },
+        {
+         "w": "ate",
+         "s": 5.786,
+         "e": 6.294
+        },
+        {
+         "w": "roots",
+         "s": 6.294,
+         "e": 6.599
+        },
+        {
+         "w": "and",
+         "s": 6.599,
+         "e": 6.903
+        },
+        {
+         "w": "small",
+         "s": 6.903,
+         "e": 7.208
+        },
+        {
+         "w": "animals",
+         "s": 7.208,
+         "e": 7.919
+        },
+        {
+         "w": "to",
+         "s": 7.919,
+         "e": 8.223
+        },
+        {
+         "w": "survive.",
+         "s": 8.223,
+         "e": 8.934
+        }
+       ]
+      },
+      {
+       "t": "Most people would have accepted that as their fate.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 5,
+        "face": "flat",
+        "pose": "shrug",
+        "title": "\"that's just my fate\"",
+        "kw": "fate"
+       },
+       "file": "voice/c49d3c1413.wav",
+       "dur": 2.623,
+       "start": 52.527,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "people",
+         "s": 0.4,
+         "e": 0.76
+        },
+        {
+         "w": "would",
+         "s": 0.76,
+         "e": 0.94
+        },
+        {
+         "w": "have",
+         "s": 0.94,
+         "e": 1.03
+        },
+        {
+         "w": "accepted",
+         "s": 1.03,
+         "e": 1.56
+        },
+        {
+         "w": "that",
+         "s": 1.56,
+         "e": 1.81
+        },
+        {
+         "w": "as",
+         "s": 1.81,
+         "e": 1.99
+        },
+        {
+         "w": "their",
+         "s": 1.99,
+         "e": 2.15
+        },
+        {
+         "w": "fate.",
+         "s": 2.15,
+         "e": 2.62
+        }
+       ]
+      },
+      {
+       "t": "He saw it as a starting line. Where you begin is not where you have to stay.",
+       "pause": 0.88,
+       "v": {
+        "k": "path",
+        "from": "an outcast",
+        "to": "the Khan",
+        "look": "GENGHIS",
+        "title": "a starting line, not a fate"
+       },
+       "file": "voice/c32bafc5f7.wav",
+       "dur": 4.987,
+       "start": 55.55,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "saw",
+         "s": 0.15,
+         "e": 0.59
+        },
+        {
+         "w": "it",
+         "s": 0.59,
+         "e": 0.72
+        },
+        {
+         "w": "as",
+         "s": 0.72,
+         "e": 0.9
+        },
+        {
+         "w": "a",
+         "s": 0.9,
+         "e": 0.95
+        },
+        {
+         "w": "starting",
+         "s": 0.95,
+         "e": 1.55
+        },
+        {
+         "w": "line.",
+         "s": 1.55,
+         "e": 2.03
+        },
+        {
+         "w": "Where",
+         "s": 2.49,
+         "e": 2.6
+        },
+        {
+         "w": "you",
+         "s": 2.6,
+         "e": 2.74
+        },
+        {
+         "w": "begin",
+         "s": 2.74,
+         "e": 3.24
+        },
+        {
+         "w": "is",
+         "s": 3.24,
+         "e": 3.45
+        },
+        {
+         "w": "not",
+         "s": 3.45,
+         "e": 3.76
+        },
+        {
+         "w": "where",
+         "s": 3.76,
+         "e": 3.9
+        },
+        {
+         "w": "you",
+         "s": 3.9,
+         "e": 4.04
+        },
+        {
+         "w": "have",
+         "s": 4.04,
+         "e": 4.3
+        },
+        {
+         "w": "to",
+         "s": 4.3,
+         "e": 4.41
+        },
+        {
+         "w": "stay.",
+         "s": 4.41,
+         "e": 4.99
+        }
+       ]
+      },
+      {
+       "t": "Hardship didn't break him. It trained him to survive things that would destroy softer people.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Hardship trained him",
+        "look": "GENGHIS",
+        "pose": "crouch",
+        "face": "angry",
+        "kw": "hardship",
+        "p": [
+         {
+          "n": "Rock"
+         }
+        ]
+       },
+       "file": "voice/81c8f0c8eb.wav",
+       "dur": 6.036,
+       "start": 61.417,
+       "words": [
+        {
+         "w": "Hardship",
+         "s": 0.0,
+         "e": 0.61
+        },
+        {
+         "w": "didn't",
+         "s": 0.61,
+         "e": 0.88
+        },
+        {
+         "w": "break",
+         "s": 0.88,
+         "e": 1.23
+        },
+        {
+         "w": "him.",
+         "s": 1.23,
+         "e": 1.52
+        },
+        {
+         "w": "It",
+         "s": 1.99,
+         "e": 2.11
+        },
+        {
+         "w": "trained",
+         "s": 2.11,
+         "e": 2.52
+        },
+        {
+         "w": "him",
+         "s": 2.52,
+         "e": 2.7
+        },
+        {
+         "w": "to",
+         "s": 2.7,
+         "e": 2.81
+        },
+        {
+         "w": "survive",
+         "s": 2.81,
+         "e": 3.4
+        },
+        {
+         "w": "things",
+         "s": 3.4,
+         "e": 3.95
+        },
+        {
+         "w": "that",
+         "s": 3.95,
+         "e": 4.08
+        },
+        {
+         "w": "would",
+         "s": 4.08,
+         "e": 4.29
+        },
+        {
+         "w": "destroy",
+         "s": 4.29,
+         "e": 4.95
+        },
+        {
+         "w": "softer",
+         "s": 4.95,
+         "e": 5.46
+        },
+        {
+         "w": "people.",
+         "s": 5.46,
+         "e": 6.04
+        }
+       ]
+      }
+     ],
+     "start": 42.093,
+     "end": 69.033
+    }
+   ],
+   "start": 38.793,
+   "cardEnd": 42.093,
+   "end": 69.033
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Lesson 2",
+    "Build loyal alliances"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Temujin couldn't win alone, so he built friendships and alliances, one person at a time.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "GENGHIS",
+          "pose": "hug",
+          "face": "smile"
+         },
+         {
+          "x": 900,
+          "look": "CAP",
+          "pose": "hug",
+          "face": "smile",
+          "dir": -1
+         }
+        ],
+        "title": "one person at a time",
+        "kw": "alliances"
+       },
+       "file": "voice/c2c8253356.wav",
+       "dur": 6.184,
+       "start": 73.333,
+       "words": [
+        {
+         "w": "Temujin",
+         "s": 0.1,
+         "e": 0.744
+        },
+        {
+         "w": "couldn't",
+         "s": 0.744,
+         "e": 1.021
+        },
+        {
+         "w": "win",
+         "s": 1.021,
+         "e": 1.297
+        },
+        {
+         "w": "alone,",
+         "s": 1.297,
+         "e": 1.941
+        },
+        {
+         "w": "so",
+         "s": 1.941,
+         "e": 2.217
+        },
+        {
+         "w": "he",
+         "s": 2.217,
+         "e": 2.494
+        },
+        {
+         "w": "built",
+         "s": 2.494,
+         "e": 2.77
+        },
+        {
+         "w": "friendships",
+         "s": 2.77,
+         "e": 3.23
+        },
+        {
+         "w": "and",
+         "s": 3.23,
+         "e": 3.506
+        },
+        {
+         "w": "alliances,",
+         "s": 3.506,
+         "e": 4.151
+        },
+        {
+         "w": "one",
+         "s": 4.151,
+         "e": 4.611
+        },
+        {
+         "w": "person",
+         "s": 4.611,
+         "e": 5.071
+        },
+        {
+         "w": "at",
+         "s": 5.071,
+         "e": 5.348
+        },
+        {
+         "w": "a",
+         "s": 5.348,
+         "e": 5.624
+        },
+        {
+         "w": "time.",
+         "s": 5.624,
+         "e": 6.084
+        }
+       ]
+      },
+      {
+       "t": "He kept his promises to those who were loyal, and that loyalty slowly grew into an army.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 8,
+        "hero": 4,
+        "heroLook": "GENGHIS",
+        "heroPose": "cheer",
+        "heroFace": "big",
+        "pose": "cheer",
+        "face": "smile",
+        "title": "loyalty became an army",
+        "kw": "loyalty"
+       },
+       "file": "voice/4ff9c2f7c0.wav",
+       "dur": 6.15,
+       "start": 79.917,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "kept",
+         "s": 0.14,
+         "e": 0.42
+        },
+        {
+         "w": "his",
+         "s": 0.42,
+         "e": 0.54
+        },
+        {
+         "w": "promises",
+         "s": 0.54,
+         "e": 1.2
+        },
+        {
+         "w": "to",
+         "s": 1.2,
+         "e": 1.32
+        },
+        {
+         "w": "those",
+         "s": 1.32,
+         "e": 1.73
+        },
+        {
+         "w": "who",
+         "s": 1.73,
+         "e": 1.82
+        },
+        {
+         "w": "were",
+         "s": 1.82,
+         "e": 1.95
+        },
+        {
+         "w": "loyal,",
+         "s": 1.95,
+         "e": 2.6
+        },
+        {
+         "w": "and",
+         "s": 3.09,
+         "e": 3.22
+        },
+        {
+         "w": "that",
+         "s": 3.22,
+         "e": 3.39
+        },
+        {
+         "w": "loyalty",
+         "s": 3.39,
+         "e": 4.14
+        },
+        {
+         "w": "slowly",
+         "s": 4.14,
+         "e": 4.76
+        },
+        {
+         "w": "grew",
+         "s": 4.76,
+         "e": 5.17
+        },
+        {
+         "w": "into",
+         "s": 5.17,
+         "e": 5.44
+        },
+        {
+         "w": "an",
+         "s": 5.44,
+         "e": 5.52
+        },
+        {
+         "w": "army.",
+         "s": 5.52,
+         "e": 6.15
+        }
+       ]
+      },
+      {
+       "t": "In your own life, the people around you matter more than your plans. Choose them well, and keep your word to them.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Your people",
+        "items": [
+         "choose them well",
+         "keep your word",
+         "show up for them"
+        ],
+        "mark": "check",
+        "kws": [
+         "choose",
+         "word",
+         "matter"
+        ]
+       },
+       "file": "voice/3bc226cd7f.wav",
+       "dur": 7.03,
+       "start": 86.467,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "your",
+         "s": 0.15,
+         "e": 0.34
+        },
+        {
+         "w": "own",
+         "s": 0.34,
+         "e": 0.59
+        },
+        {
+         "w": "life,",
+         "s": 0.59,
+         "e": 1.07
+        },
+        {
+         "w": "the",
+         "s": 1.07,
+         "e": 1.43
+        },
+        {
+         "w": "people",
+         "s": 1.43,
+         "e": 1.85
+        },
+        {
+         "w": "around",
+         "s": 1.85,
+         "e": 2.24
+        },
+        {
+         "w": "you",
+         "s": 2.24,
+         "e": 2.38
+        },
+        {
+         "w": "matter",
+         "s": 2.38,
+         "e": 2.76
+        },
+        {
+         "w": "more",
+         "s": 2.76,
+         "e": 3.13
+        },
+        {
+         "w": "than",
+         "s": 3.13,
+         "e": 3.3
+        },
+        {
+         "w": "your",
+         "s": 3.3,
+         "e": 3.45
+        },
+        {
+         "w": "plans.",
+         "s": 3.45,
+         "e": 4.2
+        },
+        {
+         "w": "Choose",
+         "s": 4.66,
+         "e": 5.07
+        },
+        {
+         "w": "them",
+         "s": 5.07,
+         "e": 5.3
+        },
+        {
+         "w": "well,",
+         "s": 5.3,
+         "e": 5.68
+        },
+        {
+         "w": "and",
+         "s": 5.68,
+         "e": 5.83
+        },
+        {
+         "w": "keep",
+         "s": 5.83,
+         "e": 6.11
+        },
+        {
+         "w": "your",
+         "s": 6.11,
+         "e": 6.21
+        },
+        {
+         "w": "word",
+         "s": 6.21,
+         "e": 6.59
+        },
+        {
+         "w": "to",
+         "s": 6.59,
+         "e": 6.7
+        },
+        {
+         "w": "them.",
+         "s": 6.7,
+         "e": 7.03
+        }
+       ]
+      },
+      {
+       "t": "A circle of loyal people is worth more than any amount of money.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "money",
+         "flat",
+         "hold",
+         null
+        ],
+        "r": [
+         "loyal people",
+         "big",
+         "hug",
+         null
+        ],
+        "kwl": "money",
+        "kwr": "loyal",
+        "lc": "grey",
+        "rc": "green",
+        "pl": [
+         {
+          "n": "Coin",
+          "x": 260,
+          "y": 700
+         }
+        ]
+       },
+       "file": "voice/09cdccf7cc.wav",
+       "dur": 4.242,
+       "start": 94.377,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.09
+        },
+        {
+         "w": "circle",
+         "s": 0.09,
+         "e": 0.6
+        },
+        {
+         "w": "of",
+         "s": 0.6,
+         "e": 0.71
+        },
+        {
+         "w": "loyal",
+         "s": 0.71,
+         "e": 1.18
+        },
+        {
+         "w": "people",
+         "s": 1.18,
+         "e": 1.73
+        },
+        {
+         "w": "is",
+         "s": 2.07,
+         "e": 2.22
+        },
+        {
+         "w": "worth",
+         "s": 2.22,
+         "e": 2.54
+        },
+        {
+         "w": "more",
+         "s": 2.54,
+         "e": 2.82
+        },
+        {
+         "w": "than",
+         "s": 2.82,
+         "e": 3.0
+        },
+        {
+         "w": "any",
+         "s": 3.0,
+         "e": 3.34
+        },
+        {
+         "w": "amount",
+         "s": 3.34,
+         "e": 3.66
+        },
+        {
+         "w": "of",
+         "s": 3.66,
+         "e": 3.75
+        },
+        {
+         "w": "money.",
+         "s": 3.75,
+         "e": 4.24
+        }
+       ]
+      }
+     ],
+     "start": 72.333,
+     "end": 100.199
+    }
+   ],
+   "start": 69.033,
+   "cardEnd": 72.333,
+   "end": 100.199
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Lesson 3",
+    "Reward ability, not birth"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "In his time, leaders were usually chosen by family and noble blood.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Noble blood",
+        "sub": "the old way",
+        "pose": "stand",
+        "face": "flat",
+        "look": "SUIT",
+        "kw": "family",
+        "p": [
+         {
+          "n": "Crown"
+         }
+        ]
+       },
+       "file": "voice/11f099f07d.wav",
+       "dur": 5.014,
+       "start": 104.499,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "his",
+         "s": 0.14,
+         "e": 0.31
+        },
+        {
+         "w": "time,",
+         "s": 0.31,
+         "e": 0.8
+        },
+        {
+         "w": "leaders",
+         "s": 1.05,
+         "e": 1.5
+        },
+        {
+         "w": "were",
+         "s": 1.5,
+         "e": 1.62
+        },
+        {
+         "w": "usually",
+         "s": 1.62,
+         "e": 2.14
+        },
+        {
+         "w": "chosen",
+         "s": 2.14,
+         "e": 2.73
+        },
+        {
+         "w": "by",
+         "s": 2.73,
+         "e": 2.89
+        },
+        {
+         "w": "family",
+         "s": 2.89,
+         "e": 3.53
+        },
+        {
+         "w": "and",
+         "s": 3.8,
+         "e": 4.02
+        },
+        {
+         "w": "noble",
+         "s": 4.02,
+         "e": 4.41
+        },
+        {
+         "w": "blood.",
+         "s": 4.41,
+         "e": 5.01
+        }
+       ]
+      },
+      {
+       "t": "Genghis promoted people based on talent and loyalty. Even former enemies could rise high if they were good.",
+       "pause": 0.4,
+       "v": {
+        "k": "climb",
+        "steps": 5,
+        "labels": [
+         "soldier",
+         "",
+         "",
+         "",
+         "general"
+        ],
+        "look": "CAP",
+        "top": "talent wins",
+        "title": "promoted by ability"
+       },
+       "file": "voice/0f26eaf8d8.wav",
+       "dur": 7.557,
+       "start": 109.913,
+       "words": [
+        {
+         "w": "Genghis",
+         "s": 0.0,
+         "e": 0.52
+        },
+        {
+         "w": "promoted",
+         "s": 0.52,
+         "e": 1.1
+        },
+        {
+         "w": "people",
+         "s": 1.1,
+         "e": 1.45
+        },
+        {
+         "w": "based",
+         "s": 1.45,
+         "e": 1.81
+        },
+        {
+         "w": "on",
+         "s": 1.81,
+         "e": 1.99
+        },
+        {
+         "w": "talent",
+         "s": 1.99,
+         "e": 2.64
+        },
+        {
+         "w": "and",
+         "s": 2.64,
+         "e": 2.79
+        },
+        {
+         "w": "loyalty.",
+         "s": 2.79,
+         "e": 3.53
+        },
+        {
+         "w": "Even",
+         "s": 4.1,
+         "e": 4.41
+        },
+        {
+         "w": "former",
+         "s": 4.41,
+         "e": 4.98
+        },
+        {
+         "w": "enemies",
+         "s": 4.98,
+         "e": 5.48
+        },
+        {
+         "w": "could",
+         "s": 5.48,
+         "e": 5.65
+        },
+        {
+         "w": "rise",
+         "s": 5.65,
+         "e": 6.16
+        },
+        {
+         "w": "high",
+         "s": 6.16,
+         "e": 6.61
+        },
+        {
+         "w": "if",
+         "s": 6.61,
+         "e": 6.79
+        },
+        {
+         "w": "they",
+         "s": 6.79,
+         "e": 6.9
+        },
+        {
+         "w": "were",
+         "s": 6.9,
+         "e": 7.01
+        },
+        {
+         "w": "good.",
+         "s": 7.01,
+         "e": 7.56
+        }
+       ]
+      },
+      {
+       "t": "One famous general, Jebe, had once shot Genghis's horse in battle. Genghis admired his skill and made him a commander.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 550,
+          "look": "SOLDIER",
+          "pose": "point",
+          "face": "calm",
+          "kw": "general"
+         },
+         {
+          "x": 1400,
+          "look": "GENGHIS",
+          "pose": "present",
+          "face": "smile",
+          "dir": -1,
+          "kw": "admired"
+         }
+        ],
+        "props": [
+         {
+          "n": "Horse",
+          "s": 0.7,
+          "kw": "horse",
+          "x": 1000,
+          "y": 860
+         }
+        ],
+        "title": "Jebe",
+        "kw": "jebe"
+       },
+       "file": "voice/088f3b4d9c.wav",
+       "dur": 8.543,
+       "start": 117.87,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.1,
+         "e": 0.564
+        },
+        {
+         "w": "famous",
+         "s": 0.564,
+         "e": 1.027
+        },
+        {
+         "w": "general,",
+         "s": 1.027,
+         "e": 1.676
+        },
+        {
+         "w": "Jebe,",
+         "s": 1.676,
+         "e": 2.139
+        },
+        {
+         "w": "had",
+         "s": 2.139,
+         "e": 2.418
+        },
+        {
+         "w": "once",
+         "s": 2.418,
+         "e": 2.881
+        },
+        {
+         "w": "shot",
+         "s": 2.881,
+         "e": 3.159
+        },
+        {
+         "w": "Genghis's",
+         "s": 3.159,
+         "e": 3.623
+        },
+        {
+         "w": "horse",
+         "s": 3.623,
+         "e": 4.086
+        },
+        {
+         "w": "in",
+         "s": 4.086,
+         "e": 4.364
+        },
+        {
+         "w": "battle.",
+         "s": 4.364,
+         "e": 4.828
+        },
+        {
+         "w": "Genghis",
+         "s": 4.828,
+         "e": 5.291
+        },
+        {
+         "w": "admired",
+         "s": 5.291,
+         "e": 5.94
+        },
+        {
+         "w": "his",
+         "s": 5.94,
+         "e": 6.218
+        },
+        {
+         "w": "skill",
+         "s": 6.218,
+         "e": 6.496
+        },
+        {
+         "w": "and",
+         "s": 6.496,
+         "e": 6.774
+        },
+        {
+         "w": "made",
+         "s": 6.774,
+         "e": 7.238
+        },
+        {
+         "w": "him",
+         "s": 7.238,
+         "e": 7.516
+        },
+        {
+         "w": "a",
+         "s": 7.516,
+         "e": 7.794
+        },
+        {
+         "w": "commander.",
+         "s": 7.794,
+         "e": 8.443
+        }
+       ]
+      },
+      {
+       "t": "Judge people by what they can do, not by where they come from. And ask to be judged the same way.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Skill over status",
+        "mark": "underline",
+        "kw": "judge"
+       },
+       "file": "voice/bd7c973788.wav",
+       "dur": 6.821,
+       "start": 126.813,
+       "words": [
+        {
+         "w": "Judge",
+         "s": 0.0,
+         "e": 0.43
+        },
+        {
+         "w": "people",
+         "s": 0.43,
+         "e": 0.81
+        },
+        {
+         "w": "by",
+         "s": 0.81,
+         "e": 1.03
+        },
+        {
+         "w": "what",
+         "s": 1.03,
+         "e": 1.27
+        },
+        {
+         "w": "they",
+         "s": 1.27,
+         "e": 1.46
+        },
+        {
+         "w": "can",
+         "s": 1.46,
+         "e": 1.71
+        },
+        {
+         "w": "do,",
+         "s": 1.71,
+         "e": 2.16
+        },
+        {
+         "w": "not",
+         "s": 2.44,
+         "e": 2.74
+        },
+        {
+         "w": "by",
+         "s": 2.74,
+         "e": 2.98
+        },
+        {
+         "w": "where",
+         "s": 2.98,
+         "e": 3.23
+        },
+        {
+         "w": "they",
+         "s": 3.23,
+         "e": 3.4
+        },
+        {
+         "w": "come",
+         "s": 3.4,
+         "e": 3.74
+        },
+        {
+         "w": "from.",
+         "s": 3.74,
+         "e": 4.09
+        },
+        {
+         "w": "And",
+         "s": 4.55,
+         "e": 4.68
+        },
+        {
+         "w": "ask",
+         "s": 4.68,
+         "e": 5.11
+        },
+        {
+         "w": "to",
+         "s": 5.11,
+         "e": 5.2
+        },
+        {
+         "w": "be",
+         "s": 5.2,
+         "e": 5.38
+        },
+        {
+         "w": "judged",
+         "s": 5.38,
+         "e": 5.89
+        },
+        {
+         "w": "the",
+         "s": 5.89,
+         "e": 5.97
+        },
+        {
+         "w": "same",
+         "s": 5.97,
+         "e": 6.4
+        },
+        {
+         "w": "way.",
+         "s": 6.4,
+         "e": 6.82
+        }
+       ]
+      },
+      {
+       "t": "If someone beats you, don't just resent them. Learn from them, or even work with them.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Learn from who beats you",
+        "pose": "think",
+        "face": "calm",
+        "look": "GENGHIS",
+        "kw": "learn"
+       },
+       "file": "voice/c76502b91c.wav",
+       "dur": 5.27,
+       "start": 134.514,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "someone",
+         "s": 0.15,
+         "e": 0.63
+        },
+        {
+         "w": "beats",
+         "s": 0.63,
+         "e": 0.98
+        },
+        {
+         "w": "you,",
+         "s": 0.98,
+         "e": 1.22
+        },
+        {
+         "w": "don't",
+         "s": 1.22,
+         "e": 1.41
+        },
+        {
+         "w": "just",
+         "s": 1.41,
+         "e": 1.68
+        },
+        {
+         "w": "resent",
+         "s": 1.68,
+         "e": 2.11
+        },
+        {
+         "w": "them.",
+         "s": 2.11,
+         "e": 2.39
+        },
+        {
+         "w": "Learn",
+         "s": 2.92,
+         "e": 3.29
+        },
+        {
+         "w": "from",
+         "s": 3.29,
+         "e": 3.55
+        },
+        {
+         "w": "them,",
+         "s": 3.55,
+         "e": 3.82
+        },
+        {
+         "w": "or",
+         "s": 3.82,
+         "e": 4.08
+        },
+        {
+         "w": "even",
+         "s": 4.08,
+         "e": 4.41
+        },
+        {
+         "w": "work",
+         "s": 4.41,
+         "e": 4.77
+        },
+        {
+         "w": "with",
+         "s": 4.77,
+         "e": 4.94
+        },
+        {
+         "w": "them.",
+         "s": 4.94,
+         "e": 5.27
+        }
+       ]
+      }
+     ],
+     "start": 103.499,
+     "end": 141.364
+    }
+   ],
+   "start": 100.199,
+   "cardEnd": 103.499,
+   "end": 141.364
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Lesson 4",
+    "Organise ruthlessly"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "He split his army into simple units of ten, a hundred, a thousand, and ten thousand.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Units",
+        "items": [
+         "10",
+         "100",
+         "1,000",
+         "10,000"
+        ],
+        "mark": "num",
+        "look": "GENGHIS",
+        "kws": [
+         "ten",
+         "hundred",
+         "thousand",
+         "thousand"
+        ]
+       },
+       "file": "voice/c3eac7eca4.wav",
+       "dur": 6.156,
+       "start": 145.664,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "split",
+         "s": 0.15,
+         "e": 0.46
+        },
+        {
+         "w": "his",
+         "s": 0.46,
+         "e": 0.62
+        },
+        {
+         "w": "army",
+         "s": 0.62,
+         "e": 1.08
+        },
+        {
+         "w": "into",
+         "s": 1.08,
+         "e": 1.3
+        },
+        {
+         "w": "simple",
+         "s": 1.3,
+         "e": 1.73
+        },
+        {
+         "w": "units",
+         "s": 1.73,
+         "e": 2.08
+        },
+        {
+         "w": "of",
+         "s": 2.08,
+         "e": 2.2
+        },
+        {
+         "w": "ten,",
+         "s": 2.2,
+         "e": 2.74
+        },
+        {
+         "w": "a",
+         "s": 3.16,
+         "e": 3.21
+        },
+        {
+         "w": "hundred,",
+         "s": 3.21,
+         "e": 3.86
+        },
+        {
+         "w": "a",
+         "s": 4.19,
+         "e": 4.24
+        },
+        {
+         "w": "thousand,",
+         "s": 4.24,
+         "e": 4.97
+        },
+        {
+         "w": "and",
+         "s": 4.97,
+         "e": 5.13
+        },
+        {
+         "w": "ten",
+         "s": 5.13,
+         "e": 5.37
+        },
+        {
+         "w": "thousand.",
+         "s": 5.37,
+         "e": 6.16
+        }
+       ]
+      },
+      {
+       "t": "Old tribal loyalties were mixed up, so soldiers became loyal to the whole army instead of just their clan.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 8,
+        "pose": "stand",
+        "face": "calm",
+        "title": "one army, not many clans",
+        "kw": "loyal"
+       },
+       "file": "voice/08f11b81f6.wav",
+       "dur": 7.539,
+       "start": 152.22,
+       "words": [
+        {
+         "w": "Old",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "tribal",
+         "s": 0.34,
+         "e": 0.77
+        },
+        {
+         "w": "loyalties",
+         "s": 0.77,
+         "e": 1.51
+        },
+        {
+         "w": "were",
+         "s": 1.51,
+         "e": 1.61
+        },
+        {
+         "w": "mixed",
+         "s": 1.61,
+         "e": 1.96
+        },
+        {
+         "w": "up,",
+         "s": 1.96,
+         "e": 2.29
+        },
+        {
+         "w": "so",
+         "s": 2.72,
+         "e": 2.9
+        },
+        {
+         "w": "soldiers",
+         "s": 2.9,
+         "e": 3.58
+        },
+        {
+         "w": "became",
+         "s": 3.58,
+         "e": 4.02
+        },
+        {
+         "w": "loyal",
+         "s": 4.02,
+         "e": 4.52
+        },
+        {
+         "w": "to",
+         "s": 4.52,
+         "e": 4.63
+        },
+        {
+         "w": "the",
+         "s": 4.63,
+         "e": 4.72
+        },
+        {
+         "w": "whole",
+         "s": 4.72,
+         "e": 5.14
+        },
+        {
+         "w": "army",
+         "s": 5.14,
+         "e": 5.65
+        },
+        {
+         "w": "instead",
+         "s": 5.89,
+         "e": 6.3
+        },
+        {
+         "w": "of",
+         "s": 6.3,
+         "e": 6.41
+        },
+        {
+         "w": "just",
+         "s": 6.41,
+         "e": 6.75
+        },
+        {
+         "w": "their",
+         "s": 6.75,
+         "e": 6.91
+        },
+        {
+         "w": "clan.",
+         "s": 6.91,
+         "e": 7.54
+        }
+       ]
+      },
+      {
+       "t": "Clear structure beats raw talent. Organise your day, your money and your goals as if your success depends on it. Because it does.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Organise",
+        "items": [
+         "your day",
+         "your money",
+         "your goals"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "day",
+         "money",
+         "goals"
+        ]
+       },
+       "file": "voice/ac0ed2832d.wav",
+       "dur": 9.159,
+       "start": 160.159,
+       "words": [
+        {
+         "w": "Clear",
+         "s": 0.1,
+         "e": 0.395
+        },
+        {
+         "w": "structure",
+         "s": 0.395,
+         "e": 1.085
+        },
+        {
+         "w": "beats",
+         "s": 1.085,
+         "e": 1.38
+        },
+        {
+         "w": "raw",
+         "s": 1.38,
+         "e": 1.675
+        },
+        {
+         "w": "talent.",
+         "s": 1.675,
+         "e": 2.167
+        },
+        {
+         "w": "Organise",
+         "s": 2.167,
+         "e": 3.054
+        },
+        {
+         "w": "your",
+         "s": 3.054,
+         "e": 3.349
+        },
+        {
+         "w": "day,",
+         "s": 3.349,
+         "e": 3.644
+        },
+        {
+         "w": "your",
+         "s": 3.644,
+         "e": 3.94
+        },
+        {
+         "w": "money",
+         "s": 3.94,
+         "e": 4.432
+        },
+        {
+         "w": "and",
+         "s": 4.432,
+         "e": 4.727
+        },
+        {
+         "w": "your",
+         "s": 4.727,
+         "e": 5.023
+        },
+        {
+         "w": "goals",
+         "s": 5.023,
+         "e": 5.318
+        },
+        {
+         "w": "as",
+         "s": 5.318,
+         "e": 5.613
+        },
+        {
+         "w": "if",
+         "s": 5.613,
+         "e": 5.909
+        },
+        {
+         "w": "your",
+         "s": 5.909,
+         "e": 6.204
+        },
+        {
+         "w": "success",
+         "s": 6.204,
+         "e": 6.696
+        },
+        {
+         "w": "depends",
+         "s": 6.696,
+         "e": 7.188
+        },
+        {
+         "w": "on",
+         "s": 7.188,
+         "e": 7.484
+        },
+        {
+         "w": "it.",
+         "s": 7.484,
+         "e": 7.779
+        },
+        {
+         "w": "Because",
+         "s": 7.779,
+         "e": 8.468
+        },
+        {
+         "w": "it",
+         "s": 8.468,
+         "e": 8.764
+        },
+        {
+         "w": "does.",
+         "s": 8.764,
+         "e": 9.059
+        }
+       ]
+      },
+      {
+       "t": "Chaos loses to systems. Every time.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Systems beat chaos",
+        "mark": "underline",
+        "kw": "systems",
+        "look": "GENGHIS"
+       },
+       "file": "voice/d02e139520.wav",
+       "dur": 3.057,
+       "start": 170.198,
+       "words": [
+        {
+         "w": "Chaos",
+         "s": 0.0,
+         "e": 0.53
+        },
+        {
+         "w": "loses",
+         "s": 0.53,
+         "e": 0.95
+        },
+        {
+         "w": "to",
+         "s": 0.95,
+         "e": 1.06
+        },
+        {
+         "w": "systems.",
+         "s": 1.06,
+         "e": 1.76
+        },
+        {
+         "w": "Every",
+         "s": 2.07,
+         "e": 2.35
+        },
+        {
+         "w": "time.",
+         "s": 2.35,
+         "e": 3.06
+        }
+       ]
+      }
+     ],
+     "start": 144.664,
+     "end": 174.835
+    }
+   ],
+   "start": 141.364,
+   "cardEnd": 144.664,
+   "end": 174.835
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Lesson 5",
+    "Communication is power"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Genghis's empire was huge. So the Mongols built a relay system of stations, with fresh horses and riders.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "station",
+        "to": "station",
+        "look": "SOLDIER",
+        "title": "the Yam relay system"
+       },
+       "file": "voice/408fec829c.wav",
+       "dur": 8.363,
+       "start": 179.135,
+       "words": [
+        {
+         "w": "Genghis's",
+         "s": 0.1,
+         "e": 0.652
+        },
+        {
+         "w": "empire",
+         "s": 0.652,
+         "e": 1.424
+        },
+        {
+         "w": "was",
+         "s": 1.424,
+         "e": 1.755
+        },
+        {
+         "w": "huge.",
+         "s": 1.755,
+         "e": 2.306
+        },
+        {
+         "w": "So",
+         "s": 2.306,
+         "e": 2.637
+        },
+        {
+         "w": "the",
+         "s": 2.637,
+         "e": 2.968
+        },
+        {
+         "w": "Mongols",
+         "s": 2.968,
+         "e": 3.52
+        },
+        {
+         "w": "built",
+         "s": 3.52,
+         "e": 3.851
+        },
+        {
+         "w": "a",
+         "s": 3.851,
+         "e": 4.181
+        },
+        {
+         "w": "relay",
+         "s": 4.181,
+         "e": 4.733
+        },
+        {
+         "w": "system",
+         "s": 4.733,
+         "e": 5.285
+        },
+        {
+         "w": "of",
+         "s": 5.285,
+         "e": 5.616
+        },
+        {
+         "w": "stations,",
+         "s": 5.616,
+         "e": 6.167
+        },
+        {
+         "w": "with",
+         "s": 6.167,
+         "e": 6.498
+        },
+        {
+         "w": "fresh",
+         "s": 6.498,
+         "e": 6.829
+        },
+        {
+         "w": "horses",
+         "s": 6.829,
+         "e": 7.381
+        },
+        {
+         "w": "and",
+         "s": 7.381,
+         "e": 7.711
+        },
+        {
+         "w": "riders.",
+         "s": 7.711,
+         "e": 8.263
+        }
+       ]
+      },
+      {
+       "t": "Messages could cross vast distances remarkably fast for the time.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": -100,
+          "look": "SOLDIER",
+          "run": 9,
+          "kw": 0
+         }
+        ],
+        "props": [
+         {
+          "n": "Horse",
+          "s": 0.8,
+          "x": 1500,
+          "y": 860
+         }
+        ],
+        "title": "fast messages across vast lands",
+        "kw": "messages"
+       },
+       "file": "voice/018d46c946.wav",
+       "dur": 4.952,
+       "start": 187.898,
+       "words": [
+        {
+         "w": "Messages",
+         "s": 0.0,
+         "e": 0.72
+        },
+        {
+         "w": "could",
+         "s": 0.72,
+         "e": 0.9
+        },
+        {
+         "w": "cross",
+         "s": 0.9,
+         "e": 1.37
+        },
+        {
+         "w": "vast",
+         "s": 1.53,
+         "e": 1.96
+        },
+        {
+         "w": "distances",
+         "s": 1.96,
+         "e": 2.75
+        },
+        {
+         "w": "remarkably",
+         "s": 3.07,
+         "e": 3.66
+        },
+        {
+         "w": "fast",
+         "s": 3.66,
+         "e": 4.14
+        },
+        {
+         "w": "for",
+         "s": 4.14,
+         "e": 4.28
+        },
+        {
+         "w": "the",
+         "s": 4.28,
+         "e": 4.38
+        },
+        {
+         "w": "time.",
+         "s": 4.38,
+         "e": 4.95
+        }
+       ]
+      },
+      {
+       "t": "Information was his advantage. In your life, the person who communicates clearly and quickly usually wins.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "vague and slow",
+         "worry",
+         "shrug",
+         null
+        ],
+        "r": [
+         "clear and quick",
+         "smile",
+         "point",
+         null
+        ],
+        "kwl": "information",
+        "kwr": "communicates"
+       },
+       "file": "voice/c7944a834e.wav",
+       "dur": 7.822,
+       "start": 193.25,
+       "words": [
+        {
+         "w": "Information",
+         "s": 0.0,
+         "e": 0.82
+        },
+        {
+         "w": "was",
+         "s": 0.82,
+         "e": 1.05
+        },
+        {
+         "w": "his",
+         "s": 1.05,
+         "e": 1.24
+        },
+        {
+         "w": "advantage.",
+         "s": 1.24,
+         "e": 2.1
+        },
+        {
+         "w": "In",
+         "s": 2.6,
+         "e": 2.74
+        },
+        {
+         "w": "your",
+         "s": 2.74,
+         "e": 2.9
+        },
+        {
+         "w": "life,",
+         "s": 2.9,
+         "e": 3.44
+        },
+        {
+         "w": "the",
+         "s": 3.69,
+         "e": 3.8
+        },
+        {
+         "w": "person",
+         "s": 3.8,
+         "e": 4.27
+        },
+        {
+         "w": "who",
+         "s": 4.27,
+         "e": 4.41
+        },
+        {
+         "w": "communicates",
+         "s": 4.41,
+         "e": 5.13
+        },
+        {
+         "w": "clearly",
+         "s": 5.13,
+         "e": 5.76
+        },
+        {
+         "w": "and",
+         "s": 5.76,
+         "e": 5.95
+        },
+        {
+         "w": "quickly",
+         "s": 5.95,
+         "e": 6.45
+        },
+        {
+         "w": "usually",
+         "s": 6.45,
+         "e": 7.07
+        },
+        {
+         "w": "wins.",
+         "s": 7.07,
+         "e": 7.82
+        }
+       ]
+      },
+      {
+       "t": "Answer messages. Say what you mean. Ask when you don't understand. It's a quiet superpower.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Quiet superpower",
+        "items": [
+         "answer messages",
+         "say what you mean",
+         "ask questions"
+        ],
+        "mark": "check",
+        "kws": [
+         "answer",
+         "mean",
+         "ask"
+        ]
+       },
+       "file": "voice/87dec2544c.wav",
+       "dur": 6.328,
+       "start": 201.952,
+       "words": [
+        {
+         "w": "Answer",
+         "s": 0.0,
+         "e": 0.42
+        },
+        {
+         "w": "messages.",
+         "s": 0.42,
+         "e": 1.2
+        },
+        {
+         "w": "Say",
+         "s": 1.43,
+         "e": 1.64
+        },
+        {
+         "w": "what",
+         "s": 1.64,
+         "e": 1.89
+        },
+        {
+         "w": "you",
+         "s": 1.89,
+         "e": 2.03
+        },
+        {
+         "w": "mean.",
+         "s": 2.03,
+         "e": 2.52
+        },
+        {
+         "w": "Ask",
+         "s": 2.98,
+         "e": 3.37
+        },
+        {
+         "w": "when",
+         "s": 3.37,
+         "e": 3.49
+        },
+        {
+         "w": "you",
+         "s": 3.49,
+         "e": 3.6
+        },
+        {
+         "w": "don't",
+         "s": 3.6,
+         "e": 3.77
+        },
+        {
+         "w": "understand.",
+         "s": 3.77,
+         "e": 4.63
+        },
+        {
+         "w": "It's",
+         "s": 4.63,
+         "e": 4.77
+        },
+        {
+         "w": "a",
+         "s": 4.77,
+         "e": 4.82
+        },
+        {
+         "w": "quiet",
+         "s": 4.82,
+         "e": 5.39
+        },
+        {
+         "w": "superpower.",
+         "s": 5.39,
+         "e": 6.33
+        }
+       ]
+      }
+     ],
+     "start": 178.135,
+     "end": 209.86
+    }
+   ],
+   "start": 174.835,
+   "cardEnd": 178.135,
+   "end": 209.86
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Lesson 6",
+    "Learn from everyone"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "The Mongols were masters on horseback, but they knew nothing about attacking walled cities.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "look": "GENGHIS",
+          "pose": "think",
+          "face": "worry"
+         }
+        ],
+        "props": [
+         {
+          "n": "Wall",
+          "w": 700,
+          "rows": 6,
+          "kw": "walled",
+          "x": 1050,
+          "y": 860
+         }
+        ],
+        "title": "walled cities?",
+        "tx": 1400,
+        "ty": 220,
+        "kw": "walled"
+       },
+       "file": "voice/711ed1ea27.wav",
+       "dur": 5.867,
+       "start": 214.16,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "Mongols",
+         "s": 0.1,
+         "e": 0.86
+        },
+        {
+         "w": "were",
+         "s": 0.86,
+         "e": 0.97
+        },
+        {
+         "w": "masters",
+         "s": 0.97,
+         "e": 1.68
+        },
+        {
+         "w": "on",
+         "s": 1.68,
+         "e": 1.83
+        },
+        {
+         "w": "horseback,",
+         "s": 1.83,
+         "e": 2.58
+        },
+        {
+         "w": "but",
+         "s": 2.98,
+         "e": 3.13
+        },
+        {
+         "w": "they",
+         "s": 3.13,
+         "e": 3.27
+        },
+        {
+         "w": "knew",
+         "s": 3.27,
+         "e": 3.46
+        },
+        {
+         "w": "nothing",
+         "s": 3.46,
+         "e": 3.92
+        },
+        {
+         "w": "about",
+         "s": 3.92,
+         "e": 4.19
+        },
+        {
+         "w": "attacking",
+         "s": 4.19,
+         "e": 4.86
+        },
+        {
+         "w": "walled",
+         "s": 4.86,
+         "e": 5.2
+        },
+        {
+         "w": "cities.",
+         "s": 5.2,
+         "e": 5.87
+        }
+       ]
+      },
+      {
+       "t": "So they learned from captured engineers, and borrowed siege tactics from the peoples they encountered.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "look": "GENGHIS",
+          "pose": "present",
+          "face": "smile"
+         },
+         {
+          "x": 800,
+          "look": "OLD",
+          "pose": "write",
+          "face": "calm",
+          "dir": -1
+         }
+        ],
+        "props": [
+         {
+          "n": "MapTable",
+          "s": 0.8,
+          "kw": "tactics",
+          "x": 1350,
+          "y": 860
+         }
+        ],
+        "title": "learn from anyone",
+        "kw": "learned"
+       },
+       "file": "voice/9b10ccfa7b.wav",
+       "dur": 6.329,
+       "start": 220.427,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "they",
+         "s": 0.21,
+         "e": 0.37
+        },
+        {
+         "w": "learned",
+         "s": 0.37,
+         "e": 0.8
+        },
+        {
+         "w": "from",
+         "s": 0.8,
+         "e": 1.02
+        },
+        {
+         "w": "captured",
+         "s": 1.02,
+         "e": 1.55
+        },
+        {
+         "w": "engineers,",
+         "s": 1.55,
+         "e": 2.3
+        },
+        {
+         "w": "and",
+         "s": 2.72,
+         "e": 2.9
+        },
+        {
+         "w": "borrowed",
+         "s": 2.9,
+         "e": 3.41
+        },
+        {
+         "w": "siege",
+         "s": 3.41,
+         "e": 3.9
+        },
+        {
+         "w": "tactics",
+         "s": 3.9,
+         "e": 4.46
+        },
+        {
+         "w": "from",
+         "s": 4.46,
+         "e": 4.65
+        },
+        {
+         "w": "the",
+         "s": 4.65,
+         "e": 4.72
+        },
+        {
+         "w": "peoples",
+         "s": 4.72,
+         "e": 5.25
+        },
+        {
+         "w": "they",
+         "s": 5.25,
+         "e": 5.43
+        },
+        {
+         "w": "encountered.",
+         "s": 5.43,
+         "e": 6.33
+        }
+       ]
+      },
+      {
+       "t": "They also allowed many religions to be practised across the empire, which helped keep the peace within it.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Many beliefs allowed",
+        "sub": "tolerance kept the peace",
+        "pose": "relaxed",
+        "face": "calm",
+        "look": "GENGHIS",
+        "kw": "religions",
+        "p": [
+         {
+          "n": "Temple",
+          "s": 0.6
+         }
+        ]
+       },
+       "file": "voice/74066dffee.wav",
+       "dur": 6.57,
+       "start": 227.156,
+       "words": [
+        {
+         "w": "They",
+         "s": 0.1,
+         "e": 0.333
+        },
+        {
+         "w": "also",
+         "s": 0.333,
+         "e": 0.721
+        },
+        {
+         "w": "allowed",
+         "s": 0.721,
+         "e": 1.265
+        },
+        {
+         "w": "many",
+         "s": 1.265,
+         "e": 1.654
+        },
+        {
+         "w": "religions",
+         "s": 1.654,
+         "e": 2.197
+        },
+        {
+         "w": "to",
+         "s": 2.197,
+         "e": 2.43
+        },
+        {
+         "w": "be",
+         "s": 2.43,
+         "e": 2.664
+        },
+        {
+         "w": "practised",
+         "s": 2.664,
+         "e": 3.207
+        },
+        {
+         "w": "across",
+         "s": 3.207,
+         "e": 3.596
+        },
+        {
+         "w": "the",
+         "s": 3.596,
+         "e": 3.829
+        },
+        {
+         "w": "empire,",
+         "s": 3.829,
+         "e": 4.373
+        },
+        {
+         "w": "which",
+         "s": 4.373,
+         "e": 4.606
+        },
+        {
+         "w": "helped",
+         "s": 4.606,
+         "e": 4.994
+        },
+        {
+         "w": "keep",
+         "s": 4.994,
+         "e": 5.227
+        },
+        {
+         "w": "the",
+         "s": 5.227,
+         "e": 5.46
+        },
+        {
+         "w": "peace",
+         "s": 5.46,
+         "e": 5.849
+        },
+        {
+         "w": "within",
+         "s": 5.849,
+         "e": 6.237
+        },
+        {
+         "w": "it.",
+         "s": 6.237,
+         "e": 6.47
+        }
+       ]
+      },
+      {
+       "t": "Your ego says you already know. Growth says, who can teach me something today?",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "I already know",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "who can teach me?",
+         "smile",
+         "think",
+         null
+        ],
+        "kwl": "ego",
+        "kwr": "teach"
+       },
+       "file": "voice/7b863f2ab0.wav",
+       "dur": 5.279,
+       "start": 234.126,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "ego",
+         "s": 0.21,
+         "e": 0.61
+        },
+        {
+         "w": "says",
+         "s": 0.61,
+         "e": 0.93
+        },
+        {
+         "w": "you",
+         "s": 0.93,
+         "e": 1.09
+        },
+        {
+         "w": "already",
+         "s": 1.09,
+         "e": 1.43
+        },
+        {
+         "w": "know.",
+         "s": 1.43,
+         "e": 1.92
+        },
+        {
+         "w": "Growth",
+         "s": 2.37,
+         "e": 2.73
+        },
+        {
+         "w": "says,",
+         "s": 2.73,
+         "e": 3.27
+        },
+        {
+         "w": "who",
+         "s": 3.45,
+         "e": 3.58
+        },
+        {
+         "w": "can",
+         "s": 3.58,
+         "e": 3.77
+        },
+        {
+         "w": "teach",
+         "s": 3.77,
+         "e": 4.11
+        },
+        {
+         "w": "me",
+         "s": 4.11,
+         "e": 4.24
+        },
+        {
+         "w": "something",
+         "s": 4.24,
+         "e": 4.68
+        },
+        {
+         "w": "today?",
+         "s": 4.68,
+         "e": 5.28
+        }
+       ]
+      },
+      {
+       "t": "The smartest people in any room are usually the ones still asking questions.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Keep asking questions",
+        "pose": "think",
+        "face": "calm",
+        "kw": "questions",
+        "look": "GENGHIS"
+       },
+       "file": "voice/673c663b31.wav",
+       "dur": 5.12,
+       "start": 240.285,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "smartest",
+         "s": 0.11,
+         "e": 0.74
+        },
+        {
+         "w": "people",
+         "s": 0.74,
+         "e": 1.12
+        },
+        {
+         "w": "in",
+         "s": 1.12,
+         "e": 1.25
+        },
+        {
+         "w": "any",
+         "s": 1.25,
+         "e": 1.46
+        },
+        {
+         "w": "room",
+         "s": 1.46,
+         "e": 1.85
+        },
+        {
+         "w": "are",
+         "s": 2.24,
+         "e": 2.39
+        },
+        {
+         "w": "usually",
+         "s": 2.39,
+         "e": 3.03
+        },
+        {
+         "w": "the",
+         "s": 3.03,
+         "e": 3.11
+        },
+        {
+         "w": "ones",
+         "s": 3.11,
+         "e": 3.4
+        },
+        {
+         "w": "still",
+         "s": 3.4,
+         "e": 3.79
+        },
+        {
+         "w": "asking",
+         "s": 3.79,
+         "e": 4.27
+        },
+        {
+         "w": "questions.",
+         "s": 4.27,
+         "e": 5.12
+        }
+       ]
+      }
+     ],
+     "start": 213.16,
+     "end": 246.985
+    }
+   ],
+   "start": 209.86,
+   "cardEnd": 213.16,
+   "end": 246.985
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Lesson 7",
+    "Power without mercy leaves ruins"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Here's the warning. When a shah's governor executed Mongol merchants and envoys, Genghis answered with total destruction.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "look": "GENGHIS",
+          "pose": "point",
+          "face": "angry"
+         }
+        ],
+        "props": [
+         {
+          "n": "Ruins",
+          "s": 1.2,
+          "kw": "destruction",
+          "x": 1300,
+          "y": 860
+         },
+         {
+          "n": "Flame",
+          "kw": "destruction",
+          "x": 1600,
+          "y": 860
+         }
+        ],
+        "title": "total destruction",
+        "tx": 1250,
+        "kw": "destruction"
+       },
+       "file": "voice/b027bf7748.wav",
+       "dur": 8.68,
+       "start": 251.285,
+       "words": [
+        {
+         "w": "Here's",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "the",
+         "s": 0.39,
+         "e": 0.46
+        },
+        {
+         "w": "warning.",
+         "s": 0.46,
+         "e": 1.14
+        },
+        {
+         "w": "When",
+         "s": 1.69,
+         "e": 1.81
+        },
+        {
+         "w": "a",
+         "s": 1.81,
+         "e": 1.85
+        },
+        {
+         "w": "shah's",
+         "s": 1.85,
+         "e": 2.4
+        },
+        {
+         "w": "governor",
+         "s": 2.4,
+         "e": 2.95
+        },
+        {
+         "w": "executed",
+         "s": 2.95,
+         "e": 3.6
+        },
+        {
+         "w": "Mongol",
+         "s": 3.6,
+         "e": 4.25
+        },
+        {
+         "w": "merchants",
+         "s": 4.25,
+         "e": 4.85
+        },
+        {
+         "w": "and",
+         "s": 4.85,
+         "e": 4.98
+        },
+        {
+         "w": "envoys,",
+         "s": 4.98,
+         "e": 5.75
+        },
+        {
+         "w": "Genghis",
+         "s": 6.13,
+         "e": 6.7
+        },
+        {
+         "w": "answered",
+         "s": 6.7,
+         "e": 7.31
+        },
+        {
+         "w": "with",
+         "s": 7.31,
+         "e": 7.46
+        },
+        {
+         "w": "total",
+         "s": 7.46,
+         "e": 7.9
+        },
+        {
+         "w": "destruction.",
+         "s": 7.9,
+         "e": 8.68
+        }
+       ]
+      },
+      {
+       "t": "Whole cities were wiped out. Historians estimate the Mongol conquests caused millions of deaths.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Millions of deaths",
+        "sub": "a brutal cost",
+        "pose": "sad",
+        "face": "sad",
+        "color": "red",
+        "kw": "millions",
+        "p": [
+         {
+          "n": "Candle"
+         }
+        ]
+       },
+       "file": "voice/775def56f2.wav",
+       "dur": 6.828,
+       "start": 260.365,
+       "words": [
+        {
+         "w": "Whole",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "cities",
+         "s": 0.29,
+         "e": 0.85
+        },
+        {
+         "w": "were",
+         "s": 0.85,
+         "e": 0.95
+        },
+        {
+         "w": "wiped",
+         "s": 0.95,
+         "e": 1.35
+        },
+        {
+         "w": "out.",
+         "s": 1.35,
+         "e": 1.65
+        },
+        {
+         "w": "Historians",
+         "s": 2.19,
+         "e": 3.03
+        },
+        {
+         "w": "estimate",
+         "s": 3.03,
+         "e": 3.5
+        },
+        {
+         "w": "the",
+         "s": 3.5,
+         "e": 3.6
+        },
+        {
+         "w": "Mongol",
+         "s": 3.6,
+         "e": 4.24
+        },
+        {
+         "w": "conquests",
+         "s": 4.24,
+         "e": 4.99
+        },
+        {
+         "w": "caused",
+         "s": 4.99,
+         "e": 5.44
+        },
+        {
+         "w": "millions",
+         "s": 5.44,
+         "e": 6.07
+        },
+        {
+         "w": "of",
+         "s": 6.07,
+         "e": 6.19
+        },
+        {
+         "w": "deaths.",
+         "s": 6.19,
+         "e": 6.83
+        }
+       ]
+      },
+      {
+       "t": "Grit and organisation can build an empire. Without mercy, they also leave ruins behind.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "grit: builds",
+         "calm",
+         "carry",
+         null
+        ],
+        "r": [
+         "no mercy: ruins",
+         "angry",
+         "point",
+         "GENGHIS"
+        ],
+        "kwl": "grit",
+        "kwr": "mercy",
+        "lc": "green",
+        "rc": "red"
+       },
+       "file": "voice/a06f661f8b.wav",
+       "dur": 6.976,
+       "start": 267.593,
+       "words": [
+        {
+         "w": "Grit",
+         "s": 0.0,
+         "e": 0.46
+        },
+        {
+         "w": "and",
+         "s": 0.46,
+         "e": 0.62
+        },
+        {
+         "w": "organisation",
+         "s": 0.62,
+         "e": 1.52
+        },
+        {
+         "w": "can",
+         "s": 1.52,
+         "e": 1.77
+        },
+        {
+         "w": "build",
+         "s": 1.77,
+         "e": 2.06
+        },
+        {
+         "w": "an",
+         "s": 2.06,
+         "e": 2.15
+        },
+        {
+         "w": "empire.",
+         "s": 2.15,
+         "e": 2.89
+        },
+        {
+         "w": "Without",
+         "s": 3.43,
+         "e": 3.77
+        },
+        {
+         "w": "mercy,",
+         "s": 3.77,
+         "e": 4.37
+        },
+        {
+         "w": "they",
+         "s": 4.7,
+         "e": 4.87
+        },
+        {
+         "w": "also",
+         "s": 4.87,
+         "e": 5.33
+        },
+        {
+         "w": "leave",
+         "s": 5.33,
+         "e": 5.72
+        },
+        {
+         "w": "ruins",
+         "s": 5.72,
+         "e": 6.21
+        },
+        {
+         "w": "behind.",
+         "s": 6.21,
+         "e": 6.98
+        }
+       ]
+      }
+     ],
+     "start": 250.285,
+     "end": 276.149
+    }
+   ],
+   "start": 246.985,
+   "cardEnd": 250.285,
+   "end": 276.149
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Genghis Khan died in twelve twenty seven. His empire kept growing after him.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "1227",
+        "sub": "his empire kept growing",
+        "look": "GENGHIS",
+        "pose": "stand",
+        "face": "calm",
+        "kw": "died"
+       },
+       "file": "voice/2e2eb8e623.wav",
+       "dur": 5.558,
+       "start": 277.149,
+       "words": [
+        {
+         "w": "Genghis",
+         "s": 0.0,
+         "e": 0.5
+        },
+        {
+         "w": "Khan",
+         "s": 0.5,
+         "e": 0.95
+        },
+        {
+         "w": "died",
+         "s": 0.95,
+         "e": 1.43
+        },
+        {
+         "w": "in",
+         "s": 1.43,
+         "e": 1.57
+        },
+        {
+         "w": "twelve",
+         "s": 1.57,
+         "e": 1.91
+        },
+        {
+         "w": "twenty",
+         "s": 1.91,
+         "e": 2.21
+        },
+        {
+         "w": "seven.",
+         "s": 2.21,
+         "e": 2.74
+        },
+        {
+         "w": "His",
+         "s": 3.26,
+         "e": 3.47
+        },
+        {
+         "w": "empire",
+         "s": 3.47,
+         "e": 4.06
+        },
+        {
+         "w": "kept",
+         "s": 4.06,
+         "e": 4.39
+        },
+        {
+         "w": "growing",
+         "s": 4.39,
+         "e": 4.85
+        },
+        {
+         "w": "after",
+         "s": 4.85,
+         "e": 5.25
+        },
+        {
+         "w": "him.",
+         "s": 5.25,
+         "e": 5.56
+        }
+       ]
+      },
+      {
+       "t": "From a hunted boy with nothing, to the ruler of a vast land. The grit is worth learning from.",
+       "pause": 0.4,
+       "v": {
+        "k": "climb",
+        "steps": 6,
+        "labels": [
+         "outcast",
+         "prisoner",
+         "ally",
+         "leader",
+         "Khan",
+         ""
+        ],
+        "look": "GENGHIS",
+        "top": "Khan",
+        "title": "from nothing"
+       },
+       "file": "voice/ff1c2dc8fd.wav",
+       "dur": 6.683,
+       "start": 283.107,
+       "words": [
+        {
+         "w": "From",
+         "s": 0.0,
+         "e": 0.23
+        },
+        {
+         "w": "a",
+         "s": 0.23,
+         "e": 0.26
+        },
+        {
+         "w": "hunted",
+         "s": 0.26,
+         "e": 0.73
+        },
+        {
+         "w": "boy",
+         "s": 0.73,
+         "e": 1.09
+        },
+        {
+         "w": "with",
+         "s": 1.09,
+         "e": 1.3
+        },
+        {
+         "w": "nothing,",
+         "s": 1.3,
+         "e": 1.82
+        },
+        {
+         "w": "to",
+         "s": 2.09,
+         "e": 2.22
+        },
+        {
+         "w": "the",
+         "s": 2.22,
+         "e": 2.32
+        },
+        {
+         "w": "ruler",
+         "s": 2.32,
+         "e": 2.9
+        },
+        {
+         "w": "of",
+         "s": 2.9,
+         "e": 3.0
+        },
+        {
+         "w": "a",
+         "s": 3.0,
+         "e": 3.05
+        },
+        {
+         "w": "vast",
+         "s": 3.05,
+         "e": 3.56
+        },
+        {
+         "w": "land.",
+         "s": 3.56,
+         "e": 4.14
+        },
+        {
+         "w": "The",
+         "s": 4.7,
+         "e": 4.78
+        },
+        {
+         "w": "grit",
+         "s": 4.78,
+         "e": 5.26
+        },
+        {
+         "w": "is",
+         "s": 5.26,
+         "e": 5.43
+        },
+        {
+         "w": "worth",
+         "s": 5.43,
+         "e": 5.79
+        },
+        {
+         "w": "learning",
+         "s": 5.79,
+         "e": 6.29
+        },
+        {
+         "w": "from.",
+         "s": 6.29,
+         "e": 6.68
+        }
+       ]
+      },
+      {
+       "t": "Take his discipline, his loyalty and his hunger to learn. Leave the cruelty in the past where it belongs.",
+       "pause": 1.12,
+       "v": {
+        "k": "list",
+        "title": "Take",
+        "items": [
+         "discipline",
+         "loyalty",
+         "hunger to learn"
+        ],
+        "mark": "check",
+        "kws": [
+         "discipline",
+         "loyalty",
+         "learn"
+        ],
+        "texts": [
+         {
+          "t": "leave: the cruelty",
+          "x": 1500,
+          "y": 960,
+          "size": 50,
+          "color": "red",
+          "kw": "cruelty"
+         }
+        ]
+       },
+       "file": "voice/4f17d01478.wav",
+       "dur": 7.147,
+       "start": 290.19,
+       "words": [
+        {
+         "w": "Take",
+         "s": 0.0,
+         "e": 0.27
+        },
+        {
+         "w": "his",
+         "s": 0.27,
+         "e": 0.44
+        },
+        {
+         "w": "discipline,",
+         "s": 0.44,
+         "e": 1.11
+        },
+        {
+         "w": "his",
+         "s": 1.39,
+         "e": 1.58
+        },
+        {
+         "w": "loyalty",
+         "s": 1.58,
+         "e": 2.34
+        },
+        {
+         "w": "and",
+         "s": 2.34,
+         "e": 2.49
+        },
+        {
+         "w": "his",
+         "s": 2.49,
+         "e": 2.62
+        },
+        {
+         "w": "hunger",
+         "s": 2.62,
+         "e": 3.04
+        },
+        {
+         "w": "to",
+         "s": 3.04,
+         "e": 3.15
+        },
+        {
+         "w": "learn.",
+         "s": 3.15,
+         "e": 3.73
+        },
+        {
+         "w": "Leave",
+         "s": 4.27,
+         "e": 4.65
+        },
+        {
+         "w": "the",
+         "s": 4.65,
+         "e": 4.73
+        },
+        {
+         "w": "cruelty",
+         "s": 4.73,
+         "e": 5.4
+        },
+        {
+         "w": "in",
+         "s": 5.4,
+         "e": 5.5
+        },
+        {
+         "w": "the",
+         "s": 5.5,
+         "e": 5.57
+        },
+        {
+         "w": "past",
+         "s": 5.57,
+         "e": 6.09
+        },
+        {
+         "w": "where",
+         "s": 6.09,
+         "e": 6.24
+        },
+        {
+         "w": "it",
+         "s": 6.24,
+         "e": 6.32
+        },
+        {
+         "w": "belongs.",
+         "s": 6.32,
+         "e": 7.15
+        }
+       ]
+      }
+     ],
+     "start": 276.149,
+     "end": 299.157
+    }
+   ],
+   "start": 276.149,
+   "end": 299.157
+  }
+ ],
+ "outroStart": 299.157,
+ "total": 306.657
+}

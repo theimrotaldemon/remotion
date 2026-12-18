@@ -1,0 +1,4415 @@
+{
+ "slug": "the-1-percent-rule",
+ "title": "The 1% Rule: How Tiny Changes Transform Your Life",
+ "mood": "major",
+ "outro": [
+  "You don't need a new life. You need a better day.",
+  "Then repeat it. One percent at a time.",
+  "Subscribe for your next wake up call."
+ ],
+ "thumb": {
+  "top": "Do this for one year",
+  "l1": "1% Better",
+  "l2": "Every Day",
+  "ul": 760,
+  "b1": "the tiny rule that",
+  "b2": "changes everything",
+  "seal": "37x",
+  "figs": [
+   {
+    "x": 1180,
+    "pose": "sad",
+    "face": "sad",
+    "look": "PLAIN",
+    "s": 1.1
+   },
+   {
+    "x": 1640,
+    "y": 620,
+    "pose": "cheer",
+    "face": "big",
+    "s": 1.1
+   }
+  ],
+  "paths": [
+   "M1120 880 Q1450 860 1640 630"
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "What if I told you that getting just one percent better each day could change your entire life?",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "1% better",
+        "sub": "every single day",
+        "mark": "circle",
+        "kw": "one"
+       },
+       "file": "voice/7801b76d54.wav",
+       "dur": 6.298,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "What",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "if",
+         "s": 0.2,
+         "e": 0.36
+        },
+        {
+         "w": "I",
+         "s": 0.36,
+         "e": 0.46
+        },
+        {
+         "w": "told",
+         "s": 0.46,
+         "e": 0.86
+        },
+        {
+         "w": "you",
+         "s": 0.86,
+         "e": 1.07
+        },
+        {
+         "w": "that",
+         "s": 1.07,
+         "e": 1.25
+        },
+        {
+         "w": "getting",
+         "s": 1.25,
+         "e": 1.6
+        },
+        {
+         "w": "just",
+         "s": 1.6,
+         "e": 1.9
+        },
+        {
+         "w": "one",
+         "s": 1.9,
+         "e": 2.32
+        },
+        {
+         "w": "percent",
+         "s": 2.32,
+         "e": 2.82
+        },
+        {
+         "w": "better",
+         "s": 2.82,
+         "e": 3.25
+        },
+        {
+         "w": "each",
+         "s": 3.37,
+         "e": 3.65
+        },
+        {
+         "w": "day",
+         "s": 3.65,
+         "e": 3.98
+        },
+        {
+         "w": "could",
+         "s": 4.29,
+         "e": 4.46
+        },
+        {
+         "w": "change",
+         "s": 4.46,
+         "e": 4.98
+        },
+        {
+         "w": "your",
+         "s": 4.98,
+         "e": 5.18
+        },
+        {
+         "w": "entire",
+         "s": 5.18,
+         "e": 5.68
+        },
+        {
+         "w": "life?",
+         "s": 5.68,
+         "e": 6.3
+        }
+       ]
+      },
+      {
+       "t": "One percent sounds like nothing. Read one page. Walk five more minutes. Save one coin.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "One percent",
+        "items": [
+         "read one page",
+         "walk five more minutes",
+         "save one coin"
+        ],
+        "mark": "check",
+        "kws": [
+         "page",
+         "walk",
+         "save"
+        ]
+       },
+       "file": "voice/670d97f4ea.wav",
+       "dur": 6.419,
+       "start": 8.298,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.31
+        },
+        {
+         "w": "percent",
+         "s": 0.31,
+         "e": 0.79
+        },
+        {
+         "w": "sounds",
+         "s": 0.79,
+         "e": 1.18
+        },
+        {
+         "w": "like",
+         "s": 1.18,
+         "e": 1.37
+        },
+        {
+         "w": "nothing.",
+         "s": 1.37,
+         "e": 1.87
+        },
+        {
+         "w": "Read",
+         "s": 2.25,
+         "e": 2.45
+        },
+        {
+         "w": "one",
+         "s": 2.45,
+         "e": 2.72
+        },
+        {
+         "w": "page.",
+         "s": 2.72,
+         "e": 3.34
+        },
+        {
+         "w": "Walk",
+         "s": 3.53,
+         "e": 3.74
+        },
+        {
+         "w": "five",
+         "s": 3.74,
+         "e": 4.11
+        },
+        {
+         "w": "more",
+         "s": 4.11,
+         "e": 4.35
+        },
+        {
+         "w": "minutes.",
+         "s": 4.35,
+         "e": 4.9
+        },
+        {
+         "w": "Save",
+         "s": 5.12,
+         "e": 5.47
+        },
+        {
+         "w": "one",
+         "s": 5.47,
+         "e": 5.73
+        },
+        {
+         "w": "coin.",
+         "s": 5.73,
+         "e": 6.42
+        }
+       ]
+      },
+      {
+       "t": "But do the maths. One percent better every day for a year makes you about thirty seven times better.",
+       "pause": 0.4,
+       "v": {
+        "k": "chart",
+        "top": "37x better",
+        "bottom": "almost zero",
+        "kw": "maths",
+        "label": "one year of 1% days"
+       },
+       "file": "voice/936d822898.wav",
+       "dur": 6.656,
+       "start": 15.117,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.1,
+         "e": 0.345
+        },
+        {
+         "w": "do",
+         "s": 0.345,
+         "e": 0.59
+        },
+        {
+         "w": "the",
+         "s": 0.59,
+         "e": 0.835
+        },
+        {
+         "w": "maths.",
+         "s": 0.835,
+         "e": 1.081
+        },
+        {
+         "w": "One",
+         "s": 1.081,
+         "e": 1.489
+        },
+        {
+         "w": "percent",
+         "s": 1.489,
+         "e": 1.898
+        },
+        {
+         "w": "better",
+         "s": 1.898,
+         "e": 2.306
+        },
+        {
+         "w": "every",
+         "s": 2.306,
+         "e": 2.879
+        },
+        {
+         "w": "day",
+         "s": 2.879,
+         "e": 3.124
+        },
+        {
+         "w": "for",
+         "s": 3.124,
+         "e": 3.369
+        },
+        {
+         "w": "a",
+         "s": 3.369,
+         "e": 3.614
+        },
+        {
+         "w": "year",
+         "s": 3.614,
+         "e": 3.859
+        },
+        {
+         "w": "makes",
+         "s": 3.859,
+         "e": 4.268
+        },
+        {
+         "w": "you",
+         "s": 4.268,
+         "e": 4.513
+        },
+        {
+         "w": "about",
+         "s": 4.513,
+         "e": 4.922
+        },
+        {
+         "w": "thirty",
+         "s": 4.922,
+         "e": 5.33
+        },
+        {
+         "w": "seven",
+         "s": 5.33,
+         "e": 5.739
+        },
+        {
+         "w": "times",
+         "s": 5.739,
+         "e": 6.147
+        },
+        {
+         "w": "better.",
+         "s": 6.147,
+         "e": 6.556
+        }
+       ]
+      },
+      {
+       "t": "And one percent worse every day? You end up close to zero.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "0.03",
+        "label": "1% worse for a year",
+        "sub": "almost nothing left",
+        "color": "red",
+        "kw": "worse",
+        "pose": "sad",
+        "face": "sad"
+       },
+       "file": "voice/108b74307f.wav",
+       "dur": 4.022,
+       "start": 22.173,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "one",
+         "s": 0.24,
+         "e": 0.45
+        },
+        {
+         "w": "percent",
+         "s": 0.45,
+         "e": 0.89
+        },
+        {
+         "w": "worse",
+         "s": 0.89,
+         "e": 1.21
+        },
+        {
+         "w": "every",
+         "s": 1.21,
+         "e": 1.54
+        },
+        {
+         "w": "day?",
+         "s": 1.54,
+         "e": 1.97
+        },
+        {
+         "w": "You",
+         "s": 2.36,
+         "e": 2.55
+        },
+        {
+         "w": "end",
+         "s": 2.55,
+         "e": 2.73
+        },
+        {
+         "w": "up",
+         "s": 2.73,
+         "e": 2.88
+        },
+        {
+         "w": "close",
+         "s": 2.88,
+         "e": 3.22
+        },
+        {
+         "w": "to",
+         "s": 3.22,
+         "e": 3.32
+        },
+        {
+         "w": "zero.",
+         "s": 3.32,
+         "e": 4.02
+        }
+       ]
+      },
+      {
+       "t": "It's the same lesson whether it's money, fitness, skills or relationships. Tiny inputs, repeated, create huge outputs.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "It works for",
+        "items": [
+         "money",
+         "fitness",
+         "skills",
+         "relationships"
+        ],
+        "mark": "check",
+        "kws": [
+         "money",
+         "fitness",
+         "skills",
+         "relationships"
+        ]
+       },
+       "file": "voice/cf658cc8f9.wav",
+       "dur": 8.971,
+       "start": 26.595,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "the",
+         "s": 0.22,
+         "e": 0.32
+        },
+        {
+         "w": "same",
+         "s": 0.32,
+         "e": 0.69
+        },
+        {
+         "w": "lesson",
+         "s": 0.69,
+         "e": 1.06
+        },
+        {
+         "w": "whether",
+         "s": 1.06,
+         "e": 1.42
+        },
+        {
+         "w": "it's",
+         "s": 1.42,
+         "e": 1.57
+        },
+        {
+         "w": "money,",
+         "s": 1.57,
+         "e": 2.12
+        },
+        {
+         "w": "fitness,",
+         "s": 2.32,
+         "e": 2.92
+        },
+        {
+         "w": "skills",
+         "s": 3.24,
+         "e": 3.87
+        },
+        {
+         "w": "or",
+         "s": 3.87,
+         "e": 4.08
+        },
+        {
+         "w": "relationships.",
+         "s": 4.08,
+         "e": 5.19
+        },
+        {
+         "w": "Tiny",
+         "s": 5.74,
+         "e": 6.19
+        },
+        {
+         "w": "inputs,",
+         "s": 6.19,
+         "e": 6.7
+        },
+        {
+         "w": "repeated,",
+         "s": 6.7,
+         "e": 7.36
+        },
+        {
+         "w": "create",
+         "s": 7.36,
+         "e": 7.78
+        },
+        {
+         "w": "huge",
+         "s": 7.78,
+         "e": 8.18
+        },
+        {
+         "w": "outputs.",
+         "s": 8.18,
+         "e": 8.97
+        }
+       ]
+      },
+      {
+       "t": "Here are seven ways to make the one percent rule work for you.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 ways",
+        "sub": "to use the 1% rule",
+        "mark": "underline",
+        "kw": "seven"
+       },
+       "file": "voice/3a7171bf7e.wav",
+       "dur": 3.693,
+       "start": 35.966,
+       "words": [
+        {
+         "w": "Here",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "are",
+         "s": 0.28,
+         "e": 0.38
+        },
+        {
+         "w": "seven",
+         "s": 0.38,
+         "e": 0.79
+        },
+        {
+         "w": "ways",
+         "s": 0.79,
+         "e": 1.29
+        },
+        {
+         "w": "to",
+         "s": 1.29,
+         "e": 1.4
+        },
+        {
+         "w": "make",
+         "s": 1.4,
+         "e": 1.63
+        },
+        {
+         "w": "the",
+         "s": 1.63,
+         "e": 1.71
+        },
+        {
+         "w": "one",
+         "s": 1.71,
+         "e": 2.05
+        },
+        {
+         "w": "percent",
+         "s": 2.05,
+         "e": 2.58
+        },
+        {
+         "w": "rule",
+         "s": 2.58,
+         "e": 2.91
+        },
+        {
+         "w": "work",
+         "s": 2.91,
+         "e": 3.19
+        },
+        {
+         "w": "for",
+         "s": 3.19,
+         "e": 3.38
+        },
+        {
+         "w": "you.",
+         "s": 3.38,
+         "e": 3.69
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 41.239
+    }
+   ],
+   "start": 0.6,
+   "end": 41.239
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Rule 1",
+    "Forget giant leaps"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Most people try to change everything at once. New diet, new gym, new sleep, new everything, all on January first.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 600,
+          "pose": "carry",
+          "face": "worry",
+          "kw": "change"
+         }
+        ],
+        "props": [
+         {
+          "n": "Weight",
+          "kw": "gym",
+          "x": 600,
+          "y": 520
+         },
+         {
+          "n": "Book",
+          "kw": "new",
+          "x": 820,
+          "y": 520
+         },
+         {
+          "n": "Alarm",
+          "kw": "sleep",
+          "x": 380,
+          "y": 500
+         }
+        ],
+        "title": "everything at once",
+        "tx": 1300,
+        "kw": "everything",
+        "stamp": {
+         "t": "JAN 1",
+         "x": 1350,
+         "y": 500,
+         "kw": "january",
+         "size": 90
+        }
+       },
+       "file": "voice/107fe48b6b.wav",
+       "dur": 8.496,
+       "start": 45.539,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "people",
+         "s": 0.32,
+         "e": 0.7
+        },
+        {
+         "w": "try",
+         "s": 0.7,
+         "e": 0.95
+        },
+        {
+         "w": "to",
+         "s": 0.95,
+         "e": 1.03
+        },
+        {
+         "w": "change",
+         "s": 1.03,
+         "e": 1.41
+        },
+        {
+         "w": "everything",
+         "s": 1.41,
+         "e": 1.96
+        },
+        {
+         "w": "at",
+         "s": 1.96,
+         "e": 2.05
+        },
+        {
+         "w": "once.",
+         "s": 2.05,
+         "e": 2.64
+        },
+        {
+         "w": "New",
+         "s": 3.21,
+         "e": 3.47
+        },
+        {
+         "w": "diet,",
+         "s": 3.47,
+         "e": 3.99
+        },
+        {
+         "w": "new",
+         "s": 3.99,
+         "e": 4.24
+        },
+        {
+         "w": "gym,",
+         "s": 4.24,
+         "e": 4.81
+        },
+        {
+         "w": "new",
+         "s": 4.81,
+         "e": 5.02
+        },
+        {
+         "w": "sleep,",
+         "s": 5.02,
+         "e": 5.59
+        },
+        {
+         "w": "new",
+         "s": 5.59,
+         "e": 5.85
+        },
+        {
+         "w": "everything,",
+         "s": 5.85,
+         "e": 6.63
+        },
+        {
+         "w": "all",
+         "s": 6.63,
+         "e": 7.06
+        },
+        {
+         "w": "on",
+         "s": 7.06,
+         "e": 7.25
+        },
+        {
+         "w": "January",
+         "s": 7.25,
+         "e": 7.79
+        },
+        {
+         "w": "first.",
+         "s": 7.79,
+         "e": 8.5
+        }
+       ]
+      },
+      {
+       "t": "By February, most of those resolutions are gone.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "February...",
+        "sub": "the resolutions are gone",
+        "pose": "slump",
+        "face": "sad",
+        "color": "grey",
+        "kw": "february"
+       },
+       "file": "voice/72a04ed8ba.wav",
+       "dur": 3.505,
+       "start": 54.435,
+       "words": [
+        {
+         "w": "By",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "February,",
+         "s": 0.2,
+         "e": 0.99
+        },
+        {
+         "w": "most",
+         "s": 1.33,
+         "e": 1.63
+        },
+        {
+         "w": "of",
+         "s": 1.63,
+         "e": 1.72
+        },
+        {
+         "w": "those",
+         "s": 1.72,
+         "e": 2.0
+        },
+        {
+         "w": "resolutions",
+         "s": 2.0,
+         "e": 2.79
+        },
+        {
+         "w": "are",
+         "s": 2.79,
+         "e": 2.9
+        },
+        {
+         "w": "gone.",
+         "s": 2.9,
+         "e": 3.5
+        }
+       ]
+      },
+      {
+       "t": "Giant leaps feel exciting, but they are fragile. Tiny steps are boring, but they are unbreakable.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "giant leap: fragile",
+         "worry",
+         "run",
+         null
+        ],
+        "r": [
+         "tiny step: unbreakable",
+         "calm",
+         "walk",
+         null
+        ],
+        "kwl": "giant",
+        "kwr": "tiny"
+       },
+       "file": "voice/e84bc9b619.wav",
+       "dur": 6.768,
+       "start": 58.34,
+       "words": [
+        {
+         "w": "Giant",
+         "s": 0.0,
+         "e": 0.46
+        },
+        {
+         "w": "leaps",
+         "s": 0.46,
+         "e": 0.76
+        },
+        {
+         "w": "feel",
+         "s": 0.76,
+         "e": 1.05
+        },
+        {
+         "w": "exciting,",
+         "s": 1.05,
+         "e": 1.81
+        },
+        {
+         "w": "but",
+         "s": 1.81,
+         "e": 1.97
+        },
+        {
+         "w": "they",
+         "s": 1.97,
+         "e": 2.17
+        },
+        {
+         "w": "are",
+         "s": 2.17,
+         "e": 2.3
+        },
+        {
+         "w": "fragile.",
+         "s": 2.3,
+         "e": 3.02
+        },
+        {
+         "w": "Tiny",
+         "s": 3.59,
+         "e": 3.99
+        },
+        {
+         "w": "steps",
+         "s": 3.99,
+         "e": 4.46
+        },
+        {
+         "w": "are",
+         "s": 4.46,
+         "e": 4.58
+        },
+        {
+         "w": "boring,",
+         "s": 4.58,
+         "e": 5.15
+        },
+        {
+         "w": "but",
+         "s": 5.15,
+         "e": 5.3
+        },
+        {
+         "w": "they",
+         "s": 5.3,
+         "e": 5.52
+        },
+        {
+         "w": "are",
+         "s": 5.52,
+         "e": 5.76
+        },
+        {
+         "w": "unbreakable.",
+         "s": 5.76,
+         "e": 6.77
+        }
+       ]
+      },
+      {
+       "t": "Don't try to be a new person by Monday. Try to be a slightly better person than yesterday.",
+       "pause": 0.88,
+       "v": {
+        "k": "climb",
+        "steps": 7,
+        "labels": [
+         "Mon",
+         "Tue",
+         "Wed",
+         "Thu",
+         "Fri",
+         "Sat",
+         "Sun"
+        ],
+        "top": "better",
+        "title": "slightly better than yesterday"
+       },
+       "file": "voice/7d52298ec6.wav",
+       "dur": 5.946,
+       "start": 65.508,
+       "words": [
+        {
+         "w": "Don't",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "try",
+         "s": 0.24,
+         "e": 0.56
+        },
+        {
+         "w": "to",
+         "s": 0.56,
+         "e": 0.67
+        },
+        {
+         "w": "be",
+         "s": 0.67,
+         "e": 0.87
+        },
+        {
+         "w": "a",
+         "s": 0.87,
+         "e": 0.91
+        },
+        {
+         "w": "new",
+         "s": 0.91,
+         "e": 1.17
+        },
+        {
+         "w": "person",
+         "s": 1.17,
+         "e": 1.67
+        },
+        {
+         "w": "by",
+         "s": 1.67,
+         "e": 1.83
+        },
+        {
+         "w": "Monday.",
+         "s": 1.83,
+         "e": 2.46
+        },
+        {
+         "w": "Try",
+         "s": 2.96,
+         "e": 3.23
+        },
+        {
+         "w": "to",
+         "s": 3.23,
+         "e": 3.29
+        },
+        {
+         "w": "be",
+         "s": 3.29,
+         "e": 3.43
+        },
+        {
+         "w": "a",
+         "s": 3.43,
+         "e": 3.49
+        },
+        {
+         "w": "slightly",
+         "s": 3.49,
+         "e": 4.06
+        },
+        {
+         "w": "better",
+         "s": 4.06,
+         "e": 4.4
+        },
+        {
+         "w": "person",
+         "s": 4.4,
+         "e": 4.94
+        },
+        {
+         "w": "than",
+         "s": 4.94,
+         "e": 5.12
+        },
+        {
+         "w": "yesterday.",
+         "s": 5.12,
+         "e": 5.95
+        }
+       ]
+      },
+      {
+       "t": "Ask yourself one question every night: what's one thing I did a little better today?",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "What did I do better today?",
+        "pose": "think",
+        "face": "calm",
+        "kw": "better",
+        "p": [
+         {
+          "n": "Moon"
+         }
+        ]
+       },
+       "file": "voice/5d8373aa0c.wav",
+       "dur": 5.382,
+       "start": 72.334,
+       "words": [
+        {
+         "w": "Ask",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "yourself",
+         "s": 0.34,
+         "e": 0.8
+        },
+        {
+         "w": "one",
+         "s": 0.8,
+         "e": 1.12
+        },
+        {
+         "w": "question",
+         "s": 1.12,
+         "e": 1.63
+        },
+        {
+         "w": "every",
+         "s": 1.63,
+         "e": 1.95
+        },
+        {
+         "w": "night:",
+         "s": 1.95,
+         "e": 2.4
+        },
+        {
+         "w": "what's",
+         "s": 2.86,
+         "e": 3.12
+        },
+        {
+         "w": "one",
+         "s": 3.12,
+         "e": 3.46
+        },
+        {
+         "w": "thing",
+         "s": 3.46,
+         "e": 3.74
+        },
+        {
+         "w": "I",
+         "s": 3.74,
+         "e": 3.88
+        },
+        {
+         "w": "did",
+         "s": 3.88,
+         "e": 4.09
+        },
+        {
+         "w": "a",
+         "s": 4.09,
+         "e": 4.12
+        },
+        {
+         "w": "little",
+         "s": 4.12,
+         "e": 4.39
+        },
+        {
+         "w": "better",
+         "s": 4.39,
+         "e": 4.75
+        },
+        {
+         "w": "today?",
+         "s": 4.75,
+         "e": 5.38
+        }
+       ]
+      }
+     ],
+     "start": 44.539,
+     "end": 79.296
+    }
+   ],
+   "start": 41.239,
+   "cardEnd": 44.539,
+   "end": 79.296
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Rule 2",
+    "Make it too small to fail"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "If your goal is to read more, start with one page a night. If it's fitness, start with five push ups.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "one page a night",
+         "calm",
+         "hold",
+         null
+        ],
+        "r": [
+         "five push ups",
+         "smile",
+         "crouch",
+         null
+        ],
+        "kwl": "read",
+        "kwr": "fitness",
+        "pl": [
+         {
+          "n": "Book",
+          "x": 260,
+          "y": 700
+         }
+        ],
+        "pr": [
+         {
+          "n": "Weight",
+          "s": 0.7,
+          "x": 1700,
+          "y": 820
+         }
+        ]
+       },
+       "file": "voice/c017904ac4.wav",
+       "dur": 6.841,
+       "start": 83.596,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "your",
+         "s": 0.17,
+         "e": 0.3
+        },
+        {
+         "w": "goal",
+         "s": 0.3,
+         "e": 0.67
+        },
+        {
+         "w": "is",
+         "s": 0.67,
+         "e": 0.79
+        },
+        {
+         "w": "to",
+         "s": 0.79,
+         "e": 0.88
+        },
+        {
+         "w": "read",
+         "s": 0.88,
+         "e": 1.17
+        },
+        {
+         "w": "more,",
+         "s": 1.17,
+         "e": 1.64
+        },
+        {
+         "w": "start",
+         "s": 1.64,
+         "e": 2.04
+        },
+        {
+         "w": "with",
+         "s": 2.04,
+         "e": 2.2
+        },
+        {
+         "w": "one",
+         "s": 2.2,
+         "e": 2.49
+        },
+        {
+         "w": "page",
+         "s": 2.49,
+         "e": 2.93
+        },
+        {
+         "w": "a",
+         "s": 2.93,
+         "e": 2.97
+        },
+        {
+         "w": "night.",
+         "s": 2.97,
+         "e": 3.42
+        },
+        {
+         "w": "If",
+         "s": 3.96,
+         "e": 4.11
+        },
+        {
+         "w": "it's",
+         "s": 4.11,
+         "e": 4.28
+        },
+        {
+         "w": "fitness,",
+         "s": 4.28,
+         "e": 4.85
+        },
+        {
+         "w": "start",
+         "s": 4.99,
+         "e": 5.39
+        },
+        {
+         "w": "with",
+         "s": 5.39,
+         "e": 5.57
+        },
+        {
+         "w": "five",
+         "s": 5.57,
+         "e": 6.01
+        },
+        {
+         "w": "push",
+         "s": 6.01,
+         "e": 6.36
+        },
+        {
+         "w": "ups.",
+         "s": 6.36,
+         "e": 6.84
+        }
+       ]
+      },
+      {
+       "t": "It feels almost silly. That's the point.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Almost silly",
+        "sub": "that's the point",
+        "pose": "shrug",
+        "face": "smile",
+        "kw": "silly"
+       },
+       "file": "voice/63020c4e20.wav",
+       "dur": 2.655,
+       "start": 90.837,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "feels",
+         "s": 0.15,
+         "e": 0.48
+        },
+        {
+         "w": "almost",
+         "s": 0.48,
+         "e": 0.99
+        },
+        {
+         "w": "silly.",
+         "s": 0.99,
+         "e": 1.43
+        },
+        {
+         "w": "That's",
+         "s": 1.65,
+         "e": 1.94
+        },
+        {
+         "w": "the",
+         "s": 1.94,
+         "e": 2.03
+        },
+        {
+         "w": "point.",
+         "s": 2.03,
+         "e": 2.65
+        }
+       ]
+      },
+      {
+       "t": "A habit you actually do beats a perfect plan you quit after a week.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "perfect plan: quit",
+         "sad",
+         "sad",
+         null
+        ],
+        "r": [
+         "tiny habit: done",
+         "smile",
+         "cheer",
+         null
+        ],
+        "kwl": "perfect",
+        "kwr": "habit"
+       },
+       "file": "voice/4f437f164c.wav",
+       "dur": 4.75,
+       "start": 93.892,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "habit",
+         "s": 0.1,
+         "e": 0.5
+        },
+        {
+         "w": "you",
+         "s": 0.5,
+         "e": 0.72
+        },
+        {
+         "w": "actually",
+         "s": 0.72,
+         "e": 1.25
+        },
+        {
+         "w": "do",
+         "s": 1.25,
+         "e": 1.93
+        },
+        {
+         "w": "beats",
+         "s": 1.93,
+         "e": 2.25
+        },
+        {
+         "w": "a",
+         "s": 2.25,
+         "e": 2.32
+        },
+        {
+         "w": "perfect",
+         "s": 2.32,
+         "e": 2.87
+        },
+        {
+         "w": "plan",
+         "s": 2.87,
+         "e": 3.3
+        },
+        {
+         "w": "you",
+         "s": 3.3,
+         "e": 3.45
+        },
+        {
+         "w": "quit",
+         "s": 3.45,
+         "e": 3.82
+        },
+        {
+         "w": "after",
+         "s": 3.82,
+         "e": 4.18
+        },
+        {
+         "w": "a",
+         "s": 4.18,
+         "e": 4.21
+        },
+        {
+         "w": "week.",
+         "s": 4.21,
+         "e": 4.75
+        }
+       ]
+      },
+      {
+       "t": "Once it's automatic, you can grow it. But first, just show up.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "First, just show up",
+        "pose": "wave",
+        "face": "smile",
+        "kw": "show",
+        "p": [
+         {
+          "n": "Plant",
+          "grow": 0.6,
+          "s": 1.2
+         }
+        ]
+       },
+       "file": "voice/2dad9693c6.wav",
+       "dur": 3.912,
+       "start": 99.042,
+       "words": [
+        {
+         "w": "Once",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "it's",
+         "s": 0.32,
+         "e": 0.48
+        },
+        {
+         "w": "automatic,",
+         "s": 0.48,
+         "e": 1.22
+        },
+        {
+         "w": "you",
+         "s": 1.22,
+         "e": 1.37
+        },
+        {
+         "w": "can",
+         "s": 1.37,
+         "e": 1.58
+        },
+        {
+         "w": "grow",
+         "s": 1.58,
+         "e": 1.91
+        },
+        {
+         "w": "it.",
+         "s": 1.91,
+         "e": 2.08
+        },
+        {
+         "w": "But",
+         "s": 2.37,
+         "e": 2.54
+        },
+        {
+         "w": "first,",
+         "s": 2.54,
+         "e": 3.03
+        },
+        {
+         "w": "just",
+         "s": 3.03,
+         "e": 3.22
+        },
+        {
+         "w": "show",
+         "s": 3.22,
+         "e": 3.57
+        },
+        {
+         "w": "up.",
+         "s": 3.57,
+         "e": 3.91
+        }
+       ]
+      },
+      {
+       "t": "Two minutes of practice beats zero minutes of perfect planning. Every time.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "zero minutes, perfect plan",
+         "flat",
+         "write",
+         null
+        ],
+        "r": [
+         "two minutes, done",
+         "smile",
+         "cheer",
+         null
+        ],
+        "kwl": "zero",
+        "kwr": "two",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/7ab909fa02.wav",
+       "dur": 4.928,
+       "start": 103.834,
+       "words": [
+        {
+         "w": "Two",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "minutes",
+         "s": 0.2,
+         "e": 0.5
+        },
+        {
+         "w": "of",
+         "s": 0.5,
+         "e": 0.59
+        },
+        {
+         "w": "practice",
+         "s": 0.59,
+         "e": 1.17
+        },
+        {
+         "w": "beats",
+         "s": 1.17,
+         "e": 1.53
+        },
+        {
+         "w": "zero",
+         "s": 1.53,
+         "e": 1.98
+        },
+        {
+         "w": "minutes",
+         "s": 1.98,
+         "e": 2.32
+        },
+        {
+         "w": "of",
+         "s": 2.32,
+         "e": 2.41
+        },
+        {
+         "w": "perfect",
+         "s": 2.41,
+         "e": 2.94
+        },
+        {
+         "w": "planning.",
+         "s": 2.94,
+         "e": 3.48
+        },
+        {
+         "w": "Every",
+         "s": 3.96,
+         "e": 4.23
+        },
+        {
+         "w": "time.",
+         "s": 4.23,
+         "e": 4.93
+        }
+       ]
+      }
+     ],
+     "start": 82.596,
+     "end": 110.342
+    }
+   ],
+   "start": 79.296,
+   "cardEnd": 82.596,
+   "end": 110.342
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Rule 3",
+    "Small gains stack up"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "A British cycling team once looked for one percent improvements everywhere.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 400,
+          "pose": "run",
+          "face": "calm",
+          "kw": "cycling"
+         }
+        ],
+        "title": "marginal gains",
+        "tx": 1150,
+        "kw": "improvements",
+        "sub": "one percent, everywhere",
+        "subKw": "everywhere"
+       },
+       "file": "voice/451bd85a84.wav",
+       "dur": 4.692,
+       "start": 114.642,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "British",
+         "s": 0.1,
+         "e": 0.46
+        },
+        {
+         "w": "cycling",
+         "s": 0.46,
+         "e": 1.02
+        },
+        {
+         "w": "team",
+         "s": 1.02,
+         "e": 1.42
+        },
+        {
+         "w": "once",
+         "s": 1.8,
+         "e": 2.08
+        },
+        {
+         "w": "looked",
+         "s": 2.08,
+         "e": 2.3
+        },
+        {
+         "w": "for",
+         "s": 2.3,
+         "e": 2.47
+        },
+        {
+         "w": "one",
+         "s": 2.47,
+         "e": 2.85
+        },
+        {
+         "w": "percent",
+         "s": 2.85,
+         "e": 3.25
+        },
+        {
+         "w": "improvements",
+         "s": 3.25,
+         "e": 3.94
+        },
+        {
+         "w": "everywhere.",
+         "s": 3.94,
+         "e": 4.69
+        }
+       ]
+      },
+      {
+       "t": "Better pillows for sleep. Washing hands to avoid getting sick. Tiny tweaks to the bikes.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Tiny tweaks",
+        "items": [
+         "better pillows",
+         "washing hands",
+         "lighter bike parts"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "pillows",
+         "washing",
+         "tweaks"
+        ]
+       },
+       "file": "voice/8a9c15509e.wav",
+       "dur": 6.373,
+       "start": 119.734,
+       "words": [
+        {
+         "w": "Better",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "pillows",
+         "s": 0.39,
+         "e": 0.96
+        },
+        {
+         "w": "for",
+         "s": 0.96,
+         "e": 1.1
+        },
+        {
+         "w": "sleep.",
+         "s": 1.1,
+         "e": 1.66
+        },
+        {
+         "w": "Washing",
+         "s": 2.03,
+         "e": 2.47
+        },
+        {
+         "w": "hands",
+         "s": 2.47,
+         "e": 2.89
+        },
+        {
+         "w": "to",
+         "s": 2.89,
+         "e": 3.07
+        },
+        {
+         "w": "avoid",
+         "s": 3.07,
+         "e": 3.51
+        },
+        {
+         "w": "getting",
+         "s": 3.51,
+         "e": 3.79
+        },
+        {
+         "w": "sick.",
+         "s": 3.79,
+         "e": 4.27
+        },
+        {
+         "w": "Tiny",
+         "s": 4.66,
+         "e": 5.09
+        },
+        {
+         "w": "tweaks",
+         "s": 5.09,
+         "e": 5.49
+        },
+        {
+         "w": "to",
+         "s": 5.49,
+         "e": 5.59
+        },
+        {
+         "w": "the",
+         "s": 5.59,
+         "e": 5.69
+        },
+        {
+         "w": "bikes.",
+         "s": 5.69,
+         "e": 6.37
+        }
+       ]
+      },
+      {
+       "t": "None of them mattered alone. Together, they helped turn an ordinary team into one of the best in the world.",
+       "pause": 0.4,
+       "v": {
+        "k": "climb",
+        "steps": 5,
+        "labels": [
+         "sleep",
+         "health",
+         "gear",
+         "training",
+         "mindset"
+        ],
+        "top": "the best",
+        "title": "together they stack"
+       },
+       "file": "voice/e62477f0d9.wav",
+       "dur": 7.107,
+       "start": 126.507,
+       "words": [
+        {
+         "w": "None",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "of",
+         "s": 0.28,
+         "e": 0.42
+        },
+        {
+         "w": "them",
+         "s": 0.42,
+         "e": 0.63
+        },
+        {
+         "w": "mattered",
+         "s": 0.63,
+         "e": 1.17
+        },
+        {
+         "w": "alone.",
+         "s": 1.17,
+         "e": 1.86
+        },
+        {
+         "w": "Together,",
+         "s": 2.42,
+         "e": 2.96
+        },
+        {
+         "w": "they",
+         "s": 3.16,
+         "e": 3.34
+        },
+        {
+         "w": "helped",
+         "s": 3.34,
+         "e": 3.64
+        },
+        {
+         "w": "turn",
+         "s": 3.64,
+         "e": 4.0
+        },
+        {
+         "w": "an",
+         "s": 4.0,
+         "e": 4.1
+        },
+        {
+         "w": "ordinary",
+         "s": 4.1,
+         "e": 4.77
+        },
+        {
+         "w": "team",
+         "s": 4.77,
+         "e": 5.26
+        },
+        {
+         "w": "into",
+         "s": 5.26,
+         "e": 5.48
+        },
+        {
+         "w": "one",
+         "s": 5.48,
+         "e": 5.67
+        },
+        {
+         "w": "of",
+         "s": 5.67,
+         "e": 5.76
+        },
+        {
+         "w": "the",
+         "s": 5.76,
+         "e": 5.84
+        },
+        {
+         "w": "best",
+         "s": 5.84,
+         "e": 6.28
+        },
+        {
+         "w": "in",
+         "s": 6.28,
+         "e": 6.38
+        },
+        {
+         "w": "the",
+         "s": 6.38,
+         "e": 6.45
+        },
+        {
+         "w": "world.",
+         "s": 6.45,
+         "e": 7.11
+        }
+       ]
+      },
+      {
+       "t": "Your life works the same way. Small gains don't add up. They multiply.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "They multiply",
+        "mark": "underline",
+        "kw": "multiply",
+        "color": "green"
+       },
+       "file": "voice/4a6241daac.wav",
+       "dur": 5.327,
+       "start": 134.014,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "life",
+         "s": 0.2,
+         "e": 0.6
+        },
+        {
+         "w": "works",
+         "s": 0.6,
+         "e": 0.91
+        },
+        {
+         "w": "the",
+         "s": 0.91,
+         "e": 1.0
+        },
+        {
+         "w": "same",
+         "s": 1.0,
+         "e": 1.38
+        },
+        {
+         "w": "way.",
+         "s": 1.38,
+         "e": 1.72
+        },
+        {
+         "w": "Small",
+         "s": 2.11,
+         "e": 2.53
+        },
+        {
+         "w": "gains",
+         "s": 2.53,
+         "e": 3.11
+        },
+        {
+         "w": "don't",
+         "s": 3.11,
+         "e": 3.36
+        },
+        {
+         "w": "add",
+         "s": 3.36,
+         "e": 3.66
+        },
+        {
+         "w": "up.",
+         "s": 3.66,
+         "e": 4.05
+        },
+        {
+         "w": "They",
+         "s": 4.05,
+         "e": 4.35
+        },
+        {
+         "w": "multiply.",
+         "s": 4.35,
+         "e": 5.33
+        }
+       ]
+      },
+      {
+       "t": "Look at your own life and ask: where could I find one percent today? Your sleep, your food, your focus, your money?",
+       "pause": 0.88,
+       "v": {
+        "k": "think",
+        "items": [
+         "sleep?",
+         "food?",
+         "focus?",
+         "money?"
+        ],
+        "sit": false,
+        "pose": "think",
+        "face": "calm",
+        "kws": [
+         "sleep",
+         "food",
+         "focus",
+         "money"
+        ]
+       },
+       "file": "voice/4a40248dc6.wav",
+       "dur": 7.369,
+       "start": 140.221,
+       "words": [
+        {
+         "w": "Look",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "at",
+         "s": 0.25,
+         "e": 0.31
+        },
+        {
+         "w": "your",
+         "s": 0.31,
+         "e": 0.49
+        },
+        {
+         "w": "own",
+         "s": 0.49,
+         "e": 0.74
+        },
+        {
+         "w": "life",
+         "s": 0.74,
+         "e": 1.09
+        },
+        {
+         "w": "and",
+         "s": 1.09,
+         "e": 1.19
+        },
+        {
+         "w": "ask:",
+         "s": 1.19,
+         "e": 1.81
+        },
+        {
+         "w": "where",
+         "s": 2.15,
+         "e": 2.28
+        },
+        {
+         "w": "could",
+         "s": 2.28,
+         "e": 2.45
+        },
+        {
+         "w": "I",
+         "s": 2.45,
+         "e": 2.56
+        },
+        {
+         "w": "find",
+         "s": 2.56,
+         "e": 3.01
+        },
+        {
+         "w": "one",
+         "s": 3.01,
+         "e": 3.27
+        },
+        {
+         "w": "percent",
+         "s": 3.27,
+         "e": 3.68
+        },
+        {
+         "w": "today?",
+         "s": 3.68,
+         "e": 4.15
+        },
+        {
+         "w": "Your",
+         "s": 4.59,
+         "e": 4.77
+        },
+        {
+         "w": "sleep,",
+         "s": 4.77,
+         "e": 5.34
+        },
+        {
+         "w": "your",
+         "s": 5.34,
+         "e": 5.5
+        },
+        {
+         "w": "food,",
+         "s": 5.5,
+         "e": 6.02
+        },
+        {
+         "w": "your",
+         "s": 6.02,
+         "e": 6.13
+        },
+        {
+         "w": "focus,",
+         "s": 6.13,
+         "e": 6.74
+        },
+        {
+         "w": "your",
+         "s": 6.74,
+         "e": 6.87
+        },
+        {
+         "w": "money?",
+         "s": 6.87,
+         "e": 7.37
+        }
+       ]
+      }
+     ],
+     "start": 113.642,
+     "end": 149.17
+    }
+   ],
+   "start": 110.342,
+   "cardEnd": 113.642,
+   "end": 149.17
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Rule 4",
+    "Small losses stack up too"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "The scary part is that the rule works in reverse.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "In reverse",
+        "mark": "strike",
+        "kw": "reverse",
+        "color": "red"
+       },
+       "file": "voice/42483ff818.wav",
+       "dur": 3.179,
+       "start": 153.47,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "scary",
+         "s": 0.11,
+         "e": 0.49
+        },
+        {
+         "w": "part",
+         "s": 0.49,
+         "e": 0.92
+        },
+        {
+         "w": "is",
+         "s": 0.92,
+         "e": 1.09
+        },
+        {
+         "w": "that",
+         "s": 1.09,
+         "e": 1.34
+        },
+        {
+         "w": "the",
+         "s": 1.34,
+         "e": 1.47
+        },
+        {
+         "w": "rule",
+         "s": 1.47,
+         "e": 1.93
+        },
+        {
+         "w": "works",
+         "s": 1.93,
+         "e": 2.29
+        },
+        {
+         "w": "in",
+         "s": 2.29,
+         "e": 2.45
+        },
+        {
+         "w": "reverse.",
+         "s": 2.45,
+         "e": 3.18
+        }
+       ]
+      },
+      {
+       "t": "One extra snack. One skipped workout. One more hour on your phone. Nothing bad happens today.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Nothing bad... today",
+        "items": [
+         "one extra snack",
+         "one skipped workout",
+         "one more hour on your phone"
+        ],
+        "mark": "cross",
+        "kws": [
+         "snack",
+         "skipped",
+         "hour"
+        ]
+       },
+       "file": "voice/33002241dd.wav",
+       "dur": 6.72,
+       "start": 157.049,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "extra",
+         "s": 0.29,
+         "e": 0.71
+        },
+        {
+         "w": "snack.",
+         "s": 0.71,
+         "e": 1.33
+        },
+        {
+         "w": "One",
+         "s": 1.69,
+         "e": 1.91
+        },
+        {
+         "w": "skipped",
+         "s": 1.91,
+         "e": 2.31
+        },
+        {
+         "w": "workout.",
+         "s": 2.31,
+         "e": 3.19
+        },
+        {
+         "w": "One",
+         "s": 3.19,
+         "e": 3.43
+        },
+        {
+         "w": "more",
+         "s": 3.43,
+         "e": 3.77
+        },
+        {
+         "w": "hour",
+         "s": 3.77,
+         "e": 4.09
+        },
+        {
+         "w": "on",
+         "s": 4.09,
+         "e": 4.17
+        },
+        {
+         "w": "your",
+         "s": 4.17,
+         "e": 4.26
+        },
+        {
+         "w": "phone.",
+         "s": 4.26,
+         "e": 4.95
+        },
+        {
+         "w": "Nothing",
+         "s": 4.95,
+         "e": 5.36
+        },
+        {
+         "w": "bad",
+         "s": 5.36,
+         "e": 5.64
+        },
+        {
+         "w": "happens",
+         "s": 5.64,
+         "e": 6.12
+        },
+        {
+         "w": "today.",
+         "s": 6.12,
+         "e": 6.72
+        }
+       ]
+      },
+      {
+       "t": "But repeat it for five years, and you wake up wondering how you got here.",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "how did I get here?",
+         "where did 5 years go?"
+        ],
+        "kws": [
+         "five",
+         "wondering"
+        ]
+       },
+       "file": "voice/34ec763094.wav",
+       "dur": 4.612,
+       "start": 164.169,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "repeat",
+         "s": 0.19,
+         "e": 0.67
+        },
+        {
+         "w": "it",
+         "s": 0.67,
+         "e": 0.8
+        },
+        {
+         "w": "for",
+         "s": 0.8,
+         "e": 0.95
+        },
+        {
+         "w": "five",
+         "s": 0.95,
+         "e": 1.42
+        },
+        {
+         "w": "years,",
+         "s": 1.42,
+         "e": 1.95
+        },
+        {
+         "w": "and",
+         "s": 2.32,
+         "e": 2.48
+        },
+        {
+         "w": "you",
+         "s": 2.48,
+         "e": 2.59
+        },
+        {
+         "w": "wake",
+         "s": 2.59,
+         "e": 2.86
+        },
+        {
+         "w": "up",
+         "s": 2.86,
+         "e": 3.06
+        },
+        {
+         "w": "wondering",
+         "s": 3.06,
+         "e": 3.52
+        },
+        {
+         "w": "how",
+         "s": 3.52,
+         "e": 3.75
+        },
+        {
+         "w": "you",
+         "s": 3.75,
+         "e": 3.9
+        },
+        {
+         "w": "got",
+         "s": 3.9,
+         "e": 4.21
+        },
+        {
+         "w": "here.",
+         "s": 4.21,
+         "e": 4.61
+        }
+       ]
+      },
+      {
+       "t": "Bad days rarely ruin a life. Bad habits, repeated quietly, do.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "one bad day: fine",
+         "flat",
+         "shrug",
+         null
+        ],
+        "r": [
+         "bad habits, repeated",
+         "sad",
+         "slump",
+         null
+        ],
+        "lc": "grey",
+        "rc": "red",
+        "kwl": "days",
+        "kwr": "habits"
+       },
+       "file": "voice/d6ccca43d2.wav",
+       "dur": 4.8,
+       "start": 169.181,
+       "words": [
+        {
+         "w": "Bad",
+         "s": 0.0,
+         "e": 0.31
+        },
+        {
+         "w": "days",
+         "s": 0.31,
+         "e": 0.63
+        },
+        {
+         "w": "rarely",
+         "s": 0.63,
+         "e": 1.06
+        },
+        {
+         "w": "ruin",
+         "s": 1.06,
+         "e": 1.43
+        },
+        {
+         "w": "a",
+         "s": 1.43,
+         "e": 1.46
+        },
+        {
+         "w": "life.",
+         "s": 1.46,
+         "e": 2.03
+        },
+        {
+         "w": "Bad",
+         "s": 2.45,
+         "e": 2.7
+        },
+        {
+         "w": "habits,",
+         "s": 2.7,
+         "e": 3.23
+        },
+        {
+         "w": "repeated",
+         "s": 3.23,
+         "e": 3.71
+        },
+        {
+         "w": "quietly,",
+         "s": 3.71,
+         "e": 4.3
+        },
+        {
+         "w": "do.",
+         "s": 4.3,
+         "e": 4.8
+        }
+       ]
+      },
+      {
+       "t": "So watch the small things you repeat without noticing. They are quietly deciding your future.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Small repeats decide your future",
+        "pose": "point",
+        "face": "worry",
+        "kw": "future",
+        "p": [
+         {
+          "n": "Magnifier"
+         }
+        ]
+       },
+       "file": "voice/3785d86ac2.wav",
+       "dur": 6.3,
+       "start": 174.861,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "watch",
+         "s": 0.25,
+         "e": 0.72
+        },
+        {
+         "w": "the",
+         "s": 0.72,
+         "e": 0.82
+        },
+        {
+         "w": "small",
+         "s": 0.82,
+         "e": 1.27
+        },
+        {
+         "w": "things",
+         "s": 1.27,
+         "e": 1.83
+        },
+        {
+         "w": "you",
+         "s": 1.83,
+         "e": 1.95
+        },
+        {
+         "w": "repeat",
+         "s": 1.95,
+         "e": 2.4
+        },
+        {
+         "w": "without",
+         "s": 2.4,
+         "e": 2.79
+        },
+        {
+         "w": "noticing.",
+         "s": 2.79,
+         "e": 3.49
+        },
+        {
+         "w": "They",
+         "s": 3.99,
+         "e": 4.12
+        },
+        {
+         "w": "are",
+         "s": 4.12,
+         "e": 4.2
+        },
+        {
+         "w": "quietly",
+         "s": 4.2,
+         "e": 4.85
+        },
+        {
+         "w": "deciding",
+         "s": 4.85,
+         "e": 5.48
+        },
+        {
+         "w": "your",
+         "s": 5.48,
+         "e": 5.6
+        },
+        {
+         "w": "future.",
+         "s": 5.6,
+         "e": 6.3
+        }
+       ]
+      }
+     ],
+     "start": 152.47,
+     "end": 182.741
+    }
+   ],
+   "start": 149.17,
+   "cardEnd": 152.47,
+   "end": 182.741
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Rule 5",
+    "Fall in love with the process"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "The problem with one percent is that you can't see it.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 560,
+          "pose": "think",
+          "face": "worry"
+         }
+        ],
+        "props": [
+         {
+          "n": "Mirror",
+          "kw": "see",
+          "x": 1250,
+          "y": 860
+         },
+         {
+          "n": "Magnifier",
+          "kw": "see",
+          "x": 1550,
+          "y": 450
+         }
+        ],
+        "title": "you can't see 1%",
+        "tx": 1250,
+        "kw": "see"
+       },
+       "file": "voice/76de273985.wav",
+       "dur": 3.284,
+       "start": 187.041,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "problem",
+         "s": 0.13,
+         "e": 0.71
+        },
+        {
+         "w": "with",
+         "s": 0.71,
+         "e": 0.85
+        },
+        {
+         "w": "one",
+         "s": 0.85,
+         "e": 1.13
+        },
+        {
+         "w": "percent",
+         "s": 1.13,
+         "e": 1.75
+        },
+        {
+         "w": "is",
+         "s": 1.99,
+         "e": 2.15
+        },
+        {
+         "w": "that",
+         "s": 2.15,
+         "e": 2.31
+        },
+        {
+         "w": "you",
+         "s": 2.31,
+         "e": 2.44
+        },
+        {
+         "w": "can't",
+         "s": 2.44,
+         "e": 2.75
+        },
+        {
+         "w": "see",
+         "s": 2.75,
+         "e": 3.1
+        },
+        {
+         "w": "it.",
+         "s": 3.1,
+         "e": 3.28
+        }
+       ]
+      },
+      {
+       "t": "You won't look different after one workout. You won't feel smarter after one page.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "after one workout",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "looks the same",
+         "flat",
+         "stand",
+         null
+        ],
+        "lc": "grey",
+        "rc": "grey",
+        "kwl": "workout",
+        "kwr": "page"
+       },
+       "file": "voice/ef43dbce94.wav",
+       "dur": 5.318,
+       "start": 190.725,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "won't",
+         "s": 0.17,
+         "e": 0.46
+        },
+        {
+         "w": "look",
+         "s": 0.46,
+         "e": 0.69
+        },
+        {
+         "w": "different",
+         "s": 0.69,
+         "e": 1.1
+        },
+        {
+         "w": "after",
+         "s": 1.1,
+         "e": 1.36
+        },
+        {
+         "w": "one",
+         "s": 1.36,
+         "e": 1.63
+        },
+        {
+         "w": "workout.",
+         "s": 1.63,
+         "e": 2.23
+        },
+        {
+         "w": "You",
+         "s": 2.71,
+         "e": 2.85
+        },
+        {
+         "w": "won't",
+         "s": 2.85,
+         "e": 3.11
+        },
+        {
+         "w": "feel",
+         "s": 3.11,
+         "e": 3.39
+        },
+        {
+         "w": "smarter",
+         "s": 3.39,
+         "e": 4.08
+        },
+        {
+         "w": "after",
+         "s": 4.08,
+         "e": 4.33
+        },
+        {
+         "w": "one",
+         "s": 4.33,
+         "e": 4.63
+        },
+        {
+         "w": "page.",
+         "s": 4.63,
+         "e": 5.32
+        }
+       ]
+      },
+      {
+       "t": "Ice doesn't melt at thirty one degrees. It melts at thirty two. But every degree before that still counted.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "32\u00b0",
+        "label": "ice melts here",
+        "sub": "but every degree before it counted",
+        "kw": "melts",
+        "color": "blue"
+       },
+       "file": "voice/fb138dffef.wav",
+       "dur": 7.524,
+       "start": 196.443,
+       "words": [
+        {
+         "w": "Ice",
+         "s": 0.0,
+         "e": 0.38
+        },
+        {
+         "w": "doesn't",
+         "s": 0.38,
+         "e": 0.7
+        },
+        {
+         "w": "melt",
+         "s": 0.7,
+         "e": 1.09
+        },
+        {
+         "w": "at",
+         "s": 1.09,
+         "e": 1.2
+        },
+        {
+         "w": "thirty",
+         "s": 1.2,
+         "e": 1.57
+        },
+        {
+         "w": "one",
+         "s": 1.57,
+         "e": 1.83
+        },
+        {
+         "w": "degrees.",
+         "s": 1.83,
+         "e": 2.55
+        },
+        {
+         "w": "It",
+         "s": 2.94,
+         "e": 3.07
+        },
+        {
+         "w": "melts",
+         "s": 3.07,
+         "e": 3.52
+        },
+        {
+         "w": "at",
+         "s": 3.52,
+         "e": 3.62
+        },
+        {
+         "w": "thirty",
+         "s": 3.62,
+         "e": 3.99
+        },
+        {
+         "w": "two.",
+         "s": 3.99,
+         "e": 4.5
+        },
+        {
+         "w": "But",
+         "s": 4.86,
+         "e": 5.08
+        },
+        {
+         "w": "every",
+         "s": 5.08,
+         "e": 5.37
+        },
+        {
+         "w": "degree",
+         "s": 5.37,
+         "e": 5.91
+        },
+        {
+         "w": "before",
+         "s": 5.91,
+         "e": 6.27
+        },
+        {
+         "w": "that",
+         "s": 6.27,
+         "e": 6.51
+        },
+        {
+         "w": "still",
+         "s": 6.51,
+         "e": 6.79
+        },
+        {
+         "w": "counted.",
+         "s": 6.79,
+         "e": 7.52
+        }
+       ]
+      },
+      {
+       "t": "So stop chasing results. Fall in love with showing up. The results will come quietly.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Love the showing up",
+        "sub": "results come quietly",
+        "pose": "walk",
+        "face": "smile",
+        "kw": "love",
+        "p": [
+         {
+          "n": "Heart"
+         }
+        ]
+       },
+       "file": "voice/12fa57fb06.wav",
+       "dur": 6.01,
+       "start": 204.367,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "stop",
+         "s": 0.21,
+         "e": 0.61
+        },
+        {
+         "w": "chasing",
+         "s": 0.61,
+         "e": 1.12
+        },
+        {
+         "w": "results.",
+         "s": 1.12,
+         "e": 1.75
+        },
+        {
+         "w": "Fall",
+         "s": 2.02,
+         "e": 2.45
+        },
+        {
+         "w": "in",
+         "s": 2.45,
+         "e": 2.56
+        },
+        {
+         "w": "love",
+         "s": 2.56,
+         "e": 2.87
+        },
+        {
+         "w": "with",
+         "s": 2.87,
+         "e": 3.0
+        },
+        {
+         "w": "showing",
+         "s": 3.0,
+         "e": 3.44
+        },
+        {
+         "w": "up.",
+         "s": 3.44,
+         "e": 3.77
+        },
+        {
+         "w": "The",
+         "s": 4.14,
+         "e": 4.25
+        },
+        {
+         "w": "results",
+         "s": 4.25,
+         "e": 4.71
+        },
+        {
+         "w": "will",
+         "s": 4.71,
+         "e": 4.9
+        },
+        {
+         "w": "come",
+         "s": 4.9,
+         "e": 5.19
+        },
+        {
+         "w": "quietly.",
+         "s": 5.19,
+         "e": 6.01
+        }
+       ]
+      },
+      {
+       "t": "The person who keeps going after the first boring month is the one who gets the results everyone else calls luck.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "They'll call it luck",
+        "sub": "you'll know it was a boring month, repeated",
+        "pose": "cheer",
+        "face": "smile",
+        "kw": "luck"
+       },
+       "file": "voice/3fd72c732e.wav",
+       "dur": 7.354,
+       "start": 211.257,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "person",
+         "s": 0.12,
+         "e": 0.6
+        },
+        {
+         "w": "who",
+         "s": 0.6,
+         "e": 0.79
+        },
+        {
+         "w": "keeps",
+         "s": 0.79,
+         "e": 1.13
+        },
+        {
+         "w": "going",
+         "s": 1.13,
+         "e": 1.61
+        },
+        {
+         "w": "after",
+         "s": 1.61,
+         "e": 1.87
+        },
+        {
+         "w": "the",
+         "s": 1.87,
+         "e": 1.98
+        },
+        {
+         "w": "first",
+         "s": 1.98,
+         "e": 2.39
+        },
+        {
+         "w": "boring",
+         "s": 2.39,
+         "e": 2.86
+        },
+        {
+         "w": "month",
+         "s": 2.86,
+         "e": 3.27
+        },
+        {
+         "w": "is",
+         "s": 3.65,
+         "e": 3.82
+        },
+        {
+         "w": "the",
+         "s": 3.82,
+         "e": 3.89
+        },
+        {
+         "w": "one",
+         "s": 3.89,
+         "e": 4.24
+        },
+        {
+         "w": "who",
+         "s": 4.24,
+         "e": 4.43
+        },
+        {
+         "w": "gets",
+         "s": 4.43,
+         "e": 4.74
+        },
+        {
+         "w": "the",
+         "s": 4.74,
+         "e": 4.83
+        },
+        {
+         "w": "results",
+         "s": 4.83,
+         "e": 5.46
+        },
+        {
+         "w": "everyone",
+         "s": 5.74,
+         "e": 6.22
+        },
+        {
+         "w": "else",
+         "s": 6.22,
+         "e": 6.46
+        },
+        {
+         "w": "calls",
+         "s": 6.46,
+         "e": 6.85
+        },
+        {
+         "w": "luck.",
+         "s": 6.85,
+         "e": 7.35
+        }
+       ]
+      }
+     ],
+     "start": 186.041,
+     "end": 220.191
+    }
+   ],
+   "start": 182.741,
+   "cardEnd": 186.041,
+   "end": 220.191
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Rule 6",
+    "Track it"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "What gets measured gets improved. Get a calendar and put an X on every day you do your one percent.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "pose": "write",
+          "face": "calm",
+          "kw": "calendar"
+         }
+        ],
+        "props": [
+         {
+          "n": "Notebook",
+          "w": 520,
+          "h": 520,
+          "kw": "calendar",
+          "x": 1250,
+          "y": 520
+         }
+        ],
+        "texts": [
+         {
+          "t": "X  X  X  X",
+          "x": 1250,
+          "y": 450,
+          "size": 70,
+          "color": "accent",
+          "kw": "every"
+         },
+         {
+          "t": "X  X  X",
+          "x": 1180,
+          "y": 560,
+          "size": 70,
+          "color": "accent",
+          "kw": "one"
+         }
+        ]
+       },
+       "file": "voice/a83da3f6a1.wav",
+       "dur": 6.686,
+       "start": 224.491,
+       "words": [
+        {
+         "w": "What",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "gets",
+         "s": 0.21,
+         "e": 0.49
+        },
+        {
+         "w": "measured",
+         "s": 0.49,
+         "e": 1.01
+        },
+        {
+         "w": "gets",
+         "s": 1.01,
+         "e": 1.3
+        },
+        {
+         "w": "improved.",
+         "s": 1.3,
+         "e": 2.17
+        },
+        {
+         "w": "Get",
+         "s": 2.67,
+         "e": 2.79
+        },
+        {
+         "w": "a",
+         "s": 2.79,
+         "e": 2.83
+        },
+        {
+         "w": "calendar",
+         "s": 2.83,
+         "e": 3.57
+        },
+        {
+         "w": "and",
+         "s": 3.57,
+         "e": 3.7
+        },
+        {
+         "w": "put",
+         "s": 3.7,
+         "e": 3.84
+        },
+        {
+         "w": "an",
+         "s": 3.84,
+         "e": 3.93
+        },
+        {
+         "w": "X",
+         "s": 3.93,
+         "e": 4.36
+        },
+        {
+         "w": "on",
+         "s": 4.36,
+         "e": 4.53
+        },
+        {
+         "w": "every",
+         "s": 4.53,
+         "e": 4.89
+        },
+        {
+         "w": "day",
+         "s": 4.89,
+         "e": 5.18
+        },
+        {
+         "w": "you",
+         "s": 5.18,
+         "e": 5.35
+        },
+        {
+         "w": "do",
+         "s": 5.35,
+         "e": 5.5
+        },
+        {
+         "w": "your",
+         "s": 5.5,
+         "e": 5.62
+        },
+        {
+         "w": "one",
+         "s": 5.62,
+         "e": 5.97
+        },
+        {
+         "w": "percent.",
+         "s": 5.97,
+         "e": 6.69
+        }
+       ]
+      },
+      {
+       "t": "After a few days, you'll have a chain. Your only job is to not break the chain.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Don't break the chain",
+        "mark": "underline",
+        "kw": "chain"
+       },
+       "file": "voice/7dd1676cde.wav",
+       "dur": 5.478,
+       "start": 231.577,
+       "words": [
+        {
+         "w": "After",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "a",
+         "s": 0.32,
+         "e": 0.35
+        },
+        {
+         "w": "few",
+         "s": 0.35,
+         "e": 0.57
+        },
+        {
+         "w": "days,",
+         "s": 0.57,
+         "e": 1.24
+        },
+        {
+         "w": "you'll",
+         "s": 1.24,
+         "e": 1.41
+        },
+        {
+         "w": "have",
+         "s": 1.41,
+         "e": 1.57
+        },
+        {
+         "w": "a",
+         "s": 1.57,
+         "e": 1.62
+        },
+        {
+         "w": "chain.",
+         "s": 1.62,
+         "e": 2.26
+        },
+        {
+         "w": "Your",
+         "s": 2.76,
+         "e": 2.92
+        },
+        {
+         "w": "only",
+         "s": 2.92,
+         "e": 3.27
+        },
+        {
+         "w": "job",
+         "s": 3.27,
+         "e": 3.84
+        },
+        {
+         "w": "is",
+         "s": 3.84,
+         "e": 3.99
+        },
+        {
+         "w": "to",
+         "s": 3.99,
+         "e": 4.09
+        },
+        {
+         "w": "not",
+         "s": 4.09,
+         "e": 4.39
+        },
+        {
+         "w": "break",
+         "s": 4.39,
+         "e": 4.7
+        },
+        {
+         "w": "the",
+         "s": 4.7,
+         "e": 4.81
+        },
+        {
+         "w": "chain.",
+         "s": 4.81,
+         "e": 5.48
+        }
+       ]
+      },
+      {
+       "t": "And if you miss a day, never miss two. One miss is an accident. Two is the start of a new habit.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "miss one: accident",
+         "worry",
+         "shrug",
+         null
+        ],
+        "r": [
+         "miss two: new habit",
+         "sad",
+         "slump",
+         null
+        ],
+        "lc": "grey",
+        "rc": "red",
+        "kwl": "one",
+        "kwr": "two"
+       },
+       "file": "voice/5c7d9298e6.wav",
+       "dur": 6.525,
+       "start": 237.455,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "if",
+         "s": 0.15,
+         "e": 0.26
+        },
+        {
+         "w": "you",
+         "s": 0.26,
+         "e": 0.39
+        },
+        {
+         "w": "miss",
+         "s": 0.39,
+         "e": 0.65
+        },
+        {
+         "w": "a",
+         "s": 0.65,
+         "e": 0.71
+        },
+        {
+         "w": "day,",
+         "s": 0.71,
+         "e": 1.09
+        },
+        {
+         "w": "never",
+         "s": 1.09,
+         "e": 1.43
+        },
+        {
+         "w": "miss",
+         "s": 1.43,
+         "e": 1.7
+        },
+        {
+         "w": "two.",
+         "s": 1.7,
+         "e": 2.14
+        },
+        {
+         "w": "One",
+         "s": 2.65,
+         "e": 2.91
+        },
+        {
+         "w": "miss",
+         "s": 2.91,
+         "e": 3.2
+        },
+        {
+         "w": "is",
+         "s": 3.2,
+         "e": 3.4
+        },
+        {
+         "w": "an",
+         "s": 3.4,
+         "e": 3.48
+        },
+        {
+         "w": "accident.",
+         "s": 3.48,
+         "e": 4.23
+        },
+        {
+         "w": "Two",
+         "s": 4.52,
+         "e": 4.95
+        },
+        {
+         "w": "is",
+         "s": 4.95,
+         "e": 5.08
+        },
+        {
+         "w": "the",
+         "s": 5.08,
+         "e": 5.18
+        },
+        {
+         "w": "start",
+         "s": 5.18,
+         "e": 5.6
+        },
+        {
+         "w": "of",
+         "s": 5.6,
+         "e": 5.72
+        },
+        {
+         "w": "a",
+         "s": 5.72,
+         "e": 5.76
+        },
+        {
+         "w": "new",
+         "s": 5.76,
+         "e": 6.01
+        },
+        {
+         "w": "habit.",
+         "s": 6.01,
+         "e": 6.52
+        }
+       ]
+      },
+      {
+       "t": "Watching the chain grow becomes its own reward. You won't want to be the one who breaks it.",
+       "pause": 0.88,
+       "v": {
+        "k": "climb",
+        "steps": 6,
+        "labels": [
+         "X",
+         "XX",
+         "XXX",
+         "XXXX",
+         "XXXXX",
+         ""
+        ],
+        "top": "the chain",
+        "title": "watch it grow"
+       },
+       "file": "voice/3446b6473b.wav",
+       "dur": 5.774,
+       "start": 244.86,
+       "words": [
+        {
+         "w": "Watching",
+         "s": 0.0,
+         "e": 0.57
+        },
+        {
+         "w": "the",
+         "s": 0.57,
+         "e": 0.66
+        },
+        {
+         "w": "chain",
+         "s": 0.66,
+         "e": 1.2
+        },
+        {
+         "w": "grow",
+         "s": 1.2,
+         "e": 1.68
+        },
+        {
+         "w": "becomes",
+         "s": 1.68,
+         "e": 2.17
+        },
+        {
+         "w": "its",
+         "s": 2.17,
+         "e": 2.35
+        },
+        {
+         "w": "own",
+         "s": 2.35,
+         "e": 2.69
+        },
+        {
+         "w": "reward.",
+         "s": 2.69,
+         "e": 3.39
+        },
+        {
+         "w": "You",
+         "s": 3.91,
+         "e": 4.02
+        },
+        {
+         "w": "won't",
+         "s": 4.02,
+         "e": 4.26
+        },
+        {
+         "w": "want",
+         "s": 4.26,
+         "e": 4.49
+        },
+        {
+         "w": "to",
+         "s": 4.49,
+         "e": 4.58
+        },
+        {
+         "w": "be",
+         "s": 4.58,
+         "e": 4.71
+        },
+        {
+         "w": "the",
+         "s": 4.71,
+         "e": 4.8
+        },
+        {
+         "w": "one",
+         "s": 4.8,
+         "e": 5.04
+        },
+        {
+         "w": "who",
+         "s": 5.04,
+         "e": 5.18
+        },
+        {
+         "w": "breaks",
+         "s": 5.18,
+         "e": 5.58
+        },
+        {
+         "w": "it.",
+         "s": 5.58,
+         "e": 5.77
+        }
+       ]
+      }
+     ],
+     "start": 223.491,
+     "end": 252.214
+    }
+   ],
+   "start": 220.191,
+   "cardEnd": 223.491,
+   "end": 252.214
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Rule 7",
+    "Be patient"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "A bamboo plant can spend years building roots underground, and then shoot up remarkably fast.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Roots first",
+        "sub": "then the growth",
+        "pose": "hold",
+        "face": "calm",
+        "kw": "roots",
+        "p": [
+         {
+          "n": "Bamboo",
+          "s": 0.9
+         }
+        ]
+       },
+       "file": "voice/14ddf5b2bb.wav",
+       "dur": 6.368,
+       "start": 256.514,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "bamboo",
+         "s": 0.11,
+         "e": 0.68
+        },
+        {
+         "w": "plant",
+         "s": 0.68,
+         "e": 1.07
+        },
+        {
+         "w": "can",
+         "s": 1.07,
+         "e": 1.22
+        },
+        {
+         "w": "spend",
+         "s": 1.22,
+         "e": 1.57
+        },
+        {
+         "w": "years",
+         "s": 1.57,
+         "e": 2.04
+        },
+        {
+         "w": "building",
+         "s": 2.04,
+         "e": 2.5
+        },
+        {
+         "w": "roots",
+         "s": 2.5,
+         "e": 2.79
+        },
+        {
+         "w": "underground,",
+         "s": 2.79,
+         "e": 3.71
+        },
+        {
+         "w": "and",
+         "s": 4.12,
+         "e": 4.28
+        },
+        {
+         "w": "then",
+         "s": 4.28,
+         "e": 4.47
+        },
+        {
+         "w": "shoot",
+         "s": 4.47,
+         "e": 4.86
+        },
+        {
+         "w": "up",
+         "s": 4.86,
+         "e": 5.04
+        },
+        {
+         "w": "remarkably",
+         "s": 5.04,
+         "e": 5.62
+        },
+        {
+         "w": "fast.",
+         "s": 5.62,
+         "e": 6.37
+        }
+       ]
+      },
+      {
+       "t": "Most people quit during the root years, because they can't see anything happening.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "face": "sad",
+        "pose": "slump",
+        "title": "most people quit here",
+        "kw": "quit"
+       },
+       "file": "voice/15a921c478.wav",
+       "dur": 5.201,
+       "start": 263.282,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.36
+        },
+        {
+         "w": "people",
+         "s": 0.36,
+         "e": 0.75
+        },
+        {
+         "w": "quit",
+         "s": 0.75,
+         "e": 1.09
+        },
+        {
+         "w": "during",
+         "s": 1.09,
+         "e": 1.39
+        },
+        {
+         "w": "the",
+         "s": 1.39,
+         "e": 1.46
+        },
+        {
+         "w": "root",
+         "s": 1.46,
+         "e": 1.81
+        },
+        {
+         "w": "years,",
+         "s": 1.81,
+         "e": 2.48
+        },
+        {
+         "w": "because",
+         "s": 2.81,
+         "e": 3.16
+        },
+        {
+         "w": "they",
+         "s": 3.16,
+         "e": 3.33
+        },
+        {
+         "w": "can't",
+         "s": 3.33,
+         "e": 3.67
+        },
+        {
+         "w": "see",
+         "s": 3.67,
+         "e": 3.99
+        },
+        {
+         "w": "anything",
+         "s": 3.99,
+         "e": 4.47
+        },
+        {
+         "w": "happening.",
+         "s": 4.47,
+         "e": 5.2
+        }
+       ]
+      },
+      {
+       "t": "Your progress is happening even when it's invisible. Keep watering it.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Keep watering it",
+        "sub": "progress is often invisible",
+        "pose": "hold",
+        "face": "smile",
+        "kw": "watering",
+        "p": [
+         {
+          "n": "Plant",
+          "grow": 1,
+          "s": 1.3
+         }
+        ]
+       },
+       "file": "voice/b7f2b689f9.wav",
+       "dur": 4.488,
+       "start": 268.883,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "progress",
+         "s": 0.2,
+         "e": 0.78
+        },
+        {
+         "w": "is",
+         "s": 0.78,
+         "e": 0.91
+        },
+        {
+         "w": "happening",
+         "s": 0.91,
+         "e": 1.45
+        },
+        {
+         "w": "even",
+         "s": 1.45,
+         "e": 1.84
+        },
+        {
+         "w": "when",
+         "s": 1.84,
+         "e": 2.04
+        },
+        {
+         "w": "it's",
+         "s": 2.04,
+         "e": 2.22
+        },
+        {
+         "w": "invisible.",
+         "s": 2.22,
+         "e": 2.95
+        },
+        {
+         "w": "Keep",
+         "s": 3.32,
+         "e": 3.65
+        },
+        {
+         "w": "watering",
+         "s": 3.65,
+         "e": 4.29
+        },
+        {
+         "w": "it.",
+         "s": 4.29,
+         "e": 4.49
+        }
+       ]
+      },
+      {
+       "t": "One percent a day doesn't look like much in a week. In a year, it looks like a different life.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "one week: tiny",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "one year: a new life",
+         "big",
+         "cheer",
+         null
+        ],
+        "kwl": "week",
+        "kwr": "year",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/6f353772a8.wav",
+       "dur": 5.982,
+       "start": 274.251,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "percent",
+         "s": 0.32,
+         "e": 0.8
+        },
+        {
+         "w": "a",
+         "s": 0.8,
+         "e": 0.84
+        },
+        {
+         "w": "day",
+         "s": 0.84,
+         "e": 1.21
+        },
+        {
+         "w": "doesn't",
+         "s": 1.21,
+         "e": 1.51
+        },
+        {
+         "w": "look",
+         "s": 1.51,
+         "e": 1.75
+        },
+        {
+         "w": "like",
+         "s": 1.75,
+         "e": 1.99
+        },
+        {
+         "w": "much",
+         "s": 1.99,
+         "e": 2.27
+        },
+        {
+         "w": "in",
+         "s": 2.27,
+         "e": 2.36
+        },
+        {
+         "w": "a",
+         "s": 2.36,
+         "e": 2.39
+        },
+        {
+         "w": "week.",
+         "s": 2.39,
+         "e": 2.95
+        },
+        {
+         "w": "In",
+         "s": 3.43,
+         "e": 3.55
+        },
+        {
+         "w": "a",
+         "s": 3.55,
+         "e": 3.6
+        },
+        {
+         "w": "year,",
+         "s": 3.6,
+         "e": 4.28
+        },
+        {
+         "w": "it",
+         "s": 4.28,
+         "e": 4.4
+        },
+        {
+         "w": "looks",
+         "s": 4.4,
+         "e": 4.7
+        },
+        {
+         "w": "like",
+         "s": 4.7,
+         "e": 4.9
+        },
+        {
+         "w": "a",
+         "s": 4.9,
+         "e": 4.95
+        },
+        {
+         "w": "different",
+         "s": 4.95,
+         "e": 5.35
+        },
+        {
+         "w": "life.",
+         "s": 5.35,
+         "e": 5.98
+        }
+       ]
+      }
+     ],
+     "start": 255.514,
+     "end": 281.813
+    }
+   ],
+   "start": 252.214,
+   "cardEnd": 255.514,
+   "end": 281.813
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "You don't need a dramatic transformation. You need a slightly better today.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "A slightly better today",
+        "pose": "present",
+        "face": "smile",
+        "kw": "better",
+        "mark": "underline"
+       },
+       "file": "voice/46b095b859.wav",
+       "dur": 4.74,
+       "start": 282.813,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "don't",
+         "s": 0.14,
+         "e": 0.33
+        },
+        {
+         "w": "need",
+         "s": 0.33,
+         "e": 0.56
+        },
+        {
+         "w": "a",
+         "s": 0.56,
+         "e": 0.62
+        },
+        {
+         "w": "dramatic",
+         "s": 0.62,
+         "e": 1.23
+        },
+        {
+         "w": "transformation.",
+         "s": 1.23,
+         "e": 2.31
+        },
+        {
+         "w": "You",
+         "s": 2.74,
+         "e": 2.84
+        },
+        {
+         "w": "need",
+         "s": 2.84,
+         "e": 3.06
+        },
+        {
+         "w": "a",
+         "s": 3.06,
+         "e": 3.11
+        },
+        {
+         "w": "slightly",
+         "s": 3.11,
+         "e": 3.7
+        },
+        {
+         "w": "better",
+         "s": 3.7,
+         "e": 4.07
+        },
+        {
+         "w": "today.",
+         "s": 4.07,
+         "e": 4.73
+        }
+       ]
+      },
+      {
+       "t": "One page. One walk. One honest choice. Repeated until it becomes who you are.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "today",
+        "to": "37x you",
+        "title": "one percent at a time"
+       },
+       "file": "voice/841d20e733.wav",
+       "dur": 6.186,
+       "start": 287.953,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "page.",
+         "s": 0.33,
+         "e": 1.0
+        },
+        {
+         "w": "One",
+         "s": 1.33,
+         "e": 1.57
+        },
+        {
+         "w": "walk.",
+         "s": 1.57,
+         "e": 2.25
+        },
+        {
+         "w": "One",
+         "s": 2.25,
+         "e": 2.49
+        },
+        {
+         "w": "honest",
+         "s": 2.49,
+         "e": 3.0
+        },
+        {
+         "w": "choice.",
+         "s": 3.0,
+         "e": 3.6
+        },
+        {
+         "w": "Repeated",
+         "s": 3.9,
+         "e": 4.49
+        },
+        {
+         "w": "until",
+         "s": 4.49,
+         "e": 4.84
+        },
+        {
+         "w": "it",
+         "s": 4.84,
+         "e": 4.91
+        },
+        {
+         "w": "becomes",
+         "s": 4.91,
+         "e": 5.36
+        },
+        {
+         "w": "who",
+         "s": 5.36,
+         "e": 5.55
+        },
+        {
+         "w": "you",
+         "s": 5.55,
+         "e": 5.78
+        },
+        {
+         "w": "are.",
+         "s": 5.78,
+         "e": 6.19
+        }
+       ]
+      },
+      {
+       "t": "A year from now, you'll either be thirty seven times better, or wish you had started today.",
+       "pause": 1.12,
+       "v": {
+        "k": "vs",
+        "l": [
+         "wish you had started",
+         "sad",
+         "sad",
+         null
+        ],
+        "r": [
+         "37x better",
+         "big",
+         "cheer",
+         null
+        ],
+        "kwl": "wish",
+        "kwr": "thirty"
+       },
+       "file": "voice/60ebbf50cb.wav",
+       "dur": 5.972,
+       "start": 294.539,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "year",
+         "s": 0.11,
+         "e": 0.4
+        },
+        {
+         "w": "from",
+         "s": 0.4,
+         "e": 0.66
+        },
+        {
+         "w": "now,",
+         "s": 0.66,
+         "e": 1.12
+        },
+        {
+         "w": "you'll",
+         "s": 1.44,
+         "e": 1.62
+        },
+        {
+         "w": "either",
+         "s": 1.62,
+         "e": 1.91
+        },
+        {
+         "w": "be",
+         "s": 1.91,
+         "e": 2.09
+        },
+        {
+         "w": "thirty",
+         "s": 2.09,
+         "e": 2.53
+        },
+        {
+         "w": "seven",
+         "s": 2.53,
+         "e": 2.92
+        },
+        {
+         "w": "times",
+         "s": 2.92,
+         "e": 3.37
+        },
+        {
+         "w": "better,",
+         "s": 3.37,
+         "e": 3.85
+        },
+        {
+         "w": "or",
+         "s": 4.23,
+         "e": 4.38
+        },
+        {
+         "w": "wish",
+         "s": 4.38,
+         "e": 4.68
+        },
+        {
+         "w": "you",
+         "s": 4.68,
+         "e": 4.78
+        },
+        {
+         "w": "had",
+         "s": 4.78,
+         "e": 4.9
+        },
+        {
+         "w": "started",
+         "s": 4.9,
+         "e": 5.37
+        },
+        {
+         "w": "today.",
+         "s": 5.37,
+         "e": 5.96
+        }
+       ]
+      }
+     ],
+     "start": 281.813,
+     "end": 302.331
+    }
+   ],
+   "start": 281.813,
+   "end": 302.331
+  }
+ ],
+ "outroStart": 302.331,
+ "total": 309.831
+}

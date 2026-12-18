@@ -1,0 +1,4402 @@
+{
+ "slug": "discipline-beats-motivation",
+ "title": "Why Discipline Beats Motivation (Every Single Time)",
+ "mood": "minor",
+ "outro": [
+  "Motivation starts it. Discipline finishes it.",
+  "Pick one small promise and keep it today.",
+  "Subscribe for your next wake up call."
+ ],
+ "thumb": {
+  "top": "Stop waiting to feel ready",
+  "l1": "Motivation",
+  "l2": "is a LIE",
+  "ul": 760,
+  "b1": "why discipline wins",
+  "b2": "every single time",
+  "seal": "!",
+  "figs": [
+   {
+    "x": 1250,
+    "pose": "slump",
+    "face": "sad",
+    "look": "PLAIN",
+    "s": 1.3
+   },
+   {
+    "x": 1620,
+    "pose": "cheer",
+    "face": "big",
+    "s": 1.6
+   }
+  ],
+  "props": [
+   {
+    "n": "Battery",
+    "x": 1250,
+    "y": 380,
+    "level": 0.1,
+    "s": 1.1
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "It's Monday. You promised yourself this week would be different.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 560,
+          "pose": "stand",
+          "face": "smile",
+          "kw": "promised"
+         }
+        ],
+        "props": [
+         {
+          "n": "Alarm",
+          "s": 1.3,
+          "kw": "monday",
+          "x": 1200,
+          "y": 520
+         }
+        ],
+        "title": "Monday",
+        "tx": 1200,
+        "ty": 300,
+        "kw": "monday"
+       },
+       "file": "voice/c0fc0b4a08.wav",
+       "dur": 3.879,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "Monday.",
+         "s": 0.2,
+         "e": 0.81
+        },
+        {
+         "w": "You",
+         "s": 1.24,
+         "e": 1.35
+        },
+        {
+         "w": "promised",
+         "s": 1.35,
+         "e": 1.78
+        },
+        {
+         "w": "yourself",
+         "s": 1.78,
+         "e": 2.3
+        },
+        {
+         "w": "this",
+         "s": 2.3,
+         "e": 2.51
+        },
+        {
+         "w": "week",
+         "s": 2.51,
+         "e": 2.92
+        },
+        {
+         "w": "would",
+         "s": 2.92,
+         "e": 3.04
+        },
+        {
+         "w": "be",
+         "s": 3.04,
+         "e": 3.21
+        },
+        {
+         "w": "different.",
+         "s": 3.21,
+         "e": 3.88
+        }
+       ]
+      },
+      {
+       "t": "New plan. New playlist. You even watched a motivational video. You feel unstoppable.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Unstoppable!",
+        "sub": "new plan, new playlist",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "unstoppable",
+        "p": [
+         {
+          "n": "Phone",
+          "label": "GO!"
+         }
+        ]
+       },
+       "file": "voice/e6f321e128.wav",
+       "dur": 6.347,
+       "start": 5.879,
+       "words": [
+        {
+         "w": "New",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "plan.",
+         "s": 0.3,
+         "e": 0.93
+        },
+        {
+         "w": "New",
+         "s": 0.93,
+         "e": 1.15
+        },
+        {
+         "w": "playlist.",
+         "s": 1.15,
+         "e": 1.86
+        },
+        {
+         "w": "You",
+         "s": 2.2,
+         "e": 2.36
+        },
+        {
+         "w": "even",
+         "s": 2.36,
+         "e": 2.63
+        },
+        {
+         "w": "watched",
+         "s": 2.63,
+         "e": 3.14
+        },
+        {
+         "w": "a",
+         "s": 3.14,
+         "e": 3.18
+        },
+        {
+         "w": "motivational",
+         "s": 3.18,
+         "e": 4.03
+        },
+        {
+         "w": "video.",
+         "s": 4.03,
+         "e": 4.6
+        },
+        {
+         "w": "You",
+         "s": 4.79,
+         "e": 4.9
+        },
+        {
+         "w": "feel",
+         "s": 4.9,
+         "e": 5.3
+        },
+        {
+         "w": "unstoppable.",
+         "s": 5.3,
+         "e": 6.35
+        }
+       ]
+      },
+      {
+       "t": "By Thursday, the feeling is gone. And so is the plan.",
+       "pause": 0.48,
+       "v": {
+        "k": "say",
+        "title": "Thursday...",
+        "sub": "the feeling is gone",
+        "pose": "slump",
+        "face": "sad",
+        "look": "HERO",
+        "color": "grey",
+        "kw": "thursday",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.12
+         }
+        ]
+       },
+       "file": "voice/4c114ce595.wav",
+       "dur": 3.622,
+       "start": 12.626,
+       "words": [
+        {
+         "w": "By",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "Thursday,",
+         "s": 0.19,
+         "e": 0.75
+        },
+        {
+         "w": "the",
+         "s": 0.75,
+         "e": 0.84
+        },
+        {
+         "w": "feeling",
+         "s": 0.84,
+         "e": 1.27
+        },
+        {
+         "w": "is",
+         "s": 1.27,
+         "e": 1.4
+        },
+        {
+         "w": "gone.",
+         "s": 1.4,
+         "e": 1.96
+        },
+        {
+         "w": "And",
+         "s": 2.3,
+         "e": 2.45
+        },
+        {
+         "w": "so",
+         "s": 2.45,
+         "e": 2.75
+        },
+        {
+         "w": "is",
+         "s": 2.75,
+         "e": 2.87
+        },
+        {
+         "w": "the",
+         "s": 2.87,
+         "e": 2.96
+        },
+        {
+         "w": "plan.",
+         "s": 2.96,
+         "e": 3.62
+        }
+       ]
+      },
+      {
+       "t": "The gym bag sits by the door. The book stays closed. And you tell yourself, next Monday, for real this time.",
+       "pause": 0.48,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 1300,
+          "pose": "sitSad",
+          "face": "flat"
+         }
+        ],
+        "props": [
+         {
+          "n": "Bag",
+          "label": "GYM",
+          "kw": "gym",
+          "x": 500,
+          "y": 800
+         },
+         {
+          "n": "Book",
+          "kw": "book",
+          "x": 820,
+          "y": 790
+         }
+        ],
+        "title": "next Monday, for real",
+        "tx": 1100,
+        "kw": "next"
+       },
+       "file": "voice/8ae52ee9ce.wav",
+       "dur": 7.906,
+       "start": 16.728,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "gym",
+         "s": 0.14,
+         "e": 0.59
+        },
+        {
+         "w": "bag",
+         "s": 0.59,
+         "e": 1.01
+        },
+        {
+         "w": "sits",
+         "s": 1.01,
+         "e": 1.33
+        },
+        {
+         "w": "by",
+         "s": 1.33,
+         "e": 1.56
+        },
+        {
+         "w": "the",
+         "s": 1.56,
+         "e": 1.67
+        },
+        {
+         "w": "door.",
+         "s": 1.67,
+         "e": 2.2
+        },
+        {
+         "w": "The",
+         "s": 2.61,
+         "e": 2.71
+        },
+        {
+         "w": "book",
+         "s": 2.71,
+         "e": 2.97
+        },
+        {
+         "w": "stays",
+         "s": 2.97,
+         "e": 3.38
+        },
+        {
+         "w": "closed.",
+         "s": 3.38,
+         "e": 4.12
+        },
+        {
+         "w": "And",
+         "s": 4.51,
+         "e": 4.66
+        },
+        {
+         "w": "you",
+         "s": 4.66,
+         "e": 4.78
+        },
+        {
+         "w": "tell",
+         "s": 4.78,
+         "e": 5.05
+        },
+        {
+         "w": "yourself,",
+         "s": 5.05,
+         "e": 5.63
+        },
+        {
+         "w": "next",
+         "s": 5.63,
+         "e": 5.92
+        },
+        {
+         "w": "Monday,",
+         "s": 5.92,
+         "e": 6.46
+        },
+        {
+         "w": "for",
+         "s": 6.46,
+         "e": 6.65
+        },
+        {
+         "w": "real",
+         "s": 6.65,
+         "e": 7.08
+        },
+        {
+         "w": "this",
+         "s": 7.08,
+         "e": 7.33
+        },
+        {
+         "w": "time.",
+         "s": 7.33,
+         "e": 7.91
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 25.814
+    },
+    {
+     "lines": [
+      {
+       "t": "That's not because you're weak. It's because you trusted the wrong thing.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Motivation",
+        "sub": "is a feeling. Feelings leave.",
+        "mark": "strike",
+        "kw": "wrong"
+       },
+       "file": "voice/0e379ca995.wav",
+       "dur": 4.349,
+       "start": 26.814,
+       "words": [
+        {
+         "w": "That's",
+         "s": 0.0,
+         "e": 0.35
+        },
+        {
+         "w": "not",
+         "s": 0.35,
+         "e": 0.62
+        },
+        {
+         "w": "because",
+         "s": 0.62,
+         "e": 1.0
+        },
+        {
+         "w": "you're",
+         "s": 1.0,
+         "e": 1.14
+        },
+        {
+         "w": "weak.",
+         "s": 1.14,
+         "e": 1.71
+        },
+        {
+         "w": "It's",
+         "s": 2.06,
+         "e": 2.24
+        },
+        {
+         "w": "because",
+         "s": 2.24,
+         "e": 2.61
+        },
+        {
+         "w": "you",
+         "s": 2.61,
+         "e": 2.74
+        },
+        {
+         "w": "trusted",
+         "s": 2.74,
+         "e": 3.28
+        },
+        {
+         "w": "the",
+         "s": 3.28,
+         "e": 3.36
+        },
+        {
+         "w": "wrong",
+         "s": 3.36,
+         "e": 3.81
+        },
+        {
+         "w": "thing.",
+         "s": 3.81,
+         "e": 4.35
+        }
+       ]
+      },
+      {
+       "t": "Motivation gets you started. Discipline is what keeps you going.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "motivation: starts",
+         "smile",
+         "cheer",
+         null
+        ],
+        "r": [
+         "discipline: keeps going",
+         "calm",
+         "walk",
+         null
+        ],
+        "kwl": "motivation",
+        "kwr": "discipline"
+       },
+       "file": "voice/2d4cb3583f.wav",
+       "dur": 4.358,
+       "start": 31.563,
+       "words": [
+        {
+         "w": "Motivation",
+         "s": 0.0,
+         "e": 0.84
+        },
+        {
+         "w": "gets",
+         "s": 0.84,
+         "e": 1.08
+        },
+        {
+         "w": "you",
+         "s": 1.08,
+         "e": 1.2
+        },
+        {
+         "w": "started.",
+         "s": 1.2,
+         "e": 1.85
+        },
+        {
+         "w": "Discipline",
+         "s": 2.27,
+         "e": 2.9
+        },
+        {
+         "w": "is",
+         "s": 2.9,
+         "e": 3.09
+        },
+        {
+         "w": "what",
+         "s": 3.09,
+         "e": 3.29
+        },
+        {
+         "w": "keeps",
+         "s": 3.29,
+         "e": 3.63
+        },
+        {
+         "w": "you",
+         "s": 3.63,
+         "e": 3.76
+        },
+        {
+         "w": "going.",
+         "s": 3.76,
+         "e": 4.36
+        }
+       ]
+      },
+      {
+       "t": "Here are seven reasons discipline beats motivation, every single time.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 reasons",
+        "sub": "discipline beats motivation",
+        "mark": "circle",
+        "kw": "seven"
+       },
+       "file": "voice/65c0565252.wav",
+       "dur": 4.898,
+       "start": 36.321,
+       "words": [
+        {
+         "w": "Here",
+         "s": 0.0,
+         "e": 0.27
+        },
+        {
+         "w": "are",
+         "s": 0.27,
+         "e": 0.38
+        },
+        {
+         "w": "seven",
+         "s": 0.38,
+         "e": 0.82
+        },
+        {
+         "w": "reasons",
+         "s": 0.82,
+         "e": 1.42
+        },
+        {
+         "w": "discipline",
+         "s": 1.42,
+         "e": 2.05
+        },
+        {
+         "w": "beats",
+         "s": 2.05,
+         "e": 2.36
+        },
+        {
+         "w": "motivation,",
+         "s": 2.36,
+         "e": 3.13
+        },
+        {
+         "w": "every",
+         "s": 3.55,
+         "e": 3.83
+        },
+        {
+         "w": "single",
+         "s": 3.83,
+         "e": 4.32
+        },
+        {
+         "w": "time.",
+         "s": 4.32,
+         "e": 4.9
+        }
+       ]
+      }
+     ],
+     "start": 25.814,
+     "end": 42.799
+    }
+   ],
+   "start": 0.6,
+   "end": 42.799
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Reason 1",
+    "Motivation is a guest, not a roommate"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Motivation is a visitor. It shows up when it wants, and it leaves without warning.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 1300,
+          "pose": "wave",
+          "face": "smile",
+          "kw": "visitor"
+         },
+         {
+          "x": 1700,
+          "pose": "walk",
+          "face": "smile",
+          "look": "FRIEND",
+          "walk": 4,
+          "kw": "leaves"
+         }
+        ],
+        "props": [
+         {
+          "n": "House",
+          "s": 1.4,
+          "kw": "shows",
+          "x": 600,
+          "y": 860
+         }
+        ],
+        "title": "a visitor",
+        "kw": "visitor"
+       },
+       "file": "voice/da4a39dabc.wav",
+       "dur": 5.637,
+       "start": 47.099,
+       "words": [
+        {
+         "w": "Motivation",
+         "s": 0.0,
+         "e": 0.87
+        },
+        {
+         "w": "is",
+         "s": 0.87,
+         "e": 1.07
+        },
+        {
+         "w": "a",
+         "s": 1.07,
+         "e": 1.12
+        },
+        {
+         "w": "visitor.",
+         "s": 1.12,
+         "e": 1.75
+        },
+        {
+         "w": "It",
+         "s": 2.21,
+         "e": 2.33
+        },
+        {
+         "w": "shows",
+         "s": 2.33,
+         "e": 2.77
+        },
+        {
+         "w": "up",
+         "s": 2.77,
+         "e": 2.95
+        },
+        {
+         "w": "when",
+         "s": 2.95,
+         "e": 3.05
+        },
+        {
+         "w": "it",
+         "s": 3.05,
+         "e": 3.11
+        },
+        {
+         "w": "wants,",
+         "s": 3.11,
+         "e": 3.68
+        },
+        {
+         "w": "and",
+         "s": 3.84,
+         "e": 4.0
+        },
+        {
+         "w": "it",
+         "s": 4.0,
+         "e": 4.09
+        },
+        {
+         "w": "leaves",
+         "s": 4.09,
+         "e": 4.62
+        },
+        {
+         "w": "without",
+         "s": 4.62,
+         "e": 4.97
+        },
+        {
+         "w": "warning.",
+         "s": 4.97,
+         "e": 5.64
+        }
+       ]
+      },
+      {
+       "t": "Some mornings it's there. Most mornings it isn't. That's not a flaw in you. That's just how feelings work.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "some mornings",
+         "big",
+         "cheer",
+         null
+        ],
+        "r": [
+         "most mornings",
+         "flat",
+         "slump",
+         null
+        ],
+        "lc": "green",
+        "rc": "grey",
+        "kwl": "some",
+        "kwr": "most"
+       },
+       "file": "voice/d394de543b.wav",
+       "dur": 7.06,
+       "start": 53.136,
+       "words": [
+        {
+         "w": "Some",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "mornings",
+         "s": 0.28,
+         "e": 0.76
+        },
+        {
+         "w": "it's",
+         "s": 0.76,
+         "e": 0.96
+        },
+        {
+         "w": "there.",
+         "s": 0.96,
+         "e": 1.42
+        },
+        {
+         "w": "Most",
+         "s": 1.85,
+         "e": 2.11
+        },
+        {
+         "w": "mornings",
+         "s": 2.11,
+         "e": 2.66
+        },
+        {
+         "w": "it",
+         "s": 2.66,
+         "e": 2.75
+        },
+        {
+         "w": "isn't.",
+         "s": 2.75,
+         "e": 3.25
+        },
+        {
+         "w": "That's",
+         "s": 3.52,
+         "e": 3.78
+        },
+        {
+         "w": "not",
+         "s": 3.78,
+         "e": 3.98
+        },
+        {
+         "w": "a",
+         "s": 3.98,
+         "e": 4.01
+        },
+        {
+         "w": "flaw",
+         "s": 4.01,
+         "e": 4.48
+        },
+        {
+         "w": "in",
+         "s": 4.48,
+         "e": 4.62
+        },
+        {
+         "w": "you.",
+         "s": 4.62,
+         "e": 4.93
+        },
+        {
+         "w": "That's",
+         "s": 5.14,
+         "e": 5.42
+        },
+        {
+         "w": "just",
+         "s": 5.42,
+         "e": 5.7
+        },
+        {
+         "w": "how",
+         "s": 5.7,
+         "e": 5.89
+        },
+        {
+         "w": "feelings",
+         "s": 5.89,
+         "e": 6.52
+        },
+        {
+         "w": "work.",
+         "s": 6.52,
+         "e": 7.06
+        }
+       ]
+      },
+      {
+       "t": "If your goals depend on how you feel, your goals will be as moody as you are.",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "I don't feel like it",
+         "maybe tomorrow",
+         "not in the mood"
+        ],
+        "sit": false,
+        "pose": "shrug",
+        "face": "flat",
+        "kws": [
+         "feel",
+         "goals",
+         "moody"
+        ]
+       },
+       "file": "voice/9f33641ed5.wav",
+       "dur": 5.135,
+       "start": 60.596,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "your",
+         "s": 0.16,
+         "e": 0.29
+        },
+        {
+         "w": "goals",
+         "s": 0.29,
+         "e": 0.73
+        },
+        {
+         "w": "depend",
+         "s": 0.73,
+         "e": 1.15
+        },
+        {
+         "w": "on",
+         "s": 1.15,
+         "e": 1.26
+        },
+        {
+         "w": "how",
+         "s": 1.26,
+         "e": 1.49
+        },
+        {
+         "w": "you",
+         "s": 1.49,
+         "e": 1.66
+        },
+        {
+         "w": "feel,",
+         "s": 1.66,
+         "e": 2.2
+        },
+        {
+         "w": "your",
+         "s": 2.63,
+         "e": 2.79
+        },
+        {
+         "w": "goals",
+         "s": 2.79,
+         "e": 3.27
+        },
+        {
+         "w": "will",
+         "s": 3.27,
+         "e": 3.42
+        },
+        {
+         "w": "be",
+         "s": 3.42,
+         "e": 3.63
+        },
+        {
+         "w": "as",
+         "s": 3.63,
+         "e": 3.76
+        },
+        {
+         "w": "moody",
+         "s": 3.76,
+         "e": 4.26
+        },
+        {
+         "w": "as",
+         "s": 4.26,
+         "e": 4.47
+        },
+        {
+         "w": "you",
+         "s": 4.47,
+         "e": 4.67
+        },
+        {
+         "w": "are.",
+         "s": 4.67,
+         "e": 5.13
+        }
+       ]
+      },
+      {
+       "t": "Discipline doesn't ask how you feel. It just asks what time it is.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "What time is it?",
+        "sub": "not: how do I feel?",
+        "pose": "point",
+        "face": "calm",
+        "kw": "time",
+        "p": [
+         {
+          "n": "Clock",
+          "s": 1.2
+         }
+        ]
+       },
+       "file": "voice/a758cbbfab.wav",
+       "dur": 4.48,
+       "start": 66.131,
+       "words": [
+        {
+         "w": "Discipline",
+         "s": 0.1,
+         "e": 0.92
+        },
+        {
+         "w": "doesn't",
+         "s": 0.92,
+         "e": 1.193
+        },
+        {
+         "w": "ask",
+         "s": 1.193,
+         "e": 1.466
+        },
+        {
+         "w": "how",
+         "s": 1.466,
+         "e": 1.739
+        },
+        {
+         "w": "you",
+         "s": 1.739,
+         "e": 2.012
+        },
+        {
+         "w": "feel.",
+         "s": 2.012,
+         "e": 2.286
+        },
+        {
+         "w": "It",
+         "s": 2.286,
+         "e": 2.559
+        },
+        {
+         "w": "just",
+         "s": 2.559,
+         "e": 2.832
+        },
+        {
+         "w": "asks",
+         "s": 2.832,
+         "e": 3.105
+        },
+        {
+         "w": "what",
+         "s": 3.105,
+         "e": 3.378
+        },
+        {
+         "w": "time",
+         "s": 3.378,
+         "e": 3.834
+        },
+        {
+         "w": "it",
+         "s": 3.834,
+         "e": 4.107
+        },
+        {
+         "w": "is.",
+         "s": 4.107,
+         "e": 4.38
+        }
+       ]
+      },
+      {
+       "t": "A soldier doesn't wake up and check whether he's in the mood to stand guard. He just stands guard.",
+       "pause": 0.88,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "SOLDIER",
+          "pose": "stand",
+          "face": "flat",
+          "s": 1.2
+         }
+        ],
+        "props": [
+         {
+          "n": "Moon",
+          "kw": "wake",
+          "x": 1400,
+          "y": 300
+         }
+        ],
+        "title": "he just stands guard",
+        "tx": 1250,
+        "ty": 520,
+        "kw": "stands"
+       },
+       "file": "voice/762843ce6b.wav",
+       "dur": 6.196,
+       "start": 71.491,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "soldier",
+         "s": 0.1,
+         "e": 0.74
+        },
+        {
+         "w": "doesn't",
+         "s": 0.74,
+         "e": 1.09
+        },
+        {
+         "w": "wake",
+         "s": 1.09,
+         "e": 1.34
+        },
+        {
+         "w": "up",
+         "s": 1.34,
+         "e": 1.54
+        },
+        {
+         "w": "and",
+         "s": 1.54,
+         "e": 1.67
+        },
+        {
+         "w": "check",
+         "s": 1.67,
+         "e": 2.04
+        },
+        {
+         "w": "whether",
+         "s": 2.04,
+         "e": 2.29
+        },
+        {
+         "w": "he's",
+         "s": 2.29,
+         "e": 2.56
+        },
+        {
+         "w": "in",
+         "s": 2.56,
+         "e": 2.67
+        },
+        {
+         "w": "the",
+         "s": 2.67,
+         "e": 2.74
+        },
+        {
+         "w": "mood",
+         "s": 2.74,
+         "e": 3.17
+        },
+        {
+         "w": "to",
+         "s": 3.17,
+         "e": 3.26
+        },
+        {
+         "w": "stand",
+         "s": 3.26,
+         "e": 3.69
+        },
+        {
+         "w": "guard.",
+         "s": 3.69,
+         "e": 4.25
+        },
+        {
+         "w": "He",
+         "s": 4.7,
+         "e": 4.8
+        },
+        {
+         "w": "just",
+         "s": 4.8,
+         "e": 5.06
+        },
+        {
+         "w": "stands",
+         "s": 5.06,
+         "e": 5.49
+        },
+        {
+         "w": "guard.",
+         "s": 5.49,
+         "e": 6.2
+        }
+       ]
+      }
+     ],
+     "start": 46.099,
+     "end": 79.267
+    }
+   ],
+   "start": 42.799,
+   "cardEnd": 46.099,
+   "end": 79.267
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Reason 2",
+    "Habits beat moods"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Think about brushing your teeth. You don't need to feel inspired to do it.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Brushing your teeth",
+        "sub": "zero motivation needed",
+        "pose": "hold",
+        "face": "calm",
+        "kw": "brushing"
+       },
+       "file": "voice/dbf0c4d010.wav",
+       "dur": 4.57,
+       "start": 83.567,
+       "words": [
+        {
+         "w": "Think",
+         "s": 0.1,
+         "e": 0.362
+        },
+        {
+         "w": "about",
+         "s": 0.362,
+         "e": 0.799
+        },
+        {
+         "w": "brushing",
+         "s": 0.799,
+         "e": 1.236
+        },
+        {
+         "w": "your",
+         "s": 1.236,
+         "e": 1.498
+        },
+        {
+         "w": "teeth.",
+         "s": 1.498,
+         "e": 1.761
+        },
+        {
+         "w": "You",
+         "s": 1.761,
+         "e": 2.023
+        },
+        {
+         "w": "don't",
+         "s": 2.023,
+         "e": 2.285
+        },
+        {
+         "w": "need",
+         "s": 2.285,
+         "e": 2.547
+        },
+        {
+         "w": "to",
+         "s": 2.547,
+         "e": 2.809
+        },
+        {
+         "w": "feel",
+         "s": 2.809,
+         "e": 3.072
+        },
+        {
+         "w": "inspired",
+         "s": 3.072,
+         "e": 3.683
+        },
+        {
+         "w": "to",
+         "s": 3.683,
+         "e": 3.946
+        },
+        {
+         "w": "do",
+         "s": 3.946,
+         "e": 4.208
+        },
+        {
+         "w": "it.",
+         "s": 4.208,
+         "e": 4.47
+        }
+       ]
+      },
+      {
+       "t": "You just do it, because it's automatic. That's the power of a habit.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Automatic",
+        "sub": "the power of a habit",
+        "mark": "underline",
+        "kw": "automatic"
+       },
+       "file": "voice/ef4bac8afb.wav",
+       "dur": 4.284,
+       "start": 88.537,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "just",
+         "s": 0.18,
+         "e": 0.49
+        },
+        {
+         "w": "do",
+         "s": 0.49,
+         "e": 0.81
+        },
+        {
+         "w": "it,",
+         "s": 0.81,
+         "e": 0.89
+        },
+        {
+         "w": "because",
+         "s": 0.89,
+         "e": 1.25
+        },
+        {
+         "w": "it's",
+         "s": 1.25,
+         "e": 1.39
+        },
+        {
+         "w": "automatic.",
+         "s": 1.39,
+         "e": 2.33
+        },
+        {
+         "w": "That's",
+         "s": 2.69,
+         "e": 2.96
+        },
+        {
+         "w": "the",
+         "s": 2.96,
+         "e": 3.05
+        },
+        {
+         "w": "power",
+         "s": 3.05,
+         "e": 3.6
+        },
+        {
+         "w": "of",
+         "s": 3.6,
+         "e": 3.7
+        },
+        {
+         "w": "a",
+         "s": 3.7,
+         "e": 3.74
+        },
+        {
+         "w": "habit.",
+         "s": 3.74,
+         "e": 4.28
+        }
+       ]
+      },
+      {
+       "t": "Nobody claps for you when you brush your teeth. You do it anyway, because skipping it isn't an option.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Not an option",
+        "sub": "no applause needed",
+        "pose": "stand",
+        "face": "calm",
+        "kw": "option",
+        "stamp": {
+         "t": "NO SKIPPING",
+         "x": 1230,
+         "y": 720,
+         "kw": "skipping",
+         "size": 70
+        }
+       },
+       "file": "voice/da4c696f48.wav",
+       "dur": 6.655,
+       "start": 93.221,
+       "words": [
+        {
+         "w": "Nobody",
+         "s": 0.0,
+         "e": 0.51
+        },
+        {
+         "w": "claps",
+         "s": 0.51,
+         "e": 0.94
+        },
+        {
+         "w": "for",
+         "s": 0.94,
+         "e": 1.09
+        },
+        {
+         "w": "you",
+         "s": 1.09,
+         "e": 1.3
+        },
+        {
+         "w": "when",
+         "s": 1.3,
+         "e": 1.5
+        },
+        {
+         "w": "you",
+         "s": 1.5,
+         "e": 1.65
+        },
+        {
+         "w": "brush",
+         "s": 1.65,
+         "e": 1.99
+        },
+        {
+         "w": "your",
+         "s": 1.99,
+         "e": 2.11
+        },
+        {
+         "w": "teeth.",
+         "s": 2.11,
+         "e": 2.65
+        },
+        {
+         "w": "You",
+         "s": 3.12,
+         "e": 3.32
+        },
+        {
+         "w": "do",
+         "s": 3.32,
+         "e": 3.65
+        },
+        {
+         "w": "it",
+         "s": 3.65,
+         "e": 3.88
+        },
+        {
+         "w": "anyway,",
+         "s": 3.88,
+         "e": 4.61
+        },
+        {
+         "w": "because",
+         "s": 4.61,
+         "e": 4.97
+        },
+        {
+         "w": "skipping",
+         "s": 4.97,
+         "e": 5.58
+        },
+        {
+         "w": "it",
+         "s": 5.58,
+         "e": 5.68
+        },
+        {
+         "w": "isn't",
+         "s": 5.68,
+         "e": 5.92
+        },
+        {
+         "w": "an",
+         "s": 5.92,
+         "e": 6.0
+        },
+        {
+         "w": "option.",
+         "s": 6.0,
+         "e": 6.65
+        }
+       ]
+      },
+      {
+       "t": "Discipline is simply turning the things that matter into things you don't negotiate with.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Non-negotiable",
+        "items": [
+         "wake up on time",
+         "move your body",
+         "read ten pages",
+         "do the hard task first"
+        ],
+        "mark": "check"
+       },
+       "file": "voice/0b7596f29c.wav",
+       "dur": 6.004,
+       "start": 100.276,
+       "words": [
+        {
+         "w": "Discipline",
+         "s": 0.0,
+         "e": 0.72
+        },
+        {
+         "w": "is",
+         "s": 0.89,
+         "e": 1.0
+        },
+        {
+         "w": "simply",
+         "s": 1.0,
+         "e": 1.49
+        },
+        {
+         "w": "turning",
+         "s": 1.49,
+         "e": 1.96
+        },
+        {
+         "w": "the",
+         "s": 1.96,
+         "e": 2.04
+        },
+        {
+         "w": "things",
+         "s": 2.04,
+         "e": 2.61
+        },
+        {
+         "w": "that",
+         "s": 2.61,
+         "e": 2.77
+        },
+        {
+         "w": "matter",
+         "s": 2.77,
+         "e": 3.29
+        },
+        {
+         "w": "into",
+         "s": 3.29,
+         "e": 3.5
+        },
+        {
+         "w": "things",
+         "s": 3.5,
+         "e": 4.09
+        },
+        {
+         "w": "you",
+         "s": 4.37,
+         "e": 4.51
+        },
+        {
+         "w": "don't",
+         "s": 4.51,
+         "e": 4.81
+        },
+        {
+         "w": "negotiate",
+         "s": 4.81,
+         "e": 5.66
+        },
+        {
+         "w": "with.",
+         "s": 5.66,
+         "e": 6.0
+        }
+       ]
+      },
+      {
+       "t": "You don't debate it every morning. It's just who you are now.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Who you are",
+        "sub": "not what you feel like",
+        "mark": "circle",
+        "kw": "who"
+       },
+       "file": "voice/bf08ecf3ea.wav",
+       "dur": 3.717,
+       "start": 107.16,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "don't",
+         "s": 0.17,
+         "e": 0.36
+        },
+        {
+         "w": "debate",
+         "s": 0.36,
+         "e": 0.8
+        },
+        {
+         "w": "it",
+         "s": 0.8,
+         "e": 0.98
+        },
+        {
+         "w": "every",
+         "s": 0.98,
+         "e": 1.24
+        },
+        {
+         "w": "morning.",
+         "s": 1.24,
+         "e": 1.84
+        },
+        {
+         "w": "It's",
+         "s": 2.19,
+         "e": 2.37
+        },
+        {
+         "w": "just",
+         "s": 2.37,
+         "e": 2.71
+        },
+        {
+         "w": "who",
+         "s": 2.71,
+         "e": 2.85
+        },
+        {
+         "w": "you",
+         "s": 2.85,
+         "e": 3.03
+        },
+        {
+         "w": "are",
+         "s": 3.03,
+         "e": 3.14
+        },
+        {
+         "w": "now.",
+         "s": 3.14,
+         "e": 3.72
+        }
+       ]
+      }
+     ],
+     "start": 82.567,
+     "end": 112.457
+    }
+   ],
+   "start": 79.267,
+   "cardEnd": 82.567,
+   "end": 112.457
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Reason 3",
+    "Action creates motivation"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Most people wait to feel motivated before they start.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Waiting...",
+        "sub": "for the right mood",
+        "pose": "sit",
+        "face": "flat",
+        "look": "PLAIN",
+        "color": "grey",
+        "kw": "wait",
+        "p": [
+         {
+          "n": "Clock",
+          "s": 1.1
+         }
+        ]
+       },
+       "file": "voice/7637902676.wav",
+       "dur": 3.536,
+       "start": 116.757,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "people",
+         "s": 0.33,
+         "e": 0.7
+        },
+        {
+         "w": "wait",
+         "s": 0.7,
+         "e": 0.97
+        },
+        {
+         "w": "to",
+         "s": 0.97,
+         "e": 1.07
+        },
+        {
+         "w": "feel",
+         "s": 1.07,
+         "e": 1.46
+        },
+        {
+         "w": "motivated",
+         "s": 1.46,
+         "e": 2.24
+        },
+        {
+         "w": "before",
+         "s": 2.24,
+         "e": 2.67
+        },
+        {
+         "w": "they",
+         "s": 2.67,
+         "e": 2.86
+        },
+        {
+         "w": "start.",
+         "s": 2.86,
+         "e": 3.54
+        }
+       ]
+      },
+      {
+       "t": "But it works the other way round. Motivation usually shows up after you begin.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "pose": "run",
+          "run": 3,
+          "kw": "begin",
+          "face": "smile"
+         }
+        ],
+        "arrows": [
+         [
+          700,
+          500,
+          1300,
+          500,
+          "after"
+         ]
+        ],
+        "texts": [
+         {
+          "t": "action",
+          "x": 450,
+          "y": 420,
+          "size": 70,
+          "kw": "begin",
+          "color": "accent"
+         },
+         {
+          "t": "motivation",
+          "x": 1450,
+          "y": 420,
+          "size": 70,
+          "kw": "motivation",
+          "color": "green"
+         }
+        ],
+        "title": "it works the other way",
+        "kw": "other"
+       },
+       "file": "voice/1ad1d3389a.wav",
+       "dur": 5.295,
+       "start": 120.693,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "it",
+         "s": 0.1,
+         "e": 0.16
+        },
+        {
+         "w": "works",
+         "s": 0.16,
+         "e": 0.52
+        },
+        {
+         "w": "the",
+         "s": 0.52,
+         "e": 0.67
+        },
+        {
+         "w": "other",
+         "s": 0.67,
+         "e": 0.9
+        },
+        {
+         "w": "way",
+         "s": 0.9,
+         "e": 1.13
+        },
+        {
+         "w": "round.",
+         "s": 1.13,
+         "e": 1.73
+        },
+        {
+         "w": "Motivation",
+         "s": 2.23,
+         "e": 3.0
+        },
+        {
+         "w": "usually",
+         "s": 3.0,
+         "e": 3.55
+        },
+        {
+         "w": "shows",
+         "s": 3.55,
+         "e": 4.01
+        },
+        {
+         "w": "up",
+         "s": 4.01,
+         "e": 4.21
+        },
+        {
+         "w": "after",
+         "s": 4.21,
+         "e": 4.51
+        },
+        {
+         "w": "you",
+         "s": 4.51,
+         "e": 4.67
+        },
+        {
+         "w": "begin.",
+         "s": 4.67,
+         "e": 5.29
+        }
+       ]
+      },
+      {
+       "t": "Writers don't wait for inspiration. They sit down, and inspiration finds them working.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "pose": "write",
+          "face": "calm",
+          "kw": "sit"
+         }
+        ],
+        "props": [
+         {
+          "n": "Notebook",
+          "w": 420,
+          "h": 460,
+          "kw": "writers",
+          "x": 1250,
+          "y": 560
+         },
+         {
+          "n": "Bolt",
+          "kw": "inspiration",
+          "x": 1250,
+          "y": 260
+         }
+        ],
+        "title": "inspiration finds you working",
+        "tx": 960,
+        "ty": 160,
+        "kw": "finds"
+       },
+       "file": "voice/444e0fd84d.wav",
+       "dur": 5.792,
+       "start": 126.388,
+       "words": [
+        {
+         "w": "Writers",
+         "s": 0.0,
+         "e": 0.6
+        },
+        {
+         "w": "don't",
+         "s": 0.6,
+         "e": 0.81
+        },
+        {
+         "w": "wait",
+         "s": 0.81,
+         "e": 1.11
+        },
+        {
+         "w": "for",
+         "s": 1.11,
+         "e": 1.3
+        },
+        {
+         "w": "inspiration.",
+         "s": 1.3,
+         "e": 2.13
+        },
+        {
+         "w": "They",
+         "s": 2.61,
+         "e": 2.77
+        },
+        {
+         "w": "sit",
+         "s": 2.77,
+         "e": 3.06
+        },
+        {
+         "w": "down,",
+         "s": 3.06,
+         "e": 3.81
+        },
+        {
+         "w": "and",
+         "s": 3.81,
+         "e": 3.94
+        },
+        {
+         "w": "inspiration",
+         "s": 3.94,
+         "e": 4.67
+        },
+        {
+         "w": "finds",
+         "s": 4.67,
+         "e": 5.09
+        },
+        {
+         "w": "them",
+         "s": 5.09,
+         "e": 5.28
+        },
+        {
+         "w": "working.",
+         "s": 5.28,
+         "e": 5.79
+        }
+       ]
+      },
+      {
+       "t": "Do two minutes. Just two. Momentum will handle the rest.",
+       "pause": 0.88,
+       "v": {
+        "k": "stat",
+        "n": "2 min",
+        "label": "just start",
+        "sub": "momentum does the rest",
+        "kw": "two",
+        "pose": "run"
+       },
+       "file": "voice/344774f60e.wav",
+       "dur": 4.021,
+       "start": 132.58,
+       "words": [
+        {
+         "w": "Do",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "two",
+         "s": 0.17,
+         "e": 0.4
+        },
+        {
+         "w": "minutes.",
+         "s": 0.4,
+         "e": 0.9
+        },
+        {
+         "w": "Just",
+         "s": 1.1,
+         "e": 1.43
+        },
+        {
+         "w": "two.",
+         "s": 1.43,
+         "e": 1.98
+        },
+        {
+         "w": "Momentum",
+         "s": 1.98,
+         "e": 2.7
+        },
+        {
+         "w": "will",
+         "s": 2.7,
+         "e": 2.83
+        },
+        {
+         "w": "handle",
+         "s": 2.83,
+         "e": 3.28
+        },
+        {
+         "w": "the",
+         "s": 3.28,
+         "e": 3.37
+        },
+        {
+         "w": "rest.",
+         "s": 3.37,
+         "e": 4.02
+        }
+       ]
+      },
+      {
+       "t": "Put on your shoes. Open the document. Write one sentence. Starting is the hardest part, so make starting tiny.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Make starting tiny",
+        "items": [
+         "put on your shoes",
+         "open the document",
+         "write one sentence"
+        ],
+        "mark": "num",
+        "side": "r",
+        "kws": [
+         "shoes",
+         "document",
+         "sentence"
+        ]
+       },
+       "file": "voice/ad0bf39252.wav",
+       "dur": 8.011,
+       "start": 137.481,
+       "words": [
+        {
+         "w": "Put",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "on",
+         "s": 0.18,
+         "e": 0.33
+        },
+        {
+         "w": "your",
+         "s": 0.33,
+         "e": 0.49
+        },
+        {
+         "w": "shoes.",
+         "s": 0.49,
+         "e": 1.2
+        },
+        {
+         "w": "Open",
+         "s": 1.55,
+         "e": 1.9
+        },
+        {
+         "w": "the",
+         "s": 1.9,
+         "e": 1.98
+        },
+        {
+         "w": "document.",
+         "s": 1.98,
+         "e": 2.75
+        },
+        {
+         "w": "Write",
+         "s": 3.12,
+         "e": 3.34
+        },
+        {
+         "w": "one",
+         "s": 3.34,
+         "e": 3.65
+        },
+        {
+         "w": "sentence.",
+         "s": 3.65,
+         "e": 4.37
+        },
+        {
+         "w": "Starting",
+         "s": 4.69,
+         "e": 5.3
+        },
+        {
+         "w": "is",
+         "s": 5.3,
+         "e": 5.44
+        },
+        {
+         "w": "the",
+         "s": 5.44,
+         "e": 5.53
+        },
+        {
+         "w": "hardest",
+         "s": 5.53,
+         "e": 6.11
+        },
+        {
+         "w": "part,",
+         "s": 6.11,
+         "e": 6.51
+        },
+        {
+         "w": "so",
+         "s": 6.51,
+         "e": 6.67
+        },
+        {
+         "w": "make",
+         "s": 6.67,
+         "e": 6.89
+        },
+        {
+         "w": "starting",
+         "s": 6.89,
+         "e": 7.34
+        },
+        {
+         "w": "tiny.",
+         "s": 7.34,
+         "e": 8.01
+        }
+       ]
+      }
+     ],
+     "start": 115.757,
+     "end": 147.072
+    }
+   ],
+   "start": 112.457,
+   "cardEnd": 115.757,
+   "end": 147.072
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Reason 4",
+    "Small promises build trust"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Every time you break a promise to yourself, you teach your brain that your word means nothing.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Broken promises",
+        "sub": "teach your brain your word means nothing",
+        "pose": "sad",
+        "face": "sad",
+        "kw": "break",
+        "stamp": {
+         "t": "BROKEN",
+         "x": 1230,
+         "y": 720,
+         "kw": "nothing"
+        }
+       },
+       "file": "voice/859394bd01.wav",
+       "dur": 5.945,
+       "start": 151.372,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "time",
+         "s": 0.3,
+         "e": 0.75
+        },
+        {
+         "w": "you",
+         "s": 0.75,
+         "e": 0.89
+        },
+        {
+         "w": "break",
+         "s": 0.89,
+         "e": 1.15
+        },
+        {
+         "w": "a",
+         "s": 1.15,
+         "e": 1.21
+        },
+        {
+         "w": "promise",
+         "s": 1.21,
+         "e": 1.7
+        },
+        {
+         "w": "to",
+         "s": 1.7,
+         "e": 1.81
+        },
+        {
+         "w": "yourself,",
+         "s": 1.81,
+         "e": 2.51
+        },
+        {
+         "w": "you",
+         "s": 2.97,
+         "e": 3.11
+        },
+        {
+         "w": "teach",
+         "s": 3.11,
+         "e": 3.5
+        },
+        {
+         "w": "your",
+         "s": 3.5,
+         "e": 3.64
+        },
+        {
+         "w": "brain",
+         "s": 3.64,
+         "e": 4.24
+        },
+        {
+         "w": "that",
+         "s": 4.24,
+         "e": 4.41
+        },
+        {
+         "w": "your",
+         "s": 4.41,
+         "e": 4.56
+        },
+        {
+         "w": "word",
+         "s": 4.56,
+         "e": 5.03
+        },
+        {
+         "w": "means",
+         "s": 5.03,
+         "e": 5.39
+        },
+        {
+         "w": "nothing.",
+         "s": 5.39,
+         "e": 5.94
+        }
+       ]
+      },
+      {
+       "t": "Every time you keep one, even a tiny one, you rebuild that trust.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Kept today",
+        "items": [
+         "made the bed",
+         "drank water",
+         "walked ten minutes",
+         "no phone in bed"
+        ],
+        "mark": "check",
+        "side": "r"
+       },
+       "file": "voice/1343312f8d.wav",
+       "dur": 4.309,
+       "start": 157.717,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "time",
+         "s": 0.3,
+         "e": 0.67
+        },
+        {
+         "w": "you",
+         "s": 0.67,
+         "e": 0.78
+        },
+        {
+         "w": "keep",
+         "s": 0.78,
+         "e": 1.07
+        },
+        {
+         "w": "one,",
+         "s": 1.07,
+         "e": 1.41
+        },
+        {
+         "w": "even",
+         "s": 1.57,
+         "e": 1.85
+        },
+        {
+         "w": "a",
+         "s": 1.85,
+         "e": 1.92
+        },
+        {
+         "w": "tiny",
+         "s": 1.92,
+         "e": 2.37
+        },
+        {
+         "w": "one,",
+         "s": 2.37,
+         "e": 2.85
+        },
+        {
+         "w": "you",
+         "s": 2.85,
+         "e": 2.96
+        },
+        {
+         "w": "rebuild",
+         "s": 2.96,
+         "e": 3.44
+        },
+        {
+         "w": "that",
+         "s": 3.44,
+         "e": 3.65
+        },
+        {
+         "w": "trust.",
+         "s": 3.65,
+         "e": 4.31
+        }
+       ]
+      },
+      {
+       "t": "Every kept promise is a small vote for the person you want to become.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 7,
+        "hero": 3,
+        "heroPose": "cheer",
+        "heroFace": "big",
+        "title": "a vote for who you want to be",
+        "kw": "vote",
+        "pose": "stand",
+        "face": "smile"
+       },
+       "file": "voice/c28da4c72a.wav",
+       "dur": 4.582,
+       "start": 162.426,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "kept",
+         "s": 0.3,
+         "e": 0.64
+        },
+        {
+         "w": "promise",
+         "s": 0.64,
+         "e": 1.24
+        },
+        {
+         "w": "is",
+         "s": 1.24,
+         "e": 1.45
+        },
+        {
+         "w": "a",
+         "s": 1.45,
+         "e": 1.5
+        },
+        {
+         "w": "small",
+         "s": 1.5,
+         "e": 2.01
+        },
+        {
+         "w": "vote",
+         "s": 2.01,
+         "e": 2.78
+        },
+        {
+         "w": "for",
+         "s": 2.78,
+         "e": 2.91
+        },
+        {
+         "w": "the",
+         "s": 2.91,
+         "e": 2.99
+        },
+        {
+         "w": "person",
+         "s": 2.99,
+         "e": 3.5
+        },
+        {
+         "w": "you",
+         "s": 3.5,
+         "e": 3.64
+        },
+        {
+         "w": "want",
+         "s": 3.64,
+         "e": 3.84
+        },
+        {
+         "w": "to",
+         "s": 3.84,
+         "e": 3.9
+        },
+        {
+         "w": "become.",
+         "s": 3.9,
+         "e": 4.58
+        }
+       ]
+      },
+      {
+       "t": "Discipline isn't punishment. It's self respect, repeated daily.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Self respect",
+        "sub": "repeated daily",
+        "mark": "box",
+        "kw": "respect"
+       },
+       "file": "voice/36b5027362.wav",
+       "dur": 4.334,
+       "start": 167.408,
+       "words": [
+        {
+         "w": "Discipline",
+         "s": 0.0,
+         "e": 0.64
+        },
+        {
+         "w": "isn't",
+         "s": 0.64,
+         "e": 0.94
+        },
+        {
+         "w": "punishment.",
+         "s": 0.94,
+         "e": 1.6
+        },
+        {
+         "w": "It's",
+         "s": 1.99,
+         "e": 2.22
+        },
+        {
+         "w": "self",
+         "s": 2.22,
+         "e": 2.53
+        },
+        {
+         "w": "respect,",
+         "s": 2.53,
+         "e": 3.18
+        },
+        {
+         "w": "repeated",
+         "s": 3.18,
+         "e": 3.76
+        },
+        {
+         "w": "daily.",
+         "s": 3.76,
+         "e": 4.33
+        }
+       ]
+      },
+      {
+       "t": "Start with promises so small you can't fail. Then slowly make them bigger.",
+       "pause": 0.88,
+       "v": {
+        "k": "climb",
+        "steps": 5,
+        "labels": [
+         "tiny",
+         "small",
+         "medium",
+         "big",
+         "huge"
+        ],
+        "top": "trust",
+        "title": "make promises you can keep"
+       },
+       "file": "voice/c0431c1012.wav",
+       "dur": 5.052,
+       "start": 172.622,
+       "words": [
+        {
+         "w": "Start",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "with",
+         "s": 0.4,
+         "e": 0.55
+        },
+        {
+         "w": "promises",
+         "s": 0.55,
+         "e": 1.13
+        },
+        {
+         "w": "so",
+         "s": 1.13,
+         "e": 1.41
+        },
+        {
+         "w": "small",
+         "s": 1.41,
+         "e": 1.8
+        },
+        {
+         "w": "you",
+         "s": 1.8,
+         "e": 1.97
+        },
+        {
+         "w": "can't",
+         "s": 1.97,
+         "e": 2.32
+        },
+        {
+         "w": "fail.",
+         "s": 2.32,
+         "e": 2.83
+        },
+        {
+         "w": "Then",
+         "s": 3.26,
+         "e": 3.47
+        },
+        {
+         "w": "slowly",
+         "s": 3.47,
+         "e": 4.05
+        },
+        {
+         "w": "make",
+         "s": 4.05,
+         "e": 4.31
+        },
+        {
+         "w": "them",
+         "s": 4.31,
+         "e": 4.53
+        },
+        {
+         "w": "bigger.",
+         "s": 4.53,
+         "e": 5.05
+        }
+       ]
+      }
+     ],
+     "start": 150.372,
+     "end": 179.254
+    }
+   ],
+   "start": 147.072,
+   "cardEnd": 150.372,
+   "end": 179.254
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Reason 5",
+    "Discipline removes decisions"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Each day you face hundreds of small choices. Every one of them drains a little energy.",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "gym or sofa?",
+         "salad or pizza?",
+         "work or scroll?",
+         "now or later?"
+        ],
+        "sit": false,
+        "pose": "think",
+        "kws": [
+         "hundreds",
+         "small",
+         "drains",
+         "energy"
+        ]
+       },
+       "file": "voice/f6732298f9.wav",
+       "dur": 5.805,
+       "start": 183.554,
+       "words": [
+        {
+         "w": "Each",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "day",
+         "s": 0.34,
+         "e": 0.52
+        },
+        {
+         "w": "you",
+         "s": 0.52,
+         "e": 0.7
+        },
+        {
+         "w": "face",
+         "s": 0.7,
+         "e": 1.12
+        },
+        {
+         "w": "hundreds",
+         "s": 1.12,
+         "e": 1.76
+        },
+        {
+         "w": "of",
+         "s": 1.76,
+         "e": 1.85
+        },
+        {
+         "w": "small",
+         "s": 1.85,
+         "e": 2.24
+        },
+        {
+         "w": "choices.",
+         "s": 2.24,
+         "e": 3.02
+        },
+        {
+         "w": "Every",
+         "s": 3.55,
+         "e": 3.79
+        },
+        {
+         "w": "one",
+         "s": 3.79,
+         "e": 3.98
+        },
+        {
+         "w": "of",
+         "s": 3.98,
+         "e": 4.07
+        },
+        {
+         "w": "them",
+         "s": 4.07,
+         "e": 4.28
+        },
+        {
+         "w": "drains",
+         "s": 4.28,
+         "e": 4.79
+        },
+        {
+         "w": "a",
+         "s": 4.79,
+         "e": 4.83
+        },
+        {
+         "w": "little",
+         "s": 4.83,
+         "e": 5.14
+        },
+        {
+         "w": "energy.",
+         "s": 5.14,
+         "e": 5.8
+        }
+       ]
+      },
+      {
+       "t": "Disciplined people don't decide every morning whether to train. They decided once.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "decide every day",
+         "worry",
+         "think",
+         null
+        ],
+        "r": [
+         "decided once",
+         "calm",
+         "stand",
+         null
+        ],
+        "kwl": "decide",
+        "kwr": "once",
+        "pr": [
+         {
+          "n": "Weight",
+          "s": 0.9
+         }
+        ]
+       },
+       "file": "voice/d0c180dd5a.wav",
+       "dur": 5.547,
+       "start": 189.759,
+       "words": [
+        {
+         "w": "Disciplined",
+         "s": 0.0,
+         "e": 0.63
+        },
+        {
+         "w": "people",
+         "s": 0.63,
+         "e": 1.0
+        },
+        {
+         "w": "don't",
+         "s": 1.0,
+         "e": 1.26
+        },
+        {
+         "w": "decide",
+         "s": 1.26,
+         "e": 1.89
+        },
+        {
+         "w": "every",
+         "s": 1.89,
+         "e": 2.2
+        },
+        {
+         "w": "morning",
+         "s": 2.2,
+         "e": 2.59
+        },
+        {
+         "w": "whether",
+         "s": 2.59,
+         "e": 2.87
+        },
+        {
+         "w": "to",
+         "s": 2.87,
+         "e": 2.98
+        },
+        {
+         "w": "train.",
+         "s": 2.98,
+         "e": 3.62
+        },
+        {
+         "w": "They",
+         "s": 4.09,
+         "e": 4.24
+        },
+        {
+         "w": "decided",
+         "s": 4.24,
+         "e": 4.89
+        },
+        {
+         "w": "once.",
+         "s": 4.89,
+         "e": 5.55
+        }
+       ]
+      },
+      {
+       "t": "Six AM is training time. Sunday night is planning time. No debate, no wasted willpower.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Decided once",
+        "items": [
+         "6 AM: training",
+         "Sunday night: planning",
+         "phone out of the bedroom"
+        ],
+        "mark": "check",
+        "kws": [
+         "six",
+         "sunday",
+         "debate"
+        ]
+       },
+       "file": "voice/309f18ddf1.wav",
+       "dur": 7.393,
+       "start": 195.706,
+       "words": [
+        {
+         "w": "Six",
+         "s": 0.0,
+         "e": 0.45
+        },
+        {
+         "w": "AM",
+         "s": 0.45,
+         "e": 1.11
+        },
+        {
+         "w": "is",
+         "s": 1.11,
+         "e": 1.25
+        },
+        {
+         "w": "training",
+         "s": 1.25,
+         "e": 1.7
+        },
+        {
+         "w": "time.",
+         "s": 1.7,
+         "e": 2.22
+        },
+        {
+         "w": "Sunday",
+         "s": 2.66,
+         "e": 3.08
+        },
+        {
+         "w": "night",
+         "s": 3.08,
+         "e": 3.39
+        },
+        {
+         "w": "is",
+         "s": 3.39,
+         "e": 3.52
+        },
+        {
+         "w": "planning",
+         "s": 3.52,
+         "e": 3.99
+        },
+        {
+         "w": "time.",
+         "s": 3.99,
+         "e": 4.53
+        },
+        {
+         "w": "No",
+         "s": 4.94,
+         "e": 5.19
+        },
+        {
+         "w": "debate,",
+         "s": 5.19,
+         "e": 5.8
+        },
+        {
+         "w": "no",
+         "s": 5.8,
+         "e": 6.01
+        },
+        {
+         "w": "wasted",
+         "s": 6.01,
+         "e": 6.61
+        },
+        {
+         "w": "willpower.",
+         "s": 6.61,
+         "e": 7.39
+        }
+       ]
+      },
+      {
+       "t": "Fewer decisions means more energy for what actually matters.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Fewer decisions",
+        "sub": "more energy for what matters",
+        "pose": "cheer",
+        "face": "smile",
+        "kw": "fewer",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.95
+         }
+        ]
+       },
+       "file": "voice/e24626d079.wav",
+       "dur": 4.288,
+       "start": 203.499,
+       "words": [
+        {
+         "w": "Fewer",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "decisions",
+         "s": 0.41,
+         "e": 1.13
+        },
+        {
+         "w": "means",
+         "s": 1.42,
+         "e": 1.74
+        },
+        {
+         "w": "more",
+         "s": 1.74,
+         "e": 2.05
+        },
+        {
+         "w": "energy",
+         "s": 2.05,
+         "e": 2.73
+        },
+        {
+         "w": "for",
+         "s": 2.73,
+         "e": 2.87
+        },
+        {
+         "w": "what",
+         "s": 2.87,
+         "e": 3.12
+        },
+        {
+         "w": "actually",
+         "s": 3.12,
+         "e": 3.58
+        },
+        {
+         "w": "matters.",
+         "s": 3.58,
+         "e": 4.29
+        }
+       ]
+      },
+      {
+       "t": "Lay your clothes out tonight. Plan tomorrow before you sleep. Make the right choice the easy choice.",
+       "pause": 0.88,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 1450,
+          "pose": "present",
+          "face": "smile"
+         }
+        ],
+        "props": [
+         {
+          "n": "Bed",
+          "kw": "clothes",
+          "x": 520,
+          "y": 860
+         },
+         {
+          "n": "Notebook",
+          "w": 260,
+          "h": 300,
+          "kw": "plan",
+          "x": 1000,
+          "y": 560
+         }
+        ],
+        "title": "make the right choice the easy choice",
+        "kw": "right"
+       },
+       "file": "voice/44833e7d59.wav",
+       "dur": 6.908,
+       "start": 208.667,
+       "words": [
+        {
+         "w": "Lay",
+         "s": 0.0,
+         "e": 0.27
+        },
+        {
+         "w": "your",
+         "s": 0.27,
+         "e": 0.46
+        },
+        {
+         "w": "clothes",
+         "s": 0.46,
+         "e": 1.07
+        },
+        {
+         "w": "out",
+         "s": 1.07,
+         "e": 1.28
+        },
+        {
+         "w": "tonight.",
+         "s": 1.28,
+         "e": 1.75
+        },
+        {
+         "w": "Plan",
+         "s": 2.18,
+         "e": 2.52
+        },
+        {
+         "w": "tomorrow",
+         "s": 2.52,
+         "e": 3.06
+        },
+        {
+         "w": "before",
+         "s": 3.06,
+         "e": 3.45
+        },
+        {
+         "w": "you",
+         "s": 3.45,
+         "e": 3.58
+        },
+        {
+         "w": "sleep.",
+         "s": 3.58,
+         "e": 4.15
+        },
+        {
+         "w": "Make",
+         "s": 4.51,
+         "e": 4.73
+        },
+        {
+         "w": "the",
+         "s": 4.73,
+         "e": 4.81
+        },
+        {
+         "w": "right",
+         "s": 4.81,
+         "e": 5.15
+        },
+        {
+         "w": "choice",
+         "s": 5.15,
+         "e": 5.64
+        },
+        {
+         "w": "the",
+         "s": 5.64,
+         "e": 5.81
+        },
+        {
+         "w": "easy",
+         "s": 5.81,
+         "e": 6.12
+        },
+        {
+         "w": "choice.",
+         "s": 6.12,
+         "e": 6.91
+        }
+       ]
+      }
+     ],
+     "start": 182.554,
+     "end": 217.155
+    }
+   ],
+   "start": 179.254,
+   "cardEnd": 182.554,
+   "end": 217.155
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Reason 6",
+    "Results come from boring days"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Nobody posts the boring days. The early alarms. The workouts nobody saw.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "pose": "crouch",
+          "face": "flat",
+          "kw": "workouts"
+         }
+        ],
+        "props": [
+         {
+          "n": "Alarm",
+          "s": 1.2,
+          "kw": "alarms",
+          "x": 1100,
+          "y": 560
+         },
+         {
+          "n": "Weight",
+          "kw": "workouts",
+          "x": 1500,
+          "y": 820
+         }
+        ],
+        "title": "the boring days",
+        "kw": "boring"
+       },
+       "file": "voice/4e1a078dc3.wav",
+       "dur": 5.922,
+       "start": 221.455,
+       "words": [
+        {
+         "w": "Nobody",
+         "s": 0.0,
+         "e": 0.54
+        },
+        {
+         "w": "posts",
+         "s": 0.54,
+         "e": 0.98
+        },
+        {
+         "w": "the",
+         "s": 0.98,
+         "e": 1.07
+        },
+        {
+         "w": "boring",
+         "s": 1.07,
+         "e": 1.56
+        },
+        {
+         "w": "days.",
+         "s": 1.56,
+         "e": 2.05
+        },
+        {
+         "w": "The",
+         "s": 2.34,
+         "e": 2.52
+        },
+        {
+         "w": "early",
+         "s": 2.52,
+         "e": 2.87
+        },
+        {
+         "w": "alarms.",
+         "s": 2.87,
+         "e": 3.64
+        },
+        {
+         "w": "The",
+         "s": 3.95,
+         "e": 4.05
+        },
+        {
+         "w": "workouts",
+         "s": 4.05,
+         "e": 4.7
+        },
+        {
+         "w": "nobody",
+         "s": 4.7,
+         "e": 5.32
+        },
+        {
+         "w": "saw.",
+         "s": 5.32,
+         "e": 5.92
+        }
+       ]
+      },
+      {
+       "t": "But that's where every result you admire was actually built.",
+       "pause": 0.4,
+       "v": {
+        "k": "climb",
+        "steps": 6,
+        "labels": [
+         "day 1",
+         "day 30",
+         "day 90",
+         "day 180",
+         "day 300",
+         "day 365"
+        ],
+        "top": "results",
+        "title": "built on boring days"
+       },
+       "file": "voice/2bfb6209bb.wav",
+       "dur": 3.608,
+       "start": 227.777,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "that's",
+         "s": 0.14,
+         "e": 0.41
+        },
+        {
+         "w": "where",
+         "s": 0.41,
+         "e": 0.75
+        },
+        {
+         "w": "every",
+         "s": 0.75,
+         "e": 1.02
+        },
+        {
+         "w": "result",
+         "s": 1.02,
+         "e": 1.48
+        },
+        {
+         "w": "you",
+         "s": 1.48,
+         "e": 1.61
+        },
+        {
+         "w": "admire",
+         "s": 1.61,
+         "e": 2.35
+        },
+        {
+         "w": "was",
+         "s": 2.35,
+         "e": 2.53
+        },
+        {
+         "w": "actually",
+         "s": 2.53,
+         "e": 3.05
+        },
+        {
+         "w": "built.",
+         "s": 3.05,
+         "e": 3.61
+        }
+       ]
+      },
+      {
+       "t": "The athlete on the podium ran thousands of miles in the rain before anyone was watching.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "run": 5,
+          "face": "flat",
+          "kw": "ran"
+         }
+        ],
+        "props": [
+         {
+          "n": "Trophy",
+          "s": 1.3,
+          "kw": "podium",
+          "x": 1450,
+          "y": 760
+         }
+        ],
+        "title": "thousands of miles nobody saw",
+        "kw": "thousands"
+       },
+       "file": "voice/658a884769.wav",
+       "dur": 6.745,
+       "start": 231.785,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "athlete",
+         "s": 0.2,
+         "e": 0.83
+        },
+        {
+         "w": "on",
+         "s": 0.83,
+         "e": 0.99
+        },
+        {
+         "w": "the",
+         "s": 0.99,
+         "e": 1.05
+        },
+        {
+         "w": "podium",
+         "s": 1.05,
+         "e": 1.78
+        },
+        {
+         "w": "ran",
+         "s": 2.21,
+         "e": 2.47
+        },
+        {
+         "w": "thousands",
+         "s": 2.47,
+         "e": 3.21
+        },
+        {
+         "w": "of",
+         "s": 3.21,
+         "e": 3.31
+        },
+        {
+         "w": "miles",
+         "s": 3.31,
+         "e": 3.92
+        },
+        {
+         "w": "in",
+         "s": 3.92,
+         "e": 4.03
+        },
+        {
+         "w": "the",
+         "s": 4.03,
+         "e": 4.1
+        },
+        {
+         "w": "rain",
+         "s": 4.1,
+         "e": 4.7
+        },
+        {
+         "w": "before",
+         "s": 5.09,
+         "e": 5.41
+        },
+        {
+         "w": "anyone",
+         "s": 5.41,
+         "e": 5.89
+        },
+        {
+         "w": "was",
+         "s": 5.89,
+         "e": 6.1
+        },
+        {
+         "w": "watching.",
+         "s": 6.1,
+         "e": 6.74
+        }
+       ]
+      },
+      {
+       "t": "Motivation loves the highlight. Discipline shows up for the boring part.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "loves the highlight",
+         "big",
+         "cheer",
+         null
+        ],
+        "r": [
+         "shows up anyway",
+         "calm",
+         "walk",
+         null
+        ],
+        "kwl": "highlight",
+        "kwr": "discipline"
+       },
+       "file": "voice/5550154f9f.wav",
+       "dur": 5.089,
+       "start": 238.93,
+       "words": [
+        {
+         "w": "Motivation",
+         "s": 0.0,
+         "e": 0.96
+        },
+        {
+         "w": "loves",
+         "s": 0.96,
+         "e": 1.42
+        },
+        {
+         "w": "the",
+         "s": 1.42,
+         "e": 1.51
+        },
+        {
+         "w": "highlight.",
+         "s": 1.51,
+         "e": 2.29
+        },
+        {
+         "w": "Discipline",
+         "s": 2.71,
+         "e": 3.27
+        },
+        {
+         "w": "shows",
+         "s": 3.27,
+         "e": 3.72
+        },
+        {
+         "w": "up",
+         "s": 3.72,
+         "e": 3.88
+        },
+        {
+         "w": "for",
+         "s": 3.88,
+         "e": 4.01
+        },
+        {
+         "w": "the",
+         "s": 4.01,
+         "e": 4.1
+        },
+        {
+         "w": "boring",
+         "s": 4.1,
+         "e": 4.6
+        },
+        {
+         "w": "part.",
+         "s": 4.6,
+         "e": 5.09
+        }
+       ]
+      },
+      {
+       "t": "A plant doesn't grow faster because you shout at it. It grows because you water it every day.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Water it daily",
+        "sub": "growth is quiet",
+        "pose": "hold",
+        "face": "calm",
+        "kw": "water",
+        "p": [
+         {
+          "n": "Plant",
+          "grow": 1,
+          "s": 1.3
+         }
+        ]
+       },
+       "file": "voice/3d574f2c2f.wav",
+       "dur": 6.193,
+       "start": 244.899,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "plant",
+         "s": 0.1,
+         "e": 0.54
+        },
+        {
+         "w": "doesn't",
+         "s": 0.54,
+         "e": 0.83
+        },
+        {
+         "w": "grow",
+         "s": 0.83,
+         "e": 1.07
+        },
+        {
+         "w": "faster",
+         "s": 1.07,
+         "e": 1.68
+        },
+        {
+         "w": "because",
+         "s": 1.68,
+         "e": 2.09
+        },
+        {
+         "w": "you",
+         "s": 2.09,
+         "e": 2.19
+        },
+        {
+         "w": "shout",
+         "s": 2.19,
+         "e": 2.62
+        },
+        {
+         "w": "at",
+         "s": 2.62,
+         "e": 3.03
+        },
+        {
+         "w": "it.",
+         "s": 3.03,
+         "e": 3.09
+        },
+        {
+         "w": "It",
+         "s": 3.57,
+         "e": 3.7
+        },
+        {
+         "w": "grows",
+         "s": 3.7,
+         "e": 4.36
+        },
+        {
+         "w": "because",
+         "s": 4.36,
+         "e": 4.76
+        },
+        {
+         "w": "you",
+         "s": 4.76,
+         "e": 4.87
+        },
+        {
+         "w": "water",
+         "s": 4.87,
+         "e": 5.35
+        },
+        {
+         "w": "it",
+         "s": 5.35,
+         "e": 5.46
+        },
+        {
+         "w": "every",
+         "s": 5.46,
+         "e": 5.73
+        },
+        {
+         "w": "day.",
+         "s": 5.73,
+         "e": 6.19
+        }
+       ]
+      }
+     ],
+     "start": 220.455,
+     "end": 252.672
+    }
+   ],
+   "start": 217.155,
+   "cardEnd": 220.455,
+   "end": 252.672
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Reason 7",
+    "Discipline is freedom"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "People think discipline means a strict, joyless life.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "strict? joyless?",
+        "pose": "shrug",
+        "face": "worry",
+        "kw": "strict",
+        "color": "grey"
+       },
+       "file": "voice/d6788cbed4.wav",
+       "dur": 3.515,
+       "start": 256.972,
+       "words": [
+        {
+         "w": "People",
+         "s": 0.1,
+         "e": 0.56
+        },
+        {
+         "w": "think",
+         "s": 0.56,
+         "e": 0.837
+        },
+        {
+         "w": "discipline",
+         "s": 0.837,
+         "e": 1.665
+        },
+        {
+         "w": "means",
+         "s": 1.665,
+         "e": 1.942
+        },
+        {
+         "w": "a",
+         "s": 1.942,
+         "e": 2.218
+        },
+        {
+         "w": "strict,",
+         "s": 2.218,
+         "e": 2.494
+        },
+        {
+         "w": "joyless",
+         "s": 2.494,
+         "e": 2.955
+        },
+        {
+         "w": "life.",
+         "s": 2.955,
+         "e": 3.415
+        }
+       ]
+      },
+      {
+       "t": "But the person who saves money gets to choose. The person who trains gets to move freely.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "saves money: choices",
+         "smile",
+         "present",
+         null
+        ],
+        "r": [
+         "trains: moves freely",
+         "big",
+         "run",
+         null
+        ],
+        "kwl": "saves",
+        "kwr": "trains",
+        "pl": [
+         {
+          "n": "Coin",
+          "s": 1.2
+         }
+        ],
+        "pr": [
+         {
+          "n": "Mountain",
+          "s": 0.6,
+          "x": 1650,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/30fa32a9b3.wav",
+       "dur": 6.081,
+       "start": 260.887,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "the",
+         "s": 0.14,
+         "e": 0.23
+        },
+        {
+         "w": "person",
+         "s": 0.23,
+         "e": 0.75
+        },
+        {
+         "w": "who",
+         "s": 0.75,
+         "e": 0.92
+        },
+        {
+         "w": "saves",
+         "s": 0.92,
+         "e": 1.45
+        },
+        {
+         "w": "money",
+         "s": 1.45,
+         "e": 1.81
+        },
+        {
+         "w": "gets",
+         "s": 1.81,
+         "e": 2.1
+        },
+        {
+         "w": "to",
+         "s": 2.1,
+         "e": 2.22
+        },
+        {
+         "w": "choose.",
+         "s": 2.22,
+         "e": 2.95
+        },
+        {
+         "w": "The",
+         "s": 3.44,
+         "e": 3.54
+        },
+        {
+         "w": "person",
+         "s": 3.54,
+         "e": 4.0
+        },
+        {
+         "w": "who",
+         "s": 4.0,
+         "e": 4.13
+        },
+        {
+         "w": "trains",
+         "s": 4.13,
+         "e": 4.7
+        },
+        {
+         "w": "gets",
+         "s": 4.7,
+         "e": 4.97
+        },
+        {
+         "w": "to",
+         "s": 4.97,
+         "e": 5.08
+        },
+        {
+         "w": "move",
+         "s": 5.08,
+         "e": 5.33
+        },
+        {
+         "w": "freely.",
+         "s": 5.33,
+         "e": 6.08
+        }
+       ]
+      },
+      {
+       "t": "The person who studies gets options. Discipline doesn't cage you. It opens the door.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "It opens the door",
+        "sub": "options, not a cage",
+        "pose": "present",
+        "face": "smile",
+        "kw": "door",
+        "p": [
+         {
+          "n": "Gradcap"
+         },
+         {
+          "n": "House",
+          "s": 0.9
+         }
+        ]
+       },
+       "file": "voice/066787efc9.wav",
+       "dur": 5.998,
+       "start": 267.368,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "person",
+         "s": 0.12,
+         "e": 0.6
+        },
+        {
+         "w": "who",
+         "s": 0.6,
+         "e": 0.73
+        },
+        {
+         "w": "studies",
+         "s": 0.73,
+         "e": 1.25
+        },
+        {
+         "w": "gets",
+         "s": 1.25,
+         "e": 1.52
+        },
+        {
+         "w": "options.",
+         "s": 1.52,
+         "e": 2.34
+        },
+        {
+         "w": "Discipline",
+         "s": 2.72,
+         "e": 3.33
+        },
+        {
+         "w": "doesn't",
+         "s": 3.33,
+         "e": 3.64
+        },
+        {
+         "w": "cage",
+         "s": 3.64,
+         "e": 4.09
+        },
+        {
+         "w": "you.",
+         "s": 4.09,
+         "e": 4.35
+        },
+        {
+         "w": "It",
+         "s": 4.66,
+         "e": 4.81
+        },
+        {
+         "w": "opens",
+         "s": 4.81,
+         "e": 5.3
+        },
+        {
+         "w": "the",
+         "s": 5.3,
+         "e": 5.4
+        },
+        {
+         "w": "door.",
+         "s": 5.4,
+         "e": 6.0
+        }
+       ]
+      },
+      {
+       "t": "Discipline today buys you freedom tomorrow.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Freedom",
+        "sub": "is paid for with discipline",
+        "mark": "circle",
+        "kw": "freedom",
+        "color": "green"
+       },
+       "file": "voice/fa0d9fcb7d.wav",
+       "dur": 2.99,
+       "start": 273.766,
+       "words": [
+        {
+         "w": "Discipline",
+         "s": 0.0,
+         "e": 0.52
+        },
+        {
+         "w": "today",
+         "s": 0.52,
+         "e": 0.99
+        },
+        {
+         "w": "buys",
+         "s": 1.21,
+         "e": 1.65
+        },
+        {
+         "w": "you",
+         "s": 1.65,
+         "e": 1.77
+        },
+        {
+         "w": "freedom",
+         "s": 1.77,
+         "e": 2.24
+        },
+        {
+         "w": "tomorrow.",
+         "s": 2.24,
+         "e": 2.99
+        }
+       ]
+      },
+      {
+       "t": "Pay the small price now, or pay a much bigger one later. Either way, you pay.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "small price now",
+         "calm",
+         "carry",
+         null
+        ],
+        "r": [
+         "bigger price later",
+         "sad",
+         "sad",
+         null
+        ],
+        "lc": "green",
+        "rc": "red",
+        "kwl": "now",
+        "kwr": "later"
+       },
+       "file": "voice/46ba316bb8.wav",
+       "dur": 5.054,
+       "start": 277.636,
+       "words": [
+        {
+         "w": "Pay",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "the",
+         "s": 0.22,
+         "e": 0.31
+        },
+        {
+         "w": "small",
+         "s": 0.31,
+         "e": 0.69
+        },
+        {
+         "w": "price",
+         "s": 0.69,
+         "e": 1.11
+        },
+        {
+         "w": "now,",
+         "s": 1.11,
+         "e": 1.45
+        },
+        {
+         "w": "or",
+         "s": 1.45,
+         "e": 1.67
+        },
+        {
+         "w": "pay",
+         "s": 1.67,
+         "e": 1.91
+        },
+        {
+         "w": "a",
+         "s": 1.91,
+         "e": 1.97
+        },
+        {
+         "w": "much",
+         "s": 1.97,
+         "e": 2.25
+        },
+        {
+         "w": "bigger",
+         "s": 2.25,
+         "e": 2.57
+        },
+        {
+         "w": "one",
+         "s": 2.57,
+         "e": 2.82
+        },
+        {
+         "w": "later.",
+         "s": 2.82,
+         "e": 3.26
+        },
+        {
+         "w": "Either",
+         "s": 3.73,
+         "e": 4.03
+        },
+        {
+         "w": "way,",
+         "s": 4.03,
+         "e": 4.38
+        },
+        {
+         "w": "you",
+         "s": 4.38,
+         "e": 4.59
+        },
+        {
+         "w": "pay.",
+         "s": 4.59,
+         "e": 5.05
+        }
+       ]
+      }
+     ],
+     "start": 255.972,
+     "end": 284.27
+    }
+   ],
+   "start": 252.672,
+   "cardEnd": 255.972,
+   "end": 284.27
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "So don't wait to feel ready. You might never feel ready.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Don't wait",
+        "sub": "you might never feel ready",
+        "pose": "point",
+        "face": "calm",
+        "kw": "wait",
+        "mark": "underline"
+       },
+       "file": "voice/ceb047dc61.wav",
+       "dur": 3.409,
+       "start": 285.27,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "don't",
+         "s": 0.24,
+         "e": 0.44
+        },
+        {
+         "w": "wait",
+         "s": 0.44,
+         "e": 0.67
+        },
+        {
+         "w": "to",
+         "s": 0.67,
+         "e": 0.77
+        },
+        {
+         "w": "feel",
+         "s": 0.77,
+         "e": 1.1
+        },
+        {
+         "w": "ready.",
+         "s": 1.1,
+         "e": 1.55
+        },
+        {
+         "w": "You",
+         "s": 1.92,
+         "e": 2.03
+        },
+        {
+         "w": "might",
+         "s": 2.03,
+         "e": 2.27
+        },
+        {
+         "w": "never",
+         "s": 2.27,
+         "e": 2.56
+        },
+        {
+         "w": "feel",
+         "s": 2.56,
+         "e": 2.91
+        },
+        {
+         "w": "ready.",
+         "s": 2.91,
+         "e": 3.41
+        }
+       ]
+      },
+      {
+       "t": "Pick one small thing. Do it today, whether you feel like it or not. Then do it again tomorrow.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "today",
+        "to": "the new you",
+        "title": "one small thing, every day"
+       },
+       "file": "voice/271394f042.wav",
+       "dur": 6.552,
+       "start": 289.079,
+       "words": [
+        {
+         "w": "Pick",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "one",
+         "s": 0.26,
+         "e": 0.51
+        },
+        {
+         "w": "small",
+         "s": 0.51,
+         "e": 0.87
+        },
+        {
+         "w": "thing.",
+         "s": 0.87,
+         "e": 1.42
+        },
+        {
+         "w": "Do",
+         "s": 1.81,
+         "e": 2.03
+        },
+        {
+         "w": "it",
+         "s": 2.03,
+         "e": 2.13
+        },
+        {
+         "w": "today,",
+         "s": 2.13,
+         "e": 2.61
+        },
+        {
+         "w": "whether",
+         "s": 2.61,
+         "e": 2.9
+        },
+        {
+         "w": "you",
+         "s": 2.9,
+         "e": 3.06
+        },
+        {
+         "w": "feel",
+         "s": 3.06,
+         "e": 3.4
+        },
+        {
+         "w": "like",
+         "s": 3.4,
+         "e": 3.67
+        },
+        {
+         "w": "it",
+         "s": 3.67,
+         "e": 3.78
+        },
+        {
+         "w": "or",
+         "s": 3.78,
+         "e": 3.96
+        },
+        {
+         "w": "not.",
+         "s": 3.96,
+         "e": 4.43
+        },
+        {
+         "w": "Then",
+         "s": 4.85,
+         "e": 5.09
+        },
+        {
+         "w": "do",
+         "s": 5.09,
+         "e": 5.34
+        },
+        {
+         "w": "it",
+         "s": 5.34,
+         "e": 5.49
+        },
+        {
+         "w": "again",
+         "s": 5.49,
+         "e": 5.82
+        },
+        {
+         "w": "tomorrow.",
+         "s": 5.82,
+         "e": 6.55
+        }
+       ]
+      },
+      {
+       "t": "Motivation will come and go. Discipline is the part of you that stays.",
+       "pause": 1.12,
+       "v": {
+        "k": "word",
+        "w": "Discipline stays",
+        "mark": "underline",
+        "kw": "discipline"
+       },
+       "file": "voice/5e6882a275.wav",
+       "dur": 4.878,
+       "start": 296.031,
+       "words": [
+        {
+         "w": "Motivation",
+         "s": 0.0,
+         "e": 0.84
+        },
+        {
+         "w": "will",
+         "s": 0.84,
+         "e": 1.0
+        },
+        {
+         "w": "come",
+         "s": 1.0,
+         "e": 1.28
+        },
+        {
+         "w": "and",
+         "s": 1.28,
+         "e": 1.43
+        },
+        {
+         "w": "go.",
+         "s": 1.43,
+         "e": 1.9
+        },
+        {
+         "w": "Discipline",
+         "s": 2.34,
+         "e": 2.96
+        },
+        {
+         "w": "is",
+         "s": 2.96,
+         "e": 3.15
+        },
+        {
+         "w": "the",
+         "s": 3.15,
+         "e": 3.24
+        },
+        {
+         "w": "part",
+         "s": 3.24,
+         "e": 3.6
+        },
+        {
+         "w": "of",
+         "s": 3.6,
+         "e": 3.69
+        },
+        {
+         "w": "you",
+         "s": 3.69,
+         "e": 3.92
+        },
+        {
+         "w": "that",
+         "s": 3.92,
+         "e": 4.11
+        },
+        {
+         "w": "stays.",
+         "s": 4.11,
+         "e": 4.88
+        }
+       ]
+      }
+     ],
+     "start": 284.27,
+     "end": 302.729
+    }
+   ],
+   "start": 284.27,
+   "end": 302.729
+  }
+ ],
+ "outroStart": 302.729,
+ "total": 310.229
+}

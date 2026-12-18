@@ -1,0 +1,4091 @@
+{
+ "slug": "7-lessons-from-napoleon",
+ "title": "7 Lessons From Napoleon's Rise and Fall",
+ "mood": "minor",
+ "cardLook": "NAPOLEON",
+ "outro": [
+  "Napoleon conquered Europe, but not himself.",
+  "Learn from the rise. Learn more from the fall.",
+  "Subscribe for more lessons from history."
+ ],
+ "thumb": {
+  "top": "From nobody to emperor",
+  "l1": "7 Lessons",
+  "l2": "from Napoleon",
+  "s2": 180,
+  "ul": 960,
+  "b1": "his rise, his fall, and",
+  "b2": "what it teaches you",
+  "seal": "7",
+  "figs": [
+   {
+    "x": 1480,
+    "look": "NAPOLEON",
+    "pose": "point",
+    "face": "angry",
+    "s": 1.8
+   }
+  ],
+  "props": [
+   {
+    "n": "Crown",
+    "x": 1200,
+    "y": 400,
+    "s": 1.1
+   },
+   {
+    "n": "Flag",
+    "x": 1780,
+    "y": 900,
+    "s": 1.2
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "In 1769, a boy was born on the small island of Corsica. His family wasn't rich, and he spoke French with a thick accent.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 600,
+          "look": "PLAIN",
+          "pose": "stand",
+          "face": "calm",
+          "s": 0.8,
+          "kw": "boy"
+         }
+        ],
+        "title": "1769, Corsica",
+        "tx": 1250,
+        "ty": 260,
+        "kw": "born",
+        "props": [
+         {
+          "n": "Mountain",
+          "w": 700,
+          "h": 300,
+          "kw": "island",
+          "x": 1300,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/f34c72cea8.wav",
+       "dur": 11.371,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "In 1769,",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "a",
+         "s": 0.25,
+         "e": 0.4
+        },
+        {
+         "w": "boy",
+         "s": 0.4,
+         "e": 0.51
+        },
+        {
+         "w": "was",
+         "s": 0.51,
+         "e": 1.09
+        },
+        {
+         "w": "born",
+         "s": 1.09,
+         "e": 1.26
+        },
+        {
+         "w": "on",
+         "s": 1.26,
+         "e": 1.42
+        },
+        {
+         "w": "the",
+         "s": 1.42,
+         "e": 1.59
+        },
+        {
+         "w": "small",
+         "s": 1.59,
+         "e": 2.18
+        },
+        {
+         "w": "island",
+         "s": 2.18,
+         "e": 2.52
+        },
+        {
+         "w": "of",
+         "s": 2.91,
+         "e": 3.03
+        },
+        {
+         "w": "Corsica.",
+         "s": 3.03,
+         "e": 3.53
+        },
+        {
+         "w": "His",
+         "s": 3.53,
+         "e": 3.69
+        },
+        {
+         "w": "family",
+         "s": 3.85,
+         "e": 4.25
+        },
+        {
+         "w": "wasn't",
+         "s": 4.25,
+         "e": 4.64
+        },
+        {
+         "w": "rich,",
+         "s": 5.68,
+         "e": 5.92
+        },
+        {
+         "w": "and",
+         "s": 5.92,
+         "e": 6.24
+        },
+        {
+         "w": "he",
+         "s": 6.91,
+         "e": 7.0
+        },
+        {
+         "w": "spoke",
+         "s": 7.0,
+         "e": 7.79
+        },
+        {
+         "w": "French",
+         "s": 7.79,
+         "e": 8.05
+        },
+        {
+         "w": "with",
+         "s": 8.05,
+         "e": 8.54
+        },
+        {
+         "w": "a",
+         "s": 8.91,
+         "e": 9.1
+        },
+        {
+         "w": "thick",
+         "s": 9.1,
+         "e": 9.26
+        },
+        {
+         "w": "accent.",
+         "s": 9.26,
+         "e": 9.95
+        }
+       ]
+      },
+      {
+       "t": "At military school, the other boys mocked him. He was an outsider.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "hero": 0,
+        "heroLook": "NAPOLEON",
+        "heroFace": "sad",
+        "heroPose": "sad",
+        "face": "big",
+        "pose": "point",
+        "title": "the outsider",
+        "kw": "mocked"
+       },
+       "file": "voice/c834debbf3.wav",
+       "dur": 4.493,
+       "start": 13.371,
+       "words": [
+        {
+         "w": "At",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "military",
+         "s": 0.16,
+         "e": 0.77
+        },
+        {
+         "w": "school,",
+         "s": 0.77,
+         "e": 1.24
+        },
+        {
+         "w": "the",
+         "s": 1.24,
+         "e": 1.38
+        },
+        {
+         "w": "other",
+         "s": 1.38,
+         "e": 1.62
+        },
+        {
+         "w": "boys",
+         "s": 1.62,
+         "e": 2.03
+        },
+        {
+         "w": "mocked",
+         "s": 2.03,
+         "e": 2.43
+        },
+        {
+         "w": "him.",
+         "s": 2.43,
+         "e": 2.67
+        },
+        {
+         "w": "He",
+         "s": 3.1,
+         "e": 3.25
+        },
+        {
+         "w": "was",
+         "s": 3.25,
+         "e": 3.47
+        },
+        {
+         "w": "an",
+         "s": 3.47,
+         "e": 3.59
+        },
+        {
+         "w": "outsider.",
+         "s": 3.59,
+         "e": 4.49
+        }
+       ]
+      },
+      {
+       "t": "Thirty five years later, he crowned himself Emperor of the French.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Emperor",
+        "sub": "crowned in 1804",
+        "look": "NAPOLEON",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "emperor",
+        "p": [
+         {
+          "n": "Crown",
+          "s": 1.2
+         }
+        ]
+       },
+       "file": "voice/4633c2962f.wav",
+       "dur": 4.255,
+       "start": 18.264,
+       "words": [
+        {
+         "w": "Thirty",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "five",
+         "s": 0.34,
+         "e": 0.74
+        },
+        {
+         "w": "years",
+         "s": 0.74,
+         "e": 1.04
+        },
+        {
+         "w": "later,",
+         "s": 1.04,
+         "e": 1.47
+        },
+        {
+         "w": "he",
+         "s": 1.82,
+         "e": 1.94
+        },
+        {
+         "w": "crowned",
+         "s": 1.94,
+         "e": 2.39
+        },
+        {
+         "w": "himself",
+         "s": 2.39,
+         "e": 2.94
+        },
+        {
+         "w": "Emperor",
+         "s": 2.94,
+         "e": 3.41
+        },
+        {
+         "w": "of",
+         "s": 3.41,
+         "e": 3.51
+        },
+        {
+         "w": "the",
+         "s": 3.51,
+         "e": 3.59
+        },
+        {
+         "w": "French.",
+         "s": 3.59,
+         "e": 4.25
+        }
+       ]
+      },
+      {
+       "t": "Then, he lost it all, and died alone on a tiny island in the middle of the ocean.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 960,
+          "look": "NAPOLEON",
+          "pose": "sad",
+          "face": "sad",
+          "s": 0.9,
+          "y": 760
+         }
+        ],
+        "props": [
+         {
+          "n": "Rock",
+          "w": 520,
+          "h": 120,
+          "x": 960,
+          "y": 800
+         }
+        ],
+        "title": "Saint Helena, 1821",
+        "kw": "died",
+        "ground": false
+       },
+       "file": "voice/f064ade76c.wav",
+       "dur": 5.541,
+       "start": 22.919,
+       "words": [
+        {
+         "w": "Then,",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "he",
+         "s": 0.41,
+         "e": 0.62
+        },
+        {
+         "w": "lost",
+         "s": 0.62,
+         "e": 1.03
+        },
+        {
+         "w": "it",
+         "s": 1.03,
+         "e": 1.12
+        },
+        {
+         "w": "all,",
+         "s": 1.12,
+         "e": 1.54
+        },
+        {
+         "w": "and",
+         "s": 1.96,
+         "e": 2.12
+        },
+        {
+         "w": "died",
+         "s": 2.12,
+         "e": 2.48
+        },
+        {
+         "w": "alone",
+         "s": 2.48,
+         "e": 3.01
+        },
+        {
+         "w": "on",
+         "s": 3.01,
+         "e": 3.14
+        },
+        {
+         "w": "a",
+         "s": 3.14,
+         "e": 3.19
+        },
+        {
+         "w": "tiny",
+         "s": 3.19,
+         "e": 3.74
+        },
+        {
+         "w": "island",
+         "s": 3.74,
+         "e": 4.32
+        },
+        {
+         "w": "in",
+         "s": 4.32,
+         "e": 4.45
+        },
+        {
+         "w": "the",
+         "s": 4.45,
+         "e": 4.52
+        },
+        {
+         "w": "middle",
+         "s": 4.52,
+         "e": 4.81
+        },
+        {
+         "w": "of",
+         "s": 4.81,
+         "e": 4.91
+        },
+        {
+         "w": "the",
+         "s": 4.91,
+         "e": 5.05
+        },
+        {
+         "w": "ocean.",
+         "s": 5.05,
+         "e": 5.54
+        }
+       ]
+      },
+      {
+       "t": "His name was Napoleon Bonaparte. Here are seven lessons from his rise, and his fall.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Napoleon Bonaparte",
+        "sub": "7 lessons from his rise and fall",
+        "mark": "underline",
+        "kw": "napoleon",
+        "look": "NAPOLEON"
+       },
+       "file": "voice/14ca296bbe.wav",
+       "dur": 5.974,
+       "start": 28.86,
+       "words": [
+        {
+         "w": "His",
+         "s": 0.0,
+         "e": 0.23
+        },
+        {
+         "w": "name",
+         "s": 0.23,
+         "e": 0.65
+        },
+        {
+         "w": "was",
+         "s": 0.65,
+         "e": 0.83
+        },
+        {
+         "w": "Napoleon",
+         "s": 0.83,
+         "e": 1.67
+        },
+        {
+         "w": "Bonaparte.",
+         "s": 1.67,
+         "e": 2.47
+        },
+        {
+         "w": "Here",
+         "s": 2.94,
+         "e": 3.13
+        },
+        {
+         "w": "are",
+         "s": 3.13,
+         "e": 3.23
+        },
+        {
+         "w": "seven",
+         "s": 3.23,
+         "e": 3.66
+        },
+        {
+         "w": "lessons",
+         "s": 3.66,
+         "e": 4.13
+        },
+        {
+         "w": "from",
+         "s": 4.13,
+         "e": 4.28
+        },
+        {
+         "w": "his",
+         "s": 4.28,
+         "e": 4.42
+        },
+        {
+         "w": "rise,",
+         "s": 4.42,
+         "e": 5.11
+        },
+        {
+         "w": "and",
+         "s": 5.11,
+         "e": 5.23
+        },
+        {
+         "w": "his",
+         "s": 5.23,
+         "e": 5.39
+        },
+        {
+         "w": "fall.",
+         "s": 5.39,
+         "e": 5.97
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 36.414
+    }
+   ],
+   "start": 0.6,
+   "end": 36.414
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Lesson 1",
+    "Outwork everyone"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "As a young officer, Napoleon had no money and no connections. So he read.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "No money. No connections.",
+        "sub": "so he read",
+        "look": "NAPOLEON",
+        "pose": "hold",
+        "face": "calm",
+        "kw": "money",
+        "p": [
+         {
+          "n": "Book"
+         }
+        ]
+       },
+       "file": "voice/03c36d43fc.wav",
+       "dur": 5.116,
+       "start": 40.714,
+       "words": [
+        {
+         "w": "As",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "a",
+         "s": 0.2,
+         "e": 0.25
+        },
+        {
+         "w": "young",
+         "s": 0.25,
+         "e": 0.48
+        },
+        {
+         "w": "officer,",
+         "s": 0.48,
+         "e": 1.21
+        },
+        {
+         "w": "Napoleon",
+         "s": 1.21,
+         "e": 1.88
+        },
+        {
+         "w": "had",
+         "s": 1.88,
+         "e": 2.12
+        },
+        {
+         "w": "no",
+         "s": 2.12,
+         "e": 2.36
+        },
+        {
+         "w": "money",
+         "s": 2.36,
+         "e": 2.73
+        },
+        {
+         "w": "and",
+         "s": 2.73,
+         "e": 2.85
+        },
+        {
+         "w": "no",
+         "s": 2.85,
+         "e": 3.04
+        },
+        {
+         "w": "connections.",
+         "s": 3.04,
+         "e": 3.79
+        },
+        {
+         "w": "So",
+         "s": 4.18,
+         "e": 4.38
+        },
+        {
+         "w": "he",
+         "s": 4.38,
+         "e": 4.49
+        },
+        {
+         "w": "read.",
+         "s": 4.49,
+         "e": 5.12
+        }
+       ]
+      },
+      {
+       "t": "History, maths, military strategy. While others partied, he studied.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "others partied",
+         "big",
+         "cheer",
+         "SPIKY"
+        ],
+        "r": [
+         "he studied",
+         "calm",
+         "write",
+         "NAPOLEON"
+        ],
+        "kwl": "partied",
+        "kwr": "studied",
+        "lc": "grey",
+        "rc": "green",
+        "pr": [
+         {
+          "n": "Book",
+          "x": 1700,
+          "y": 780
+         }
+        ]
+       },
+       "file": "voice/365c25bcda.wav",
+       "dur": 4.798,
+       "start": 46.23,
+       "words": [
+        {
+         "w": "History,",
+         "s": 0.1,
+         "e": 0.757
+        },
+        {
+         "w": "maths,",
+         "s": 0.757,
+         "e": 1.038
+        },
+        {
+         "w": "military",
+         "s": 1.038,
+         "e": 1.883
+        },
+        {
+         "w": "strategy.",
+         "s": 1.883,
+         "e": 2.54
+        },
+        {
+         "w": "While",
+         "s": 2.54,
+         "e": 3.009
+        },
+        {
+         "w": "others",
+         "s": 3.009,
+         "e": 3.478
+        },
+        {
+         "w": "partied,",
+         "s": 3.478,
+         "e": 3.947
+        },
+        {
+         "w": "he",
+         "s": 3.947,
+         "e": 4.229
+        },
+        {
+         "w": "studied.",
+         "s": 4.229,
+         "e": 4.698
+        }
+       ]
+      },
+      {
+       "t": "When his chance came at the siege of Toulon in 1793, he was ready, and he became a general at twenty four.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "24",
+        "label": "a general at 24",
+        "sub": "Toulon, 1793",
+        "kw": "general",
+        "look": "NAPOLEON",
+        "pose": "point"
+       },
+       "file": "voice/aefdc13440.wav",
+       "dur": 9.302,
+       "start": 51.428,
+       "words": [
+        {
+         "w": "When",
+         "s": 0.1,
+         "e": 0.429
+        },
+        {
+         "w": "his",
+         "s": 0.429,
+         "e": 0.758
+        },
+        {
+         "w": "chance",
+         "s": 0.758,
+         "e": 1.306
+        },
+        {
+         "w": "came",
+         "s": 1.306,
+         "e": 1.855
+        },
+        {
+         "w": "at",
+         "s": 1.855,
+         "e": 2.184
+        },
+        {
+         "w": "the",
+         "s": 2.184,
+         "e": 2.513
+        },
+        {
+         "w": "siege",
+         "s": 2.513,
+         "e": 3.061
+        },
+        {
+         "w": "of",
+         "s": 3.061,
+         "e": 3.39
+        },
+        {
+         "w": "Toulon",
+         "s": 3.39,
+         "e": 3.938
+        },
+        {
+         "w": "in 1793,",
+         "s": 3.938,
+         "e": 4.267
+        },
+        {
+         "w": "he",
+         "s": 4.267,
+         "e": 4.596
+        },
+        {
+         "w": "was",
+         "s": 4.596,
+         "e": 4.925
+        },
+        {
+         "w": "ready,",
+         "s": 4.925,
+         "e": 5.473
+        },
+        {
+         "w": "and",
+         "s": 5.473,
+         "e": 5.802
+        },
+        {
+         "w": "he",
+         "s": 5.802,
+         "e": 6.131
+        },
+        {
+         "w": "became",
+         "s": 6.131,
+         "e": 6.899
+        },
+        {
+         "w": "a",
+         "s": 6.899,
+         "e": 7.228
+        },
+        {
+         "w": "general",
+         "s": 7.228,
+         "e": 7.996
+        },
+        {
+         "w": "at",
+         "s": 7.996,
+         "e": 8.325
+        },
+        {
+         "w": "twenty",
+         "s": 8.325,
+         "e": 8.873
+        },
+        {
+         "w": "four.",
+         "s": 8.873,
+         "e": 9.202
+        }
+       ]
+      },
+      {
+       "t": "Luck matters. But luck only helps people who are prepared for it.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Be ready",
+        "sub": "luck favours the prepared",
+        "mark": "circle",
+        "kw": "prepared",
+        "look": "NAPOLEON"
+       },
+       "file": "voice/3993a33919.wav",
+       "dur": 4.247,
+       "start": 61.13,
+       "words": [
+        {
+         "w": "Luck",
+         "s": 0.1,
+         "e": 0.353
+        },
+        {
+         "w": "matters.",
+         "s": 0.353,
+         "e": 0.774
+        },
+        {
+         "w": "But",
+         "s": 0.774,
+         "e": 1.027
+        },
+        {
+         "w": "luck",
+         "s": 1.027,
+         "e": 1.28
+        },
+        {
+         "w": "only",
+         "s": 1.28,
+         "e": 1.702
+        },
+        {
+         "w": "helps",
+         "s": 1.702,
+         "e": 1.955
+        },
+        {
+         "w": "people",
+         "s": 1.955,
+         "e": 2.376
+        },
+        {
+         "w": "who",
+         "s": 2.376,
+         "e": 2.629
+        },
+        {
+         "w": "are",
+         "s": 2.629,
+         "e": 3.051
+        },
+        {
+         "w": "prepared",
+         "s": 3.051,
+         "e": 3.641
+        },
+        {
+         "w": "for",
+         "s": 3.641,
+         "e": 3.894
+        },
+        {
+         "w": "it.",
+         "s": 3.894,
+         "e": 4.147
+        }
+       ]
+      },
+      {
+       "t": "Read more than the people around you, and you'll see opportunities they don't.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Read more than everyone",
+        "sub": "see what others miss",
+        "look": "NAPOLEON",
+        "pose": "hold",
+        "face": "calm",
+        "kw": "read",
+        "p": [
+         {
+          "n": "Book"
+         },
+         {
+          "n": "Book",
+          "color": "#c8442f"
+         }
+        ]
+       },
+       "file": "voice/db43ec3a5a.wav",
+       "dur": 4.673,
+       "start": 66.257,
+       "words": [
+        {
+         "w": "Read",
+         "s": 0.0,
+         "e": 0.36
+        },
+        {
+         "w": "more",
+         "s": 0.36,
+         "e": 0.71
+        },
+        {
+         "w": "than",
+         "s": 0.71,
+         "e": 0.88
+        },
+        {
+         "w": "the",
+         "s": 0.88,
+         "e": 0.95
+        },
+        {
+         "w": "people",
+         "s": 0.95,
+         "e": 1.34
+        },
+        {
+         "w": "around",
+         "s": 1.34,
+         "e": 1.79
+        },
+        {
+         "w": "you,",
+         "s": 1.79,
+         "e": 2.07
+        },
+        {
+         "w": "and",
+         "s": 2.44,
+         "e": 2.59
+        },
+        {
+         "w": "you'll",
+         "s": 2.59,
+         "e": 2.71
+        },
+        {
+         "w": "see",
+         "s": 2.71,
+         "e": 3.02
+        },
+        {
+         "w": "opportunities",
+         "s": 3.02,
+         "e": 3.95
+        },
+        {
+         "w": "they",
+         "s": 3.95,
+         "e": 4.12
+        },
+        {
+         "w": "don't.",
+         "s": 4.12,
+         "e": 4.67
+        }
+       ]
+      }
+     ],
+     "start": 39.714,
+     "end": 72.51
+    }
+   ],
+   "start": 36.414,
+   "cardEnd": 39.714,
+   "end": 72.51
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Lesson 2",
+    "Speed wins"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Napoleon's armies moved faster than anyone expected. They marched light and lived off the land.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": -100,
+          "look": "SOLDIER",
+          "run": 6,
+          "kw": 0
+         },
+         {
+          "x": -300,
+          "look": "SOLDIER",
+          "run": 6,
+          "kw": 0
+         },
+         {
+          "x": -500,
+          "look": "NAPOLEON",
+          "run": 6,
+          "kw": 0
+         }
+        ],
+        "title": "faster than anyone expected",
+        "kw": "faster"
+       },
+       "file": "voice/6ffbe54faf.wav",
+       "dur": 6.669,
+       "start": 76.81,
+       "words": [
+        {
+         "w": "Napoleon's",
+         "s": 0.0,
+         "e": 0.75
+        },
+        {
+         "w": "armies",
+         "s": 0.75,
+         "e": 1.29
+        },
+        {
+         "w": "moved",
+         "s": 1.29,
+         "e": 1.61
+        },
+        {
+         "w": "faster",
+         "s": 1.61,
+         "e": 2.21
+        },
+        {
+         "w": "than",
+         "s": 2.21,
+         "e": 2.4
+        },
+        {
+         "w": "anyone",
+         "s": 2.4,
+         "e": 2.8
+        },
+        {
+         "w": "expected.",
+         "s": 2.8,
+         "e": 3.51
+        },
+        {
+         "w": "They",
+         "s": 4.05,
+         "e": 4.17
+        },
+        {
+         "w": "marched",
+         "s": 4.17,
+         "e": 4.64
+        },
+        {
+         "w": "light",
+         "s": 4.64,
+         "e": 5.19
+        },
+        {
+         "w": "and",
+         "s": 5.19,
+         "e": 5.34
+        },
+        {
+         "w": "lived",
+         "s": 5.34,
+         "e": 5.69
+        },
+        {
+         "w": "off",
+         "s": 5.69,
+         "e": 5.92
+        },
+        {
+         "w": "the",
+         "s": 5.92,
+         "e": 6.01
+        },
+        {
+         "w": "land.",
+         "s": 6.01,
+         "e": 6.67
+        }
+       ]
+      },
+      {
+       "t": "His enemies were still planning when he was already there.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "still planning",
+         "worry",
+         "write",
+         "OLD"
+        ],
+        "r": [
+         "already there",
+         "smile",
+         "point",
+         "NAPOLEON"
+        ],
+        "kwl": "planning",
+        "kwr": "already",
+        "pl": [
+         {
+          "n": "MapTable",
+          "s": 0.6,
+          "x": 280,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/13157dbad0.wav",
+       "dur": 3.304,
+       "start": 83.879,
+       "words": [
+        {
+         "w": "His",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "enemies",
+         "s": 0.26,
+         "e": 0.75
+        },
+        {
+         "w": "were",
+         "s": 0.75,
+         "e": 0.86
+        },
+        {
+         "w": "still",
+         "s": 0.86,
+         "e": 1.2
+        },
+        {
+         "w": "planning",
+         "s": 1.2,
+         "e": 1.81
+        },
+        {
+         "w": "when",
+         "s": 2.03,
+         "e": 2.12
+        },
+        {
+         "w": "he",
+         "s": 2.12,
+         "e": 2.21
+        },
+        {
+         "w": "was",
+         "s": 2.21,
+         "e": 2.37
+        },
+        {
+         "w": "already",
+         "s": 2.37,
+         "e": 2.81
+        },
+        {
+         "w": "there.",
+         "s": 2.81,
+         "e": 3.3
+        }
+       ]
+      },
+      {
+       "t": "In your life, speed beats perfection more often than you think. Decide, act, then adjust.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Speed",
+        "items": [
+         "decide",
+         "act",
+         "adjust"
+        ],
+        "mark": "num",
+        "look": "NAPOLEON",
+        "kws": [
+         "decide",
+         "act",
+         "adjust"
+        ]
+       },
+       "file": "voice/ef6579a1e2.wav",
+       "dur": 6.175,
+       "start": 87.583,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "your",
+         "s": 0.15,
+         "e": 0.29
+        },
+        {
+         "w": "life,",
+         "s": 0.29,
+         "e": 0.7
+        },
+        {
+         "w": "speed",
+         "s": 0.7,
+         "e": 1.17
+        },
+        {
+         "w": "beats",
+         "s": 1.17,
+         "e": 1.46
+        },
+        {
+         "w": "perfection",
+         "s": 1.46,
+         "e": 2.03
+        },
+        {
+         "w": "more",
+         "s": 2.03,
+         "e": 2.32
+        },
+        {
+         "w": "often",
+         "s": 2.32,
+         "e": 2.72
+        },
+        {
+         "w": "than",
+         "s": 2.72,
+         "e": 2.84
+        },
+        {
+         "w": "you",
+         "s": 2.84,
+         "e": 2.96
+        },
+        {
+         "w": "think.",
+         "s": 2.96,
+         "e": 3.45
+        },
+        {
+         "w": "Decide,",
+         "s": 3.96,
+         "e": 4.63
+        },
+        {
+         "w": "act,",
+         "s": 4.63,
+         "e": 5.18
+        },
+        {
+         "w": "then",
+         "s": 5.18,
+         "e": 5.43
+        },
+        {
+         "w": "adjust.",
+         "s": 5.43,
+         "e": 6.17
+        }
+       ]
+      },
+      {
+       "t": "Most people lose not because they choose wrong, but because they wait too long to choose at all.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "chose wrong",
+         "worry",
+         "shrug",
+         null
+        ],
+        "r": [
+         "never chose",
+         "sad",
+         "sitSad",
+         null
+        ],
+        "kwl": "wrong",
+        "kwr": "wait",
+        "lc": "grey",
+        "rc": "red"
+       },
+       "file": "voice/3bf86b8373.wav",
+       "dur": 6.162,
+       "start": 94.638,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.31
+        },
+        {
+         "w": "people",
+         "s": 0.31,
+         "e": 0.7
+        },
+        {
+         "w": "lose",
+         "s": 0.7,
+         "e": 1.11
+        },
+        {
+         "w": "not",
+         "s": 1.11,
+         "e": 1.43
+        },
+        {
+         "w": "because",
+         "s": 1.43,
+         "e": 1.85
+        },
+        {
+         "w": "they",
+         "s": 1.85,
+         "e": 2.01
+        },
+        {
+         "w": "choose",
+         "s": 2.01,
+         "e": 2.45
+        },
+        {
+         "w": "wrong,",
+         "s": 2.45,
+         "e": 2.97
+        },
+        {
+         "w": "but",
+         "s": 3.37,
+         "e": 3.52
+        },
+        {
+         "w": "because",
+         "s": 3.52,
+         "e": 3.92
+        },
+        {
+         "w": "they",
+         "s": 3.92,
+         "e": 4.07
+        },
+        {
+         "w": "wait",
+         "s": 4.07,
+         "e": 4.37
+        },
+        {
+         "w": "too",
+         "s": 4.37,
+         "e": 4.61
+        },
+        {
+         "w": "long",
+         "s": 4.61,
+         "e": 4.97
+        },
+        {
+         "w": "to",
+         "s": 4.97,
+         "e": 5.08
+        },
+        {
+         "w": "choose",
+         "s": 5.08,
+         "e": 5.6
+        },
+        {
+         "w": "at",
+         "s": 5.6,
+         "e": 5.7
+        },
+        {
+         "w": "all.",
+         "s": 5.7,
+         "e": 6.16
+        }
+       ]
+      }
+     ],
+     "start": 75.81,
+     "end": 102.38
+    }
+   ],
+   "start": 72.51,
+   "cardEnd": 75.81,
+   "end": 102.38
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Lesson 3",
+    "Build things that last"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Most people remember Napoleon for battles. But his longest lasting work wasn't a battle.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Not the battles",
+        "pose": "think",
+        "face": "calm",
+        "look": "NAPOLEON",
+        "kw": "battle",
+        "stamp": {
+         "t": "NOT THIS",
+         "x": 1230,
+         "y": 700,
+         "kw": "wasn't",
+         "size": 70
+        }
+       },
+       "file": "voice/741e54cc23.wav",
+       "dur": 6.031,
+       "start": 106.68,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "people",
+         "s": 0.34,
+         "e": 0.74
+        },
+        {
+         "w": "remember",
+         "s": 0.74,
+         "e": 1.25
+        },
+        {
+         "w": "Napoleon",
+         "s": 1.25,
+         "e": 2.04
+        },
+        {
+         "w": "for",
+         "s": 2.04,
+         "e": 2.19
+        },
+        {
+         "w": "battles.",
+         "s": 2.19,
+         "e": 2.88
+        },
+        {
+         "w": "But",
+         "s": 3.32,
+         "e": 3.49
+        },
+        {
+         "w": "his",
+         "s": 3.49,
+         "e": 3.64
+        },
+        {
+         "w": "longest",
+         "s": 3.64,
+         "e": 4.14
+        },
+        {
+         "w": "lasting",
+         "s": 4.14,
+         "e": 4.73
+        },
+        {
+         "w": "work",
+         "s": 4.73,
+         "e": 5.05
+        },
+        {
+         "w": "wasn't",
+         "s": 5.05,
+         "e": 5.39
+        },
+        {
+         "w": "a",
+         "s": 5.39,
+         "e": 5.43
+        },
+        {
+         "w": "battle.",
+         "s": 5.43,
+         "e": 6.03
+        }
+       ]
+      },
+      {
+       "t": "It was the Napoleonic Code, a clear set of laws that shaped legal systems in many countries, and still does today.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "The Napoleonic Code",
+        "sub": "laws that still shape many countries",
+        "pose": "present",
+        "face": "smile",
+        "look": "NAPOLEON",
+        "kw": "code",
+        "p": [
+         {
+          "n": "Book",
+          "s": 1.3,
+          "color": "#34507e"
+         }
+        ]
+       },
+       "file": "voice/42a9e05eaa.wav",
+       "dur": 8.214,
+       "start": 113.111,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "was",
+         "s": 0.13,
+         "e": 0.34
+        },
+        {
+         "w": "the",
+         "s": 0.34,
+         "e": 0.42
+        },
+        {
+         "w": "Napoleonic",
+         "s": 0.42,
+         "e": 1.39
+        },
+        {
+         "w": "Code,",
+         "s": 1.39,
+         "e": 1.97
+        },
+        {
+         "w": "a",
+         "s": 2.45,
+         "e": 2.53
+        },
+        {
+         "w": "clear",
+         "s": 2.53,
+         "e": 2.91
+        },
+        {
+         "w": "set",
+         "s": 2.91,
+         "e": 3.14
+        },
+        {
+         "w": "of",
+         "s": 3.14,
+         "e": 3.25
+        },
+        {
+         "w": "laws",
+         "s": 3.25,
+         "e": 3.8
+        },
+        {
+         "w": "that",
+         "s": 3.8,
+         "e": 3.99
+        },
+        {
+         "w": "shaped",
+         "s": 3.99,
+         "e": 4.38
+        },
+        {
+         "w": "legal",
+         "s": 4.38,
+         "e": 4.74
+        },
+        {
+         "w": "systems",
+         "s": 4.74,
+         "e": 5.38
+        },
+        {
+         "w": "in",
+         "s": 5.38,
+         "e": 5.49
+        },
+        {
+         "w": "many",
+         "s": 5.49,
+         "e": 5.73
+        },
+        {
+         "w": "countries,",
+         "s": 5.73,
+         "e": 6.42
+        },
+        {
+         "w": "and",
+         "s": 6.74,
+         "e": 6.9
+        },
+        {
+         "w": "still",
+         "s": 6.9,
+         "e": 7.27
+        },
+        {
+         "w": "does",
+         "s": 7.27,
+         "e": 7.59
+        },
+        {
+         "w": "today.",
+         "s": 7.59,
+         "e": 8.21
+        }
+       ]
+      },
+      {
+       "t": "Wins fade. Systems last. Build habits, skills and relationships that keep working when you're not watching.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "wins fade",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "systems last",
+         "smile",
+         "cheer",
+         null
+        ],
+        "kwl": "wins",
+        "kwr": "systems",
+        "lc": "grey",
+        "rc": "green",
+        "pr": [
+         {
+          "n": "Wall",
+          "w": 300,
+          "rows": 3,
+          "x": 1560,
+          "y": 820
+         }
+        ]
+       },
+       "file": "voice/77e0632c4c.wav",
+       "dur": 7.734,
+       "start": 121.725,
+       "words": [
+        {
+         "w": "Wins",
+         "s": 0.0,
+         "e": 0.42
+        },
+        {
+         "w": "fade.",
+         "s": 0.42,
+         "e": 1.03
+        },
+        {
+         "w": "Systems",
+         "s": 1.4,
+         "e": 1.92
+        },
+        {
+         "w": "last.",
+         "s": 1.92,
+         "e": 2.56
+        },
+        {
+         "w": "Build",
+         "s": 2.98,
+         "e": 3.32
+        },
+        {
+         "w": "habits,",
+         "s": 3.32,
+         "e": 4.04
+        },
+        {
+         "w": "skills",
+         "s": 4.04,
+         "e": 4.65
+        },
+        {
+         "w": "and",
+         "s": 4.65,
+         "e": 4.78
+        },
+        {
+         "w": "relationships",
+         "s": 4.78,
+         "e": 5.65
+        },
+        {
+         "w": "that",
+         "s": 5.65,
+         "e": 5.82
+        },
+        {
+         "w": "keep",
+         "s": 5.82,
+         "e": 6.11
+        },
+        {
+         "w": "working",
+         "s": 6.11,
+         "e": 6.5
+        },
+        {
+         "w": "when",
+         "s": 6.5,
+         "e": 6.64
+        },
+        {
+         "w": "you're",
+         "s": 6.64,
+         "e": 6.75
+        },
+        {
+         "w": "not",
+         "s": 6.75,
+         "e": 7.0
+        },
+        {
+         "w": "watching.",
+         "s": 7.0,
+         "e": 7.73
+        }
+       ]
+      },
+      {
+       "t": "Napoleon also set up schools and a national bank that outlived his empire. The quiet work lasted longest.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "The quiet work lasted",
+        "sub": "schools, a bank, the law",
+        "look": "NAPOLEON",
+        "pose": "present",
+        "face": "calm",
+        "kw": "quiet",
+        "p": [
+         {
+          "n": "Gradcap"
+         },
+         {
+          "n": "Coin"
+         }
+        ]
+       },
+       "file": "voice/d1d74d106d.wav",
+       "dur": 8.143,
+       "start": 130.339,
+       "words": [
+        {
+         "w": "Napoleon",
+         "s": 0.0,
+         "e": 0.7
+        },
+        {
+         "w": "also",
+         "s": 0.7,
+         "e": 1.15
+        },
+        {
+         "w": "set",
+         "s": 1.15,
+         "e": 1.4
+        },
+        {
+         "w": "up",
+         "s": 1.4,
+         "e": 1.53
+        },
+        {
+         "w": "schools",
+         "s": 1.53,
+         "e": 2.24
+        },
+        {
+         "w": "and",
+         "s": 2.41,
+         "e": 2.55
+        },
+        {
+         "w": "a",
+         "s": 2.55,
+         "e": 2.6
+        },
+        {
+         "w": "national",
+         "s": 2.6,
+         "e": 3.16
+        },
+        {
+         "w": "bank",
+         "s": 3.16,
+         "e": 3.54
+        },
+        {
+         "w": "that",
+         "s": 3.54,
+         "e": 3.84
+        },
+        {
+         "w": "outlived",
+         "s": 3.84,
+         "e": 4.42
+        },
+        {
+         "w": "his",
+         "s": 4.42,
+         "e": 4.62
+        },
+        {
+         "w": "empire.",
+         "s": 4.62,
+         "e": 5.3
+        },
+        {
+         "w": "The",
+         "s": 5.85,
+         "e": 5.93
+        },
+        {
+         "w": "quiet",
+         "s": 5.93,
+         "e": 6.41
+        },
+        {
+         "w": "work",
+         "s": 6.41,
+         "e": 6.76
+        },
+        {
+         "w": "lasted",
+         "s": 6.76,
+         "e": 7.28
+        },
+        {
+         "w": "longest.",
+         "s": 7.28,
+         "e": 8.14
+        }
+       ]
+      }
+     ],
+     "start": 105.68,
+     "end": 140.062
+    }
+   ],
+   "start": 102.38,
+   "cardEnd": 105.68,
+   "end": 140.062
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Lesson 4",
+    "Don't believe your own legend"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "After years of victory, Napoleon started to believe he couldn't lose.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "I can't lose",
+        "look": "NAPOLEON",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "lose",
+        "p": [
+         {
+          "n": "Crown"
+         },
+         {
+          "n": "Trophy"
+         }
+        ]
+       },
+       "file": "voice/550278083e.wav",
+       "dur": 4.706,
+       "start": 144.362,
+       "words": [
+        {
+         "w": "After",
+         "s": 0.0,
+         "e": 0.38
+        },
+        {
+         "w": "years",
+         "s": 0.38,
+         "e": 0.82
+        },
+        {
+         "w": "of",
+         "s": 0.82,
+         "e": 0.96
+        },
+        {
+         "w": "victory,",
+         "s": 0.96,
+         "e": 1.51
+        },
+        {
+         "w": "Napoleon",
+         "s": 1.91,
+         "e": 2.59
+        },
+        {
+         "w": "started",
+         "s": 2.59,
+         "e": 3.01
+        },
+        {
+         "w": "to",
+         "s": 3.01,
+         "e": 3.09
+        },
+        {
+         "w": "believe",
+         "s": 3.09,
+         "e": 3.56
+        },
+        {
+         "w": "he",
+         "s": 3.56,
+         "e": 3.66
+        },
+        {
+         "w": "couldn't",
+         "s": 3.66,
+         "e": 4.0
+        },
+        {
+         "w": "lose.",
+         "s": 4.0,
+         "e": 4.71
+        }
+       ]
+      },
+      {
+       "t": "In 1812, he invaded Russia with one of the largest armies Europe had ever seen, around six hundred thousand men.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "600,000",
+        "label": "men invaded Russia",
+        "sub": "1812",
+        "kw": "six",
+        "color": "ink",
+        "look": "NAPOLEON",
+        "pose": "point"
+       },
+       "file": "voice/5590890051.wav",
+       "dur": 10.309,
+       "start": 149.468,
+       "words": [
+        {
+         "w": "In 1812,",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "he",
+         "s": 0.18,
+         "e": 0.24
+        },
+        {
+         "w": "invaded",
+         "s": 0.24,
+         "e": 0.68
+        },
+        {
+         "w": "Russia",
+         "s": 0.68,
+         "e": 0.95
+        },
+        {
+         "w": "with",
+         "s": 0.95,
+         "e": 1.09
+        },
+        {
+         "w": "one",
+         "s": 1.41,
+         "e": 1.58
+        },
+        {
+         "w": "of",
+         "s": 1.98,
+         "e": 2.19
+        },
+        {
+         "w": "the",
+         "s": 2.89,
+         "e": 3.54
+        },
+        {
+         "w": "largest",
+         "s": 3.54,
+         "e": 4.16
+        },
+        {
+         "w": "armies",
+         "s": 4.95,
+         "e": 5.44
+        },
+        {
+         "w": "Europe",
+         "s": 5.75,
+         "e": 6.43
+        },
+        {
+         "w": "had",
+         "s": 6.43,
+         "e": 6.6
+        },
+        {
+         "w": "ever",
+         "s": 6.6,
+         "e": 6.91
+        },
+        {
+         "w": "seen,",
+         "s": 6.91,
+         "e": 7.51
+        },
+        {
+         "w": "around",
+         "s": 7.99,
+         "e": 8.49
+        },
+        {
+         "w": "six",
+         "s": 8.49,
+         "e": 8.87
+        },
+        {
+         "w": "hundred",
+         "s": 8.87,
+         "e": 9.36
+        },
+        {
+         "w": "thousand",
+         "s": 9.36,
+         "e": 9.92
+        },
+        {
+         "w": "men.",
+         "s": 9.92,
+         "e": 10.31
+        }
+       ]
+      },
+      {
+       "t": "The Russians retreated, burned supplies, and waited for winter. Only a small fraction of his army made it back.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 800,
+          "look": "SOLDIER",
+          "pose": "slump",
+          "face": "sad",
+          "s": 0.9
+         },
+         {
+          "x": 1100,
+          "look": "SOLDIER",
+          "pose": "sad",
+          "face": "sad",
+          "s": 0.85
+         }
+        ],
+        "props": [
+         {
+          "n": "Snow"
+         },
+         {
+          "n": "Flame",
+          "kw": "burned",
+          "x": 1500,
+          "y": 860
+         }
+        ],
+        "title": "winter came",
+        "kw": "winter"
+       },
+       "file": "voice/538d98d8c2.wav",
+       "dur": 8.0,
+       "start": 160.177,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "Russians",
+         "s": 0.11,
+         "e": 0.65
+        },
+        {
+         "w": "retreated,",
+         "s": 0.65,
+         "e": 1.58
+        },
+        {
+         "w": "burned",
+         "s": 1.58,
+         "e": 2.13
+        },
+        {
+         "w": "supplies,",
+         "s": 2.13,
+         "e": 2.96
+        },
+        {
+         "w": "and",
+         "s": 3.12,
+         "e": 3.33
+        },
+        {
+         "w": "waited",
+         "s": 3.33,
+         "e": 3.66
+        },
+        {
+         "w": "for",
+         "s": 3.66,
+         "e": 3.81
+        },
+        {
+         "w": "winter.",
+         "s": 3.81,
+         "e": 4.43
+        },
+        {
+         "w": "Only",
+         "s": 5.04,
+         "e": 5.37
+        },
+        {
+         "w": "a",
+         "s": 5.37,
+         "e": 5.42
+        },
+        {
+         "w": "small",
+         "s": 5.42,
+         "e": 5.88
+        },
+        {
+         "w": "fraction",
+         "s": 5.88,
+         "e": 6.45
+        },
+        {
+         "w": "of",
+         "s": 6.45,
+         "e": 6.52
+        },
+        {
+         "w": "his",
+         "s": 6.52,
+         "e": 6.67
+        },
+        {
+         "w": "army",
+         "s": 6.67,
+         "e": 7.15
+        },
+        {
+         "w": "made",
+         "s": 7.15,
+         "e": 7.35
+        },
+        {
+         "w": "it",
+         "s": 7.35,
+         "e": 7.46
+        },
+        {
+         "w": "back.",
+         "s": 7.46,
+         "e": 8.0
+        }
+       ]
+      },
+      {
+       "t": "Success is dangerous when it makes you stop listening. Stay humble, especially when you're winning.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Stay humble",
+        "sub": "especially when you're winning",
+        "mark": "underline",
+        "kw": "humble"
+       },
+       "file": "voice/7da8edbbbf.wav",
+       "dur": 6.447,
+       "start": 168.577,
+       "words": [
+        {
+         "w": "Success",
+         "s": 0.0,
+         "e": 0.64
+        },
+        {
+         "w": "is",
+         "s": 0.64,
+         "e": 0.8
+        },
+        {
+         "w": "dangerous",
+         "s": 0.8,
+         "e": 1.5
+        },
+        {
+         "w": "when",
+         "s": 1.5,
+         "e": 1.64
+        },
+        {
+         "w": "it",
+         "s": 1.64,
+         "e": 1.7
+        },
+        {
+         "w": "makes",
+         "s": 1.7,
+         "e": 1.97
+        },
+        {
+         "w": "you",
+         "s": 1.97,
+         "e": 2.09
+        },
+        {
+         "w": "stop",
+         "s": 2.09,
+         "e": 2.45
+        },
+        {
+         "w": "listening.",
+         "s": 2.45,
+         "e": 3.06
+        },
+        {
+         "w": "Stay",
+         "s": 3.61,
+         "e": 4.01
+        },
+        {
+         "w": "humble,",
+         "s": 4.01,
+         "e": 4.59
+        },
+        {
+         "w": "especially",
+         "s": 4.88,
+         "e": 5.58
+        },
+        {
+         "w": "when",
+         "s": 5.58,
+         "e": 5.77
+        },
+        {
+         "w": "you're",
+         "s": 5.77,
+         "e": 5.88
+        },
+        {
+         "w": "winning.",
+         "s": 5.88,
+         "e": 6.45
+        }
+       ]
+      },
+      {
+       "t": "Pride says I'm untouchable. Wisdom says the next battle could be the one that ends everything.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "pride: untouchable",
+         "big",
+         "cheer",
+         "NAPOLEON"
+        ],
+        "r": [
+         "wisdom: stay careful",
+         "calm",
+         "think",
+         null
+        ],
+        "kwl": "pride",
+        "kwr": "wisdom",
+        "lc": "red",
+        "rc": "green"
+       },
+       "file": "voice/a79fba82a8.wav",
+       "dur": 6.402,
+       "start": 175.904,
+       "words": [
+        {
+         "w": "Pride",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "says",
+         "s": 0.4,
+         "e": 0.79
+        },
+        {
+         "w": "I'm",
+         "s": 0.79,
+         "e": 1.14
+        },
+        {
+         "w": "untouchable.",
+         "s": 1.14,
+         "e": 2.09
+        },
+        {
+         "w": "Wisdom",
+         "s": 2.63,
+         "e": 3.04
+        },
+        {
+         "w": "says",
+         "s": 3.04,
+         "e": 3.36
+        },
+        {
+         "w": "the",
+         "s": 3.36,
+         "e": 3.46
+        },
+        {
+         "w": "next",
+         "s": 3.46,
+         "e": 3.77
+        },
+        {
+         "w": "battle",
+         "s": 3.77,
+         "e": 4.21
+        },
+        {
+         "w": "could",
+         "s": 4.21,
+         "e": 4.38
+        },
+        {
+         "w": "be",
+         "s": 4.38,
+         "e": 4.56
+        },
+        {
+         "w": "the",
+         "s": 4.56,
+         "e": 4.64
+        },
+        {
+         "w": "one",
+         "s": 4.64,
+         "e": 5.04
+        },
+        {
+         "w": "that",
+         "s": 5.04,
+         "e": 5.27
+        },
+        {
+         "w": "ends",
+         "s": 5.27,
+         "e": 5.76
+        },
+        {
+         "w": "everything.",
+         "s": 5.76,
+         "e": 6.4
+        }
+       ]
+      }
+     ],
+     "start": 143.362,
+     "end": 183.886
+    }
+   ],
+   "start": 140.062,
+   "cardEnd": 143.362,
+   "end": 183.886
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Lesson 5",
+    "Know when to stop"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Napoleon could have made peace many times. Every time, he chose one more war.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "peace",
+         "calm",
+         "relaxed",
+         null
+        ],
+        "r": [
+         "one more war",
+         "angry",
+         "point",
+         "NAPOLEON"
+        ],
+        "kwl": "peace",
+        "kwr": "war",
+        "lc": "green",
+        "rc": "red"
+       },
+       "file": "voice/86b9352b2b.wav",
+       "dur": 5.349,
+       "start": 188.186,
+       "words": [
+        {
+         "w": "Napoleon",
+         "s": 0.0,
+         "e": 0.73
+        },
+        {
+         "w": "could",
+         "s": 0.73,
+         "e": 0.86
+        },
+        {
+         "w": "have",
+         "s": 0.86,
+         "e": 0.95
+        },
+        {
+         "w": "made",
+         "s": 0.95,
+         "e": 1.2
+        },
+        {
+         "w": "peace",
+         "s": 1.2,
+         "e": 1.55
+        },
+        {
+         "w": "many",
+         "s": 1.55,
+         "e": 1.79
+        },
+        {
+         "w": "times.",
+         "s": 1.79,
+         "e": 2.52
+        },
+        {
+         "w": "Every",
+         "s": 2.98,
+         "e": 3.24
+        },
+        {
+         "w": "time,",
+         "s": 3.24,
+         "e": 3.77
+        },
+        {
+         "w": "he",
+         "s": 3.77,
+         "e": 3.89
+        },
+        {
+         "w": "chose",
+         "s": 3.89,
+         "e": 4.27
+        },
+        {
+         "w": "one",
+         "s": 4.27,
+         "e": 4.51
+        },
+        {
+         "w": "more",
+         "s": 4.51,
+         "e": 4.78
+        },
+        {
+         "w": "war.",
+         "s": 4.78,
+         "e": 5.35
+        }
+       ]
+      },
+      {
+       "t": "He was defeated and exiled to the island of Elba in 1814. He escaped, took power again, and lost for good at Waterloo in 1815.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "Elba, 1814",
+        "to": "Waterloo, 1815",
+        "look": "NAPOLEON",
+        "title": "escape, return, defeat"
+       },
+       "file": "voice/45a1c93ee3.wav",
+       "dur": 13.218,
+       "start": 193.935,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.1,
+         "e": 0.52
+        },
+        {
+         "w": "was",
+         "s": 0.52,
+         "e": 0.94
+        },
+        {
+         "w": "defeated",
+         "s": 0.94,
+         "e": 1.92
+        },
+        {
+         "w": "and",
+         "s": 1.92,
+         "e": 2.34
+        },
+        {
+         "w": "exiled",
+         "s": 2.34,
+         "e": 3.32
+        },
+        {
+         "w": "to",
+         "s": 3.32,
+         "e": 3.739
+        },
+        {
+         "w": "the",
+         "s": 3.739,
+         "e": 4.159
+        },
+        {
+         "w": "island",
+         "s": 4.159,
+         "e": 4.859
+        },
+        {
+         "w": "of",
+         "s": 4.859,
+         "e": 5.279
+        },
+        {
+         "w": "Elba",
+         "s": 5.279,
+         "e": 5.979
+        },
+        {
+         "w": "in 1814.",
+         "s": 5.979,
+         "e": 6.399
+        },
+        {
+         "w": "He",
+         "s": 6.399,
+         "e": 6.819
+        },
+        {
+         "w": "escaped,",
+         "s": 6.819,
+         "e": 7.799
+        },
+        {
+         "w": "took",
+         "s": 7.799,
+         "e": 8.219
+        },
+        {
+         "w": "power",
+         "s": 8.219,
+         "e": 8.919
+        },
+        {
+         "w": "again,",
+         "s": 8.919,
+         "e": 9.619
+        },
+        {
+         "w": "and",
+         "s": 9.619,
+         "e": 10.038
+        },
+        {
+         "w": "lost",
+         "s": 10.038,
+         "e": 10.458
+        },
+        {
+         "w": "for",
+         "s": 10.458,
+         "e": 10.878
+        },
+        {
+         "w": "good",
+         "s": 10.878,
+         "e": 11.298
+        },
+        {
+         "w": "at",
+         "s": 11.298,
+         "e": 11.718
+        },
+        {
+         "w": "Waterloo",
+         "s": 11.718,
+         "e": 12.698
+        },
+        {
+         "w": "in 1815.",
+         "s": 12.698,
+         "e": 13.118
+        }
+       ]
+      },
+      {
+       "t": "Ambition is fuel. But without limits, it burns down the very things it built.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Ambition needs limits",
+        "sub": "or it burns what it built",
+        "pose": "sad",
+        "face": "worry",
+        "look": "NAPOLEON",
+        "kw": "limits",
+        "p": [
+         {
+          "n": "Flame"
+         }
+        ]
+       },
+       "file": "voice/883c60235b.wav",
+       "dur": 5.524,
+       "start": 207.553,
+       "words": [
+        {
+         "w": "Ambition",
+         "s": 0.0,
+         "e": 0.7
+        },
+        {
+         "w": "is",
+         "s": 0.7,
+         "e": 0.86
+        },
+        {
+         "w": "fuel.",
+         "s": 0.86,
+         "e": 1.46
+        },
+        {
+         "w": "But",
+         "s": 1.93,
+         "e": 2.06
+        },
+        {
+         "w": "without",
+         "s": 2.06,
+         "e": 2.4
+        },
+        {
+         "w": "limits,",
+         "s": 2.4,
+         "e": 3.05
+        },
+        {
+         "w": "it",
+         "s": 3.05,
+         "e": 3.18
+        },
+        {
+         "w": "burns",
+         "s": 3.18,
+         "e": 3.69
+        },
+        {
+         "w": "down",
+         "s": 3.69,
+         "e": 4.01
+        },
+        {
+         "w": "the",
+         "s": 4.01,
+         "e": 4.07
+        },
+        {
+         "w": "very",
+         "s": 4.07,
+         "e": 4.43
+        },
+        {
+         "w": "things",
+         "s": 4.43,
+         "e": 4.85
+        },
+        {
+         "w": "it",
+         "s": 4.85,
+         "e": 4.95
+        },
+        {
+         "w": "built.",
+         "s": 4.95,
+         "e": 5.52
+        }
+       ]
+      },
+      {
+       "t": "Know what enough looks like before you start chasing more.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Define enough",
+        "mark": "box",
+        "kw": "enough",
+        "look": "NAPOLEON"
+       },
+       "file": "voice/415164bca5.wav",
+       "dur": 3.257,
+       "start": 213.957,
+       "words": [
+        {
+         "w": "Know",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "what",
+         "s": 0.34,
+         "e": 0.69
+        },
+        {
+         "w": "enough",
+         "s": 0.69,
+         "e": 1.01
+        },
+        {
+         "w": "looks",
+         "s": 1.01,
+         "e": 1.32
+        },
+        {
+         "w": "like",
+         "s": 1.32,
+         "e": 1.56
+        },
+        {
+         "w": "before",
+         "s": 1.56,
+         "e": 1.87
+        },
+        {
+         "w": "you",
+         "s": 1.87,
+         "e": 2.0
+        },
+        {
+         "w": "start",
+         "s": 2.0,
+         "e": 2.34
+        },
+        {
+         "w": "chasing",
+         "s": 2.34,
+         "e": 2.79
+        },
+        {
+         "w": "more.",
+         "s": 2.79,
+         "e": 3.26
+        }
+       ]
+      }
+     ],
+     "start": 187.186,
+     "end": 218.794
+    }
+   ],
+   "start": 183.886,
+   "cardEnd": 187.186,
+   "end": 218.794
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Lesson 6",
+    "Your image is not your reality"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Here's a myth: Napoleon was tiny. He wasn't. He was around average height for a Frenchman of his time.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "the myth: tiny",
+         "angry",
+         "stand",
+         "NAPOLEON"
+        ],
+        "r": [
+         "reality: average",
+         "calm",
+         "stand",
+         "NAPOLEON"
+        ],
+        "kwl": "tiny",
+        "kwr": "average",
+        "lc": "red",
+        "rc": "green"
+       },
+       "file": "voice/215bd0546f.wav",
+       "dur": 7.162,
+       "start": 223.094,
+       "words": [
+        {
+         "w": "Here's",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "a",
+         "s": 0.33,
+         "e": 0.39
+        },
+        {
+         "w": "myth:",
+         "s": 0.39,
+         "e": 0.93
+        },
+        {
+         "w": "Napoleon",
+         "s": 1.17,
+         "e": 1.92
+        },
+        {
+         "w": "was",
+         "s": 1.92,
+         "e": 2.11
+        },
+        {
+         "w": "tiny.",
+         "s": 2.11,
+         "e": 2.67
+        },
+        {
+         "w": "He",
+         "s": 2.91,
+         "e": 3.01
+        },
+        {
+         "w": "wasn't.",
+         "s": 3.01,
+         "e": 3.59
+        },
+        {
+         "w": "He",
+         "s": 4.02,
+         "e": 4.12
+        },
+        {
+         "w": "was",
+         "s": 4.12,
+         "e": 4.27
+        },
+        {
+         "w": "around",
+         "s": 4.27,
+         "e": 4.64
+        },
+        {
+         "w": "average",
+         "s": 4.64,
+         "e": 5.16
+        },
+        {
+         "w": "height",
+         "s": 5.16,
+         "e": 5.54
+        },
+        {
+         "w": "for",
+         "s": 5.54,
+         "e": 5.78
+        },
+        {
+         "w": "a",
+         "s": 5.78,
+         "e": 5.81
+        },
+        {
+         "w": "Frenchman",
+         "s": 5.81,
+         "e": 6.35
+        },
+        {
+         "w": "of",
+         "s": 6.35,
+         "e": 6.42
+        },
+        {
+         "w": "his",
+         "s": 6.42,
+         "e": 6.59
+        },
+        {
+         "w": "time.",
+         "s": 6.59,
+         "e": 7.16
+        }
+       ]
+      },
+      {
+       "t": "The small Napoleon was largely a creation of British cartoons, made to mock him.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "NAPOLEON",
+          "pose": "stand",
+          "face": "angry",
+          "s": 0.55
+         }
+        ],
+        "props": [
+         {
+          "n": "Newspaper",
+          "s": 1.3,
+          "head": "CARTOON",
+          "kw": "cartoons",
+          "x": 1300,
+          "y": 500
+         }
+        ],
+        "title": "British cartoons",
+        "tx": 1300,
+        "ty": 230,
+        "kw": "british"
+       },
+       "file": "voice/176f363cf7.wav",
+       "dur": 5.709,
+       "start": 230.656,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "small",
+         "s": 0.11,
+         "e": 0.55
+        },
+        {
+         "w": "Napoleon",
+         "s": 0.55,
+         "e": 1.24
+        },
+        {
+         "w": "was",
+         "s": 1.24,
+         "e": 1.49
+        },
+        {
+         "w": "largely",
+         "s": 1.49,
+         "e": 2.17
+        },
+        {
+         "w": "a",
+         "s": 2.17,
+         "e": 2.22
+        },
+        {
+         "w": "creation",
+         "s": 2.22,
+         "e": 2.9
+        },
+        {
+         "w": "of",
+         "s": 2.9,
+         "e": 3.02
+        },
+        {
+         "w": "British",
+         "s": 3.02,
+         "e": 3.37
+        },
+        {
+         "w": "cartoons,",
+         "s": 3.37,
+         "e": 4.27
+        },
+        {
+         "w": "made",
+         "s": 4.65,
+         "e": 4.91
+        },
+        {
+         "w": "to",
+         "s": 4.91,
+         "e": 5.0
+        },
+        {
+         "w": "mock",
+         "s": 5.0,
+         "e": 5.42
+        },
+        {
+         "w": "him.",
+         "s": 5.42,
+         "e": 5.71
+        }
+       ]
+      },
+      {
+       "t": "People will tell stories about you that aren't true. You can't control the story. You can control the work.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Control the work",
+        "sub": "not the story",
+        "pose": "carry",
+        "face": "calm",
+        "kw": "work",
+        "mark": "underline"
+       },
+       "file": "voice/0758a1fdee.wav",
+       "dur": 7.035,
+       "start": 236.765,
+       "words": [
+        {
+         "w": "People",
+         "s": 0.0,
+         "e": 0.35
+        },
+        {
+         "w": "will",
+         "s": 0.35,
+         "e": 0.53
+        },
+        {
+         "w": "tell",
+         "s": 0.53,
+         "e": 0.8
+        },
+        {
+         "w": "stories",
+         "s": 0.8,
+         "e": 1.43
+        },
+        {
+         "w": "about",
+         "s": 1.43,
+         "e": 1.75
+        },
+        {
+         "w": "you",
+         "s": 1.75,
+         "e": 2.0
+        },
+        {
+         "w": "that",
+         "s": 2.0,
+         "e": 2.15
+        },
+        {
+         "w": "aren't",
+         "s": 2.15,
+         "e": 2.39
+        },
+        {
+         "w": "true.",
+         "s": 2.39,
+         "e": 2.91
+        },
+        {
+         "w": "You",
+         "s": 3.31,
+         "e": 3.44
+        },
+        {
+         "w": "can't",
+         "s": 3.44,
+         "e": 3.77
+        },
+        {
+         "w": "control",
+         "s": 3.77,
+         "e": 4.35
+        },
+        {
+         "w": "the",
+         "s": 4.35,
+         "e": 4.44
+        },
+        {
+         "w": "story.",
+         "s": 4.44,
+         "e": 5.11
+        },
+        {
+         "w": "You",
+         "s": 5.49,
+         "e": 5.6
+        },
+        {
+         "w": "can",
+         "s": 5.6,
+         "e": 5.79
+        },
+        {
+         "w": "control",
+         "s": 5.79,
+         "e": 6.37
+        },
+        {
+         "w": "the",
+         "s": 6.37,
+         "e": 6.44
+        },
+        {
+         "w": "work.",
+         "s": 6.44,
+         "e": 7.03
+        }
+       ]
+      },
+      {
+       "t": "Let your results speak so loudly that the rumours can't be heard.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Let results speak",
+        "pose": "cheer",
+        "face": "smile",
+        "kw": "results",
+        "p": [
+         {
+          "n": "Trophy"
+         }
+        ]
+       },
+       "file": "voice/5f5c4fe021.wav",
+       "dur": 4.234,
+       "start": 244.68,
+       "words": [
+        {
+         "w": "Let",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "your",
+         "s": 0.25,
+         "e": 0.37
+        },
+        {
+         "w": "results",
+         "s": 0.37,
+         "e": 0.83
+        },
+        {
+         "w": "speak",
+         "s": 0.83,
+         "e": 1.17
+        },
+        {
+         "w": "so",
+         "s": 1.17,
+         "e": 1.42
+        },
+        {
+         "w": "loudly",
+         "s": 1.42,
+         "e": 2.09
+        },
+        {
+         "w": "that",
+         "s": 2.09,
+         "e": 2.62
+        },
+        {
+         "w": "the",
+         "s": 2.62,
+         "e": 2.71
+        },
+        {
+         "w": "rumours",
+         "s": 2.71,
+         "e": 3.23
+        },
+        {
+         "w": "can't",
+         "s": 3.23,
+         "e": 3.54
+        },
+        {
+         "w": "be",
+         "s": 3.54,
+         "e": 3.66
+        },
+        {
+         "w": "heard.",
+         "s": 3.66,
+         "e": 4.23
+        }
+       ]
+      }
+     ],
+     "start": 222.094,
+     "end": 250.494
+    }
+   ],
+   "start": 218.794,
+   "cardEnd": 222.094,
+   "end": 250.494
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Lesson 7",
+    "Conquer yourself first"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Napoleon could command a million soldiers, but not his own pride and impatience.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 7,
+        "hero": 3,
+        "heroLook": "NAPOLEON",
+        "heroFace": "angry",
+        "heroPose": "point",
+        "pose": "stand",
+        "face": "flat",
+        "title": "he commanded armies",
+        "kw": "command",
+        "sub": "but not his own pride"
+       },
+       "file": "voice/b3633642b8.wav",
+       "dur": 5.733,
+       "start": 254.794,
+       "words": [
+        {
+         "w": "Napoleon",
+         "s": 0.0,
+         "e": 0.72
+        },
+        {
+         "w": "could",
+         "s": 0.72,
+         "e": 0.9
+        },
+        {
+         "w": "command",
+         "s": 0.9,
+         "e": 1.43
+        },
+        {
+         "w": "a",
+         "s": 1.43,
+         "e": 1.48
+        },
+        {
+         "w": "million",
+         "s": 1.48,
+         "e": 1.95
+        },
+        {
+         "w": "soldiers,",
+         "s": 1.95,
+         "e": 2.78
+        },
+        {
+         "w": "but",
+         "s": 3.13,
+         "e": 3.32
+        },
+        {
+         "w": "not",
+         "s": 3.32,
+         "e": 3.57
+        },
+        {
+         "w": "his",
+         "s": 3.57,
+         "e": 3.74
+        },
+        {
+         "w": "own",
+         "s": 3.74,
+         "e": 4.13
+        },
+        {
+         "w": "pride",
+         "s": 4.13,
+         "e": 4.77
+        },
+        {
+         "w": "and",
+         "s": 4.77,
+         "e": 4.87
+        },
+        {
+         "w": "impatience.",
+         "s": 4.87,
+         "e": 5.73
+        }
+       ]
+      },
+      {
+       "t": "In the end, his biggest enemy wasn't Britain or Russia. It was himself.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 600,
+          "look": "NAPOLEON",
+          "pose": "point",
+          "face": "angry"
+         },
+         {
+          "x": 1320,
+          "look": "NAPOLEON",
+          "pose": "point",
+          "face": "angry",
+          "dir": -1
+         }
+        ],
+        "title": "the biggest enemy",
+        "kw": "enemy",
+        "props": [
+         {
+          "n": "Mirror",
+          "kw": "himself",
+          "x": 960,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/f458504f43.wav",
+       "dur": 4.987,
+       "start": 260.927,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "the",
+         "s": 0.15,
+         "e": 0.32
+        },
+        {
+         "w": "end,",
+         "s": 0.32,
+         "e": 0.61
+        },
+        {
+         "w": "his",
+         "s": 0.61,
+         "e": 0.82
+        },
+        {
+         "w": "biggest",
+         "s": 0.82,
+         "e": 1.32
+        },
+        {
+         "w": "enemy",
+         "s": 1.32,
+         "e": 1.71
+        },
+        {
+         "w": "wasn't",
+         "s": 1.71,
+         "e": 2.1
+        },
+        {
+         "w": "Britain",
+         "s": 2.1,
+         "e": 2.52
+        },
+        {
+         "w": "or",
+         "s": 2.52,
+         "e": 2.71
+        },
+        {
+         "w": "Russia.",
+         "s": 2.71,
+         "e": 3.29
+        },
+        {
+         "w": "It",
+         "s": 3.75,
+         "e": 3.83
+        },
+        {
+         "w": "was",
+         "s": 3.83,
+         "e": 4.07
+        },
+        {
+         "w": "himself.",
+         "s": 4.07,
+         "e": 4.99
+        }
+       ]
+      },
+      {
+       "t": "Before you try to conquer the world, learn to rule your own temper, your ego and your habits.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Rule yourself",
+        "items": [
+         "your temper",
+         "your ego",
+         "your habits"
+        ],
+        "mark": "check",
+        "kws": [
+         "temper",
+         "ego",
+         "habits"
+        ]
+       },
+       "file": "voice/6837212866.wav",
+       "dur": 6.278,
+       "start": 266.314,
+       "words": [
+        {
+         "w": "Before",
+         "s": 0.0,
+         "e": 0.27
+        },
+        {
+         "w": "you",
+         "s": 0.27,
+         "e": 0.41
+        },
+        {
+         "w": "try",
+         "s": 0.41,
+         "e": 0.69
+        },
+        {
+         "w": "to",
+         "s": 0.69,
+         "e": 0.75
+        },
+        {
+         "w": "conquer",
+         "s": 0.75,
+         "e": 1.21
+        },
+        {
+         "w": "the",
+         "s": 1.21,
+         "e": 1.3
+        },
+        {
+         "w": "world,",
+         "s": 1.3,
+         "e": 1.89
+        },
+        {
+         "w": "learn",
+         "s": 2.28,
+         "e": 2.66
+        },
+        {
+         "w": "to",
+         "s": 2.66,
+         "e": 2.76
+        },
+        {
+         "w": "rule",
+         "s": 2.76,
+         "e": 3.13
+        },
+        {
+         "w": "your",
+         "s": 3.13,
+         "e": 3.32
+        },
+        {
+         "w": "own",
+         "s": 3.32,
+         "e": 3.57
+        },
+        {
+         "w": "temper,",
+         "s": 3.57,
+         "e": 4.12
+        },
+        {
+         "w": "your",
+         "s": 4.42,
+         "e": 4.6
+        },
+        {
+         "w": "ego",
+         "s": 4.6,
+         "e": 5.23
+        },
+        {
+         "w": "and",
+         "s": 5.23,
+         "e": 5.34
+        },
+        {
+         "w": "your",
+         "s": 5.34,
+         "e": 5.46
+        },
+        {
+         "w": "habits.",
+         "s": 5.46,
+         "e": 6.28
+        }
+       ]
+      },
+      {
+       "t": "The emperor who ruled half of Europe couldn't rule his own impatience. Don't make the same mistake.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Rule your impatience",
+        "look": "NAPOLEON",
+        "pose": "sad",
+        "face": "worry",
+        "kw": "impatience",
+        "mark": "underline"
+       },
+       "file": "voice/80ba87b829.wav",
+       "dur": 6.506,
+       "start": 273.472,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "emperor",
+         "s": 0.2,
+         "e": 0.68
+        },
+        {
+         "w": "who",
+         "s": 0.68,
+         "e": 0.85
+        },
+        {
+         "w": "ruled",
+         "s": 0.85,
+         "e": 1.34
+        },
+        {
+         "w": "half",
+         "s": 1.34,
+         "e": 1.72
+        },
+        {
+         "w": "of",
+         "s": 1.72,
+         "e": 1.83
+        },
+        {
+         "w": "Europe",
+         "s": 1.83,
+         "e": 2.24
+        },
+        {
+         "w": "couldn't",
+         "s": 2.24,
+         "e": 2.58
+        },
+        {
+         "w": "rule",
+         "s": 2.58,
+         "e": 3.05
+        },
+        {
+         "w": "his",
+         "s": 3.05,
+         "e": 3.2
+        },
+        {
+         "w": "own",
+         "s": 3.2,
+         "e": 3.51
+        },
+        {
+         "w": "impatience.",
+         "s": 3.51,
+         "e": 4.37
+        },
+        {
+         "w": "Don't",
+         "s": 4.86,
+         "e": 5.05
+        },
+        {
+         "w": "make",
+         "s": 5.05,
+         "e": 5.25
+        },
+        {
+         "w": "the",
+         "s": 5.25,
+         "e": 5.35
+        },
+        {
+         "w": "same",
+         "s": 5.35,
+         "e": 5.71
+        },
+        {
+         "w": "mistake.",
+         "s": 5.71,
+         "e": 6.51
+        }
+       ]
+      }
+     ],
+     "start": 253.794,
+     "end": 281.558
+    }
+   ],
+   "start": 250.494,
+   "cardEnd": 253.794,
+   "end": 281.558
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "He rose from an outsider to an emperor through study, speed and relentless work.",
+       "pause": 0.4,
+       "v": {
+        "k": "climb",
+        "steps": 6,
+        "labels": [
+         "outsider",
+         "officer",
+         "general",
+         "consul",
+         "emperor",
+         ""
+        ],
+        "look": "NAPOLEON",
+        "top": "emperor",
+        "title": "the rise"
+       },
+       "file": "voice/a890c10774.wav",
+       "dur": 5.315,
+       "start": 282.558,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "rose",
+         "s": 0.16,
+         "e": 0.6
+        },
+        {
+         "w": "from",
+         "s": 0.6,
+         "e": 0.76
+        },
+        {
+         "w": "an",
+         "s": 0.76,
+         "e": 0.83
+        },
+        {
+         "w": "outsider",
+         "s": 0.83,
+         "e": 1.51
+        },
+        {
+         "w": "to",
+         "s": 1.51,
+         "e": 1.68
+        },
+        {
+         "w": "an",
+         "s": 1.68,
+         "e": 1.76
+        },
+        {
+         "w": "emperor",
+         "s": 1.76,
+         "e": 2.18
+        },
+        {
+         "w": "through",
+         "s": 2.18,
+         "e": 2.46
+        },
+        {
+         "w": "study,",
+         "s": 2.46,
+         "e": 2.99
+        },
+        {
+         "w": "speed",
+         "s": 3.4,
+         "e": 4.05
+        },
+        {
+         "w": "and",
+         "s": 4.05,
+         "e": 4.24
+        },
+        {
+         "w": "relentless",
+         "s": 4.24,
+         "e": 4.77
+        },
+        {
+         "w": "work.",
+         "s": 4.77,
+         "e": 5.31
+        }
+       ]
+      },
+      {
+       "t": "He fell because he couldn't stop, couldn't listen, and couldn't control himself.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "The fall",
+        "sub": "couldn't stop, listen or control himself",
+        "look": "NAPOLEON",
+        "pose": "sitSad",
+        "face": "sad",
+        "kw": "fell"
+       },
+       "file": "voice/02081197b8.wav",
+       "dur": 4.898,
+       "start": 288.273,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "fell",
+         "s": 0.15,
+         "e": 0.54
+        },
+        {
+         "w": "because",
+         "s": 0.54,
+         "e": 0.9
+        },
+        {
+         "w": "he",
+         "s": 0.9,
+         "e": 0.99
+        },
+        {
+         "w": "couldn't",
+         "s": 0.99,
+         "e": 1.35
+        },
+        {
+         "w": "stop,",
+         "s": 1.35,
+         "e": 1.96
+        },
+        {
+         "w": "couldn't",
+         "s": 2.33,
+         "e": 2.61
+        },
+        {
+         "w": "listen,",
+         "s": 2.61,
+         "e": 3.13
+        },
+        {
+         "w": "and",
+         "s": 3.13,
+         "e": 3.31
+        },
+        {
+         "w": "couldn't",
+         "s": 3.31,
+         "e": 3.64
+        },
+        {
+         "w": "control",
+         "s": 3.64,
+         "e": 4.15
+        },
+        {
+         "w": "himself.",
+         "s": 4.15,
+         "e": 4.9
+        }
+       ]
+      },
+      {
+       "t": "Copy the rise. Learn from the fall. And remember that the hardest battle is always the one inside you.",
+       "pause": 1.12,
+       "v": {
+        "k": "word",
+        "w": "The battle inside",
+        "sub": "is the one that matters most",
+        "mark": "circle",
+        "kw": "inside",
+        "look": "NAPOLEON"
+       },
+       "file": "voice/976b429332.wav",
+       "dur": 7.245,
+       "start": 293.571,
+       "words": [
+        {
+         "w": "Copy",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "the",
+         "s": 0.39,
+         "e": 0.47
+        },
+        {
+         "w": "rise.",
+         "s": 0.47,
+         "e": 1.26
+        },
+        {
+         "w": "Learn",
+         "s": 1.66,
+         "e": 2.02
+        },
+        {
+         "w": "from",
+         "s": 2.02,
+         "e": 2.24
+        },
+        {
+         "w": "the",
+         "s": 2.24,
+         "e": 2.3
+        },
+        {
+         "w": "fall.",
+         "s": 2.3,
+         "e": 2.86
+        },
+        {
+         "w": "And",
+         "s": 3.26,
+         "e": 3.4
+        },
+        {
+         "w": "remember",
+         "s": 3.4,
+         "e": 3.85
+        },
+        {
+         "w": "that",
+         "s": 3.85,
+         "e": 4.03
+        },
+        {
+         "w": "the",
+         "s": 4.03,
+         "e": 4.11
+        },
+        {
+         "w": "hardest",
+         "s": 4.11,
+         "e": 4.72
+        },
+        {
+         "w": "battle",
+         "s": 4.72,
+         "e": 5.19
+        },
+        {
+         "w": "is",
+         "s": 5.19,
+         "e": 5.38
+        },
+        {
+         "w": "always",
+         "s": 5.38,
+         "e": 5.94
+        },
+        {
+         "w": "the",
+         "s": 5.94,
+         "e": 6.02
+        },
+        {
+         "w": "one",
+         "s": 6.02,
+         "e": 6.3
+        },
+        {
+         "w": "inside",
+         "s": 6.3,
+         "e": 6.97
+        },
+        {
+         "w": "you.",
+         "s": 6.97,
+         "e": 7.24
+        }
+       ]
+      }
+     ],
+     "start": 281.558,
+     "end": 302.636
+    }
+   ],
+   "start": 281.558,
+   "end": 302.636
+  }
+ ],
+ "outroStart": 302.636,
+ "total": 310.136
+}

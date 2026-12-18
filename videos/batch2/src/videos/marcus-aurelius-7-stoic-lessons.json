@@ -1,0 +1,4587 @@
+{
+ "slug": "marcus-aurelius-7-stoic-lessons",
+ "title": "7 Stoic Lessons From Marcus Aurelius (The Emperor Who Wrote to Himself)",
+ "mood": "minor",
+ "cardLook": "MARCUS",
+ "outro": [
+  "The most powerful man alive chose calm.",
+  "You can too, starting with your next reaction.",
+  "Subscribe for more lessons from history."
+ ],
+ "thumb": {
+  "top": "The emperor's secret diary",
+  "l1": "7 Stoic",
+  "l2": "Lessons",
+  "ul": 640,
+  "b1": "from Marcus Aurelius",
+  "b2": "for a calm, strong mind",
+  "seal": "7",
+  "figs": [
+   {
+    "x": 1430,
+    "look": "MARCUS",
+    "pose": "write",
+    "face": "calm",
+    "s": 1.75
+   }
+  ],
+  "props": [
+   {
+    "n": "Book",
+    "x": 1160,
+    "y": 800,
+    "s": 1.0
+   },
+   {
+    "n": "Candle",
+    "x": 1760,
+    "y": 900,
+    "s": 1.3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Almost two thousand years ago, the most powerful man on Earth sat alone in a tent, writing notes to himself.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 760,
+          "look": "MARCUS",
+          "pose": "write",
+          "face": "calm",
+          "kw": "man"
+         }
+        ],
+        "props": [
+         {
+          "n": "Tent",
+          "s": 1.6,
+          "kw": "tent",
+          "x": 1350,
+          "y": 860
+         },
+         {
+          "n": "Candle",
+          "kw": "writing",
+          "x": 980,
+          "y": 860
+         }
+        ],
+        "title": "about 170 AD",
+        "kw": "thousand"
+       },
+       "file": "voice/aa0547f989.wav",
+       "dur": 7.798,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "Almost",
+         "s": 0.0,
+         "e": 0.45
+        },
+        {
+         "w": "two",
+         "s": 0.45,
+         "e": 0.69
+        },
+        {
+         "w": "thousand",
+         "s": 0.69,
+         "e": 1.19
+        },
+        {
+         "w": "years",
+         "s": 1.19,
+         "e": 1.47
+        },
+        {
+         "w": "ago,",
+         "s": 1.47,
+         "e": 1.9
+        },
+        {
+         "w": "the",
+         "s": 2.3,
+         "e": 2.37
+        },
+        {
+         "w": "most",
+         "s": 2.37,
+         "e": 2.64
+        },
+        {
+         "w": "powerful",
+         "s": 2.64,
+         "e": 3.28
+        },
+        {
+         "w": "man",
+         "s": 3.28,
+         "e": 3.64
+        },
+        {
+         "w": "on",
+         "s": 3.64,
+         "e": 3.82
+        },
+        {
+         "w": "Earth",
+         "s": 3.82,
+         "e": 4.23
+        },
+        {
+         "w": "sat",
+         "s": 4.23,
+         "e": 4.52
+        },
+        {
+         "w": "alone",
+         "s": 4.52,
+         "e": 5.05
+        },
+        {
+         "w": "in",
+         "s": 5.05,
+         "e": 5.14
+        },
+        {
+         "w": "a",
+         "s": 5.14,
+         "e": 5.2
+        },
+        {
+         "w": "tent,",
+         "s": 5.2,
+         "e": 5.72
+        },
+        {
+         "w": "writing",
+         "s": 6.14,
+         "e": 6.62
+        },
+        {
+         "w": "notes",
+         "s": 6.62,
+         "e": 6.92
+        },
+        {
+         "w": "to",
+         "s": 6.92,
+         "e": 7.05
+        },
+        {
+         "w": "himself.",
+         "s": 7.05,
+         "e": 7.8
+        }
+       ]
+      },
+      {
+       "t": "He was Marcus Aurelius, emperor of Rome. He had armies, palaces, and the power of life and death.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Marcus Aurelius",
+        "sub": "emperor of Rome, 161 to 180 AD",
+        "look": "MARCUS",
+        "pose": "stand",
+        "face": "calm",
+        "kw": "marcus",
+        "p": [
+         {
+          "n": "Crown",
+          "s": 0.9
+         },
+         {
+          "n": "Temple",
+          "s": 0.6
+         }
+        ]
+       },
+       "file": "voice/b355da82f7.wav",
+       "dur": 7.223,
+       "start": 9.798,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.1,
+         "e": 0.377
+        },
+        {
+         "w": "was",
+         "s": 0.377,
+         "e": 0.654
+        },
+        {
+         "w": "Marcus",
+         "s": 0.654,
+         "e": 1.116
+        },
+        {
+         "w": "Aurelius,",
+         "s": 1.116,
+         "e": 1.763
+        },
+        {
+         "w": "emperor",
+         "s": 1.763,
+         "e": 2.41
+        },
+        {
+         "w": "of",
+         "s": 2.41,
+         "e": 2.687
+        },
+        {
+         "w": "Rome.",
+         "s": 2.687,
+         "e": 3.149
+        },
+        {
+         "w": "He",
+         "s": 3.149,
+         "e": 3.427
+        },
+        {
+         "w": "had",
+         "s": 3.427,
+         "e": 3.704
+        },
+        {
+         "w": "armies,",
+         "s": 3.704,
+         "e": 4.166
+        },
+        {
+         "w": "palaces,",
+         "s": 4.166,
+         "e": 4.813
+        },
+        {
+         "w": "and",
+         "s": 4.813,
+         "e": 5.09
+        },
+        {
+         "w": "the",
+         "s": 5.09,
+         "e": 5.367
+        },
+        {
+         "w": "power",
+         "s": 5.367,
+         "e": 5.829
+        },
+        {
+         "w": "of",
+         "s": 5.829,
+         "e": 6.107
+        },
+        {
+         "w": "life",
+         "s": 6.107,
+         "e": 6.569
+        },
+        {
+         "w": "and",
+         "s": 6.569,
+         "e": 6.846
+        },
+        {
+         "w": "death.",
+         "s": 6.846,
+         "e": 7.123
+        }
+       ]
+      },
+      {
+       "t": "But his notes weren't about power. They were reminders to stay calm, humble and kind.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Notes to himself",
+        "items": [
+         "stay calm",
+         "stay humble",
+         "be kind"
+        ],
+        "mark": "check",
+        "look": "MARCUS",
+        "kws": [
+         "calm",
+         "humble",
+         "kind"
+        ]
+       },
+       "file": "voice/2acfe1619b.wav",
+       "dur": 5.434,
+       "start": 17.421,
+       "words": [
+        {
+         "w": "But",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "his",
+         "s": 0.12,
+         "e": 0.28
+        },
+        {
+         "w": "notes",
+         "s": 0.28,
+         "e": 0.68
+        },
+        {
+         "w": "weren't",
+         "s": 0.68,
+         "e": 0.9
+        },
+        {
+         "w": "about",
+         "s": 0.9,
+         "e": 1.15
+        },
+        {
+         "w": "power.",
+         "s": 1.15,
+         "e": 1.81
+        },
+        {
+         "w": "They",
+         "s": 2.3,
+         "e": 2.41
+        },
+        {
+         "w": "were",
+         "s": 2.41,
+         "e": 2.52
+        },
+        {
+         "w": "reminders",
+         "s": 2.52,
+         "e": 3.22
+        },
+        {
+         "w": "to",
+         "s": 3.22,
+         "e": 3.32
+        },
+        {
+         "w": "stay",
+         "s": 3.32,
+         "e": 3.62
+        },
+        {
+         "w": "calm,",
+         "s": 3.62,
+         "e": 4.2
+        },
+        {
+         "w": "humble",
+         "s": 4.2,
+         "e": 4.61
+        },
+        {
+         "w": "and",
+         "s": 4.61,
+         "e": 4.74
+        },
+        {
+         "w": "kind.",
+         "s": 4.74,
+         "e": 5.43
+        }
+       ]
+      },
+      {
+       "t": "He never meant anyone to read them. Today we call them the Meditations.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Meditations",
+        "sub": "private notes, never meant to be published",
+        "mark": "underline",
+        "kw": "meditations",
+        "look": "MARCUS"
+       },
+       "file": "voice/8cf91fb6e6.wav",
+       "dur": 4.827,
+       "start": 23.255,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "never",
+         "s": 0.13,
+         "e": 0.4
+        },
+        {
+         "w": "meant",
+         "s": 0.4,
+         "e": 0.74
+        },
+        {
+         "w": "anyone",
+         "s": 0.74,
+         "e": 1.23
+        },
+        {
+         "w": "to",
+         "s": 1.23,
+         "e": 1.33
+        },
+        {
+         "w": "read",
+         "s": 1.33,
+         "e": 1.72
+        },
+        {
+         "w": "them.",
+         "s": 1.72,
+         "e": 2.0
+        },
+        {
+         "w": "Today",
+         "s": 2.46,
+         "e": 2.9
+        },
+        {
+         "w": "we",
+         "s": 2.9,
+         "e": 3.06
+        },
+        {
+         "w": "call",
+         "s": 3.06,
+         "e": 3.45
+        },
+        {
+         "w": "them",
+         "s": 3.45,
+         "e": 3.64
+        },
+        {
+         "w": "the",
+         "s": 3.64,
+         "e": 3.7
+        },
+        {
+         "w": "Meditations.",
+         "s": 3.7,
+         "e": 4.83
+        }
+       ]
+      },
+      {
+       "t": "And they still read like they were written for us. Here are seven lessons from them.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 lessons",
+        "sub": "from a philosopher emperor",
+        "mark": "circle",
+        "kw": "seven",
+        "look": "MARCUS"
+       },
+       "file": "voice/0423ac2dac.wav",
+       "dur": 4.879,
+       "start": 28.482,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "they",
+         "s": 0.16,
+         "e": 0.3
+        },
+        {
+         "w": "still",
+         "s": 0.3,
+         "e": 0.68
+        },
+        {
+         "w": "read",
+         "s": 0.68,
+         "e": 1.09
+        },
+        {
+         "w": "like",
+         "s": 1.09,
+         "e": 1.37
+        },
+        {
+         "w": "they",
+         "s": 1.37,
+         "e": 1.47
+        },
+        {
+         "w": "were",
+         "s": 1.47,
+         "e": 1.61
+        },
+        {
+         "w": "written",
+         "s": 1.61,
+         "e": 1.93
+        },
+        {
+         "w": "for",
+         "s": 1.93,
+         "e": 2.22
+        },
+        {
+         "w": "us.",
+         "s": 2.22,
+         "e": 2.54
+        },
+        {
+         "w": "Here",
+         "s": 2.98,
+         "e": 3.2
+        },
+        {
+         "w": "are",
+         "s": 3.2,
+         "e": 3.31
+        },
+        {
+         "w": "seven",
+         "s": 3.31,
+         "e": 3.77
+        },
+        {
+         "w": "lessons",
+         "s": 3.77,
+         "e": 4.28
+        },
+        {
+         "w": "from",
+         "s": 4.28,
+         "e": 4.54
+        },
+        {
+         "w": "them.",
+         "s": 4.54,
+         "e": 4.88
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 34.941
+    }
+   ],
+   "start": 0.6,
+   "end": 34.941
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Lesson 1",
+    "Control what you can, release the rest"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Marcus ruled during war, floods and a terrible plague. Most of it was completely outside his control.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "look": "MARCUS",
+          "pose": "sad",
+          "face": "worry"
+         }
+        ],
+        "props": [
+         {
+          "n": "Flame",
+          "s": 1.2,
+          "kw": "war",
+          "x": 1000,
+          "y": 840
+         },
+         {
+          "n": "Bolt",
+          "kw": "floods",
+          "x": 1350,
+          "y": 400
+         },
+         {
+          "n": "Warn",
+          "label": "PLAGUE",
+          "kw": "plague",
+          "x": 1600,
+          "y": 760
+         }
+        ],
+        "title": "war, floods, plague",
+        "tx": 1250,
+        "kw": "war"
+       },
+       "file": "voice/04d25ce747.wav",
+       "dur": 7.775,
+       "start": 39.241,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.0,
+         "e": 0.58
+        },
+        {
+         "w": "ruled",
+         "s": 0.58,
+         "e": 1.1
+        },
+        {
+         "w": "during",
+         "s": 1.1,
+         "e": 1.47
+        },
+        {
+         "w": "war,",
+         "s": 1.47,
+         "e": 1.97
+        },
+        {
+         "w": "floods",
+         "s": 2.23,
+         "e": 2.95
+        },
+        {
+         "w": "and",
+         "s": 2.95,
+         "e": 3.07
+        },
+        {
+         "w": "a",
+         "s": 3.07,
+         "e": 3.12
+        },
+        {
+         "w": "terrible",
+         "s": 3.12,
+         "e": 3.61
+        },
+        {
+         "w": "plague.",
+         "s": 3.61,
+         "e": 4.28
+        },
+        {
+         "w": "Most",
+         "s": 4.82,
+         "e": 5.15
+        },
+        {
+         "w": "of",
+         "s": 5.15,
+         "e": 5.23
+        },
+        {
+         "w": "it",
+         "s": 5.23,
+         "e": 5.34
+        },
+        {
+         "w": "was",
+         "s": 5.34,
+         "e": 5.55
+        },
+        {
+         "w": "completely",
+         "s": 5.55,
+         "e": 6.28
+        },
+        {
+         "w": "outside",
+         "s": 6.28,
+         "e": 6.85
+        },
+        {
+         "w": "his",
+         "s": 6.85,
+         "e": 7.01
+        },
+        {
+         "w": "control.",
+         "s": 7.01,
+         "e": 7.77
+        }
+       ]
+      },
+      {
+       "t": "So he split the world in two. Things he could control, and things he couldn't.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "can't control",
+         "flat",
+         "shrug",
+         "MARCUS"
+        ],
+        "r": [
+         "can control",
+         "calm",
+         "point",
+         "MARCUS"
+        ],
+        "lc": "grey",
+        "rc": "green",
+        "kwl": "couldn't",
+        "kwr": "control",
+        "title": "split the world in two"
+       },
+       "file": "voice/c24a6a3b5b.wav",
+       "dur": 4.752,
+       "start": 47.416,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "he",
+         "s": 0.25,
+         "e": 0.31
+        },
+        {
+         "w": "split",
+         "s": 0.31,
+         "e": 0.67
+        },
+        {
+         "w": "the",
+         "s": 0.67,
+         "e": 0.76
+        },
+        {
+         "w": "world",
+         "s": 0.76,
+         "e": 1.13
+        },
+        {
+         "w": "in",
+         "s": 1.13,
+         "e": 1.27
+        },
+        {
+         "w": "two.",
+         "s": 1.27,
+         "e": 1.82
+        },
+        {
+         "w": "Things",
+         "s": 2.26,
+         "e": 2.54
+        },
+        {
+         "w": "he",
+         "s": 2.54,
+         "e": 2.64
+        },
+        {
+         "w": "could",
+         "s": 2.64,
+         "e": 2.84
+        },
+        {
+         "w": "control,",
+         "s": 2.84,
+         "e": 3.68
+        },
+        {
+         "w": "and",
+         "s": 3.68,
+         "e": 3.81
+        },
+        {
+         "w": "things",
+         "s": 3.81,
+         "e": 4.1
+        },
+        {
+         "w": "he",
+         "s": 4.1,
+         "e": 4.2
+        },
+        {
+         "w": "couldn't.",
+         "s": 4.2,
+         "e": 4.75
+        }
+       ]
+      },
+      {
+       "t": "The weather, other people, the past. Not yours. Your effort, your choices, your reactions. Those are yours.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Yours",
+        "items": [
+         "your effort",
+         "your choices",
+         "your reactions"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "effort",
+         "choices",
+         "reactions"
+        ],
+        "texts": [
+         {
+          "t": "not yours: weather, people, the past",
+          "x": 520,
+          "y": 200,
+          "size": 44,
+          "color": "grey",
+          "kw": "weather"
+         }
+        ]
+       },
+       "file": "voice/a5598f9858.wav",
+       "dur": 7.445,
+       "start": 52.568,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "weather,",
+         "s": 0.11,
+         "e": 0.6
+        },
+        {
+         "w": "other",
+         "s": 0.6,
+         "e": 0.82
+        },
+        {
+         "w": "people,",
+         "s": 0.82,
+         "e": 1.19
+        },
+        {
+         "w": "the",
+         "s": 1.19,
+         "e": 1.27
+        },
+        {
+         "w": "past.",
+         "s": 1.27,
+         "e": 1.88
+        },
+        {
+         "w": "Not",
+         "s": 2.2,
+         "e": 2.45
+        },
+        {
+         "w": "yours.",
+         "s": 2.45,
+         "e": 3.18
+        },
+        {
+         "w": "Your",
+         "s": 3.51,
+         "e": 3.74
+        },
+        {
+         "w": "effort,",
+         "s": 3.74,
+         "e": 4.18
+        },
+        {
+         "w": "your",
+         "s": 4.18,
+         "e": 4.32
+        },
+        {
+         "w": "choices,",
+         "s": 4.32,
+         "e": 4.96
+        },
+        {
+         "w": "your",
+         "s": 4.96,
+         "e": 5.1
+        },
+        {
+         "w": "reactions.",
+         "s": 5.1,
+         "e": 5.95
+        },
+        {
+         "w": "Those",
+         "s": 6.18,
+         "e": 6.55
+        },
+        {
+         "w": "are",
+         "s": 6.55,
+         "e": 6.66
+        },
+        {
+         "w": "yours.",
+         "s": 6.66,
+         "e": 7.44
+        }
+       ]
+      },
+      {
+       "t": "Stop spending energy on the first list. Pour all of it into the second.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Pour it into what you control",
+        "pose": "cheer",
+        "face": "smile",
+        "look": "MARCUS",
+        "kw": "pour",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.95
+         }
+        ]
+       },
+       "file": "voice/745575f2d9.wav",
+       "dur": 4.729,
+       "start": 60.413,
+       "words": [
+        {
+         "w": "Stop",
+         "s": 0.0,
+         "e": 0.42
+        },
+        {
+         "w": "spending",
+         "s": 0.42,
+         "e": 0.84
+        },
+        {
+         "w": "energy",
+         "s": 0.84,
+         "e": 1.43
+        },
+        {
+         "w": "on",
+         "s": 1.43,
+         "e": 1.56
+        },
+        {
+         "w": "the",
+         "s": 1.56,
+         "e": 1.62
+        },
+        {
+         "w": "first",
+         "s": 1.62,
+         "e": 2.06
+        },
+        {
+         "w": "list.",
+         "s": 2.06,
+         "e": 2.51
+        },
+        {
+         "w": "Pour",
+         "s": 2.85,
+         "e": 3.22
+        },
+        {
+         "w": "all",
+         "s": 3.22,
+         "e": 3.53
+        },
+        {
+         "w": "of",
+         "s": 3.53,
+         "e": 3.65
+        },
+        {
+         "w": "it",
+         "s": 3.65,
+         "e": 3.75
+        },
+        {
+         "w": "into",
+         "s": 3.75,
+         "e": 3.94
+        },
+        {
+         "w": "the",
+         "s": 3.94,
+         "e": 4.05
+        },
+        {
+         "w": "second.",
+         "s": 4.05,
+         "e": 4.73
+        }
+       ]
+      },
+      {
+       "t": "Marcus couldn't stop the plague. But he could choose how he led through it, and so can you through your own hard seasons.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Choose how you lead",
+        "sub": "through your hard seasons",
+        "look": "MARCUS",
+        "pose": "present",
+        "face": "calm",
+        "kw": "choose"
+       },
+       "file": "voice/3cfd582cea.wav",
+       "dur": 7.653,
+       "start": 66.022,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.0,
+         "e": 0.46
+        },
+        {
+         "w": "couldn't",
+         "s": 0.46,
+         "e": 0.75
+        },
+        {
+         "w": "stop",
+         "s": 0.75,
+         "e": 1.12
+        },
+        {
+         "w": "the",
+         "s": 1.12,
+         "e": 1.21
+        },
+        {
+         "w": "plague.",
+         "s": 1.21,
+         "e": 1.8
+        },
+        {
+         "w": "But",
+         "s": 2.26,
+         "e": 2.38
+        },
+        {
+         "w": "he",
+         "s": 2.38,
+         "e": 2.48
+        },
+        {
+         "w": "could",
+         "s": 2.48,
+         "e": 2.66
+        },
+        {
+         "w": "choose",
+         "s": 2.66,
+         "e": 3.17
+        },
+        {
+         "w": "how",
+         "s": 3.17,
+         "e": 3.4
+        },
+        {
+         "w": "he",
+         "s": 3.4,
+         "e": 3.51
+        },
+        {
+         "w": "led",
+         "s": 3.51,
+         "e": 3.77
+        },
+        {
+         "w": "through",
+         "s": 3.77,
+         "e": 4.2
+        },
+        {
+         "w": "it,",
+         "s": 4.2,
+         "e": 4.64
+        },
+        {
+         "w": "and",
+         "s": 4.64,
+         "e": 4.78
+        },
+        {
+         "w": "so",
+         "s": 4.78,
+         "e": 5.12
+        },
+        {
+         "w": "can",
+         "s": 5.12,
+         "e": 5.31
+        },
+        {
+         "w": "you",
+         "s": 5.31,
+         "e": 5.43
+        },
+        {
+         "w": "through",
+         "s": 5.43,
+         "e": 5.82
+        },
+        {
+         "w": "your",
+         "s": 5.82,
+         "e": 6.04
+        },
+        {
+         "w": "own",
+         "s": 6.04,
+         "e": 6.35
+        },
+        {
+         "w": "hard",
+         "s": 6.35,
+         "e": 6.79
+        },
+        {
+         "w": "seasons.",
+         "s": 6.79,
+         "e": 7.65
+        }
+       ]
+      }
+     ],
+     "start": 38.241,
+     "end": 75.255
+    }
+   ],
+   "start": 34.941,
+   "cardEnd": 38.241,
+   "end": 75.255
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Lesson 2",
+    "It's not events, it's your opinion of them"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Marcus wrote that when something outside upsets you, the pain isn't from the thing itself, but from your judgment of it.",
+       "pause": 0.4,
+       "v": {
+        "k": "quote",
+        "q": "The pain is not due to the thing itself, but to your estimate of it.",
+        "by": "Meditations 8.47",
+        "look": "MARCUS"
+       },
+       "file": "voice/56c872d6d7.wav",
+       "dur": 7.87,
+       "start": 79.555,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.1,
+         "e": 0.573
+        },
+        {
+         "w": "wrote",
+         "s": 0.573,
+         "e": 1.047
+        },
+        {
+         "w": "that",
+         "s": 1.047,
+         "e": 1.331
+        },
+        {
+         "w": "when",
+         "s": 1.331,
+         "e": 1.615
+        },
+        {
+         "w": "something",
+         "s": 1.615,
+         "e": 2.278
+        },
+        {
+         "w": "outside",
+         "s": 2.278,
+         "e": 2.941
+        },
+        {
+         "w": "upsets",
+         "s": 2.941,
+         "e": 3.414
+        },
+        {
+         "w": "you,",
+         "s": 3.414,
+         "e": 3.698
+        },
+        {
+         "w": "the",
+         "s": 3.698,
+         "e": 3.982
+        },
+        {
+         "w": "pain",
+         "s": 3.982,
+         "e": 4.266
+        },
+        {
+         "w": "isn't",
+         "s": 4.266,
+         "e": 4.55
+        },
+        {
+         "w": "from",
+         "s": 4.55,
+         "e": 4.835
+        },
+        {
+         "w": "the",
+         "s": 4.835,
+         "e": 5.119
+        },
+        {
+         "w": "thing",
+         "s": 5.119,
+         "e": 5.403
+        },
+        {
+         "w": "itself,",
+         "s": 5.403,
+         "e": 5.876
+        },
+        {
+         "w": "but",
+         "s": 5.876,
+         "e": 6.16
+        },
+        {
+         "w": "from",
+         "s": 6.16,
+         "e": 6.444
+        },
+        {
+         "w": "your",
+         "s": 6.444,
+         "e": 6.728
+        },
+        {
+         "w": "judgment",
+         "s": 6.728,
+         "e": 7.202
+        },
+        {
+         "w": "of",
+         "s": 7.202,
+         "e": 7.486
+        },
+        {
+         "w": "it.",
+         "s": 7.486,
+         "e": 7.77
+        }
+       ]
+      },
+      {
+       "t": "Two people get stuck in the same traffic jam. One is furious. The other puts on a podcast.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "furious",
+         "angry",
+         "point",
+         "SPIKY"
+        ],
+        "r": [
+         "podcast time",
+         "smile",
+         "relaxed",
+         "CURLY"
+        ],
+        "kwl": "furious",
+        "kwr": "podcast",
+        "title": "same traffic jam",
+        "pl": [
+         {
+          "n": "Train",
+          "s": 0.6,
+          "x": 300,
+          "y": 800
+         }
+        ]
+       },
+       "file": "voice/f9789c5c23.wav",
+       "dur": 6.528,
+       "start": 87.825,
+       "words": [
+        {
+         "w": "Two",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "people",
+         "s": 0.24,
+         "e": 0.63
+        },
+        {
+         "w": "get",
+         "s": 0.63,
+         "e": 0.82
+        },
+        {
+         "w": "stuck",
+         "s": 0.82,
+         "e": 1.26
+        },
+        {
+         "w": "in",
+         "s": 1.26,
+         "e": 1.38
+        },
+        {
+         "w": "the",
+         "s": 1.38,
+         "e": 1.46
+        },
+        {
+         "w": "same",
+         "s": 1.46,
+         "e": 1.79
+        },
+        {
+         "w": "traffic",
+         "s": 1.79,
+         "e": 2.28
+        },
+        {
+         "w": "jam.",
+         "s": 2.28,
+         "e": 2.73
+        },
+        {
+         "w": "One",
+         "s": 3.16,
+         "e": 3.38
+        },
+        {
+         "w": "is",
+         "s": 3.38,
+         "e": 3.55
+        },
+        {
+         "w": "furious.",
+         "s": 3.55,
+         "e": 4.3
+        },
+        {
+         "w": "The",
+         "s": 4.71,
+         "e": 4.85
+        },
+        {
+         "w": "other",
+         "s": 4.85,
+         "e": 5.09
+        },
+        {
+         "w": "puts",
+         "s": 5.09,
+         "e": 5.42
+        },
+        {
+         "w": "on",
+         "s": 5.42,
+         "e": 5.53
+        },
+        {
+         "w": "a",
+         "s": 5.53,
+         "e": 5.58
+        },
+        {
+         "w": "podcast.",
+         "s": 5.58,
+         "e": 6.53
+        }
+       ]
+      },
+      {
+       "t": "Same event. Completely different day. The difference is the story they told themselves.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "The story",
+        "sub": "you tell yourself decides your day",
+        "mark": "box",
+        "kw": "story"
+       },
+       "file": "voice/b4db7080c1.wav",
+       "dur": 6.118,
+       "start": 94.753,
+       "words": [
+        {
+         "w": "Same",
+         "s": 0.0,
+         "e": 0.43
+        },
+        {
+         "w": "event.",
+         "s": 0.43,
+         "e": 0.88
+        },
+        {
+         "w": "Completely",
+         "s": 1.22,
+         "e": 1.88
+        },
+        {
+         "w": "different",
+         "s": 1.88,
+         "e": 2.33
+        },
+        {
+         "w": "day.",
+         "s": 2.33,
+         "e": 2.76
+        },
+        {
+         "w": "The",
+         "s": 3.2,
+         "e": 3.3
+        },
+        {
+         "w": "difference",
+         "s": 3.3,
+         "e": 3.83
+        },
+        {
+         "w": "is",
+         "s": 3.83,
+         "e": 4.03
+        },
+        {
+         "w": "the",
+         "s": 4.03,
+         "e": 4.13
+        },
+        {
+         "w": "story",
+         "s": 4.13,
+         "e": 4.69
+        },
+        {
+         "w": "they",
+         "s": 4.69,
+         "e": 4.85
+        },
+        {
+         "w": "told",
+         "s": 4.85,
+         "e": 5.22
+        },
+        {
+         "w": "themselves.",
+         "s": 5.22,
+         "e": 6.12
+        }
+       ]
+      },
+      {
+       "t": "Next time something goes wrong, pause and ask: is this really terrible, or just inconvenient?",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Terrible, or inconvenient?",
+        "sub": "pause before you react",
+        "pose": "think",
+        "face": "calm",
+        "kw": "terrible",
+        "mark": "underline"
+       },
+       "file": "voice/f7801bc342.wav",
+       "dur": 6.724,
+       "start": 101.271,
+       "words": [
+        {
+         "w": "Next",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "time",
+         "s": 0.33,
+         "e": 0.62
+        },
+        {
+         "w": "something",
+         "s": 0.62,
+         "e": 1.02
+        },
+        {
+         "w": "goes",
+         "s": 1.02,
+         "e": 1.31
+        },
+        {
+         "w": "wrong,",
+         "s": 1.31,
+         "e": 1.87
+        },
+        {
+         "w": "pause",
+         "s": 2.02,
+         "e": 2.56
+        },
+        {
+         "w": "and",
+         "s": 2.56,
+         "e": 2.66
+        },
+        {
+         "w": "ask:",
+         "s": 2.66,
+         "e": 3.27
+        },
+        {
+         "w": "is",
+         "s": 3.75,
+         "e": 3.9
+        },
+        {
+         "w": "this",
+         "s": 3.9,
+         "e": 4.08
+        },
+        {
+         "w": "really",
+         "s": 4.08,
+         "e": 4.47
+        },
+        {
+         "w": "terrible,",
+         "s": 4.47,
+         "e": 5.13
+        },
+        {
+         "w": "or",
+         "s": 5.13,
+         "e": 5.32
+        },
+        {
+         "w": "just",
+         "s": 5.32,
+         "e": 5.67
+        },
+        {
+         "w": "inconvenient?",
+         "s": 5.67,
+         "e": 6.72
+        }
+       ]
+      },
+      {
+       "t": "You can't always choose what happens. You can always choose what it means.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "what happens",
+         "flat",
+         "shrug",
+         null
+        ],
+        "r": [
+         "what it means",
+         "calm",
+         "think",
+         "MARCUS"
+        ],
+        "kwl": "happens",
+        "kwr": "means",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/9b27edcc64.wav",
+       "dur": 4.808,
+       "start": 108.875,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "can't",
+         "s": 0.16,
+         "e": 0.45
+        },
+        {
+         "w": "always",
+         "s": 0.45,
+         "e": 0.95
+        },
+        {
+         "w": "choose",
+         "s": 0.95,
+         "e": 1.36
+        },
+        {
+         "w": "what",
+         "s": 1.36,
+         "e": 1.53
+        },
+        {
+         "w": "happens.",
+         "s": 1.53,
+         "e": 2.19
+        },
+        {
+         "w": "You",
+         "s": 2.58,
+         "e": 2.73
+        },
+        {
+         "w": "can",
+         "s": 2.73,
+         "e": 2.86
+        },
+        {
+         "w": "always",
+         "s": 2.86,
+         "e": 3.37
+        },
+        {
+         "w": "choose",
+         "s": 3.37,
+         "e": 3.84
+        },
+        {
+         "w": "what",
+         "s": 3.84,
+         "e": 3.99
+        },
+        {
+         "w": "it",
+         "s": 3.99,
+         "e": 4.08
+        },
+        {
+         "w": "means.",
+         "s": 4.08,
+         "e": 4.81
+        }
+       ]
+      }
+     ],
+     "start": 78.555,
+     "end": 115.263
+    }
+   ],
+   "start": 75.255,
+   "cardEnd": 78.555,
+   "end": 115.263
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Lesson 3",
+    "Don't talk about it, be it"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "One of his sharpest notes says, roughly: stop arguing about what a good man should be, and be one.",
+       "pause": 0.4,
+       "v": {
+        "k": "quote",
+        "q": "Stop arguing about what a good man should be. Be one.",
+        "by": "Meditations, paraphrased",
+        "look": "MARCUS"
+       },
+       "file": "voice/ec753b7362.wav",
+       "dur": 6.777,
+       "start": 119.563,
+       "words": [
+        {
+         "w": "One",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "of",
+         "s": 0.2,
+         "e": 0.27
+        },
+        {
+         "w": "his",
+         "s": 0.27,
+         "e": 0.37
+        },
+        {
+         "w": "sharpest",
+         "s": 0.37,
+         "e": 1.01
+        },
+        {
+         "w": "notes",
+         "s": 1.01,
+         "e": 1.32
+        },
+        {
+         "w": "says,",
+         "s": 1.32,
+         "e": 1.79
+        },
+        {
+         "w": "roughly:",
+         "s": 1.96,
+         "e": 2.54
+        },
+        {
+         "w": "stop",
+         "s": 3.08,
+         "e": 3.46
+        },
+        {
+         "w": "arguing",
+         "s": 3.46,
+         "e": 4.15
+        },
+        {
+         "w": "about",
+         "s": 4.15,
+         "e": 4.44
+        },
+        {
+         "w": "what",
+         "s": 4.44,
+         "e": 4.6
+        },
+        {
+         "w": "a",
+         "s": 4.6,
+         "e": 4.64
+        },
+        {
+         "w": "good",
+         "s": 4.64,
+         "e": 4.9
+        },
+        {
+         "w": "man",
+         "s": 4.9,
+         "e": 5.27
+        },
+        {
+         "w": "should",
+         "s": 5.27,
+         "e": 5.54
+        },
+        {
+         "w": "be,",
+         "s": 5.54,
+         "e": 5.96
+        },
+        {
+         "w": "and",
+         "s": 5.96,
+         "e": 6.15
+        },
+        {
+         "w": "be",
+         "s": 6.15,
+         "e": 6.31
+        },
+        {
+         "w": "one.",
+         "s": 6.31,
+         "e": 6.78
+        }
+       ]
+      },
+      {
+       "t": "It's easy to talk about discipline, kindness, honesty. It's easy to post about it.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "pose": "present",
+          "face": "big",
+          "look": "SPIKY"
+         }
+        ],
+        "props": [
+         {
+          "n": "Post",
+          "s": 1.3,
+          "kw": "post",
+          "x": 1250,
+          "y": 520
+         },
+         {
+          "n": "Mic",
+          "kw": "talk",
+          "x": 820,
+          "y": 860
+         }
+        ],
+        "title": "talking is easy",
+        "tx": 1200,
+        "ty": 180,
+        "kw": "easy"
+       },
+       "file": "voice/43076156da.wav",
+       "dur": 5.582,
+       "start": 126.74,
+       "words": [
+        {
+         "w": "It's",
+         "s": 0.1,
+         "e": 0.36
+        },
+        {
+         "w": "easy",
+         "s": 0.36,
+         "e": 0.794
+        },
+        {
+         "w": "to",
+         "s": 0.794,
+         "e": 1.055
+        },
+        {
+         "w": "talk",
+         "s": 1.055,
+         "e": 1.315
+        },
+        {
+         "w": "about",
+         "s": 1.315,
+         "e": 1.749
+        },
+        {
+         "w": "discipline,",
+         "s": 1.749,
+         "e": 2.531
+        },
+        {
+         "w": "kindness,",
+         "s": 2.531,
+         "e": 2.965
+        },
+        {
+         "w": "honesty.",
+         "s": 2.965,
+         "e": 3.572
+        },
+        {
+         "w": "It's",
+         "s": 3.572,
+         "e": 3.833
+        },
+        {
+         "w": "easy",
+         "s": 3.833,
+         "e": 4.267
+        },
+        {
+         "w": "to",
+         "s": 4.267,
+         "e": 4.527
+        },
+        {
+         "w": "post",
+         "s": 4.527,
+         "e": 4.788
+        },
+        {
+         "w": "about",
+         "s": 4.788,
+         "e": 5.222
+        },
+        {
+         "w": "it.",
+         "s": 5.222,
+         "e": 5.482
+        }
+       ]
+      },
+      {
+       "t": "Marcus judged himself by what he did when nobody was clapping.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "When nobody is clapping",
+        "pose": "carry",
+        "face": "calm",
+        "look": "MARCUS",
+        "kw": "nobody",
+        "p": [
+         {
+          "n": "Rock",
+          "s": 0.8
+         }
+        ]
+       },
+       "file": "voice/4c2d768c2c.wav",
+       "dur": 4.297,
+       "start": 132.722,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.0,
+         "e": 0.53
+        },
+        {
+         "w": "judged",
+         "s": 0.53,
+         "e": 0.95
+        },
+        {
+         "w": "himself",
+         "s": 0.95,
+         "e": 1.43
+        },
+        {
+         "w": "by",
+         "s": 1.43,
+         "e": 1.63
+        },
+        {
+         "w": "what",
+         "s": 1.63,
+         "e": 1.86
+        },
+        {
+         "w": "he",
+         "s": 1.86,
+         "e": 1.96
+        },
+        {
+         "w": "did",
+         "s": 1.96,
+         "e": 2.79
+        },
+        {
+         "w": "when",
+         "s": 2.79,
+         "e": 2.97
+        },
+        {
+         "w": "nobody",
+         "s": 2.97,
+         "e": 3.46
+        },
+        {
+         "w": "was",
+         "s": 3.46,
+         "e": 3.66
+        },
+        {
+         "w": "clapping.",
+         "s": 3.66,
+         "e": 4.3
+        }
+       ]
+      },
+      {
+       "t": "Less talking. More doing. Let your actions do the arguing for you.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "less talking",
+         "open",
+         "point",
+         null
+        ],
+        "r": [
+         "more doing",
+         "calm",
+         "carry",
+         null
+        ],
+        "lc": "grey",
+        "rc": "green",
+        "kwl": "less",
+        "kwr": "more"
+       },
+       "file": "voice/3f2c33c592.wav",
+       "dur": 4.804,
+       "start": 137.419,
+       "words": [
+        {
+         "w": "Less",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "talking.",
+         "s": 0.33,
+         "e": 1.0
+        },
+        {
+         "w": "More",
+         "s": 1.3,
+         "e": 1.58
+        },
+        {
+         "w": "doing.",
+         "s": 1.58,
+         "e": 2.11
+        },
+        {
+         "w": "Let",
+         "s": 2.43,
+         "e": 2.59
+        },
+        {
+         "w": "your",
+         "s": 2.59,
+         "e": 2.76
+        },
+        {
+         "w": "actions",
+         "s": 2.76,
+         "e": 3.35
+        },
+        {
+         "w": "do",
+         "s": 3.35,
+         "e": 3.5
+        },
+        {
+         "w": "the",
+         "s": 3.5,
+         "e": 3.63
+        },
+        {
+         "w": "arguing",
+         "s": 3.63,
+         "e": 4.18
+        },
+        {
+         "w": "for",
+         "s": 4.18,
+         "e": 4.37
+        },
+        {
+         "w": "you.",
+         "s": 4.37,
+         "e": 4.8
+        }
+       ]
+      },
+      {
+       "t": "Be the kind of person you'd admire if you met them. Quietly, every day, without needing an audience.",
+       "pause": 0.88,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "hero": 3,
+        "heroLook": "MARCUS",
+        "heroPose": "carry",
+        "heroFace": "calm",
+        "pose": "phone",
+        "face": "flat",
+        "title": "no audience needed",
+        "kw": "audience"
+       },
+       "file": "voice/ae51f9b6fd.wav",
+       "dur": 6.582,
+       "start": 143.103,
+       "words": [
+        {
+         "w": "Be",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "the",
+         "s": 0.16,
+         "e": 0.24
+        },
+        {
+         "w": "kind",
+         "s": 0.24,
+         "e": 0.44
+        },
+        {
+         "w": "of",
+         "s": 0.44,
+         "e": 0.52
+        },
+        {
+         "w": "person",
+         "s": 0.52,
+         "e": 1.0
+        },
+        {
+         "w": "you'd",
+         "s": 1.0,
+         "e": 1.24
+        },
+        {
+         "w": "admire",
+         "s": 1.24,
+         "e": 1.9
+        },
+        {
+         "w": "if",
+         "s": 1.9,
+         "e": 2.0
+        },
+        {
+         "w": "you",
+         "s": 2.0,
+         "e": 2.13
+        },
+        {
+         "w": "met",
+         "s": 2.13,
+         "e": 2.35
+        },
+        {
+         "w": "them.",
+         "s": 2.35,
+         "e": 2.65
+        },
+        {
+         "w": "Quietly,",
+         "s": 3.21,
+         "e": 3.89
+        },
+        {
+         "w": "every",
+         "s": 4.01,
+         "e": 4.29
+        },
+        {
+         "w": "day,",
+         "s": 4.29,
+         "e": 4.74
+        },
+        {
+         "w": "without",
+         "s": 4.94,
+         "e": 5.26
+        },
+        {
+         "w": "needing",
+         "s": 5.26,
+         "e": 5.64
+        },
+        {
+         "w": "an",
+         "s": 5.64,
+         "e": 5.72
+        },
+        {
+         "w": "audience.",
+         "s": 5.72,
+         "e": 6.58
+        }
+       ]
+      }
+     ],
+     "start": 118.563,
+     "end": 151.265
+    }
+   ],
+   "start": 115.263,
+   "cardEnd": 118.563,
+   "end": 151.265
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Lesson 4",
+    "The obstacle is the way"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Marcus believed every obstacle could become training. A rude person teaches patience. A setback teaches resilience.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Every obstacle trains you",
+        "items": [
+         "rude person: patience",
+         "setback: resilience",
+         "failure: humility"
+        ],
+        "mark": "check",
+        "look": "MARCUS",
+        "kws": [
+         "rude",
+         "setback",
+         "obstacle"
+        ]
+       },
+       "file": "voice/d11dc0ee96.wav",
+       "dur": 8.637,
+       "start": 155.565,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.0,
+         "e": 0.52
+        },
+        {
+         "w": "believed",
+         "s": 0.52,
+         "e": 1.12
+        },
+        {
+         "w": "every",
+         "s": 1.12,
+         "e": 1.54
+        },
+        {
+         "w": "obstacle",
+         "s": 1.54,
+         "e": 2.21
+        },
+        {
+         "w": "could",
+         "s": 2.21,
+         "e": 2.38
+        },
+        {
+         "w": "become",
+         "s": 2.38,
+         "e": 2.75
+        },
+        {
+         "w": "training.",
+         "s": 2.75,
+         "e": 3.36
+        },
+        {
+         "w": "A",
+         "s": 3.83,
+         "e": 3.9
+        },
+        {
+         "w": "rude",
+         "s": 3.9,
+         "e": 4.34
+        },
+        {
+         "w": "person",
+         "s": 4.34,
+         "e": 4.79
+        },
+        {
+         "w": "teaches",
+         "s": 4.79,
+         "e": 5.21
+        },
+        {
+         "w": "patience.",
+         "s": 5.21,
+         "e": 5.97
+        },
+        {
+         "w": "A",
+         "s": 6.43,
+         "e": 6.51
+        },
+        {
+         "w": "setback",
+         "s": 6.51,
+         "e": 7.1
+        },
+        {
+         "w": "teaches",
+         "s": 7.1,
+         "e": 7.62
+        },
+        {
+         "w": "resilience.",
+         "s": 7.62,
+         "e": 8.64
+        }
+       ]
+      },
+      {
+       "t": "He wrote that what blocks the path can become the path.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 420,
+          "pose": "walk",
+          "face": "calm",
+          "kw": "path"
+         }
+        ],
+        "props": [
+         {
+          "n": "Rock",
+          "w": 280,
+          "h": 180,
+          "kw": "blocks",
+          "x": 960,
+          "y": 860
+         }
+        ],
+        "arrows": [
+         [
+          600,
+          640,
+          1400,
+          640,
+          "become"
+         ]
+        ],
+        "title": "what blocks the path becomes the path",
+        "kw": "blocks"
+       },
+       "file": "voice/5871ca1ed3.wav",
+       "dur": 3.085,
+       "start": 164.602,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "wrote",
+         "s": 0.14,
+         "e": 0.44
+        },
+        {
+         "w": "that",
+         "s": 0.44,
+         "e": 0.62
+        },
+        {
+         "w": "what",
+         "s": 0.62,
+         "e": 0.85
+        },
+        {
+         "w": "blocks",
+         "s": 0.85,
+         "e": 1.34
+        },
+        {
+         "w": "the",
+         "s": 1.34,
+         "e": 1.42
+        },
+        {
+         "w": "path",
+         "s": 1.42,
+         "e": 1.87
+        },
+        {
+         "w": "can",
+         "s": 1.87,
+         "e": 2.07
+        },
+        {
+         "w": "become",
+         "s": 2.07,
+         "e": 2.42
+        },
+        {
+         "w": "the",
+         "s": 2.42,
+         "e": 2.49
+        },
+        {
+         "w": "path.",
+         "s": 2.49,
+         "e": 3.08
+        }
+       ]
+      },
+      {
+       "t": "Water doesn't argue with a rock. It flows around it, over it, and eventually through it.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Be like water",
+        "sub": "around it, over it, through it",
+        "pose": "relaxed",
+        "face": "calm",
+        "kw": "water",
+        "p": [
+         {
+          "n": "Rock",
+          "w": 240,
+          "h": 150
+         }
+        ]
+       },
+       "file": "voice/9e86c4dd63.wav",
+       "dur": 6.027,
+       "start": 168.087,
+       "words": [
+        {
+         "w": "Water",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "doesn't",
+         "s": 0.39,
+         "e": 0.71
+        },
+        {
+         "w": "argue",
+         "s": 0.71,
+         "e": 1.22
+        },
+        {
+         "w": "with",
+         "s": 1.22,
+         "e": 1.37
+        },
+        {
+         "w": "a",
+         "s": 1.37,
+         "e": 1.4
+        },
+        {
+         "w": "rock.",
+         "s": 1.4,
+         "e": 2.01
+        },
+        {
+         "w": "It",
+         "s": 2.45,
+         "e": 2.57
+        },
+        {
+         "w": "flows",
+         "s": 2.57,
+         "e": 3.08
+        },
+        {
+         "w": "around",
+         "s": 3.08,
+         "e": 3.57
+        },
+        {
+         "w": "it,",
+         "s": 3.57,
+         "e": 3.7
+        },
+        {
+         "w": "over",
+         "s": 3.7,
+         "e": 4.22
+        },
+        {
+         "w": "it,",
+         "s": 4.22,
+         "e": 4.58
+        },
+        {
+         "w": "and",
+         "s": 4.58,
+         "e": 4.73
+        },
+        {
+         "w": "eventually",
+         "s": 4.73,
+         "e": 5.34
+        },
+        {
+         "w": "through",
+         "s": 5.34,
+         "e": 5.78
+        },
+        {
+         "w": "it.",
+         "s": 5.78,
+         "e": 6.03
+        }
+       ]
+      },
+      {
+       "t": "So when life blocks you, ask a better question. Not why me, but what is this teaching me?",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "why me?",
+         "sad",
+         "sitSad",
+         null
+        ],
+        "r": [
+         "what is this teaching me?",
+         "calm",
+         "think",
+         null
+        ],
+        "kwl": "why",
+        "kwr": "teaching"
+       },
+       "file": "voice/e5314ad1e8.wav",
+       "dur": 5.931,
+       "start": 174.514,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "when",
+         "s": 0.21,
+         "e": 0.4
+        },
+        {
+         "w": "life",
+         "s": 0.4,
+         "e": 0.76
+        },
+        {
+         "w": "blocks",
+         "s": 0.76,
+         "e": 1.24
+        },
+        {
+         "w": "you,",
+         "s": 1.24,
+         "e": 1.62
+        },
+        {
+         "w": "ask",
+         "s": 1.62,
+         "e": 1.94
+        },
+        {
+         "w": "a",
+         "s": 1.94,
+         "e": 1.99
+        },
+        {
+         "w": "better",
+         "s": 1.99,
+         "e": 2.26
+        },
+        {
+         "w": "question.",
+         "s": 2.26,
+         "e": 2.92
+        },
+        {
+         "w": "Not",
+         "s": 3.41,
+         "e": 3.68
+        },
+        {
+         "w": "why",
+         "s": 3.68,
+         "e": 4.05
+        },
+        {
+         "w": "me,",
+         "s": 4.05,
+         "e": 4.29
+        },
+        {
+         "w": "but",
+         "s": 4.29,
+         "e": 4.48
+        },
+        {
+         "w": "what",
+         "s": 4.48,
+         "e": 4.75
+        },
+        {
+         "w": "is",
+         "s": 4.75,
+         "e": 4.91
+        },
+        {
+         "w": "this",
+         "s": 4.91,
+         "e": 5.13
+        },
+        {
+         "w": "teaching",
+         "s": 5.13,
+         "e": 5.59
+        },
+        {
+         "w": "me?",
+         "s": 5.59,
+         "e": 5.93
+        }
+       ]
+      },
+      {
+       "t": "Every problem you face is a gym for your character. Heavier weight, stronger you.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "A gym for your character",
+        "pose": "crouch",
+        "face": "angry",
+        "kw": "gym",
+        "p": [
+         {
+          "n": "Weight"
+         }
+        ]
+       },
+       "file": "voice/8821c98b96.wav",
+       "dur": 5.42,
+       "start": 181.325,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "problem",
+         "s": 0.3,
+         "e": 0.82
+        },
+        {
+         "w": "you",
+         "s": 0.82,
+         "e": 0.93
+        },
+        {
+         "w": "face",
+         "s": 0.93,
+         "e": 1.4
+        },
+        {
+         "w": "is",
+         "s": 1.4,
+         "e": 1.56
+        },
+        {
+         "w": "a",
+         "s": 1.56,
+         "e": 1.63
+        },
+        {
+         "w": "gym",
+         "s": 1.63,
+         "e": 2.05
+        },
+        {
+         "w": "for",
+         "s": 2.05,
+         "e": 2.18
+        },
+        {
+         "w": "your",
+         "s": 2.18,
+         "e": 2.31
+        },
+        {
+         "w": "character.",
+         "s": 2.31,
+         "e": 2.99
+        },
+        {
+         "w": "Heavier",
+         "s": 3.48,
+         "e": 3.81
+        },
+        {
+         "w": "weight,",
+         "s": 3.81,
+         "e": 4.28
+        },
+        {
+         "w": "stronger",
+         "s": 4.44,
+         "e": 5.04
+        },
+        {
+         "w": "you.",
+         "s": 5.04,
+         "e": 5.42
+        }
+       ]
+      }
+     ],
+     "start": 154.565,
+     "end": 188.325
+    }
+   ],
+   "start": 151.265,
+   "cardEnd": 154.565,
+   "end": 188.325
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Lesson 5",
+    "Remember you will die"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "It sounds dark, but Marcus reminded himself often that life is short.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Life is short",
+        "pose": "sad",
+        "face": "calm",
+        "look": "MARCUS",
+        "kw": "short",
+        "p": [
+         {
+          "n": "Candle",
+          "s": 1.4
+         }
+        ]
+       },
+       "file": "voice/ce865de52f.wav",
+       "dur": 4.88,
+       "start": 192.625,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "sounds",
+         "s": 0.16,
+         "e": 0.56
+        },
+        {
+         "w": "dark,",
+         "s": 0.56,
+         "e": 1.06
+        },
+        {
+         "w": "but",
+         "s": 1.06,
+         "e": 1.59
+        },
+        {
+         "w": "Marcus",
+         "s": 1.59,
+         "e": 2.09
+        },
+        {
+         "w": "reminded",
+         "s": 2.09,
+         "e": 2.63
+        },
+        {
+         "w": "himself",
+         "s": 2.63,
+         "e": 3.08
+        },
+        {
+         "w": "often",
+         "s": 3.08,
+         "e": 3.58
+        },
+        {
+         "w": "that",
+         "s": 3.58,
+         "e": 3.75
+        },
+        {
+         "w": "life",
+         "s": 3.75,
+         "e": 4.16
+        },
+        {
+         "w": "is",
+         "s": 4.16,
+         "e": 4.24
+        },
+        {
+         "w": "short.",
+         "s": 4.24,
+         "e": 4.88
+        }
+       ]
+      },
+      {
+       "t": "Not to make himself sad. To make himself focused.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "not to feel sad",
+         "sad",
+         "slump",
+         null
+        ],
+        "r": [
+         "to stay focused",
+         "calm",
+         "point",
+         null
+        ],
+        "kwl": "sad",
+        "kwr": "focused"
+       },
+       "file": "voice/a95aa7ac03.wav",
+       "dur": 3.493,
+       "start": 197.905,
+       "words": [
+        {
+         "w": "Not",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "to",
+         "s": 0.3,
+         "e": 0.39
+        },
+        {
+         "w": "make",
+         "s": 0.39,
+         "e": 0.6
+        },
+        {
+         "w": "himself",
+         "s": 0.6,
+         "e": 1.03
+        },
+        {
+         "w": "sad.",
+         "s": 1.03,
+         "e": 1.63
+        },
+        {
+         "w": "To",
+         "s": 1.98,
+         "e": 2.07
+        },
+        {
+         "w": "make",
+         "s": 2.07,
+         "e": 2.27
+        },
+        {
+         "w": "himself",
+         "s": 2.27,
+         "e": 2.7
+        },
+        {
+         "w": "focused.",
+         "s": 2.7,
+         "e": 3.49
+        }
+       ]
+      },
+      {
+       "t": "If today were one of your last, would you still hold that grudge? Would you still scroll for three hours?",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "that grudge?",
+         "three hours of scrolling?",
+         "waiting for someday?"
+        ],
+        "kws": [
+         "grudge",
+         "scroll",
+         "hours"
+        ]
+       },
+       "file": "voice/fbfffd871d.wav",
+       "dur": 6.395,
+       "start": 201.798,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "today",
+         "s": 0.16,
+         "e": 0.61
+        },
+        {
+         "w": "were",
+         "s": 0.61,
+         "e": 0.75
+        },
+        {
+         "w": "one",
+         "s": 0.75,
+         "e": 0.93
+        },
+        {
+         "w": "of",
+         "s": 0.93,
+         "e": 1.02
+        },
+        {
+         "w": "your",
+         "s": 1.02,
+         "e": 1.15
+        },
+        {
+         "w": "last,",
+         "s": 1.15,
+         "e": 1.73
+        },
+        {
+         "w": "would",
+         "s": 1.73,
+         "e": 1.94
+        },
+        {
+         "w": "you",
+         "s": 1.94,
+         "e": 2.04
+        },
+        {
+         "w": "still",
+         "s": 2.04,
+         "e": 2.34
+        },
+        {
+         "w": "hold",
+         "s": 2.34,
+         "e": 2.71
+        },
+        {
+         "w": "that",
+         "s": 2.71,
+         "e": 2.9
+        },
+        {
+         "w": "grudge?",
+         "s": 2.9,
+         "e": 3.5
+        },
+        {
+         "w": "Would",
+         "s": 3.98,
+         "e": 4.11
+        },
+        {
+         "w": "you",
+         "s": 4.11,
+         "e": 4.22
+        },
+        {
+         "w": "still",
+         "s": 4.22,
+         "e": 4.51
+        },
+        {
+         "w": "scroll",
+         "s": 4.51,
+         "e": 5.1
+        },
+        {
+         "w": "for",
+         "s": 5.1,
+         "e": 5.26
+        },
+        {
+         "w": "three",
+         "s": 5.26,
+         "e": 5.68
+        },
+        {
+         "w": "hours?",
+         "s": 5.68,
+         "e": 6.39
+        }
+       ]
+      },
+      {
+       "t": "Remembering the end is what makes you take the days seriously.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Make today count",
+        "mark": "underline",
+        "kw": "seriously",
+        "look": "MARCUS"
+       },
+       "file": "voice/27deeae0de.wav",
+       "dur": 4.045,
+       "start": 208.593,
+       "words": [
+        {
+         "w": "Remembering",
+         "s": 0.0,
+         "e": 0.66
+        },
+        {
+         "w": "the",
+         "s": 0.66,
+         "e": 0.8
+        },
+        {
+         "w": "end",
+         "s": 0.8,
+         "e": 1.29
+        },
+        {
+         "w": "is",
+         "s": 1.66,
+         "e": 1.78
+        },
+        {
+         "w": "what",
+         "s": 1.78,
+         "e": 1.96
+        },
+        {
+         "w": "makes",
+         "s": 1.96,
+         "e": 2.23
+        },
+        {
+         "w": "you",
+         "s": 2.23,
+         "e": 2.34
+        },
+        {
+         "w": "take",
+         "s": 2.34,
+         "e": 2.61
+        },
+        {
+         "w": "the",
+         "s": 2.61,
+         "e": 2.7
+        },
+        {
+         "w": "days",
+         "s": 2.7,
+         "e": 3.07
+        },
+        {
+         "w": "seriously.",
+         "s": 3.07,
+         "e": 4.04
+        }
+       ]
+      },
+      {
+       "t": "The Romans had a phrase for this idea: memento mori. Remember that you must die. Then live like it matters.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Memento mori",
+        "sub": "remember you must die, then live",
+        "mark": "underline",
+        "kw": "memento",
+        "look": "MARCUS"
+       },
+       "file": "voice/9773ca6781.wav",
+       "dur": 7.785,
+       "start": 213.518,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "Romans",
+         "s": 0.12,
+         "e": 0.71
+        },
+        {
+         "w": "had",
+         "s": 0.71,
+         "e": 0.87
+        },
+        {
+         "w": "a",
+         "s": 0.87,
+         "e": 0.91
+        },
+        {
+         "w": "phrase",
+         "s": 0.91,
+         "e": 1.47
+        },
+        {
+         "w": "for",
+         "s": 1.47,
+         "e": 1.59
+        },
+        {
+         "w": "this",
+         "s": 1.59,
+         "e": 1.83
+        },
+        {
+         "w": "idea:",
+         "s": 1.83,
+         "e": 2.45
+        },
+        {
+         "w": "memento",
+         "s": 2.78,
+         "e": 3.3
+        },
+        {
+         "w": "mori.",
+         "s": 3.3,
+         "e": 3.88
+        },
+        {
+         "w": "Remember",
+         "s": 4.3,
+         "e": 4.75
+        },
+        {
+         "w": "that",
+         "s": 4.75,
+         "e": 4.94
+        },
+        {
+         "w": "you",
+         "s": 4.94,
+         "e": 5.07
+        },
+        {
+         "w": "must",
+         "s": 5.07,
+         "e": 5.35
+        },
+        {
+         "w": "die.",
+         "s": 5.35,
+         "e": 5.89
+        },
+        {
+         "w": "Then",
+         "s": 6.24,
+         "e": 6.45
+        },
+        {
+         "w": "live",
+         "s": 6.45,
+         "e": 6.7
+        },
+        {
+         "w": "like",
+         "s": 6.7,
+         "e": 6.94
+        },
+        {
+         "w": "it",
+         "s": 6.94,
+         "e": 7.02
+        },
+        {
+         "w": "matters.",
+         "s": 7.02,
+         "e": 7.78
+        }
+       ]
+      }
+     ],
+     "start": 191.625,
+     "end": 222.883
+    }
+   ],
+   "start": 188.325,
+   "cardEnd": 191.625,
+   "end": 222.883
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Lesson 6",
+    "Be strict with yourself, kind to others"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Marcus held himself to a very high standard. But he tried to be gentle with everyone else.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "strict with himself",
+         "calm",
+         "write",
+         "MARCUS"
+        ],
+        "r": [
+         "gentle with others",
+         "smile",
+         "hug",
+         "MARCUS"
+        ],
+        "lc": "ink",
+        "rc": "green",
+        "kwl": "himself",
+        "kwr": "gentle"
+       },
+       "file": "voice/fa7d708b56.wav",
+       "dur": 6.232,
+       "start": 227.183,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.0,
+         "e": 0.45
+        },
+        {
+         "w": "held",
+         "s": 0.45,
+         "e": 0.71
+        },
+        {
+         "w": "himself",
+         "s": 0.71,
+         "e": 1.17
+        },
+        {
+         "w": "to",
+         "s": 1.17,
+         "e": 1.43
+        },
+        {
+         "w": "a",
+         "s": 1.43,
+         "e": 1.49
+        },
+        {
+         "w": "very",
+         "s": 1.49,
+         "e": 1.93
+        },
+        {
+         "w": "high",
+         "s": 1.93,
+         "e": 2.32
+        },
+        {
+         "w": "standard.",
+         "s": 2.32,
+         "e": 3.08
+        },
+        {
+         "w": "But",
+         "s": 3.55,
+         "e": 3.67
+        },
+        {
+         "w": "he",
+         "s": 3.67,
+         "e": 3.74
+        },
+        {
+         "w": "tried",
+         "s": 3.74,
+         "e": 4.13
+        },
+        {
+         "w": "to",
+         "s": 4.13,
+         "e": 4.2
+        },
+        {
+         "w": "be",
+         "s": 4.2,
+         "e": 4.37
+        },
+        {
+         "w": "gentle",
+         "s": 4.37,
+         "e": 4.93
+        },
+        {
+         "w": "with",
+         "s": 4.93,
+         "e": 5.12
+        },
+        {
+         "w": "everyone",
+         "s": 5.12,
+         "e": 5.69
+        },
+        {
+         "w": "else.",
+         "s": 5.69,
+         "e": 6.23
+        }
+       ]
+      },
+      {
+       "t": "He told himself every morning that he'd meet rude, ungrateful and selfish people that day.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "face": "angry",
+        "title": "you'll meet difficult people today",
+        "kw": "rude",
+        "sub": "so expect it, and stay calm"
+       },
+       "file": "voice/2d6b4613a8.wav",
+       "dur": 6.078,
+       "start": 233.815,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "told",
+         "s": 0.13,
+         "e": 0.39
+        },
+        {
+         "w": "himself",
+         "s": 0.39,
+         "e": 0.92
+        },
+        {
+         "w": "every",
+         "s": 0.92,
+         "e": 1.16
+        },
+        {
+         "w": "morning",
+         "s": 1.16,
+         "e": 1.67
+        },
+        {
+         "w": "that",
+         "s": 1.67,
+         "e": 1.82
+        },
+        {
+         "w": "he'd",
+         "s": 1.82,
+         "e": 2.02
+        },
+        {
+         "w": "meet",
+         "s": 2.02,
+         "e": 2.34
+        },
+        {
+         "w": "rude,",
+         "s": 2.34,
+         "e": 3.01
+        },
+        {
+         "w": "ungrateful",
+         "s": 3.48,
+         "e": 4.29
+        },
+        {
+         "w": "and",
+         "s": 4.29,
+         "e": 4.43
+        },
+        {
+         "w": "selfish",
+         "s": 4.43,
+         "e": 5.0
+        },
+        {
+         "w": "people",
+         "s": 5.0,
+         "e": 5.4
+        },
+        {
+         "w": "that",
+         "s": 5.4,
+         "e": 5.64
+        },
+        {
+         "w": "day.",
+         "s": 5.64,
+         "e": 6.08
+        }
+       ]
+      },
+      {
+       "t": "Not to hate them, but so he wouldn't be surprised. They act from ignorance, he thought, not evil.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Not evil. Ignorant.",
+        "sub": "so don't be surprised, and don't hate",
+        "pose": "relaxed",
+        "face": "calm",
+        "look": "MARCUS",
+        "kw": "ignorance"
+       },
+       "file": "voice/f3610dd2a0.wav",
+       "dur": 6.194,
+       "start": 240.293,
+       "words": [
+        {
+         "w": "Not",
+         "s": 0.0,
+         "e": 0.31
+        },
+        {
+         "w": "to",
+         "s": 0.31,
+         "e": 0.43
+        },
+        {
+         "w": "hate",
+         "s": 0.43,
+         "e": 0.73
+        },
+        {
+         "w": "them,",
+         "s": 0.73,
+         "e": 0.96
+        },
+        {
+         "w": "but",
+         "s": 0.96,
+         "e": 1.1
+        },
+        {
+         "w": "so",
+         "s": 1.1,
+         "e": 1.37
+        },
+        {
+         "w": "he",
+         "s": 1.37,
+         "e": 1.5
+        },
+        {
+         "w": "wouldn't",
+         "s": 1.5,
+         "e": 1.75
+        },
+        {
+         "w": "be",
+         "s": 1.75,
+         "e": 1.82
+        },
+        {
+         "w": "surprised.",
+         "s": 1.82,
+         "e": 2.72
+        },
+        {
+         "w": "They",
+         "s": 3.23,
+         "e": 3.39
+        },
+        {
+         "w": "act",
+         "s": 3.39,
+         "e": 3.72
+        },
+        {
+         "w": "from",
+         "s": 3.72,
+         "e": 3.94
+        },
+        {
+         "w": "ignorance,",
+         "s": 3.94,
+         "e": 4.67
+        },
+        {
+         "w": "he",
+         "s": 4.67,
+         "e": 4.84
+        },
+        {
+         "w": "thought,",
+         "s": 4.84,
+         "e": 5.26
+        },
+        {
+         "w": "not",
+         "s": 5.26,
+         "e": 5.62
+        },
+        {
+         "w": "evil.",
+         "s": 5.62,
+         "e": 6.19
+        }
+       ]
+      },
+      {
+       "t": "Most of us do the opposite. We excuse ourselves and judge everyone else. Flip it.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Flip it",
+        "sub": "strict inside, kind outside",
+        "mark": "circle",
+        "kw": "flip"
+       },
+       "file": "voice/305216e800.wav",
+       "dur": 5.78,
+       "start": 246.887,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.1,
+         "e": 0.343
+        },
+        {
+         "w": "of",
+         "s": 0.343,
+         "e": 0.585
+        },
+        {
+         "w": "us",
+         "s": 0.585,
+         "e": 0.828
+        },
+        {
+         "w": "do",
+         "s": 0.828,
+         "e": 1.07
+        },
+        {
+         "w": "the",
+         "s": 1.07,
+         "e": 1.313
+        },
+        {
+         "w": "opposite.",
+         "s": 1.313,
+         "e": 2.041
+        },
+        {
+         "w": "We",
+         "s": 2.041,
+         "e": 2.283
+        },
+        {
+         "w": "excuse",
+         "s": 2.283,
+         "e": 2.85
+        },
+        {
+         "w": "ourselves",
+         "s": 2.85,
+         "e": 3.416
+        },
+        {
+         "w": "and",
+         "s": 3.416,
+         "e": 3.658
+        },
+        {
+         "w": "judge",
+         "s": 3.658,
+         "e": 4.063
+        },
+        {
+         "w": "everyone",
+         "s": 4.063,
+         "e": 4.79
+        },
+        {
+         "w": "else.",
+         "s": 4.79,
+         "e": 5.195
+        },
+        {
+         "w": "Flip",
+         "s": 5.195,
+         "e": 5.437
+        },
+        {
+         "w": "it.",
+         "s": 5.437,
+         "e": 5.68
+        }
+       ]
+      },
+      {
+       "t": "Expect less from others, demand more from yourself, and you'll be disappointed far less often.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "The Stoic deal",
+        "items": [
+         "expect less from others",
+         "demand more from yourself",
+         "be disappointed less"
+        ],
+        "mark": "check",
+        "look": "MARCUS",
+        "kws": [
+         "expect",
+         "demand",
+         "disappointed"
+        ]
+       },
+       "file": "voice/62b95a7457.wav",
+       "dur": 6.306,
+       "start": 253.547,
+       "words": [
+        {
+         "w": "Expect",
+         "s": 0.0,
+         "e": 0.52
+        },
+        {
+         "w": "less",
+         "s": 0.52,
+         "e": 0.76
+        },
+        {
+         "w": "from",
+         "s": 0.76,
+         "e": 0.96
+        },
+        {
+         "w": "others,",
+         "s": 0.96,
+         "e": 1.48
+        },
+        {
+         "w": "demand",
+         "s": 1.79,
+         "e": 2.28
+        },
+        {
+         "w": "more",
+         "s": 2.28,
+         "e": 2.56
+        },
+        {
+         "w": "from",
+         "s": 2.56,
+         "e": 2.78
+        },
+        {
+         "w": "yourself,",
+         "s": 2.78,
+         "e": 3.5
+        },
+        {
+         "w": "and",
+         "s": 3.87,
+         "e": 4.02
+        },
+        {
+         "w": "you'll",
+         "s": 4.02,
+         "e": 4.14
+        },
+        {
+         "w": "be",
+         "s": 4.14,
+         "e": 4.26
+        },
+        {
+         "w": "disappointed",
+         "s": 4.26,
+         "e": 5.02
+        },
+        {
+         "w": "far",
+         "s": 5.02,
+         "e": 5.39
+        },
+        {
+         "w": "less",
+         "s": 5.39,
+         "e": 5.65
+        },
+        {
+         "w": "often.",
+         "s": 5.65,
+         "e": 6.31
+        }
+       ]
+      }
+     ],
+     "start": 226.183,
+     "end": 261.433
+    }
+   ],
+   "start": 222.883,
+   "cardEnd": 226.183,
+   "end": 261.433
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Lesson 7",
+    "You don't need much to be happy"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "He owned more than almost anyone in history. Yet he wrote that very little is needed for a happy life.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Very little is needed",
+        "sub": "for a happy life",
+        "pose": "present",
+        "face": "smile",
+        "look": "MARCUS",
+        "kw": "little",
+        "p": [
+         {
+          "n": "Crown",
+          "s": 0.8
+         },
+         {
+          "n": "Coin",
+          "s": 1.3
+         }
+        ]
+       },
+       "file": "voice/7d42bc6226.wav",
+       "dur": 6.961,
+       "start": 265.733,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "owned",
+         "s": 0.17,
+         "e": 0.44
+        },
+        {
+         "w": "more",
+         "s": 0.44,
+         "e": 0.74
+        },
+        {
+         "w": "than",
+         "s": 0.74,
+         "e": 0.9
+        },
+        {
+         "w": "almost",
+         "s": 0.9,
+         "e": 1.52
+        },
+        {
+         "w": "anyone",
+         "s": 1.52,
+         "e": 2.03
+        },
+        {
+         "w": "in",
+         "s": 2.03,
+         "e": 2.15
+        },
+        {
+         "w": "history.",
+         "s": 2.15,
+         "e": 2.82
+        },
+        {
+         "w": "Yet",
+         "s": 3.4,
+         "e": 3.58
+        },
+        {
+         "w": "he",
+         "s": 3.58,
+         "e": 3.69
+        },
+        {
+         "w": "wrote",
+         "s": 3.69,
+         "e": 4.02
+        },
+        {
+         "w": "that",
+         "s": 4.02,
+         "e": 4.3
+        },
+        {
+         "w": "very",
+         "s": 4.3,
+         "e": 4.72
+        },
+        {
+         "w": "little",
+         "s": 4.72,
+         "e": 5.11
+        },
+        {
+         "w": "is",
+         "s": 5.11,
+         "e": 5.25
+        },
+        {
+         "w": "needed",
+         "s": 5.25,
+         "e": 5.65
+        },
+        {
+         "w": "for",
+         "s": 5.65,
+         "e": 5.89
+        },
+        {
+         "w": "a",
+         "s": 5.89,
+         "e": 5.92
+        },
+        {
+         "w": "happy",
+         "s": 5.92,
+         "e": 6.35
+        },
+        {
+         "w": "life.",
+         "s": 6.35,
+         "e": 6.96
+        }
+       ]
+      },
+      {
+       "t": "Happiness, he believed, lives in your way of thinking, not in your possessions.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 1450,
+          "pose": "relaxed",
+          "face": "smile",
+          "look": "MARCUS"
+         }
+        ],
+        "props": [
+         {
+          "n": "Brain",
+          "s": 1.3,
+          "kw": "thinking",
+          "x": 700,
+          "y": 450
+         },
+         {
+          "n": "Bag",
+          "label": "STUFF",
+          "kw": "possessions",
+          "x": 700,
+          "y": 800
+         }
+        ],
+        "stamp": {
+         "t": "NOT THIS",
+         "x": 700,
+         "y": 760,
+         "kw": "possessions",
+         "size": 60
+        }
+       },
+       "file": "voice/74afc01994.wav",
+       "dur": 5.147,
+       "start": 273.094,
+       "words": [
+        {
+         "w": "Happiness,",
+         "s": 0.0,
+         "e": 0.63
+        },
+        {
+         "w": "he",
+         "s": 0.63,
+         "e": 0.78
+        },
+        {
+         "w": "believed,",
+         "s": 0.78,
+         "e": 1.43
+        },
+        {
+         "w": "lives",
+         "s": 1.82,
+         "e": 2.35
+        },
+        {
+         "w": "in",
+         "s": 2.35,
+         "e": 2.46
+        },
+        {
+         "w": "your",
+         "s": 2.46,
+         "e": 2.58
+        },
+        {
+         "w": "way",
+         "s": 2.58,
+         "e": 2.84
+        },
+        {
+         "w": "of",
+         "s": 2.84,
+         "e": 2.93
+        },
+        {
+         "w": "thinking,",
+         "s": 2.93,
+         "e": 3.62
+        },
+        {
+         "w": "not",
+         "s": 3.62,
+         "e": 3.95
+        },
+        {
+         "w": "in",
+         "s": 3.95,
+         "e": 4.06
+        },
+        {
+         "w": "your",
+         "s": 4.06,
+         "e": 4.21
+        },
+        {
+         "w": "possessions.",
+         "s": 4.21,
+         "e": 5.15
+        }
+       ]
+      },
+      {
+       "t": "A calm mind in a small room beats an anxious mind in a palace.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "anxious in a palace",
+         "worry",
+         "headInHands",
+         null
+        ],
+        "r": [
+         "calm in a small room",
+         "calm",
+         "sit",
+         null
+        ],
+        "kwl": "anxious",
+        "kwr": "calm",
+        "pl": [
+         {
+          "n": "Temple",
+          "s": 0.5,
+          "x": 260,
+          "y": 860
+         }
+        ],
+        "pr": [
+         {
+          "n": "House",
+          "s": 0.8,
+          "x": 1720,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/c2ed26ac56.wav",
+       "dur": 4.749,
+       "start": 278.641,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.09
+        },
+        {
+         "w": "calm",
+         "s": 0.09,
+         "e": 0.57
+        },
+        {
+         "w": "mind",
+         "s": 0.57,
+         "e": 1.04
+        },
+        {
+         "w": "in",
+         "s": 1.04,
+         "e": 1.12
+        },
+        {
+         "w": "a",
+         "s": 1.12,
+         "e": 1.16
+        },
+        {
+         "w": "small",
+         "s": 1.16,
+         "e": 1.6
+        },
+        {
+         "w": "room",
+         "s": 1.6,
+         "e": 2.05
+        },
+        {
+         "w": "beats",
+         "s": 2.46,
+         "e": 2.74
+        },
+        {
+         "w": "an",
+         "s": 2.74,
+         "e": 2.84
+        },
+        {
+         "w": "anxious",
+         "s": 2.84,
+         "e": 3.38
+        },
+        {
+         "w": "mind",
+         "s": 3.38,
+         "e": 3.87
+        },
+        {
+         "w": "in",
+         "s": 3.87,
+         "e": 3.97
+        },
+        {
+         "w": "a",
+         "s": 3.97,
+         "e": 4.02
+        },
+        {
+         "w": "palace.",
+         "s": 4.02,
+         "e": 4.75
+        }
+       ]
+      },
+      {
+       "t": "Before you buy the next thing that's supposed to make you happy, ask whether a calmer mind would do it better.",
+       "pause": 0.88,
+       "v": {
+        "k": "think",
+        "items": [
+         "will this make me happy?",
+         "or just busy?"
+        ],
+        "sit": false,
+        "pose": "think",
+        "face": "calm",
+        "kws": [
+         "buy",
+         "calmer"
+        ]
+       },
+       "file": "voice/13b1b0b522.wav",
+       "dur": 6.448,
+       "start": 284.27,
+       "words": [
+        {
+         "w": "Before",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "you",
+         "s": 0.4,
+         "e": 0.7
+        },
+        {
+         "w": "buy",
+         "s": 0.7,
+         "e": 0.91
+        },
+        {
+         "w": "the",
+         "s": 0.91,
+         "e": 1.02
+        },
+        {
+         "w": "next",
+         "s": 1.02,
+         "e": 1.37
+        },
+        {
+         "w": "thing",
+         "s": 1.37,
+         "e": 1.78
+        },
+        {
+         "w": "that's",
+         "s": 1.78,
+         "e": 2.01
+        },
+        {
+         "w": "supposed",
+         "s": 2.01,
+         "e": 2.44
+        },
+        {
+         "w": "to",
+         "s": 2.44,
+         "e": 2.51
+        },
+        {
+         "w": "make",
+         "s": 2.51,
+         "e": 2.78
+        },
+        {
+         "w": "you",
+         "s": 2.78,
+         "e": 2.9
+        },
+        {
+         "w": "happy,",
+         "s": 2.9,
+         "e": 3.39
+        },
+        {
+         "w": "ask",
+         "s": 3.87,
+         "e": 4.24
+        },
+        {
+         "w": "whether",
+         "s": 4.24,
+         "e": 4.52
+        },
+        {
+         "w": "a",
+         "s": 4.52,
+         "e": 4.56
+        },
+        {
+         "w": "calmer",
+         "s": 4.56,
+         "e": 5.01
+        },
+        {
+         "w": "mind",
+         "s": 5.01,
+         "e": 5.47
+        },
+        {
+         "w": "would",
+         "s": 5.47,
+         "e": 5.65
+        },
+        {
+         "w": "do",
+         "s": 5.65,
+         "e": 5.86
+        },
+        {
+         "w": "it",
+         "s": 5.86,
+         "e": 5.94
+        },
+        {
+         "w": "better.",
+         "s": 5.94,
+         "e": 6.45
+        }
+       ]
+      }
+     ],
+     "start": 264.733,
+     "end": 292.298
+    }
+   ],
+   "start": 261.433,
+   "cardEnd": 264.733,
+   "end": 292.298
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Marcus Aurelius had every excuse to become arrogant, cruel or lazy. He chose to work on himself instead.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "He chose to work on himself",
+        "pose": "write",
+        "face": "calm",
+        "look": "MARCUS",
+        "kw": "chose"
+       },
+       "file": "voice/c2b97c27e3.wav",
+       "dur": 8.03,
+       "start": 293.298,
+       "words": [
+        {
+         "w": "Marcus",
+         "s": 0.1,
+         "e": 0.566
+        },
+        {
+         "w": "Aurelius",
+         "s": 0.566,
+         "e": 1.219
+        },
+        {
+         "w": "had",
+         "s": 1.219,
+         "e": 1.498
+        },
+        {
+         "w": "every",
+         "s": 1.498,
+         "e": 2.151
+        },
+        {
+         "w": "excuse",
+         "s": 2.151,
+         "e": 2.803
+        },
+        {
+         "w": "to",
+         "s": 2.803,
+         "e": 3.083
+        },
+        {
+         "w": "become",
+         "s": 3.083,
+         "e": 3.735
+        },
+        {
+         "w": "arrogant,",
+         "s": 3.735,
+         "e": 4.388
+        },
+        {
+         "w": "cruel",
+         "s": 4.388,
+         "e": 4.667
+        },
+        {
+         "w": "or",
+         "s": 4.667,
+         "e": 4.947
+        },
+        {
+         "w": "lazy.",
+         "s": 4.947,
+         "e": 5.413
+        },
+        {
+         "w": "He",
+         "s": 5.413,
+         "e": 5.693
+        },
+        {
+         "w": "chose",
+         "s": 5.693,
+         "e": 6.159
+        },
+        {
+         "w": "to",
+         "s": 6.159,
+         "e": 6.439
+        },
+        {
+         "w": "work",
+         "s": 6.439,
+         "e": 6.718
+        },
+        {
+         "w": "on",
+         "s": 6.718,
+         "e": 6.998
+        },
+        {
+         "w": "himself",
+         "s": 6.998,
+         "e": 7.464
+        },
+        {
+         "w": "instead.",
+         "s": 7.464,
+         "e": 7.93
+        }
+       ]
+      },
+      {
+       "t": "You don't need an empire to practice this. You just need your next reaction.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "your next reaction",
+        "to": "a calmer mind",
+        "title": "practice starts small"
+       },
+       "file": "voice/fcc05cba16.wav",
+       "dur": 4.931,
+       "start": 301.728,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "don't",
+         "s": 0.17,
+         "e": 0.38
+        },
+        {
+         "w": "need",
+         "s": 0.38,
+         "e": 0.63
+        },
+        {
+         "w": "an",
+         "s": 0.63,
+         "e": 0.73
+        },
+        {
+         "w": "empire",
+         "s": 0.73,
+         "e": 1.38
+        },
+        {
+         "w": "to",
+         "s": 1.38,
+         "e": 1.49
+        },
+        {
+         "w": "practice",
+         "s": 1.49,
+         "e": 2.08
+        },
+        {
+         "w": "this.",
+         "s": 2.08,
+         "e": 2.47
+        },
+        {
+         "w": "You",
+         "s": 2.9,
+         "e": 3.02
+        },
+        {
+         "w": "just",
+         "s": 3.02,
+         "e": 3.34
+        },
+        {
+         "w": "need",
+         "s": 3.34,
+         "e": 3.61
+        },
+        {
+         "w": "your",
+         "s": 3.61,
+         "e": 3.78
+        },
+        {
+         "w": "next",
+         "s": 3.78,
+         "e": 4.13
+        },
+        {
+         "w": "reaction.",
+         "s": 4.13,
+         "e": 4.93
+        }
+       ]
+      },
+      {
+       "t": "Control what you can. Let go of the rest. And be the person, instead of talking about it.",
+       "pause": 1.12,
+       "v": {
+        "k": "list",
+        "title": "Today",
+        "items": [
+         "control what you can",
+         "let go of the rest",
+         "be it, don't talk about it"
+        ],
+        "mark": "check",
+        "look": "MARCUS",
+        "kws": [
+         "control",
+         "go",
+         "person"
+        ]
+       },
+       "file": "voice/ab59bf5fa5.wav",
+       "dur": 6.177,
+       "start": 307.059,
+       "words": [
+        {
+         "w": "Control",
+         "s": 0.1,
+         "e": 0.567
+        },
+        {
+         "w": "what",
+         "s": 0.567,
+         "e": 0.847
+        },
+        {
+         "w": "you",
+         "s": 0.847,
+         "e": 1.127
+        },
+        {
+         "w": "can.",
+         "s": 1.127,
+         "e": 1.407
+        },
+        {
+         "w": "Let",
+         "s": 1.407,
+         "e": 1.688
+        },
+        {
+         "w": "go",
+         "s": 1.688,
+         "e": 1.968
+        },
+        {
+         "w": "of",
+         "s": 1.968,
+         "e": 2.248
+        },
+        {
+         "w": "the",
+         "s": 2.248,
+         "e": 2.528
+        },
+        {
+         "w": "rest.",
+         "s": 2.528,
+         "e": 2.808
+        },
+        {
+         "w": "And",
+         "s": 2.808,
+         "e": 3.088
+        },
+        {
+         "w": "be",
+         "s": 3.088,
+         "e": 3.369
+        },
+        {
+         "w": "the",
+         "s": 3.369,
+         "e": 3.649
+        },
+        {
+         "w": "person,",
+         "s": 3.649,
+         "e": 4.116
+        },
+        {
+         "w": "instead",
+         "s": 4.116,
+         "e": 4.583
+        },
+        {
+         "w": "of",
+         "s": 4.583,
+         "e": 4.863
+        },
+        {
+         "w": "talking",
+         "s": 4.863,
+         "e": 5.33
+        },
+        {
+         "w": "about",
+         "s": 5.33,
+         "e": 5.797
+        },
+        {
+         "w": "it.",
+         "s": 5.797,
+         "e": 6.077
+        }
+       ]
+      }
+     ],
+     "start": 292.298,
+     "end": 315.056
+    }
+   ],
+   "start": 292.298,
+   "end": 315.056
+  }
+ ],
+ "outroStart": 315.056,
+ "total": 322.556
+}

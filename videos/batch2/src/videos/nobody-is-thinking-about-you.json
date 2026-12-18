@@ -1,0 +1,4300 @@
+{
+ "slug": "nobody-is-thinking-about-you",
+ "title": "Nobody Is Thinking About You (And That's Freedom)",
+ "mood": "major",
+ "outro": [
+  "Nobody's watching as closely as you think.",
+  "So go do the thing.",
+  "Subscribe for your next wake up call."
+ ],
+ "thumb": {
+  "top": "This will set you free",
+  "l1": "Nobody",
+  "l2": "Cares",
+  "ul": 560,
+  "b1": "(and that's the best",
+  "b2": "news you'll hear today)",
+  "seal": "!",
+  "figs": [
+   {
+    "x": 1300,
+    "pose": "cheer",
+    "face": "big",
+    "s": 1.6
+   },
+   {
+    "x": 1600,
+    "pose": "phone",
+    "face": "flat",
+    "look": "CAP",
+    "s": 1.3
+   },
+   {
+    "x": 1830,
+    "pose": "phone",
+    "face": "flat",
+    "look": "FRIEND",
+    "s": 1.2,
+    "dir": -1
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "You trip on the street, and your face burns. You're sure everyone saw.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "pose": "crouch",
+          "face": "worry",
+          "kw": "trip"
+         }
+        ],
+        "props": [
+         {
+          "n": "Flame",
+          "s": 0.6,
+          "kw": "burns",
+          "x": 1000,
+          "y": 520
+         }
+        ],
+        "title": "everyone saw!",
+        "tx": 1300,
+        "ty": 300,
+        "kw": "everyone"
+       },
+       "file": "voice/188cb5b044.wav",
+       "dur": 4.519,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "trip",
+         "s": 0.17,
+         "e": 0.47
+        },
+        {
+         "w": "on",
+         "s": 0.47,
+         "e": 0.62
+        },
+        {
+         "w": "the",
+         "s": 0.62,
+         "e": 0.7
+        },
+        {
+         "w": "street,",
+         "s": 0.7,
+         "e": 1.16
+        },
+        {
+         "w": "and",
+         "s": 1.16,
+         "e": 1.28
+        },
+        {
+         "w": "your",
+         "s": 1.28,
+         "e": 1.39
+        },
+        {
+         "w": "face",
+         "s": 1.39,
+         "e": 1.8
+        },
+        {
+         "w": "burns.",
+         "s": 1.8,
+         "e": 2.5
+        },
+        {
+         "w": "You're",
+         "s": 2.92,
+         "e": 3.11
+        },
+        {
+         "w": "sure",
+         "s": 3.11,
+         "e": 3.42
+        },
+        {
+         "w": "everyone",
+         "s": 3.42,
+         "e": 3.91
+        },
+        {
+         "w": "saw.",
+         "s": 3.91,
+         "e": 4.52
+        }
+       ]
+      },
+      {
+       "t": "You replay it all day. Meanwhile, the people who saw it forgot about it in seconds.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "you: replaying all day",
+         "worry",
+         "think",
+         null
+        ],
+        "r": [
+         "them: already forgot",
+         "calm",
+         "phone",
+         "CAP"
+        ],
+        "kwl": "replay",
+        "kwr": "forgot"
+       },
+       "file": "voice/c035e3fee8.wav",
+       "dur": 5.575,
+       "start": 6.519,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "replay",
+         "s": 0.16,
+         "e": 0.61
+        },
+        {
+         "w": "it",
+         "s": 0.61,
+         "e": 0.71
+        },
+        {
+         "w": "all",
+         "s": 0.71,
+         "e": 1.08
+        },
+        {
+         "w": "day.",
+         "s": 1.08,
+         "e": 1.53
+        },
+        {
+         "w": "Meanwhile,",
+         "s": 2.03,
+         "e": 2.86
+        },
+        {
+         "w": "the",
+         "s": 2.86,
+         "e": 2.96
+        },
+        {
+         "w": "people",
+         "s": 2.96,
+         "e": 3.3
+        },
+        {
+         "w": "who",
+         "s": 3.3,
+         "e": 3.43
+        },
+        {
+         "w": "saw",
+         "s": 3.43,
+         "e": 3.77
+        },
+        {
+         "w": "it",
+         "s": 3.77,
+         "e": 3.86
+        },
+        {
+         "w": "forgot",
+         "s": 3.86,
+         "e": 4.26
+        },
+        {
+         "w": "about",
+         "s": 4.26,
+         "e": 4.57
+        },
+        {
+         "w": "it",
+         "s": 4.57,
+         "e": 4.67
+        },
+        {
+         "w": "in",
+         "s": 4.67,
+         "e": 4.79
+        },
+        {
+         "w": "seconds.",
+         "s": 4.79,
+         "e": 5.57
+        }
+       ]
+      },
+      {
+       "t": "Here's the truth that sounds harsh, but is actually freeing. Nobody is thinking about you as much as you think.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Nobody is watching",
+        "sub": "as closely as you think",
+        "mark": "underline",
+        "kw": "nobody"
+       },
+       "file": "voice/7bf6ab24be.wav",
+       "dur": 7.338,
+       "start": 12.494,
+       "words": [
+        {
+         "w": "Here's",
+         "s": 0.0,
+         "e": 0.36
+        },
+        {
+         "w": "the",
+         "s": 0.36,
+         "e": 0.47
+        },
+        {
+         "w": "truth",
+         "s": 0.47,
+         "e": 0.92
+        },
+        {
+         "w": "that",
+         "s": 0.92,
+         "e": 1.09
+        },
+        {
+         "w": "sounds",
+         "s": 1.09,
+         "e": 1.49
+        },
+        {
+         "w": "harsh,",
+         "s": 1.49,
+         "e": 2.05
+        },
+        {
+         "w": "but",
+         "s": 2.27,
+         "e": 2.44
+        },
+        {
+         "w": "is",
+         "s": 2.44,
+         "e": 2.65
+        },
+        {
+         "w": "actually",
+         "s": 2.65,
+         "e": 3.24
+        },
+        {
+         "w": "freeing.",
+         "s": 3.24,
+         "e": 3.98
+        },
+        {
+         "w": "Nobody",
+         "s": 4.54,
+         "e": 5.05
+        },
+        {
+         "w": "is",
+         "s": 5.05,
+         "e": 5.25
+        },
+        {
+         "w": "thinking",
+         "s": 5.25,
+         "e": 5.56
+        },
+        {
+         "w": "about",
+         "s": 5.56,
+         "e": 5.88
+        },
+        {
+         "w": "you",
+         "s": 5.88,
+         "e": 6.16
+        },
+        {
+         "w": "as",
+         "s": 6.16,
+         "e": 6.28
+        },
+        {
+         "w": "much",
+         "s": 6.28,
+         "e": 6.54
+        },
+        {
+         "w": "as",
+         "s": 6.54,
+         "e": 6.66
+        },
+        {
+         "w": "you",
+         "s": 6.66,
+         "e": 6.79
+        },
+        {
+         "w": "think.",
+         "s": 6.79,
+         "e": 7.34
+        }
+       ]
+      },
+      {
+       "t": "We spend so much energy managing what other people might think, energy that could build our lives.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Wasted energy",
+        "sub": "managing what others might think",
+        "pose": "slump",
+        "face": "worry",
+        "kw": "energy",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.2
+         }
+        ]
+       },
+       "file": "voice/f0bd8d8877.wav",
+       "dur": 6.521,
+       "start": 20.232,
+       "words": [
+        {
+         "w": "We",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "spend",
+         "s": 0.14,
+         "e": 0.49
+        },
+        {
+         "w": "so",
+         "s": 0.49,
+         "e": 0.78
+        },
+        {
+         "w": "much",
+         "s": 0.78,
+         "e": 1.04
+        },
+        {
+         "w": "energy",
+         "s": 1.04,
+         "e": 1.57
+        },
+        {
+         "w": "managing",
+         "s": 1.57,
+         "e": 2.24
+        },
+        {
+         "w": "what",
+         "s": 2.24,
+         "e": 2.45
+        },
+        {
+         "w": "other",
+         "s": 2.45,
+         "e": 2.68
+        },
+        {
+         "w": "people",
+         "s": 2.68,
+         "e": 3.05
+        },
+        {
+         "w": "might",
+         "s": 3.05,
+         "e": 3.34
+        },
+        {
+         "w": "think,",
+         "s": 3.34,
+         "e": 3.82
+        },
+        {
+         "w": "energy",
+         "s": 4.27,
+         "e": 4.82
+        },
+        {
+         "w": "that",
+         "s": 4.82,
+         "e": 5.0
+        },
+        {
+         "w": "could",
+         "s": 5.0,
+         "e": 5.2
+        },
+        {
+         "w": "build",
+         "s": 5.2,
+         "e": 5.56
+        },
+        {
+         "w": "our",
+         "s": 5.56,
+         "e": 5.7
+        },
+        {
+         "w": "lives.",
+         "s": 5.7,
+         "e": 6.52
+        }
+       ]
+      },
+      {
+       "t": "Here are seven reasons why that's the best news you'll hear today.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 reasons",
+        "sub": "it's good news",
+        "mark": "circle",
+        "kw": "seven"
+       },
+       "file": "voice/65633d8467.wav",
+       "dur": 4.108,
+       "start": 27.153,
+       "words": [
+        {
+         "w": "Here",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "are",
+         "s": 0.22,
+         "e": 0.3
+        },
+        {
+         "w": "seven",
+         "s": 0.3,
+         "e": 0.77
+        },
+        {
+         "w": "reasons",
+         "s": 0.77,
+         "e": 1.29
+        },
+        {
+         "w": "why",
+         "s": 1.29,
+         "e": 1.67
+        },
+        {
+         "w": "that's",
+         "s": 1.99,
+         "e": 2.22
+        },
+        {
+         "w": "the",
+         "s": 2.22,
+         "e": 2.32
+        },
+        {
+         "w": "best",
+         "s": 2.32,
+         "e": 2.72
+        },
+        {
+         "w": "news",
+         "s": 2.72,
+         "e": 3.16
+        },
+        {
+         "w": "you'll",
+         "s": 3.16,
+         "e": 3.34
+        },
+        {
+         "w": "hear",
+         "s": 3.34,
+         "e": 3.54
+        },
+        {
+         "w": "today.",
+         "s": 3.54,
+         "e": 4.11
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 32.841
+    }
+   ],
+   "start": 0.6,
+   "end": 32.841
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Reason 1",
+    "The spotlight effect"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Psychologists call it the spotlight effect. We feel like a spotlight is always on us.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 960,
+          "pose": "stand",
+          "face": "worry",
+          "kw": "spotlight"
+         }
+        ],
+        "props": [
+         {
+          "n": "Sun",
+          "r": 60,
+          "kw": "spotlight",
+          "x": 960,
+          "y": 220
+         }
+        ],
+        "arrows": [
+         [
+          900,
+          300,
+          860,
+          520,
+          "spotlight",
+          "yellow"
+         ],
+         [
+          1020,
+          300,
+          1060,
+          520,
+          "spotlight",
+          "yellow"
+         ]
+        ],
+        "title": "the spotlight effect",
+        "tx": 500,
+        "ty": 300,
+        "tw": 700,
+        "kw": "psychologists"
+       },
+       "file": "voice/97d1791439.wav",
+       "dur": 6.032,
+       "start": 37.141,
+       "words": [
+        {
+         "w": "Psychologists",
+         "s": 0.0,
+         "e": 1.05
+        },
+        {
+         "w": "call",
+         "s": 1.05,
+         "e": 1.44
+        },
+        {
+         "w": "it",
+         "s": 1.44,
+         "e": 1.56
+        },
+        {
+         "w": "the",
+         "s": 1.56,
+         "e": 1.67
+        },
+        {
+         "w": "spotlight",
+         "s": 1.67,
+         "e": 2.32
+        },
+        {
+         "w": "effect.",
+         "s": 2.32,
+         "e": 2.88
+        },
+        {
+         "w": "We",
+         "s": 3.25,
+         "e": 3.43
+        },
+        {
+         "w": "feel",
+         "s": 3.43,
+         "e": 3.74
+        },
+        {
+         "w": "like",
+         "s": 3.74,
+         "e": 3.95
+        },
+        {
+         "w": "a",
+         "s": 3.95,
+         "e": 3.99
+        },
+        {
+         "w": "spotlight",
+         "s": 3.99,
+         "e": 4.75
+        },
+        {
+         "w": "is",
+         "s": 4.75,
+         "e": 4.89
+        },
+        {
+         "w": "always",
+         "s": 4.89,
+         "e": 5.39
+        },
+        {
+         "w": "on",
+         "s": 5.39,
+         "e": 5.61
+        },
+        {
+         "w": "us.",
+         "s": 5.61,
+         "e": 6.03
+        }
+       ]
+      },
+      {
+       "t": "In one study, students wore an embarrassing T shirt into a room full of people.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "hero": 2,
+        "heroFace": "worry",
+        "heroPose": "stand",
+        "face": "flat",
+        "title": "the embarrassing T-shirt study",
+        "kw": "study"
+       },
+       "file": "voice/c4ec59cb76.wav",
+       "dur": 5.233,
+       "start": 43.573,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "one",
+         "s": 0.14,
+         "e": 0.39
+        },
+        {
+         "w": "study,",
+         "s": 0.39,
+         "e": 0.9
+        },
+        {
+         "w": "students",
+         "s": 1.3,
+         "e": 1.78
+        },
+        {
+         "w": "wore",
+         "s": 1.78,
+         "e": 2.19
+        },
+        {
+         "w": "an",
+         "s": 2.19,
+         "e": 2.28
+        },
+        {
+         "w": "embarrassing",
+         "s": 2.28,
+         "e": 3.01
+        },
+        {
+         "w": "T",
+         "s": 3.01,
+         "e": 3.23
+        },
+        {
+         "w": "shirt",
+         "s": 3.23,
+         "e": 3.61
+        },
+        {
+         "w": "into",
+         "s": 3.61,
+         "e": 3.88
+        },
+        {
+         "w": "a",
+         "s": 3.88,
+         "e": 3.91
+        },
+        {
+         "w": "room",
+         "s": 3.91,
+         "e": 4.29
+        },
+        {
+         "w": "full",
+         "s": 4.29,
+         "e": 4.57
+        },
+        {
+         "w": "of",
+         "s": 4.57,
+         "e": 4.66
+        },
+        {
+         "w": "people.",
+         "s": 4.66,
+         "e": 5.23
+        }
+       ]
+      },
+      {
+       "t": "They guessed about half the room would notice. In reality, only about a quarter did.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "they guessed: half",
+         "worry",
+         "think",
+         null
+        ],
+        "r": [
+         "reality: about a quarter",
+         "smile",
+         "relaxed",
+         null
+        ],
+        "kwl": "half",
+        "kwr": "quarter",
+        "lc": "red",
+        "rc": "green"
+       },
+       "file": "voice/1b537ca8ee.wav",
+       "dur": 5.571,
+       "start": 49.206,
+       "words": [
+        {
+         "w": "They",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "guessed",
+         "s": 0.19,
+         "e": 0.54
+        },
+        {
+         "w": "about",
+         "s": 0.54,
+         "e": 0.8
+        },
+        {
+         "w": "half",
+         "s": 0.8,
+         "e": 1.13
+        },
+        {
+         "w": "the",
+         "s": 1.13,
+         "e": 1.23
+        },
+        {
+         "w": "room",
+         "s": 1.23,
+         "e": 1.59
+        },
+        {
+         "w": "would",
+         "s": 1.59,
+         "e": 1.76
+        },
+        {
+         "w": "notice.",
+         "s": 1.76,
+         "e": 2.34
+        },
+        {
+         "w": "In",
+         "s": 2.84,
+         "e": 2.97
+        },
+        {
+         "w": "reality,",
+         "s": 2.97,
+         "e": 3.66
+        },
+        {
+         "w": "only",
+         "s": 3.94,
+         "e": 4.29
+        },
+        {
+         "w": "about",
+         "s": 4.29,
+         "e": 4.57
+        },
+        {
+         "w": "a",
+         "s": 4.57,
+         "e": 4.6
+        },
+        {
+         "w": "quarter",
+         "s": 4.6,
+         "e": 5.04
+        },
+        {
+         "w": "did.",
+         "s": 5.04,
+         "e": 5.57
+        }
+       ]
+      },
+      {
+       "t": "People notice far less than you fear. Your mistakes are smaller in their eyes than in yours.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Smaller in their eyes",
+        "mark": "box",
+        "kw": "smaller"
+       },
+       "file": "voice/6c7197039a.wav",
+       "dur": 6.144,
+       "start": 55.177,
+       "words": [
+        {
+         "w": "People",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "notice",
+         "s": 0.34,
+         "e": 0.73
+        },
+        {
+         "w": "far",
+         "s": 0.73,
+         "e": 1.07
+        },
+        {
+         "w": "less",
+         "s": 1.07,
+         "e": 1.43
+        },
+        {
+         "w": "than",
+         "s": 1.43,
+         "e": 1.59
+        },
+        {
+         "w": "you",
+         "s": 1.59,
+         "e": 1.73
+        },
+        {
+         "w": "fear.",
+         "s": 1.73,
+         "e": 2.22
+        },
+        {
+         "w": "Your",
+         "s": 2.71,
+         "e": 2.85
+        },
+        {
+         "w": "mistakes",
+         "s": 2.85,
+         "e": 3.45
+        },
+        {
+         "w": "are",
+         "s": 3.45,
+         "e": 3.56
+        },
+        {
+         "w": "smaller",
+         "s": 3.56,
+         "e": 4.28
+        },
+        {
+         "w": "in",
+         "s": 4.28,
+         "e": 4.39
+        },
+        {
+         "w": "their",
+         "s": 4.39,
+         "e": 4.6
+        },
+        {
+         "w": "eyes",
+         "s": 4.6,
+         "e": 5.12
+        },
+        {
+         "w": "than",
+         "s": 5.12,
+         "e": 5.28
+        },
+        {
+         "w": "in",
+         "s": 5.28,
+         "e": 5.41
+        },
+        {
+         "w": "yours.",
+         "s": 5.41,
+         "e": 6.14
+        }
+       ]
+      },
+      {
+       "t": "Next time you feel embarrassed, remember the T shirt. Most people barely noticed.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Remember the T-shirt",
+        "sub": "most people barely noticed",
+        "pose": "relaxed",
+        "face": "smile",
+        "kw": "shirt"
+       },
+       "file": "voice/0e0e7d7c56.wav",
+       "dur": 5.521,
+       "start": 62.201,
+       "words": [
+        {
+         "w": "Next",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "time",
+         "s": 0.34,
+         "e": 0.64
+        },
+        {
+         "w": "you",
+         "s": 0.64,
+         "e": 0.75
+        },
+        {
+         "w": "feel",
+         "s": 0.75,
+         "e": 1.09
+        },
+        {
+         "w": "embarrassed,",
+         "s": 1.09,
+         "e": 1.83
+        },
+        {
+         "w": "remember",
+         "s": 2.09,
+         "e": 2.49
+        },
+        {
+         "w": "the",
+         "s": 2.49,
+         "e": 2.6
+        },
+        {
+         "w": "T",
+         "s": 2.6,
+         "e": 2.87
+        },
+        {
+         "w": "shirt.",
+         "s": 2.87,
+         "e": 3.37
+        },
+        {
+         "w": "Most",
+         "s": 3.79,
+         "e": 4.08
+        },
+        {
+         "w": "people",
+         "s": 4.08,
+         "e": 4.47
+        },
+        {
+         "w": "barely",
+         "s": 4.47,
+         "e": 4.85
+        },
+        {
+         "w": "noticed.",
+         "s": 4.85,
+         "e": 5.52
+        }
+       ]
+      },
+      {
+       "t": "You are the only person in the audience of your life who's watching every single scene.",
+       "pause": 0.88,
+       "v": {
+        "k": "crowd",
+        "n": 1,
+        "hero": 0,
+        "heroFace": "worry",
+        "heroPose": "think",
+        "title": "the only one watching every scene",
+        "kw": "audience"
+       },
+       "file": "voice/5a023091f4.wav",
+       "dur": 5.715,
+       "start": 68.602,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "are",
+         "s": 0.26,
+         "e": 0.39
+        },
+        {
+         "w": "the",
+         "s": 0.39,
+         "e": 0.54
+        },
+        {
+         "w": "only",
+         "s": 0.54,
+         "e": 0.95
+        },
+        {
+         "w": "person",
+         "s": 0.95,
+         "e": 1.44
+        },
+        {
+         "w": "in",
+         "s": 1.44,
+         "e": 1.58
+        },
+        {
+         "w": "the",
+         "s": 1.58,
+         "e": 1.71
+        },
+        {
+         "w": "audience",
+         "s": 1.71,
+         "e": 2.34
+        },
+        {
+         "w": "of",
+         "s": 2.34,
+         "e": 2.47
+        },
+        {
+         "w": "your",
+         "s": 2.47,
+         "e": 2.61
+        },
+        {
+         "w": "life",
+         "s": 2.61,
+         "e": 3.16
+        },
+        {
+         "w": "who's",
+         "s": 3.56,
+         "e": 3.74
+        },
+        {
+         "w": "watching",
+         "s": 3.74,
+         "e": 4.3
+        },
+        {
+         "w": "every",
+         "s": 4.3,
+         "e": 4.7
+        },
+        {
+         "w": "single",
+         "s": 4.7,
+         "e": 5.12
+        },
+        {
+         "w": "scene.",
+         "s": 5.12,
+         "e": 5.71
+        }
+       ]
+      }
+     ],
+     "start": 36.141,
+     "end": 75.897
+    }
+   ],
+   "start": 32.841,
+   "cardEnd": 36.141,
+   "end": 75.897
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Reason 2",
+    "Everyone is busy with themselves"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "The people you worry about are busy worrying about their own hair, their own job, their own awkward moment.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "pose": "think",
+        "face": "worry",
+        "title": "everyone is in their own head",
+        "kw": "worrying"
+       },
+       "file": "voice/105f45bff9.wav",
+       "dur": 7.379,
+       "start": 80.197,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.11
+        },
+        {
+         "w": "people",
+         "s": 0.11,
+         "e": 0.48
+        },
+        {
+         "w": "you",
+         "s": 0.48,
+         "e": 0.64
+        },
+        {
+         "w": "worry",
+         "s": 0.64,
+         "e": 1.0
+        },
+        {
+         "w": "about",
+         "s": 1.0,
+         "e": 1.36
+        },
+        {
+         "w": "are",
+         "s": 1.36,
+         "e": 1.5
+        },
+        {
+         "w": "busy",
+         "s": 1.5,
+         "e": 1.94
+        },
+        {
+         "w": "worrying",
+         "s": 1.94,
+         "e": 2.47
+        },
+        {
+         "w": "about",
+         "s": 2.47,
+         "e": 2.71
+        },
+        {
+         "w": "their",
+         "s": 2.71,
+         "e": 2.91
+        },
+        {
+         "w": "own",
+         "s": 2.91,
+         "e": 3.14
+        },
+        {
+         "w": "hair,",
+         "s": 3.14,
+         "e": 3.69
+        },
+        {
+         "w": "their",
+         "s": 4.1,
+         "e": 4.29
+        },
+        {
+         "w": "own",
+         "s": 4.29,
+         "e": 4.62
+        },
+        {
+         "w": "job,",
+         "s": 4.62,
+         "e": 5.3
+        },
+        {
+         "w": "their",
+         "s": 5.68,
+         "e": 5.87
+        },
+        {
+         "w": "own",
+         "s": 5.87,
+         "e": 6.17
+        },
+        {
+         "w": "awkward",
+         "s": 6.17,
+         "e": 6.75
+        },
+        {
+         "w": "moment.",
+         "s": 6.75,
+         "e": 7.38
+        }
+       ]
+      },
+      {
+       "t": "They are the main character in their story. You're an extra, walking by in the background.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 800,
+          "look": "CAP",
+          "pose": "cheer",
+          "face": "big",
+          "s": 1.3
+         },
+         {
+          "x": 1500,
+          "pose": "walk",
+          "walk": 2,
+          "face": "calm",
+          "s": 0.6,
+          "kw": "extra"
+         }
+        ],
+        "title": "you're an extra in their story",
+        "kw": "main"
+       },
+       "file": "voice/f8596fe32b.wav",
+       "dur": 5.667,
+       "start": 87.976,
+       "words": [
+        {
+         "w": "They",
+         "s": 0.0,
+         "e": 0.23
+        },
+        {
+         "w": "are",
+         "s": 0.23,
+         "e": 0.33
+        },
+        {
+         "w": "the",
+         "s": 0.33,
+         "e": 0.44
+        },
+        {
+         "w": "main",
+         "s": 0.44,
+         "e": 0.83
+        },
+        {
+         "w": "character",
+         "s": 0.83,
+         "e": 1.39
+        },
+        {
+         "w": "in",
+         "s": 1.39,
+         "e": 1.48
+        },
+        {
+         "w": "their",
+         "s": 1.48,
+         "e": 1.63
+        },
+        {
+         "w": "story.",
+         "s": 1.63,
+         "e": 2.25
+        },
+        {
+         "w": "You're",
+         "s": 2.72,
+         "e": 2.88
+        },
+        {
+         "w": "an",
+         "s": 2.88,
+         "e": 2.96
+        },
+        {
+         "w": "extra,",
+         "s": 2.96,
+         "e": 3.54
+        },
+        {
+         "w": "walking",
+         "s": 3.81,
+         "e": 4.27
+        },
+        {
+         "w": "by",
+         "s": 4.27,
+         "e": 4.55
+        },
+        {
+         "w": "in",
+         "s": 4.55,
+         "e": 4.69
+        },
+        {
+         "w": "the",
+         "s": 4.69,
+         "e": 4.75
+        },
+        {
+         "w": "background.",
+         "s": 4.75,
+         "e": 5.67
+        }
+       ]
+      },
+      {
+       "t": "That's not sad. That's a relief.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "A relief",
+        "mark": "underline",
+        "kw": "relief",
+        "color": "green"
+       },
+       "file": "voice/cd1e45155f.wav",
+       "dur": 2.13,
+       "start": 94.043,
+       "words": [
+        {
+         "w": "That's",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "not",
+         "s": 0.29,
+         "e": 0.53
+        },
+        {
+         "w": "sad.",
+         "s": 0.53,
+         "e": 1.05
+        },
+        {
+         "w": "That's",
+         "s": 1.05,
+         "e": 1.39
+        },
+        {
+         "w": "a",
+         "s": 1.39,
+         "e": 1.43
+        },
+        {
+         "w": "relief.",
+         "s": 1.43,
+         "e": 2.13
+        }
+       ]
+      },
+      {
+       "t": "Everyone walking past you is thinking about their own problems, not yours.",
+       "pause": 0.88,
+       "v": {
+        "k": "crowd",
+        "n": 7,
+        "pose": "think",
+        "face": "worry",
+        "hero": 3,
+        "heroFace": "calm",
+        "heroPose": "walk",
+        "title": "their problems, not yours",
+        "kw": "problems"
+       },
+       "file": "voice/60b75711d4.wav",
+       "dur": 5.074,
+       "start": 97.053,
+       "words": [
+        {
+         "w": "Everyone",
+         "s": 0.0,
+         "e": 0.49
+        },
+        {
+         "w": "walking",
+         "s": 0.49,
+         "e": 1.04
+        },
+        {
+         "w": "past",
+         "s": 1.04,
+         "e": 1.49
+        },
+        {
+         "w": "you",
+         "s": 1.49,
+         "e": 1.65
+        },
+        {
+         "w": "is",
+         "s": 1.65,
+         "e": 1.8
+        },
+        {
+         "w": "thinking",
+         "s": 1.8,
+         "e": 2.15
+        },
+        {
+         "w": "about",
+         "s": 2.15,
+         "e": 2.42
+        },
+        {
+         "w": "their",
+         "s": 2.42,
+         "e": 2.61
+        },
+        {
+         "w": "own",
+         "s": 2.61,
+         "e": 2.86
+        },
+        {
+         "w": "problems,",
+         "s": 2.86,
+         "e": 3.63
+        },
+        {
+         "w": "not",
+         "s": 3.99,
+         "e": 4.27
+        },
+        {
+         "w": "yours.",
+         "s": 4.27,
+         "e": 5.07
+        }
+       ]
+      },
+      {
+       "t": "Think about it. When did you last spend more than a minute thinking about a stranger's outfit?",
+       "pause": 0.88,
+       "v": {
+        "k": "think",
+        "items": [
+         "a stranger's outfit?",
+         "never"
+        ],
+        "sit": false,
+        "pose": "think",
+        "face": "flat",
+        "kws": [
+         "stranger",
+         "minute"
+        ]
+       },
+       "file": "voice/8c4c4818a9.wav",
+       "dur": 5.511,
+       "start": 103.007,
+       "words": [
+        {
+         "w": "Think",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "about",
+         "s": 0.26,
+         "e": 0.61
+        },
+        {
+         "w": "it.",
+         "s": 0.61,
+         "e": 0.73
+        },
+        {
+         "w": "When",
+         "s": 1.33,
+         "e": 1.51
+        },
+        {
+         "w": "did",
+         "s": 1.51,
+         "e": 1.64
+        },
+        {
+         "w": "you",
+         "s": 1.64,
+         "e": 1.75
+        },
+        {
+         "w": "last",
+         "s": 1.75,
+         "e": 2.16
+        },
+        {
+         "w": "spend",
+         "s": 2.16,
+         "e": 2.5
+        },
+        {
+         "w": "more",
+         "s": 2.5,
+         "e": 2.81
+        },
+        {
+         "w": "than",
+         "s": 2.81,
+         "e": 2.97
+        },
+        {
+         "w": "a",
+         "s": 2.97,
+         "e": 3.0
+        },
+        {
+         "w": "minute",
+         "s": 3.0,
+         "e": 3.34
+        },
+        {
+         "w": "thinking",
+         "s": 3.34,
+         "e": 3.74
+        },
+        {
+         "w": "about",
+         "s": 3.74,
+         "e": 4.0
+        },
+        {
+         "w": "a",
+         "s": 4.0,
+         "e": 4.04
+        },
+        {
+         "w": "stranger's",
+         "s": 4.04,
+         "e": 4.83
+        },
+        {
+         "w": "outfit?",
+         "s": 4.83,
+         "e": 5.51
+        }
+       ]
+      }
+     ],
+     "start": 79.197,
+     "end": 110.098
+    }
+   ],
+   "start": 75.897,
+   "cardEnd": 79.197,
+   "end": 110.098
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Reason 3",
+    "You can try new things"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "How many things have you not done because of what people might think?",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "what if they laugh?",
+         "what will they say?",
+         "I'll look stupid"
+        ],
+        "kws": [
+         "many",
+         "people",
+         "think"
+        ]
+       },
+       "file": "voice/ce9e5d451a.wav",
+       "dur": 4.418,
+       "start": 114.398,
+       "words": [
+        {
+         "w": "How",
+         "s": 0.0,
+         "e": 0.24
+        },
+        {
+         "w": "many",
+         "s": 0.24,
+         "e": 0.5
+        },
+        {
+         "w": "things",
+         "s": 0.5,
+         "e": 1.05
+        },
+        {
+         "w": "have",
+         "s": 1.05,
+         "e": 1.22
+        },
+        {
+         "w": "you",
+         "s": 1.22,
+         "e": 1.35
+        },
+        {
+         "w": "not",
+         "s": 1.35,
+         "e": 1.63
+        },
+        {
+         "w": "done",
+         "s": 1.63,
+         "e": 2.15
+        },
+        {
+         "w": "because",
+         "s": 2.51,
+         "e": 2.87
+        },
+        {
+         "w": "of",
+         "s": 2.87,
+         "e": 3.02
+        },
+        {
+         "w": "what",
+         "s": 3.02,
+         "e": 3.19
+        },
+        {
+         "w": "people",
+         "s": 3.19,
+         "e": 3.56
+        },
+        {
+         "w": "might",
+         "s": 3.56,
+         "e": 3.85
+        },
+        {
+         "w": "think?",
+         "s": 3.85,
+         "e": 4.42
+        }
+       ]
+      },
+      {
+       "t": "Going to the gym. Learning to dance. Starting a YouTube channel. Speaking up in class.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Never started",
+        "items": [
+         "the gym",
+         "dancing",
+         "a YouTube channel",
+         "speaking up"
+        ],
+        "mark": "cross",
+        "kws": [
+         "gym",
+         "dance",
+         "channel",
+         "speaking"
+        ]
+       },
+       "file": "voice/5f92ba38f9.wav",
+       "dur": 5.989,
+       "start": 119.216,
+       "words": [
+        {
+         "w": "Going",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "to",
+         "s": 0.41,
+         "e": 0.54
+        },
+        {
+         "w": "the",
+         "s": 0.54,
+         "e": 0.65
+        },
+        {
+         "w": "gym.",
+         "s": 0.65,
+         "e": 1.18
+        },
+        {
+         "w": "Learning",
+         "s": 1.53,
+         "e": 1.94
+        },
+        {
+         "w": "to",
+         "s": 1.94,
+         "e": 2.04
+        },
+        {
+         "w": "dance.",
+         "s": 2.04,
+         "e": 2.64
+        },
+        {
+         "w": "Starting",
+         "s": 2.97,
+         "e": 3.39
+        },
+        {
+         "w": "a",
+         "s": 3.39,
+         "e": 3.45
+        },
+        {
+         "w": "YouTube",
+         "s": 3.45,
+         "e": 3.95
+        },
+        {
+         "w": "channel.",
+         "s": 3.95,
+         "e": 4.49
+        },
+        {
+         "w": "Speaking",
+         "s": 4.49,
+         "e": 5.0
+        },
+        {
+         "w": "up",
+         "s": 5.0,
+         "e": 5.17
+        },
+        {
+         "w": "in",
+         "s": 5.17,
+         "e": 5.3
+        },
+        {
+         "w": "class.",
+         "s": 5.3,
+         "e": 5.99
+        }
+       ]
+      },
+      {
+       "t": "Once you realise nobody's watching that closely, you're free to be a beginner.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Free to be a beginner",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "free",
+        "p": [
+         {
+          "n": "Camera"
+         },
+         {
+          "n": "Weight",
+          "s": 0.7
+         }
+        ]
+       },
+       "file": "voice/932c0345c8.wav",
+       "dur": 5.034,
+       "start": 125.605,
+       "words": [
+        {
+         "w": "Once",
+         "s": 0.0,
+         "e": 0.35
+        },
+        {
+         "w": "you",
+         "s": 0.35,
+         "e": 0.48
+        },
+        {
+         "w": "realise",
+         "s": 0.48,
+         "e": 1.02
+        },
+        {
+         "w": "nobody's",
+         "s": 1.02,
+         "e": 1.7
+        },
+        {
+         "w": "watching",
+         "s": 1.7,
+         "e": 2.27
+        },
+        {
+         "w": "that",
+         "s": 2.27,
+         "e": 2.47
+        },
+        {
+         "w": "closely,",
+         "s": 2.47,
+         "e": 3.16
+        },
+        {
+         "w": "you're",
+         "s": 3.58,
+         "e": 3.72
+        },
+        {
+         "w": "free",
+         "s": 3.72,
+         "e": 4.06
+        },
+        {
+         "w": "to",
+         "s": 4.06,
+         "e": 4.18
+        },
+        {
+         "w": "be",
+         "s": 4.18,
+         "e": 4.37
+        },
+        {
+         "w": "a",
+         "s": 4.37,
+         "e": 4.42
+        },
+        {
+         "w": "beginner.",
+         "s": 4.42,
+         "e": 5.03
+        }
+       ]
+      },
+      {
+       "t": "Every expert you admire was once a beginner who looked a bit silly. They did it anyway.",
+       "pause": 0.88,
+       "v": {
+        "k": "climb",
+        "steps": 5,
+        "labels": [
+         "silly",
+         "awkward",
+         "okay",
+         "good",
+         "expert"
+        ],
+        "top": "expert",
+        "title": "everyone starts silly"
+       },
+       "file": "voice/d1b6d67238.wav",
+       "dur": 5.79,
+       "start": 131.519,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.35
+        },
+        {
+         "w": "expert",
+         "s": 0.35,
+         "e": 0.9
+        },
+        {
+         "w": "you",
+         "s": 0.9,
+         "e": 1.09
+        },
+        {
+         "w": "admire",
+         "s": 1.09,
+         "e": 1.65
+        },
+        {
+         "w": "was",
+         "s": 1.65,
+         "e": 1.88
+        },
+        {
+         "w": "once",
+         "s": 1.88,
+         "e": 2.23
+        },
+        {
+         "w": "a",
+         "s": 2.23,
+         "e": 2.28
+        },
+        {
+         "w": "beginner",
+         "s": 2.28,
+         "e": 2.81
+        },
+        {
+         "w": "who",
+         "s": 2.81,
+         "e": 3.0
+        },
+        {
+         "w": "looked",
+         "s": 3.0,
+         "e": 3.26
+        },
+        {
+         "w": "a",
+         "s": 3.26,
+         "e": 3.3
+        },
+        {
+         "w": "bit",
+         "s": 3.3,
+         "e": 3.51
+        },
+        {
+         "w": "silly.",
+         "s": 3.51,
+         "e": 4.03
+        },
+        {
+         "w": "They",
+         "s": 4.56,
+         "e": 4.72
+        },
+        {
+         "w": "did",
+         "s": 4.72,
+         "e": 4.95
+        },
+        {
+         "w": "it",
+         "s": 4.95,
+         "e": 5.14
+        },
+        {
+         "w": "anyway.",
+         "s": 5.14,
+         "e": 5.79
+        }
+       ]
+      },
+      {
+       "t": "The worst that usually happens? Someone notices for a second, then goes back to their own life.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "A second, then gone",
+        "sub": "the worst that usually happens",
+        "pose": "shrug",
+        "face": "smile",
+        "kw": "worst"
+       },
+       "file": "voice/936ca7fafa.wav",
+       "dur": 6.59,
+       "start": 138.189,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "worst",
+         "s": 0.12,
+         "e": 0.63
+        },
+        {
+         "w": "that",
+         "s": 0.63,
+         "e": 0.81
+        },
+        {
+         "w": "usually",
+         "s": 0.81,
+         "e": 1.35
+        },
+        {
+         "w": "happens?",
+         "s": 1.35,
+         "e": 2.06
+        },
+        {
+         "w": "Someone",
+         "s": 2.5,
+         "e": 2.99
+        },
+        {
+         "w": "notices",
+         "s": 2.99,
+         "e": 3.54
+        },
+        {
+         "w": "for",
+         "s": 3.54,
+         "e": 3.72
+        },
+        {
+         "w": "a",
+         "s": 3.72,
+         "e": 3.75
+        },
+        {
+         "w": "second,",
+         "s": 3.75,
+         "e": 4.26
+        },
+        {
+         "w": "then",
+         "s": 4.26,
+         "e": 4.82
+        },
+        {
+         "w": "goes",
+         "s": 4.82,
+         "e": 5.09
+        },
+        {
+         "w": "back",
+         "s": 5.09,
+         "e": 5.39
+        },
+        {
+         "w": "to",
+         "s": 5.39,
+         "e": 5.54
+        },
+        {
+         "w": "their",
+         "s": 5.54,
+         "e": 5.74
+        },
+        {
+         "w": "own",
+         "s": 5.74,
+         "e": 5.99
+        },
+        {
+         "w": "life.",
+         "s": 5.99,
+         "e": 6.59
+        }
+       ]
+      }
+     ],
+     "start": 113.398,
+     "end": 146.359
+    }
+   ],
+   "start": 110.098,
+   "cardEnd": 113.398,
+   "end": 146.359
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Reason 4",
+    "Mistakes are forgotten fast"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Think about the last embarrassing thing a friend did. Can you even remember it?",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "what was it again?",
+         "no idea"
+        ],
+        "sit": false,
+        "pose": "think",
+        "face": "flat"
+       },
+       "file": "voice/ab941a7285.wav",
+       "dur": 4.803,
+       "start": 150.659,
+       "words": [
+        {
+         "w": "Think",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "about",
+         "s": 0.25,
+         "e": 0.5
+        },
+        {
+         "w": "the",
+         "s": 0.5,
+         "e": 0.57
+        },
+        {
+         "w": "last",
+         "s": 0.57,
+         "e": 1.1
+        },
+        {
+         "w": "embarrassing",
+         "s": 1.1,
+         "e": 1.8
+        },
+        {
+         "w": "thing",
+         "s": 1.8,
+         "e": 2.08
+        },
+        {
+         "w": "a",
+         "s": 2.08,
+         "e": 2.12
+        },
+        {
+         "w": "friend",
+         "s": 2.12,
+         "e": 2.63
+        },
+        {
+         "w": "did.",
+         "s": 2.63,
+         "e": 3.01
+        },
+        {
+         "w": "Can",
+         "s": 3.45,
+         "e": 3.61
+        },
+        {
+         "w": "you",
+         "s": 3.61,
+         "e": 3.75
+        },
+        {
+         "w": "even",
+         "s": 3.75,
+         "e": 4.11
+        },
+        {
+         "w": "remember",
+         "s": 4.11,
+         "e": 4.66
+        },
+        {
+         "w": "it?",
+         "s": 4.66,
+         "e": 4.8
+        }
+       ]
+      },
+      {
+       "t": "Probably not. And they don't remember yours either.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Nobody remembers",
+        "sub": "not theirs, not yours",
+        "pose": "shrug",
+        "face": "smile",
+        "kw": "remember"
+       },
+       "file": "voice/65bb97b274.wav",
+       "dur": 3.259,
+       "start": 155.862,
+       "words": [
+        {
+         "w": "Probably",
+         "s": 0.0,
+         "e": 0.5
+        },
+        {
+         "w": "not.",
+         "s": 0.5,
+         "e": 1.0
+        },
+        {
+         "w": "And",
+         "s": 1.35,
+         "e": 1.48
+        },
+        {
+         "w": "they",
+         "s": 1.48,
+         "e": 1.58
+        },
+        {
+         "w": "don't",
+         "s": 1.58,
+         "e": 1.83
+        },
+        {
+         "w": "remember",
+         "s": 1.83,
+         "e": 2.26
+        },
+        {
+         "w": "yours",
+         "s": 2.26,
+         "e": 2.73
+        },
+        {
+         "w": "either.",
+         "s": 2.73,
+         "e": 3.26
+        }
+       ]
+      },
+      {
+       "t": "The memory you've been carrying for years lives mostly in one place: your own head. You're allowed to put it down.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Put it down",
+        "sub": "it only lives in your head",
+        "pose": "relaxed",
+        "face": "calm",
+        "kw": "down",
+        "p": [
+         {
+          "n": "Bag",
+          "label": "CRINGE"
+         }
+        ]
+       },
+       "file": "voice/5b7f754b19.wav",
+       "dur": 7.412,
+       "start": 159.521,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "memory",
+         "s": 0.1,
+         "e": 0.58
+        },
+        {
+         "w": "you've",
+         "s": 0.58,
+         "e": 0.78
+        },
+        {
+         "w": "been",
+         "s": 0.78,
+         "e": 0.99
+        },
+        {
+         "w": "carrying",
+         "s": 0.99,
+         "e": 1.49
+        },
+        {
+         "w": "for",
+         "s": 1.49,
+         "e": 1.64
+        },
+        {
+         "w": "years",
+         "s": 1.64,
+         "e": 2.08
+        },
+        {
+         "w": "lives",
+         "s": 2.08,
+         "e": 2.62
+        },
+        {
+         "w": "mostly",
+         "s": 2.62,
+         "e": 3.12
+        },
+        {
+         "w": "in",
+         "s": 3.12,
+         "e": 3.23
+        },
+        {
+         "w": "one",
+         "s": 3.23,
+         "e": 3.5
+        },
+        {
+         "w": "place:",
+         "s": 3.5,
+         "e": 3.99
+        },
+        {
+         "w": "your",
+         "s": 4.38,
+         "e": 4.58
+        },
+        {
+         "w": "own",
+         "s": 4.58,
+         "e": 4.92
+        },
+        {
+         "w": "head.",
+         "s": 4.92,
+         "e": 5.43
+        },
+        {
+         "w": "You're",
+         "s": 5.84,
+         "e": 6.02
+        },
+        {
+         "w": "allowed",
+         "s": 6.02,
+         "e": 6.39
+        },
+        {
+         "w": "to",
+         "s": 6.39,
+         "e": 6.47
+        },
+        {
+         "w": "put",
+         "s": 6.47,
+         "e": 6.7
+        },
+        {
+         "w": "it",
+         "s": 6.7,
+         "e": 6.84
+        },
+        {
+         "w": "down.",
+         "s": 6.84,
+         "e": 7.41
+        }
+       ]
+      },
+      {
+       "t": "The world moves on fast. You're allowed to move on too.",
+       "pause": 0.88,
+       "v": {
+        "k": "path",
+        "from": "that moment",
+        "to": "moving on",
+        "title": "you're allowed to move on"
+       },
+       "file": "voice/fda6b52033.wav",
+       "dur": 3.777,
+       "start": 167.813,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "world",
+         "s": 0.12,
+         "e": 0.46
+        },
+        {
+         "w": "moves",
+         "s": 0.46,
+         "e": 0.93
+        },
+        {
+         "w": "on",
+         "s": 0.93,
+         "e": 1.06
+        },
+        {
+         "w": "fast.",
+         "s": 1.06,
+         "e": 1.73
+        },
+        {
+         "w": "You're",
+         "s": 2.04,
+         "e": 2.25
+        },
+        {
+         "w": "allowed",
+         "s": 2.25,
+         "e": 2.59
+        },
+        {
+         "w": "to",
+         "s": 2.59,
+         "e": 2.68
+        },
+        {
+         "w": "move",
+         "s": 2.68,
+         "e": 2.98
+        },
+        {
+         "w": "on",
+         "s": 2.98,
+         "e": 3.18
+        },
+        {
+         "w": "too.",
+         "s": 3.18,
+         "e": 3.78
+        }
+       ]
+      },
+      {
+       "t": "Treat your own mistakes the way you treat your friend's. With a shrug and a smile.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "A shrug and a smile",
+        "pose": "shrug",
+        "face": "smile",
+        "kw": "shrug"
+       },
+       "file": "voice/e08ad18bb3.wav",
+       "dur": 5.269,
+       "start": 172.47,
+       "words": [
+        {
+         "w": "Treat",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "your",
+         "s": 0.28,
+         "e": 0.49
+        },
+        {
+         "w": "own",
+         "s": 0.49,
+         "e": 0.89
+        },
+        {
+         "w": "mistakes",
+         "s": 0.89,
+         "e": 1.54
+        },
+        {
+         "w": "the",
+         "s": 1.54,
+         "e": 1.61
+        },
+        {
+         "w": "way",
+         "s": 1.61,
+         "e": 1.82
+        },
+        {
+         "w": "you",
+         "s": 1.82,
+         "e": 1.98
+        },
+        {
+         "w": "treat",
+         "s": 1.98,
+         "e": 2.28
+        },
+        {
+         "w": "your",
+         "s": 2.28,
+         "e": 2.4
+        },
+        {
+         "w": "friend's.",
+         "s": 2.4,
+         "e": 3.03
+        },
+        {
+         "w": "With",
+         "s": 3.38,
+         "e": 3.61
+        },
+        {
+         "w": "a",
+         "s": 3.61,
+         "e": 3.64
+        },
+        {
+         "w": "shrug",
+         "s": 3.64,
+         "e": 4.24
+        },
+        {
+         "w": "and",
+         "s": 4.24,
+         "e": 4.43
+        },
+        {
+         "w": "a",
+         "s": 4.43,
+         "e": 4.47
+        },
+        {
+         "w": "smile.",
+         "s": 4.47,
+         "e": 5.27
+        }
+       ]
+      }
+     ],
+     "start": 149.659,
+     "end": 179.319
+    }
+   ],
+   "start": 146.359,
+   "cardEnd": 149.659,
+   "end": 179.319
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Reason 5",
+    "Approval is a trap"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "If you live for other people's approval, you'll always be performing, and always be tired.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 960,
+          "pose": "cheer",
+          "face": "worry",
+          "kw": "performing"
+         }
+        ],
+        "props": [
+         {
+          "n": "Mic",
+          "x": 1250,
+          "y": 860
+         }
+        ],
+        "title": "always performing",
+        "kw": "performing",
+        "stamp": {
+         "t": "EXHAUSTED",
+         "x": 1450,
+         "y": 450,
+         "kw": "tired",
+         "size": 70
+        }
+       },
+       "file": "voice/0d3761a582.wav",
+       "dur": 5.92,
+       "start": 183.619,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "you",
+         "s": 0.18,
+         "e": 0.34
+        },
+        {
+         "w": "live",
+         "s": 0.34,
+         "e": 0.64
+        },
+        {
+         "w": "for",
+         "s": 0.64,
+         "e": 0.9
+        },
+        {
+         "w": "other",
+         "s": 0.9,
+         "e": 1.11
+        },
+        {
+         "w": "people's",
+         "s": 1.11,
+         "e": 1.56
+        },
+        {
+         "w": "approval,",
+         "s": 1.56,
+         "e": 2.16
+        },
+        {
+         "w": "you'll",
+         "s": 2.61,
+         "e": 2.86
+        },
+        {
+         "w": "always",
+         "s": 2.86,
+         "e": 3.32
+        },
+        {
+         "w": "be",
+         "s": 3.32,
+         "e": 3.47
+        },
+        {
+         "w": "performing,",
+         "s": 3.47,
+         "e": 4.36
+        },
+        {
+         "w": "and",
+         "s": 4.36,
+         "e": 4.5
+        },
+        {
+         "w": "always",
+         "s": 4.5,
+         "e": 5.02
+        },
+        {
+         "w": "be",
+         "s": 5.02,
+         "e": 5.19
+        },
+        {
+         "w": "tired.",
+         "s": 5.19,
+         "e": 5.92
+        }
+       ]
+      },
+      {
+       "t": "And here's the twist. The people you're performing for aren't even paying attention.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 6,
+        "pose": "phone",
+        "face": "flat",
+        "title": "the audience is on their phones",
+        "kw": "attention"
+       },
+       "file": "voice/169a679aa5.wav",
+       "dur": 5.173,
+       "start": 189.939,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "here's",
+         "s": 0.17,
+         "e": 0.59
+        },
+        {
+         "w": "the",
+         "s": 0.59,
+         "e": 0.68
+        },
+        {
+         "w": "twist.",
+         "s": 0.68,
+         "e": 1.38
+        },
+        {
+         "w": "The",
+         "s": 1.83,
+         "e": 1.93
+        },
+        {
+         "w": "people",
+         "s": 1.93,
+         "e": 2.34
+        },
+        {
+         "w": "you're",
+         "s": 2.34,
+         "e": 2.51
+        },
+        {
+         "w": "performing",
+         "s": 2.51,
+         "e": 3.19
+        },
+        {
+         "w": "for",
+         "s": 3.19,
+         "e": 3.38
+        },
+        {
+         "w": "aren't",
+         "s": 3.38,
+         "e": 3.61
+        },
+        {
+         "w": "even",
+         "s": 3.61,
+         "e": 3.94
+        },
+        {
+         "w": "paying",
+         "s": 3.94,
+         "e": 4.41
+        },
+        {
+         "w": "attention.",
+         "s": 4.41,
+         "e": 5.17
+        }
+       ]
+      },
+      {
+       "t": "Stop playing to an empty theatre. Live for your own values instead.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Your own values",
+        "sub": "not an empty theatre",
+        "mark": "circle",
+        "kw": "values"
+       },
+       "file": "voice/7fbb7325b6.wav",
+       "dur": 4.863,
+       "start": 195.512,
+       "words": [
+        {
+         "w": "Stop",
+         "s": 0.0,
+         "e": 0.43
+        },
+        {
+         "w": "playing",
+         "s": 0.43,
+         "e": 0.84
+        },
+        {
+         "w": "to",
+         "s": 0.84,
+         "e": 1.02
+        },
+        {
+         "w": "an",
+         "s": 1.02,
+         "e": 1.11
+        },
+        {
+         "w": "empty",
+         "s": 1.11,
+         "e": 1.52
+        },
+        {
+         "w": "theatre.",
+         "s": 1.52,
+         "e": 2.15
+        },
+        {
+         "w": "Live",
+         "s": 2.6,
+         "e": 2.92
+        },
+        {
+         "w": "for",
+         "s": 2.92,
+         "e": 3.09
+        },
+        {
+         "w": "your",
+         "s": 3.09,
+         "e": 3.3
+        },
+        {
+         "w": "own",
+         "s": 3.3,
+         "e": 3.54
+        },
+        {
+         "w": "values",
+         "s": 3.54,
+         "e": 4.13
+        },
+        {
+         "w": "instead.",
+         "s": 4.13,
+         "e": 4.86
+        }
+       ]
+      },
+      {
+       "t": "Ask yourself, would I still do this if nobody could see it? If yes, it's yours. If no, maybe let it go.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "only for them?",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "even if no one sees?",
+         "smile",
+         "cheer",
+         null
+        ],
+        "kwl": "nobody",
+        "kwr": "yes",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/17eee5fa0f.wav",
+       "dur": 7.661,
+       "start": 201.255,
+       "words": [
+        {
+         "w": "Ask",
+         "s": 0.0,
+         "e": 0.37
+        },
+        {
+         "w": "yourself,",
+         "s": 0.37,
+         "e": 0.94
+        },
+        {
+         "w": "would",
+         "s": 0.94,
+         "e": 1.05
+        },
+        {
+         "w": "I",
+         "s": 1.05,
+         "e": 1.15
+        },
+        {
+         "w": "still",
+         "s": 1.15,
+         "e": 1.51
+        },
+        {
+         "w": "do",
+         "s": 1.51,
+         "e": 1.77
+        },
+        {
+         "w": "this",
+         "s": 1.77,
+         "e": 2.01
+        },
+        {
+         "w": "if",
+         "s": 2.01,
+         "e": 2.14
+        },
+        {
+         "w": "nobody",
+         "s": 2.14,
+         "e": 2.67
+        },
+        {
+         "w": "could",
+         "s": 2.67,
+         "e": 2.87
+        },
+        {
+         "w": "see",
+         "s": 2.87,
+         "e": 3.19
+        },
+        {
+         "w": "it?",
+         "s": 3.19,
+         "e": 3.32
+        },
+        {
+         "w": "If",
+         "s": 3.84,
+         "e": 4.0
+        },
+        {
+         "w": "yes,",
+         "s": 4.0,
+         "e": 4.43
+        },
+        {
+         "w": "it's",
+         "s": 4.43,
+         "e": 4.7
+        },
+        {
+         "w": "yours.",
+         "s": 4.7,
+         "e": 5.38
+        },
+        {
+         "w": "If",
+         "s": 5.76,
+         "e": 5.94
+        },
+        {
+         "w": "no,",
+         "s": 5.94,
+         "e": 6.32
+        },
+        {
+         "w": "maybe",
+         "s": 6.32,
+         "e": 6.8
+        },
+        {
+         "w": "let",
+         "s": 6.8,
+         "e": 6.98
+        },
+        {
+         "w": "it",
+         "s": 6.98,
+         "e": 7.06
+        },
+        {
+         "w": "go.",
+         "s": 7.06,
+         "e": 7.66
+        }
+       ]
+      },
+      {
+       "t": "The moment you stop performing, you start living.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Stop performing",
+        "sub": "start living",
+        "mark": "strike",
+        "kw": "performing"
+       },
+       "file": "voice/b86589e3c0.wav",
+       "dur": 3.069,
+       "start": 209.796,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.12
+        },
+        {
+         "w": "moment",
+         "s": 0.12,
+         "e": 0.59
+        },
+        {
+         "w": "you",
+         "s": 0.59,
+         "e": 0.69
+        },
+        {
+         "w": "stop",
+         "s": 0.69,
+         "e": 1.06
+        },
+        {
+         "w": "performing,",
+         "s": 1.06,
+         "e": 1.79
+        },
+        {
+         "w": "you",
+         "s": 2.05,
+         "e": 2.16
+        },
+        {
+         "w": "start",
+         "s": 2.16,
+         "e": 2.52
+        },
+        {
+         "w": "living.",
+         "s": 2.52,
+         "e": 3.07
+        }
+       ]
+      }
+     ],
+     "start": 182.619,
+     "end": 214.445
+    }
+   ],
+   "start": 179.319,
+   "cardEnd": 182.619,
+   "end": 214.445
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Reason 6",
+    "The few who matter"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Some people really do care about you. Your family, your real friends, the ones who show up.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "GIRL",
+          "pose": "hug",
+          "face": "smile"
+         },
+         {
+          "x": 900,
+          "pose": "hug",
+          "face": "smile",
+          "dir": -1
+         },
+         {
+          "x": 1150,
+          "look": "CAP",
+          "pose": "wave",
+          "face": "smile",
+          "dir": -1
+         }
+        ],
+        "props": [
+         {
+          "n": "Heart",
+          "kw": "care",
+          "x": 1500,
+          "y": 400
+         }
+        ],
+        "title": "the ones who show up",
+        "kw": "show"
+       },
+       "file": "voice/f7c4aa47dd.wav",
+       "dur": 5.998,
+       "start": 218.745,
+       "words": [
+        {
+         "w": "Some",
+         "s": 0.0,
+         "e": 0.33
+        },
+        {
+         "w": "people",
+         "s": 0.33,
+         "e": 0.7
+        },
+        {
+         "w": "really",
+         "s": 0.7,
+         "e": 1.02
+        },
+        {
+         "w": "do",
+         "s": 1.02,
+         "e": 1.24
+        },
+        {
+         "w": "care",
+         "s": 1.24,
+         "e": 1.56
+        },
+        {
+         "w": "about",
+         "s": 1.56,
+         "e": 1.9
+        },
+        {
+         "w": "you.",
+         "s": 1.9,
+         "e": 2.2
+        },
+        {
+         "w": "Your",
+         "s": 2.69,
+         "e": 2.86
+        },
+        {
+         "w": "family,",
+         "s": 2.86,
+         "e": 3.65
+        },
+        {
+         "w": "your",
+         "s": 3.65,
+         "e": 3.82
+        },
+        {
+         "w": "real",
+         "s": 3.82,
+         "e": 4.19
+        },
+        {
+         "w": "friends,",
+         "s": 4.19,
+         "e": 4.81
+        },
+        {
+         "w": "the",
+         "s": 4.81,
+         "e": 4.91
+        },
+        {
+         "w": "ones",
+         "s": 4.91,
+         "e": 5.2
+        },
+        {
+         "w": "who",
+         "s": 5.2,
+         "e": 5.29
+        },
+        {
+         "w": "show",
+         "s": 5.29,
+         "e": 5.66
+        },
+        {
+         "w": "up.",
+         "s": 5.66,
+         "e": 6.0
+        }
+       ]
+      },
+      {
+       "t": "And those people don't want you to be perfect. They want you to be happy.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "perfect",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "happy",
+         "big",
+         "cheer",
+         null
+        ],
+        "kwl": "perfect",
+        "kwr": "happy",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/306f9984b7.wav",
+       "dur": 4.39,
+       "start": 225.143,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.19
+        },
+        {
+         "w": "those",
+         "s": 0.19,
+         "e": 0.5
+        },
+        {
+         "w": "people",
+         "s": 0.5,
+         "e": 0.9
+        },
+        {
+         "w": "don't",
+         "s": 0.9,
+         "e": 1.15
+        },
+        {
+         "w": "want",
+         "s": 1.15,
+         "e": 1.44
+        },
+        {
+         "w": "you",
+         "s": 1.44,
+         "e": 1.56
+        },
+        {
+         "w": "to",
+         "s": 1.56,
+         "e": 1.65
+        },
+        {
+         "w": "be",
+         "s": 1.65,
+         "e": 1.79
+        },
+        {
+         "w": "perfect.",
+         "s": 1.79,
+         "e": 2.5
+        },
+        {
+         "w": "They",
+         "s": 2.9,
+         "e": 3.03
+        },
+        {
+         "w": "want",
+         "s": 3.03,
+         "e": 3.41
+        },
+        {
+         "w": "you",
+         "s": 3.41,
+         "e": 3.52
+        },
+        {
+         "w": "to",
+         "s": 3.52,
+         "e": 3.6
+        },
+        {
+         "w": "be",
+         "s": 3.6,
+         "e": 3.75
+        },
+        {
+         "w": "happy.",
+         "s": 3.75,
+         "e": 4.39
+        }
+       ]
+      },
+      {
+       "t": "Their opinion matters. Strangers on the internet don't get a vote.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Strangers don't get a vote",
+        "pose": "point",
+        "face": "calm",
+        "kw": "strangers",
+        "p": [
+         {
+          "n": "Phone",
+          "label": "X"
+         }
+        ]
+       },
+       "file": "voice/8e7901f45f.wav",
+       "dur": 4.422,
+       "start": 229.933,
+       "words": [
+        {
+         "w": "Their",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "opinion",
+         "s": 0.2,
+         "e": 0.72
+        },
+        {
+         "w": "matters.",
+         "s": 0.72,
+         "e": 1.36
+        },
+        {
+         "w": "Strangers",
+         "s": 1.77,
+         "e": 2.55
+        },
+        {
+         "w": "on",
+         "s": 2.55,
+         "e": 2.72
+        },
+        {
+         "w": "the",
+         "s": 2.72,
+         "e": 2.85
+        },
+        {
+         "w": "internet",
+         "s": 2.85,
+         "e": 3.33
+        },
+        {
+         "w": "don't",
+         "s": 3.33,
+         "e": 3.68
+        },
+        {
+         "w": "get",
+         "s": 3.68,
+         "e": 3.83
+        },
+        {
+         "w": "a",
+         "s": 3.83,
+         "e": 3.86
+        },
+        {
+         "w": "vote.",
+         "s": 3.86,
+         "e": 4.42
+        }
+       ]
+      },
+      {
+       "t": "Focus on the people who love you. Ignore the crowd that doesn't even know your name.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "the crowd",
+         "flat",
+         "phone",
+         "CAP"
+        ],
+        "r": [
+         "the people who love you",
+         "smile",
+         "hug",
+         null
+        ],
+        "kwl": "crowd",
+        "kwr": "love",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/4f956b0c93.wav",
+       "dur": 5.466,
+       "start": 235.235,
+       "words": [
+        {
+         "w": "Focus",
+         "s": 0.0,
+         "e": 0.64
+        },
+        {
+         "w": "on",
+         "s": 0.64,
+         "e": 0.85
+        },
+        {
+         "w": "the",
+         "s": 0.85,
+         "e": 0.91
+        },
+        {
+         "w": "people",
+         "s": 0.91,
+         "e": 1.3
+        },
+        {
+         "w": "who",
+         "s": 1.3,
+         "e": 1.48
+        },
+        {
+         "w": "love",
+         "s": 1.48,
+         "e": 1.82
+        },
+        {
+         "w": "you.",
+         "s": 1.82,
+         "e": 2.09
+        },
+        {
+         "w": "Ignore",
+         "s": 2.56,
+         "e": 3.04
+        },
+        {
+         "w": "the",
+         "s": 3.04,
+         "e": 3.16
+        },
+        {
+         "w": "crowd",
+         "s": 3.16,
+         "e": 3.8
+        },
+        {
+         "w": "that",
+         "s": 3.8,
+         "e": 3.96
+        },
+        {
+         "w": "doesn't",
+         "s": 3.96,
+         "e": 4.28
+        },
+        {
+         "w": "even",
+         "s": 4.28,
+         "e": 4.58
+        },
+        {
+         "w": "know",
+         "s": 4.58,
+         "e": 4.78
+        },
+        {
+         "w": "your",
+         "s": 4.78,
+         "e": 4.94
+        },
+        {
+         "w": "name.",
+         "s": 4.94,
+         "e": 5.47
+        }
+       ]
+      }
+     ],
+     "start": 217.745,
+     "end": 242.281
+    }
+   ],
+   "start": 214.445,
+   "cardEnd": 217.745,
+   "end": 242.281
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Reason 7",
+    "Freedom to be yourself"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "When you stop living for an imaginary audience, something changes. You start making choices for you.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "the audience",
+        "to": "you",
+        "title": "choices for you"
+       },
+       "file": "voice/96e2995fee.wav",
+       "dur": 6.942,
+       "start": 246.581,
+       "words": [
+        {
+         "w": "When",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "you",
+         "s": 0.17,
+         "e": 0.29
+        },
+        {
+         "w": "stop",
+         "s": 0.29,
+         "e": 0.75
+        },
+        {
+         "w": "living",
+         "s": 0.75,
+         "e": 1.12
+        },
+        {
+         "w": "for",
+         "s": 1.12,
+         "e": 1.36
+        },
+        {
+         "w": "an",
+         "s": 1.36,
+         "e": 1.45
+        },
+        {
+         "w": "imaginary",
+         "s": 1.45,
+         "e": 2.31
+        },
+        {
+         "w": "audience,",
+         "s": 2.31,
+         "e": 3.03
+        },
+        {
+         "w": "something",
+         "s": 3.32,
+         "e": 3.77
+        },
+        {
+         "w": "changes.",
+         "s": 3.77,
+         "e": 4.55
+        },
+        {
+         "w": "You",
+         "s": 5.01,
+         "e": 5.13
+        },
+        {
+         "w": "start",
+         "s": 5.13,
+         "e": 5.45
+        },
+        {
+         "w": "making",
+         "s": 5.45,
+         "e": 5.81
+        },
+        {
+         "w": "choices",
+         "s": 5.81,
+         "e": 6.38
+        },
+        {
+         "w": "for",
+         "s": 6.38,
+         "e": 6.56
+        },
+        {
+         "w": "you.",
+         "s": 6.56,
+         "e": 6.94
+        }
+       ]
+      },
+      {
+       "t": "You dress how you like. You chase what excites you. You say what you actually think.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Freedom",
+        "items": [
+         "dress how you like",
+         "chase what excites you",
+         "say what you think"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "dress",
+         "chase",
+         "say"
+        ]
+       },
+       "file": "voice/a2e9e703e8.wav",
+       "dur": 5.413,
+       "start": 253.923,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "dress",
+         "s": 0.18,
+         "e": 0.52
+        },
+        {
+         "w": "how",
+         "s": 0.52,
+         "e": 0.74
+        },
+        {
+         "w": "you",
+         "s": 0.74,
+         "e": 0.89
+        },
+        {
+         "w": "like.",
+         "s": 0.89,
+         "e": 1.36
+        },
+        {
+         "w": "You",
+         "s": 1.7,
+         "e": 1.83
+        },
+        {
+         "w": "chase",
+         "s": 1.83,
+         "e": 2.22
+        },
+        {
+         "w": "what",
+         "s": 2.22,
+         "e": 2.41
+        },
+        {
+         "w": "excites",
+         "s": 2.41,
+         "e": 2.97
+        },
+        {
+         "w": "you.",
+         "s": 2.97,
+         "e": 3.25
+        },
+        {
+         "w": "You",
+         "s": 3.56,
+         "e": 3.7
+        },
+        {
+         "w": "say",
+         "s": 3.7,
+         "e": 3.92
+        },
+        {
+         "w": "what",
+         "s": 3.92,
+         "e": 4.15
+        },
+        {
+         "w": "you",
+         "s": 4.15,
+         "e": 4.33
+        },
+        {
+         "w": "actually",
+         "s": 4.33,
+         "e": 4.82
+        },
+        {
+         "w": "think.",
+         "s": 4.82,
+         "e": 5.41
+        }
+       ]
+      },
+      {
+       "t": "Nobody's watching. So you might as well dance.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Might as well dance",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "dance",
+        "mark": "underline"
+       },
+       "file": "voice/89684708c5.wav",
+       "dur": 3.282,
+       "start": 259.736,
+       "words": [
+        {
+         "w": "Nobody's",
+         "s": 0.0,
+         "e": 0.7
+        },
+        {
+         "w": "watching.",
+         "s": 0.7,
+         "e": 1.34
+        },
+        {
+         "w": "So",
+         "s": 1.65,
+         "e": 1.79
+        },
+        {
+         "w": "you",
+         "s": 1.79,
+         "e": 1.92
+        },
+        {
+         "w": "might",
+         "s": 1.92,
+         "e": 2.19
+        },
+        {
+         "w": "as",
+         "s": 2.19,
+         "e": 2.33
+        },
+        {
+         "w": "well",
+         "s": 2.33,
+         "e": 2.64
+        },
+        {
+         "w": "dance.",
+         "s": 2.64,
+         "e": 3.28
+        }
+       ]
+      },
+      {
+       "t": "Imagine how much lighter life would feel if you stopped asking what will they think.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Much lighter",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "lighter",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.95
+         }
+        ]
+       },
+       "file": "voice/2d39f5da52.wav",
+       "dur": 5.235,
+       "start": 263.898,
+       "words": [
+        {
+         "w": "Imagine",
+         "s": 0.0,
+         "e": 0.64
+        },
+        {
+         "w": "how",
+         "s": 0.64,
+         "e": 0.89
+        },
+        {
+         "w": "much",
+         "s": 0.89,
+         "e": 1.19
+        },
+        {
+         "w": "lighter",
+         "s": 1.19,
+         "e": 1.47
+        },
+        {
+         "w": "life",
+         "s": 1.47,
+         "e": 1.89
+        },
+        {
+         "w": "would",
+         "s": 1.89,
+         "e": 2.02
+        },
+        {
+         "w": "feel",
+         "s": 2.02,
+         "e": 2.56
+        },
+        {
+         "w": "if",
+         "s": 2.86,
+         "e": 2.99
+        },
+        {
+         "w": "you",
+         "s": 2.99,
+         "e": 3.12
+        },
+        {
+         "w": "stopped",
+         "s": 3.12,
+         "e": 3.56
+        },
+        {
+         "w": "asking",
+         "s": 3.56,
+         "e": 4.12
+        },
+        {
+         "w": "what",
+         "s": 4.12,
+         "e": 4.26
+        },
+        {
+         "w": "will",
+         "s": 4.26,
+         "e": 4.48
+        },
+        {
+         "w": "they",
+         "s": 4.48,
+         "e": 4.65
+        },
+        {
+         "w": "think.",
+         "s": 4.65,
+         "e": 5.23
+        }
+       ]
+      }
+     ],
+     "start": 245.581,
+     "end": 270.713
+    }
+   ],
+   "start": 242.281,
+   "cardEnd": 245.581,
+   "end": 270.713
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "The voice in your head that says everyone's judging you is lying.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "That voice is lying",
+        "pose": "point",
+        "face": "calm",
+        "kw": "lying",
+        "stamp": {
+         "t": "FALSE",
+         "x": 1230,
+         "y": 700,
+         "kw": "lying"
+        }
+       },
+       "file": "voice/280bd88910.wav",
+       "dur": 4.243,
+       "start": 271.713,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "voice",
+         "s": 0.1,
+         "e": 0.59
+        },
+        {
+         "w": "in",
+         "s": 0.59,
+         "e": 0.71
+        },
+        {
+         "w": "your",
+         "s": 0.71,
+         "e": 0.89
+        },
+        {
+         "w": "head",
+         "s": 0.89,
+         "e": 1.33
+        },
+        {
+         "w": "that",
+         "s": 1.33,
+         "e": 1.57
+        },
+        {
+         "w": "says",
+         "s": 1.57,
+         "e": 1.9
+        },
+        {
+         "w": "everyone's",
+         "s": 2.18,
+         "e": 2.74
+        },
+        {
+         "w": "judging",
+         "s": 2.74,
+         "e": 3.26
+        },
+        {
+         "w": "you",
+         "s": 3.26,
+         "e": 3.51
+        },
+        {
+         "w": "is",
+         "s": 3.51,
+         "e": 3.63
+        },
+        {
+         "w": "lying.",
+         "s": 3.63,
+         "e": 4.24
+        }
+       ]
+      },
+      {
+       "t": "Most people are too busy with their own lives to notice yours.",
+       "pause": 0.4,
+       "v": {
+        "k": "crowd",
+        "n": 7,
+        "pose": "phone",
+        "face": "flat",
+        "hero": 3,
+        "heroFace": "smile",
+        "heroPose": "walk",
+        "title": "everyone is busy",
+        "kw": "busy"
+       },
+       "file": "voice/67e1618d8f.wav",
+       "dur": 4.203,
+       "start": 276.356,
+       "words": [
+        {
+         "w": "Most",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "people",
+         "s": 0.34,
+         "e": 0.73
+        },
+        {
+         "w": "are",
+         "s": 0.73,
+         "e": 0.86
+        },
+        {
+         "w": "too",
+         "s": 0.86,
+         "e": 1.17
+        },
+        {
+         "w": "busy",
+         "s": 1.17,
+         "e": 1.65
+        },
+        {
+         "w": "with",
+         "s": 1.65,
+         "e": 1.85
+        },
+        {
+         "w": "their",
+         "s": 1.85,
+         "e": 2.04
+        },
+        {
+         "w": "own",
+         "s": 2.04,
+         "e": 2.28
+        },
+        {
+         "w": "lives",
+         "s": 2.28,
+         "e": 2.97
+        },
+        {
+         "w": "to",
+         "s": 2.97,
+         "e": 3.08
+        },
+        {
+         "w": "notice",
+         "s": 3.08,
+         "e": 3.49
+        },
+        {
+         "w": "yours.",
+         "s": 3.49,
+         "e": 4.2
+        }
+       ]
+      },
+      {
+       "t": "Ten years from now, you won't regret the times you looked silly. You'll regret the times you didn't try.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "looked silly",
+         "smile",
+         "shrug",
+         null
+        ],
+        "r": [
+         "didn't try",
+         "sad",
+         "sitSad",
+         null
+        ],
+        "kwl": "silly",
+        "kwr": "try",
+        "lc": "green",
+        "rc": "red"
+       },
+       "file": "voice/d74e362568.wav",
+       "dur": 6.605,
+       "start": 280.959,
+       "words": [
+        {
+         "w": "Ten",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "years",
+         "s": 0.28,
+         "e": 0.61
+        },
+        {
+         "w": "from",
+         "s": 0.61,
+         "e": 0.79
+        },
+        {
+         "w": "now,",
+         "s": 0.79,
+         "e": 1.28
+        },
+        {
+         "w": "you",
+         "s": 1.62,
+         "e": 1.74
+        },
+        {
+         "w": "won't",
+         "s": 1.74,
+         "e": 2.01
+        },
+        {
+         "w": "regret",
+         "s": 2.01,
+         "e": 2.39
+        },
+        {
+         "w": "the",
+         "s": 2.39,
+         "e": 2.5
+        },
+        {
+         "w": "times",
+         "s": 2.5,
+         "e": 3.01
+        },
+        {
+         "w": "you",
+         "s": 3.01,
+         "e": 3.15
+        },
+        {
+         "w": "looked",
+         "s": 3.15,
+         "e": 3.4
+        },
+        {
+         "w": "silly.",
+         "s": 3.4,
+         "e": 3.95
+        },
+        {
+         "w": "You'll",
+         "s": 4.42,
+         "e": 4.61
+        },
+        {
+         "w": "regret",
+         "s": 4.61,
+         "e": 4.99
+        },
+        {
+         "w": "the",
+         "s": 4.99,
+         "e": 5.1
+        },
+        {
+         "w": "times",
+         "s": 5.1,
+         "e": 5.61
+        },
+        {
+         "w": "you",
+         "s": 5.61,
+         "e": 5.74
+        },
+        {
+         "w": "didn't",
+         "s": 5.74,
+         "e": 5.97
+        },
+        {
+         "w": "try.",
+         "s": 5.97,
+         "e": 6.6
+        }
+       ]
+      },
+      {
+       "t": "That's not lonely. That's freedom. So go do the thing you've been scared to do.",
+       "pause": 1.12,
+       "v": {
+        "k": "word",
+        "w": "Go do the thing",
+        "mark": "underline",
+        "kw": "thing"
+       },
+       "file": "voice/5d9bf3ca25.wav",
+       "dur": 5.045,
+       "start": 287.964,
+       "words": [
+        {
+         "w": "That's",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "not",
+         "s": 0.29,
+         "e": 0.54
+        },
+        {
+         "w": "lonely.",
+         "s": 0.54,
+         "e": 1.11
+        },
+        {
+         "w": "That's",
+         "s": 1.45,
+         "e": 1.73
+        },
+        {
+         "w": "freedom.",
+         "s": 1.73,
+         "e": 2.36
+        },
+        {
+         "w": "So",
+         "s": 2.72,
+         "e": 2.91
+        },
+        {
+         "w": "go",
+         "s": 2.91,
+         "e": 3.15
+        },
+        {
+         "w": "do",
+         "s": 3.15,
+         "e": 3.28
+        },
+        {
+         "w": "the",
+         "s": 3.28,
+         "e": 3.37
+        },
+        {
+         "w": "thing",
+         "s": 3.37,
+         "e": 3.63
+        },
+        {
+         "w": "you've",
+         "s": 3.63,
+         "e": 3.79
+        },
+        {
+         "w": "been",
+         "s": 3.79,
+         "e": 3.96
+        },
+        {
+         "w": "scared",
+         "s": 3.96,
+         "e": 4.44
+        },
+        {
+         "w": "to",
+         "s": 4.44,
+         "e": 4.53
+        },
+        {
+         "w": "do.",
+         "s": 4.53,
+         "e": 5.04
+        }
+       ]
+      }
+     ],
+     "start": 270.713,
+     "end": 294.829
+    }
+   ],
+   "start": 270.713,
+   "end": 294.829
+  }
+ ],
+ "outroStart": 294.829,
+ "total": 302.329
+}

@@ -1,0 +1,4209 @@
+{
+ "slug": "why-you-are-always-tired",
+ "title": "Why You're Always Tired (It's Not Just Your Sleep)",
+ "mood": "minor",
+ "outro": [
+  "Energy isn't found. It's built.",
+  "Fix one drain this week, then the next.",
+  "Subscribe for your next wake up call."
+ ],
+ "thumb": {
+  "top": "It's not your sleep",
+  "l1": "Always",
+  "l2": "Tired?",
+  "ul": 620,
+  "b1": "7 hidden habits draining",
+  "b2": "your energy every day",
+  "seal": "7",
+  "figs": [
+   {
+    "x": 1420,
+    "pose": "slump",
+    "face": "sad",
+    "s": 1.7
+   }
+  ],
+  "props": [
+   {
+    "n": "Battery",
+    "x": 1200,
+    "y": 330,
+    "level": 0.08,
+    "s": 1.2
+   },
+   {
+    "n": "Phone",
+    "x": 1170,
+    "y": 700,
+    "s": 0.9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "You slept eight hours. You still woke up exhausted.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 1250,
+          "pose": "sitSad",
+          "face": "sad",
+          "kw": "woke"
+         }
+        ],
+        "props": [
+         {
+          "n": "Bed",
+          "s": 1.4,
+          "x": 1250,
+          "y": 860
+         },
+         {
+          "n": "Alarm",
+          "s": 1.2,
+          "kw": "woke",
+          "x": 500,
+          "y": 520
+         }
+        ],
+        "title": "8 hours... still tired",
+        "tx": 600,
+        "ty": 250,
+        "kw": "eight"
+       },
+       "file": "voice/e92a6c8e9d.wav",
+       "dur": 3.612,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "slept",
+         "s": 0.17,
+         "e": 0.62
+        },
+        {
+         "w": "eight",
+         "s": 0.62,
+         "e": 0.88
+        },
+        {
+         "w": "hours.",
+         "s": 0.88,
+         "e": 1.5
+        },
+        {
+         "w": "You",
+         "s": 1.8,
+         "e": 1.95
+        },
+        {
+         "w": "still",
+         "s": 1.95,
+         "e": 2.26
+        },
+        {
+         "w": "woke",
+         "s": 2.26,
+         "e": 2.54
+        },
+        {
+         "w": "up",
+         "s": 2.54,
+         "e": 2.69
+        },
+        {
+         "w": "exhausted.",
+         "s": 2.69,
+         "e": 3.61
+        }
+       ]
+      },
+      {
+       "t": "By two in the afternoon you need coffee. By evening you're too tired to do anything, but somehow not tired enough to sleep.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Tired but wired",
+        "sub": "too tired to do anything, not tired enough to sleep",
+        "pose": "slump",
+        "face": "worry",
+        "kw": "evening",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.15
+         }
+        ]
+       },
+       "file": "voice/c4e71a9da4.wav",
+       "dur": 8.438,
+       "start": 5.612,
+       "words": [
+        {
+         "w": "By",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "two",
+         "s": 0.25,
+         "e": 0.62
+        },
+        {
+         "w": "in",
+         "s": 0.62,
+         "e": 0.72
+        },
+        {
+         "w": "the",
+         "s": 0.72,
+         "e": 0.86
+        },
+        {
+         "w": "afternoon",
+         "s": 0.86,
+         "e": 1.56
+        },
+        {
+         "w": "you",
+         "s": 1.56,
+         "e": 1.68
+        },
+        {
+         "w": "need",
+         "s": 1.68,
+         "e": 1.95
+        },
+        {
+         "w": "coffee.",
+         "s": 1.95,
+         "e": 2.6
+        },
+        {
+         "w": "By",
+         "s": 3.17,
+         "e": 3.34
+        },
+        {
+         "w": "evening",
+         "s": 3.34,
+         "e": 3.86
+        },
+        {
+         "w": "you're",
+         "s": 3.86,
+         "e": 4.05
+        },
+        {
+         "w": "too",
+         "s": 4.05,
+         "e": 4.34
+        },
+        {
+         "w": "tired",
+         "s": 4.34,
+         "e": 4.75
+        },
+        {
+         "w": "to",
+         "s": 4.75,
+         "e": 4.83
+        },
+        {
+         "w": "do",
+         "s": 4.83,
+         "e": 5.05
+        },
+        {
+         "w": "anything,",
+         "s": 5.05,
+         "e": 5.62
+        },
+        {
+         "w": "but",
+         "s": 5.93,
+         "e": 6.1
+        },
+        {
+         "w": "somehow",
+         "s": 6.1,
+         "e": 6.62
+        },
+        {
+         "w": "not",
+         "s": 6.62,
+         "e": 6.93
+        },
+        {
+         "w": "tired",
+         "s": 6.93,
+         "e": 7.41
+        },
+        {
+         "w": "enough",
+         "s": 7.41,
+         "e": 7.68
+        },
+        {
+         "w": "to",
+         "s": 7.68,
+         "e": 7.79
+        },
+        {
+         "w": "sleep.",
+         "s": 7.79,
+         "e": 8.44
+        }
+       ]
+      },
+      {
+       "t": "If that sounds familiar, sleep might not be the whole problem.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Not just sleep",
+        "mark": "strike",
+        "kw": "sleep"
+       },
+       "file": "voice/bff28df202.wav",
+       "dur": 3.983,
+       "start": 14.45,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "that",
+         "s": 0.18,
+         "e": 0.38
+        },
+        {
+         "w": "sounds",
+         "s": 0.38,
+         "e": 0.8
+        },
+        {
+         "w": "familiar,",
+         "s": 0.8,
+         "e": 1.52
+        },
+        {
+         "w": "sleep",
+         "s": 1.87,
+         "e": 2.26
+        },
+        {
+         "w": "might",
+         "s": 2.26,
+         "e": 2.53
+        },
+        {
+         "w": "not",
+         "s": 2.53,
+         "e": 2.8
+        },
+        {
+         "w": "be",
+         "s": 2.8,
+         "e": 2.94
+        },
+        {
+         "w": "the",
+         "s": 2.94,
+         "e": 3.03
+        },
+        {
+         "w": "whole",
+         "s": 3.03,
+         "e": 3.3
+        },
+        {
+         "w": "problem.",
+         "s": 3.3,
+         "e": 3.98
+        }
+       ]
+      },
+      {
+       "t": "Feeling exhausted all the time isn't normal, even if it's common. And usually, it has causes you can change.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Common, not normal",
+        "mark": "box",
+        "kw": "normal"
+       },
+       "file": "voice/157311eca9.wav",
+       "dur": 7.91,
+       "start": 18.833,
+       "words": [
+        {
+         "w": "Feeling",
+         "s": 0.0,
+         "e": 0.45
+        },
+        {
+         "w": "exhausted",
+         "s": 0.45,
+         "e": 1.13
+        },
+        {
+         "w": "all",
+         "s": 1.13,
+         "e": 1.53
+        },
+        {
+         "w": "the",
+         "s": 1.53,
+         "e": 1.63
+        },
+        {
+         "w": "time",
+         "s": 1.63,
+         "e": 2.12
+        },
+        {
+         "w": "isn't",
+         "s": 2.12,
+         "e": 2.48
+        },
+        {
+         "w": "normal,",
+         "s": 2.48,
+         "e": 3.03
+        },
+        {
+         "w": "even",
+         "s": 3.31,
+         "e": 3.66
+        },
+        {
+         "w": "if",
+         "s": 3.66,
+         "e": 3.81
+        },
+        {
+         "w": "it's",
+         "s": 3.81,
+         "e": 3.97
+        },
+        {
+         "w": "common.",
+         "s": 3.97,
+         "e": 4.57
+        },
+        {
+         "w": "And",
+         "s": 5.1,
+         "e": 5.25
+        },
+        {
+         "w": "usually,",
+         "s": 5.25,
+         "e": 5.99
+        },
+        {
+         "w": "it",
+         "s": 5.99,
+         "e": 6.07
+        },
+        {
+         "w": "has",
+         "s": 6.07,
+         "e": 6.25
+        },
+        {
+         "w": "causes",
+         "s": 6.25,
+         "e": 6.78
+        },
+        {
+         "w": "you",
+         "s": 6.78,
+         "e": 6.91
+        },
+        {
+         "w": "can",
+         "s": 6.91,
+         "e": 7.1
+        },
+        {
+         "w": "change.",
+         "s": 7.1,
+         "e": 7.91
+        }
+       ]
+      },
+      {
+       "t": "Here are seven hidden reasons you're always tired, and what to do about each one.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 energy drains",
+        "sub": "and how to fix them",
+        "mark": "circle",
+        "kw": "seven"
+       },
+       "file": "voice/d867884f36.wav",
+       "dur": 5.148,
+       "start": 27.143,
+       "words": [
+        {
+         "w": "Here",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "are",
+         "s": 0.28,
+         "e": 0.38
+        },
+        {
+         "w": "seven",
+         "s": 0.38,
+         "e": 0.83
+        },
+        {
+         "w": "hidden",
+         "s": 0.83,
+         "e": 1.31
+        },
+        {
+         "w": "reasons",
+         "s": 1.31,
+         "e": 1.82
+        },
+        {
+         "w": "you're",
+         "s": 1.82,
+         "e": 1.99
+        },
+        {
+         "w": "always",
+         "s": 1.99,
+         "e": 2.49
+        },
+        {
+         "w": "tired,",
+         "s": 2.49,
+         "e": 3.15
+        },
+        {
+         "w": "and",
+         "s": 3.55,
+         "e": 3.74
+        },
+        {
+         "w": "what",
+         "s": 3.74,
+         "e": 3.88
+        },
+        {
+         "w": "to",
+         "s": 3.88,
+         "e": 3.98
+        },
+        {
+         "w": "do",
+         "s": 3.98,
+         "e": 4.27
+        },
+        {
+         "w": "about",
+         "s": 4.27,
+         "e": 4.56
+        },
+        {
+         "w": "each",
+         "s": 4.56,
+         "e": 4.78
+        },
+        {
+         "w": "one.",
+         "s": 4.78,
+         "e": 5.15
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 33.871
+    }
+   ],
+   "start": 0.6,
+   "end": 33.871
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Drain 1",
+    "Your phone at night"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Scrolling in bed keeps your brain alert. Every new video is a tiny jolt of excitement.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 900,
+          "pose": "phone",
+          "face": "open",
+          "kw": "scrolling"
+         }
+        ],
+        "props": [
+         {
+          "n": "Bed",
+          "s": 1.4,
+          "x": 900,
+          "y": 860
+         },
+         {
+          "n": "Bolt",
+          "kw": "jolt",
+          "x": 1350,
+          "y": 400
+         },
+         {
+          "n": "Moon",
+          "x": 400,
+          "y": 250
+         }
+        ],
+        "title": "tiny jolts of excitement",
+        "tx": 1250,
+        "ty": 200,
+        "kw": "excitement"
+       },
+       "file": "voice/7b75643134.wav",
+       "dur": 6.293,
+       "start": 38.171,
+       "words": [
+        {
+         "w": "Scrolling",
+         "s": 0.0,
+         "e": 0.64
+        },
+        {
+         "w": "in",
+         "s": 0.64,
+         "e": 0.81
+        },
+        {
+         "w": "bed",
+         "s": 0.81,
+         "e": 1.17
+        },
+        {
+         "w": "keeps",
+         "s": 1.17,
+         "e": 1.56
+        },
+        {
+         "w": "your",
+         "s": 1.56,
+         "e": 1.68
+        },
+        {
+         "w": "brain",
+         "s": 1.68,
+         "e": 2.09
+        },
+        {
+         "w": "alert.",
+         "s": 2.09,
+         "e": 2.62
+        },
+        {
+         "w": "Every",
+         "s": 3.18,
+         "e": 3.44
+        },
+        {
+         "w": "new",
+         "s": 3.44,
+         "e": 3.66
+        },
+        {
+         "w": "video",
+         "s": 3.66,
+         "e": 4.17
+        },
+        {
+         "w": "is",
+         "s": 4.17,
+         "e": 4.3
+        },
+        {
+         "w": "a",
+         "s": 4.3,
+         "e": 4.37
+        },
+        {
+         "w": "tiny",
+         "s": 4.37,
+         "e": 4.95
+        },
+        {
+         "w": "jolt",
+         "s": 4.95,
+         "e": 5.41
+        },
+        {
+         "w": "of",
+         "s": 5.41,
+         "e": 5.51
+        },
+        {
+         "w": "excitement.",
+         "s": 5.51,
+         "e": 6.29
+        }
+       ]
+      },
+      {
+       "t": "And bright screens late at night can delay the release of melatonin, the hormone that makes you sleepy.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Melatonin delayed",
+        "sub": "the sleep hormone",
+        "pose": "phone",
+        "face": "worry",
+        "kw": "melatonin",
+        "p": [
+         {
+          "n": "Phone"
+         },
+         {
+          "n": "Moon"
+         }
+        ]
+       },
+       "file": "voice/8eeb29cbe5.wav",
+       "dur": 6.763,
+       "start": 44.864,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "bright",
+         "s": 0.21,
+         "e": 0.51
+        },
+        {
+         "w": "screens",
+         "s": 0.51,
+         "e": 1.13
+        },
+        {
+         "w": "late",
+         "s": 1.13,
+         "e": 1.41
+        },
+        {
+         "w": "at",
+         "s": 1.41,
+         "e": 1.52
+        },
+        {
+         "w": "night",
+         "s": 1.52,
+         "e": 2.05
+        },
+        {
+         "w": "can",
+         "s": 2.05,
+         "e": 2.24
+        },
+        {
+         "w": "delay",
+         "s": 2.24,
+         "e": 2.63
+        },
+        {
+         "w": "the",
+         "s": 2.63,
+         "e": 2.72
+        },
+        {
+         "w": "release",
+         "s": 2.72,
+         "e": 3.25
+        },
+        {
+         "w": "of",
+         "s": 3.25,
+         "e": 3.38
+        },
+        {
+         "w": "melatonin,",
+         "s": 3.38,
+         "e": 4.32
+        },
+        {
+         "w": "the",
+         "s": 4.75,
+         "e": 4.82
+        },
+        {
+         "w": "hormone",
+         "s": 4.82,
+         "e": 5.54
+        },
+        {
+         "w": "that",
+         "s": 5.54,
+         "e": 5.68
+        },
+        {
+         "w": "makes",
+         "s": 5.68,
+         "e": 5.99
+        },
+        {
+         "w": "you",
+         "s": 5.99,
+         "e": 6.1
+        },
+        {
+         "w": "sleepy.",
+         "s": 6.1,
+         "e": 6.76
+        }
+       ]
+      },
+      {
+       "t": "So you fall asleep later, and sleep lighter. Try putting the phone outside the bedroom thirty minutes before sleep.",
+       "pause": 0.88,
+       "v": {
+        "k": "stat",
+        "n": "30 min",
+        "label": "phone-free before bed",
+        "sub": "charge it outside the bedroom",
+        "kw": "thirty",
+        "pose": "relaxed",
+        "face": "smile"
+       },
+       "file": "voice/0fc59fcb5f.wav",
+       "dur": 7.46,
+       "start": 52.027,
+       "words": [
+        {
+         "w": "So",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "you",
+         "s": 0.17,
+         "e": 0.31
+        },
+        {
+         "w": "fall",
+         "s": 0.31,
+         "e": 0.67
+        },
+        {
+         "w": "asleep",
+         "s": 0.67,
+         "e": 1.14
+        },
+        {
+         "w": "later,",
+         "s": 1.14,
+         "e": 1.77
+        },
+        {
+         "w": "and",
+         "s": 1.77,
+         "e": 1.93
+        },
+        {
+         "w": "sleep",
+         "s": 1.93,
+         "e": 2.3
+        },
+        {
+         "w": "lighter.",
+         "s": 2.3,
+         "e": 2.77
+        },
+        {
+         "w": "Try",
+         "s": 3.32,
+         "e": 3.66
+        },
+        {
+         "w": "putting",
+         "s": 3.66,
+         "e": 4.02
+        },
+        {
+         "w": "the",
+         "s": 4.02,
+         "e": 4.08
+        },
+        {
+         "w": "phone",
+         "s": 4.08,
+         "e": 4.53
+        },
+        {
+         "w": "outside",
+         "s": 4.53,
+         "e": 5.04
+        },
+        {
+         "w": "the",
+         "s": 5.04,
+         "e": 5.11
+        },
+        {
+         "w": "bedroom",
+         "s": 5.11,
+         "e": 5.65
+        },
+        {
+         "w": "thirty",
+         "s": 5.65,
+         "e": 6.07
+        },
+        {
+         "w": "minutes",
+         "s": 6.07,
+         "e": 6.43
+        },
+        {
+         "w": "before",
+         "s": 6.43,
+         "e": 6.83
+        },
+        {
+         "w": "sleep.",
+         "s": 6.83,
+         "e": 7.46
+        }
+       ]
+      },
+      {
+       "t": "Your bedroom should be for sleep. Dark, cool and quiet. Not a cinema, not an office.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Your bedroom",
+        "items": [
+         "dark",
+         "cool",
+         "quiet"
+        ],
+        "mark": "check",
+        "kws": [
+         "dark",
+         "cool",
+         "quiet"
+        ]
+       },
+       "file": "voice/3c41576365.wav",
+       "dur": 5.964,
+       "start": 60.367,
+       "words": [
+        {
+         "w": "Your",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "bedroom",
+         "s": 0.2,
+         "e": 0.67
+        },
+        {
+         "w": "should",
+         "s": 0.67,
+         "e": 0.86
+        },
+        {
+         "w": "be",
+         "s": 0.86,
+         "e": 1.0
+        },
+        {
+         "w": "for",
+         "s": 1.0,
+         "e": 1.17
+        },
+        {
+         "w": "sleep.",
+         "s": 1.17,
+         "e": 1.72
+        },
+        {
+         "w": "Dark,",
+         "s": 2.05,
+         "e": 2.56
+        },
+        {
+         "w": "cool",
+         "s": 2.56,
+         "e": 3.04
+        },
+        {
+         "w": "and",
+         "s": 3.04,
+         "e": 3.16
+        },
+        {
+         "w": "quiet.",
+         "s": 3.16,
+         "e": 3.7
+        },
+        {
+         "w": "Not",
+         "s": 4.12,
+         "e": 4.36
+        },
+        {
+         "w": "a",
+         "s": 4.36,
+         "e": 4.41
+        },
+        {
+         "w": "cinema,",
+         "s": 4.41,
+         "e": 4.94
+        },
+        {
+         "w": "not",
+         "s": 4.94,
+         "e": 5.16
+        },
+        {
+         "w": "an",
+         "s": 5.16,
+         "e": 5.27
+        },
+        {
+         "w": "office.",
+         "s": 5.27,
+         "e": 5.96
+        }
+       ]
+      }
+     ],
+     "start": 37.171,
+     "end": 67.911
+    }
+   ],
+   "start": 33.871,
+   "cardEnd": 37.171,
+   "end": 67.911
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Drain 2",
+    "You're not drinking enough water"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Even mild dehydration can make you feel tired, foggy and grumpy.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Mild dehydration",
+        "items": [
+         "tired",
+         "foggy",
+         "grumpy",
+         "headaches"
+        ],
+        "mark": "cross",
+        "kws": [
+         "tired",
+         "foggy",
+         "grumpy",
+         "grumpy"
+        ]
+       },
+       "file": "voice/37d3103046.wav",
+       "dur": 4.988,
+       "start": 72.211,
+       "words": [
+        {
+         "w": "Even",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "mild",
+         "s": 0.3,
+         "e": 0.82
+        },
+        {
+         "w": "dehydration",
+         "s": 0.82,
+         "e": 1.73
+        },
+        {
+         "w": "can",
+         "s": 1.73,
+         "e": 1.89
+        },
+        {
+         "w": "make",
+         "s": 1.89,
+         "e": 2.11
+        },
+        {
+         "w": "you",
+         "s": 2.11,
+         "e": 2.22
+        },
+        {
+         "w": "feel",
+         "s": 2.22,
+         "e": 2.52
+        },
+        {
+         "w": "tired,",
+         "s": 2.52,
+         "e": 3.21
+        },
+        {
+         "w": "foggy",
+         "s": 3.58,
+         "e": 4.23
+        },
+        {
+         "w": "and",
+         "s": 4.23,
+         "e": 4.4
+        },
+        {
+         "w": "grumpy.",
+         "s": 4.4,
+         "e": 4.99
+        }
+       ]
+      },
+      {
+       "t": "Many people go hours without drinking anything except coffee.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Only coffee",
+        "sub": "for hours",
+        "pose": "hold",
+        "face": "flat",
+        "kw": "coffee",
+        "color": "grey"
+       },
+       "file": "voice/466bf6cd15.wav",
+       "dur": 4.141,
+       "start": 77.599,
+       "words": [
+        {
+         "w": "Many",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "people",
+         "s": 0.29,
+         "e": 0.66
+        },
+        {
+         "w": "go",
+         "s": 0.66,
+         "e": 0.93
+        },
+        {
+         "w": "hours",
+         "s": 0.93,
+         "e": 1.6
+        },
+        {
+         "w": "without",
+         "s": 1.6,
+         "e": 2.0
+        },
+        {
+         "w": "drinking",
+         "s": 2.0,
+         "e": 2.42
+        },
+        {
+         "w": "anything",
+         "s": 2.42,
+         "e": 3.04
+        },
+        {
+         "w": "except",
+         "s": 3.04,
+         "e": 3.46
+        },
+        {
+         "w": "coffee.",
+         "s": 3.46,
+         "e": 4.14
+        }
+       ]
+      },
+      {
+       "t": "Start the day with a big glass of water before anything else. It's the cheapest energy boost there is.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Water first",
+        "sub": "the cheapest energy boost",
+        "pose": "cheer",
+        "face": "smile",
+        "kw": "water",
+        "color": "blue",
+        "mark": "underline"
+       },
+       "file": "voice/ea0b00c156.wav",
+       "dur": 6.994,
+       "start": 82.14,
+       "words": [
+        {
+         "w": "Start",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "the",
+         "s": 0.32,
+         "e": 0.45
+        },
+        {
+         "w": "day",
+         "s": 0.45,
+         "e": 0.76
+        },
+        {
+         "w": "with",
+         "s": 0.76,
+         "e": 0.96
+        },
+        {
+         "w": "a",
+         "s": 0.96,
+         "e": 1.01
+        },
+        {
+         "w": "big",
+         "s": 1.01,
+         "e": 1.36
+        },
+        {
+         "w": "glass",
+         "s": 1.36,
+         "e": 1.8
+        },
+        {
+         "w": "of",
+         "s": 1.8,
+         "e": 1.94
+        },
+        {
+         "w": "water",
+         "s": 1.94,
+         "e": 2.41
+        },
+        {
+         "w": "before",
+         "s": 2.41,
+         "e": 2.84
+        },
+        {
+         "w": "anything",
+         "s": 2.84,
+         "e": 3.39
+        },
+        {
+         "w": "else.",
+         "s": 3.39,
+         "e": 3.83
+        },
+        {
+         "w": "It's",
+         "s": 4.33,
+         "e": 4.52
+        },
+        {
+         "w": "the",
+         "s": 4.52,
+         "e": 4.63
+        },
+        {
+         "w": "cheapest",
+         "s": 4.63,
+         "e": 5.27
+        },
+        {
+         "w": "energy",
+         "s": 5.27,
+         "e": 5.79
+        },
+        {
+         "w": "boost",
+         "s": 5.79,
+         "e": 6.27
+        },
+        {
+         "w": "there",
+         "s": 6.27,
+         "e": 6.57
+        },
+        {
+         "w": "is.",
+         "s": 6.57,
+         "e": 6.99
+        }
+       ]
+      },
+      {
+       "t": "Keep a bottle on your desk. If it's in sight, you'll drink it.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "In sight, in mind",
+        "sub": "keep a bottle on your desk",
+        "pose": "hold",
+        "face": "smile",
+        "kw": "sight"
+       },
+       "file": "voice/e352a300a5.wav",
+       "dur": 3.742,
+       "start": 90.014,
+       "words": [
+        {
+         "w": "Keep",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "a",
+         "s": 0.26,
+         "e": 0.32
+        },
+        {
+         "w": "bottle",
+         "s": 0.32,
+         "e": 0.82
+        },
+        {
+         "w": "on",
+         "s": 0.82,
+         "e": 0.95
+        },
+        {
+         "w": "your",
+         "s": 0.95,
+         "e": 1.08
+        },
+        {
+         "w": "desk.",
+         "s": 1.08,
+         "e": 1.69
+        },
+        {
+         "w": "If",
+         "s": 2.04,
+         "e": 2.19
+        },
+        {
+         "w": "it's",
+         "s": 2.19,
+         "e": 2.35
+        },
+        {
+         "w": "in",
+         "s": 2.35,
+         "e": 2.49
+        },
+        {
+         "w": "sight,",
+         "s": 2.49,
+         "e": 2.95
+        },
+        {
+         "w": "you'll",
+         "s": 2.95,
+         "e": 3.16
+        },
+        {
+         "w": "drink",
+         "s": 3.16,
+         "e": 3.52
+        },
+        {
+         "w": "it.",
+         "s": 3.52,
+         "e": 3.74
+        }
+       ]
+      },
+      {
+       "t": "If your pee is dark yellow, that's a simple sign you need more water.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "A simple sign",
+        "sub": "dark yellow means drink more",
+        "pose": "think",
+        "face": "calm",
+        "kw": "sign",
+        "color": "blue"
+       },
+       "file": "voice/b7f9fa3bf1.wav",
+       "dur": 4.635,
+       "start": 94.636,
+       "words": [
+        {
+         "w": "If",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "your",
+         "s": 0.17,
+         "e": 0.35
+        },
+        {
+         "w": "pee",
+         "s": 0.35,
+         "e": 0.72
+        },
+        {
+         "w": "is",
+         "s": 0.72,
+         "e": 0.88
+        },
+        {
+         "w": "dark",
+         "s": 0.88,
+         "e": 1.23
+        },
+        {
+         "w": "yellow,",
+         "s": 1.23,
+         "e": 1.8
+        },
+        {
+         "w": "that's",
+         "s": 2.17,
+         "e": 2.41
+        },
+        {
+         "w": "a",
+         "s": 2.41,
+         "e": 2.46
+        },
+        {
+         "w": "simple",
+         "s": 2.46,
+         "e": 2.95
+        },
+        {
+         "w": "sign",
+         "s": 2.95,
+         "e": 3.41
+        },
+        {
+         "w": "you",
+         "s": 3.41,
+         "e": 3.54
+        },
+        {
+         "w": "need",
+         "s": 3.54,
+         "e": 3.8
+        },
+        {
+         "w": "more",
+         "s": 3.8,
+         "e": 4.05
+        },
+        {
+         "w": "water.",
+         "s": 4.05,
+         "e": 4.63
+        }
+       ]
+      }
+     ],
+     "start": 71.211,
+     "end": 100.851
+    }
+   ],
+   "start": 67.911,
+   "cardEnd": 71.211,
+   "end": 100.851
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Drain 3",
+    "You don't move enough"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "It sounds backwards, but sitting all day makes you more tired, not less.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 800,
+          "pose": "sit",
+          "face": "flat",
+          "kw": "sitting"
+         }
+        ],
+        "props": [
+         {
+          "n": "Clock",
+          "kw": "day",
+          "x": 1400,
+          "y": 400
+         }
+        ],
+        "title": "sitting all day",
+        "tx": 1300,
+        "ty": 250,
+        "kw": "sitting",
+        "stamp": {
+         "t": "MORE TIRED",
+         "x": 1400,
+         "y": 700,
+         "kw": "tired",
+         "size": 70
+        }
+       },
+       "file": "voice/a0cd82dd72.wav",
+       "dur": 4.938,
+       "start": 105.151,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "sounds",
+         "s": 0.16,
+         "e": 0.54
+        },
+        {
+         "w": "backwards,",
+         "s": 0.54,
+         "e": 1.29
+        },
+        {
+         "w": "but",
+         "s": 1.6,
+         "e": 1.79
+        },
+        {
+         "w": "sitting",
+         "s": 1.79,
+         "e": 2.14
+        },
+        {
+         "w": "all",
+         "s": 2.14,
+         "e": 2.5
+        },
+        {
+         "w": "day",
+         "s": 2.5,
+         "e": 2.77
+        },
+        {
+         "w": "makes",
+         "s": 2.77,
+         "e": 3.04
+        },
+        {
+         "w": "you",
+         "s": 3.04,
+         "e": 3.14
+        },
+        {
+         "w": "more",
+         "s": 3.14,
+         "e": 3.34
+        },
+        {
+         "w": "tired,",
+         "s": 3.34,
+         "e": 4.01
+        },
+        {
+         "w": "not",
+         "s": 4.01,
+         "e": 4.34
+        },
+        {
+         "w": "less.",
+         "s": 4.34,
+         "e": 4.94
+        }
+       ]
+      },
+      {
+       "t": "Energy creates energy. Regular movement improves your circulation, your mood and your sleep.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Movement improves",
+        "items": [
+         "circulation",
+         "mood",
+         "sleep"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "circulation",
+         "mood",
+         "sleep"
+        ]
+       },
+       "file": "voice/b42ca398ce.wav",
+       "dur": 6.828,
+       "start": 110.489,
+       "words": [
+        {
+         "w": "Energy",
+         "s": 0.0,
+         "e": 0.51
+        },
+        {
+         "w": "creates",
+         "s": 0.51,
+         "e": 1.02
+        },
+        {
+         "w": "energy.",
+         "s": 1.02,
+         "e": 1.67
+        },
+        {
+         "w": "Regular",
+         "s": 2.27,
+         "e": 2.65
+        },
+        {
+         "w": "movement",
+         "s": 2.65,
+         "e": 3.17
+        },
+        {
+         "w": "improves",
+         "s": 3.17,
+         "e": 3.77
+        },
+        {
+         "w": "your",
+         "s": 3.77,
+         "e": 3.91
+        },
+        {
+         "w": "circulation,",
+         "s": 3.91,
+         "e": 4.86
+        },
+        {
+         "w": "your",
+         "s": 5.17,
+         "e": 5.33
+        },
+        {
+         "w": "mood",
+         "s": 5.33,
+         "e": 5.86
+        },
+        {
+         "w": "and",
+         "s": 5.86,
+         "e": 6.02
+        },
+        {
+         "w": "your",
+         "s": 6.02,
+         "e": 6.17
+        },
+        {
+         "w": "sleep.",
+         "s": 6.17,
+         "e": 6.83
+        }
+       ]
+      },
+      {
+       "t": "You don't need a gym. A brisk ten minute walk after lunch can beat a second coffee.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "second coffee",
+         "flat",
+         "hold",
+         null
+        ],
+        "r": [
+         "10 minute walk",
+         "smile",
+         "walk",
+         null
+        ],
+        "kwl": "coffee",
+        "kwr": "walk",
+        "lc": "grey",
+        "rc": "green"
+       },
+       "file": "voice/63de64de8a.wav",
+       "dur": 5.618,
+       "start": 117.717,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "don't",
+         "s": 0.14,
+         "e": 0.33
+        },
+        {
+         "w": "need",
+         "s": 0.33,
+         "e": 0.58
+        },
+        {
+         "w": "a",
+         "s": 0.58,
+         "e": 0.61
+        },
+        {
+         "w": "gym.",
+         "s": 0.61,
+         "e": 1.25
+        },
+        {
+         "w": "A",
+         "s": 1.78,
+         "e": 1.85
+        },
+        {
+         "w": "brisk",
+         "s": 1.85,
+         "e": 2.32
+        },
+        {
+         "w": "ten",
+         "s": 2.32,
+         "e": 2.62
+        },
+        {
+         "w": "minute",
+         "s": 2.62,
+         "e": 2.87
+        },
+        {
+         "w": "walk",
+         "s": 2.87,
+         "e": 3.3
+        },
+        {
+         "w": "after",
+         "s": 3.3,
+         "e": 3.57
+        },
+        {
+         "w": "lunch",
+         "s": 3.57,
+         "e": 3.99
+        },
+        {
+         "w": "can",
+         "s": 3.99,
+         "e": 4.22
+        },
+        {
+         "w": "beat",
+         "s": 4.22,
+         "e": 4.46
+        },
+        {
+         "w": "a",
+         "s": 4.46,
+         "e": 4.51
+        },
+        {
+         "w": "second",
+         "s": 4.51,
+         "e": 4.95
+        },
+        {
+         "w": "coffee.",
+         "s": 4.95,
+         "e": 5.62
+        }
+       ]
+      },
+      {
+       "t": "Take the stairs. Stand up every hour. Stretch while the kettle boils. It all adds up.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Move more",
+        "items": [
+         "take the stairs",
+         "stand every hour",
+         "stretch while you wait"
+        ],
+        "mark": "check",
+        "kws": [
+         "stairs",
+         "stand",
+         "stretch"
+        ]
+       },
+       "file": "voice/57f0305a1a.wav",
+       "dur": 5.593,
+       "start": 124.215,
+       "words": [
+        {
+         "w": "Take",
+         "s": 0.0,
+         "e": 0.26
+        },
+        {
+         "w": "the",
+         "s": 0.26,
+         "e": 0.36
+        },
+        {
+         "w": "stairs.",
+         "s": 0.36,
+         "e": 1.06
+        },
+        {
+         "w": "Stand",
+         "s": 1.06,
+         "e": 1.43
+        },
+        {
+         "w": "up",
+         "s": 1.43,
+         "e": 1.61
+        },
+        {
+         "w": "every",
+         "s": 1.61,
+         "e": 1.96
+        },
+        {
+         "w": "hour.",
+         "s": 1.96,
+         "e": 2.5
+        },
+        {
+         "w": "Stretch",
+         "s": 2.5,
+         "e": 2.93
+        },
+        {
+         "w": "while",
+         "s": 2.93,
+         "e": 3.1
+        },
+        {
+         "w": "the",
+         "s": 3.1,
+         "e": 3.18
+        },
+        {
+         "w": "kettle",
+         "s": 3.18,
+         "e": 3.56
+        },
+        {
+         "w": "boils.",
+         "s": 3.56,
+         "e": 4.34
+        },
+        {
+         "w": "It",
+         "s": 4.34,
+         "e": 4.47
+        },
+        {
+         "w": "all",
+         "s": 4.47,
+         "e": 4.76
+        },
+        {
+         "w": "adds",
+         "s": 4.76,
+         "e": 5.21
+        },
+        {
+         "w": "up.",
+         "s": 5.21,
+         "e": 5.59
+        }
+       ]
+      }
+     ],
+     "start": 104.151,
+     "end": 131.388
+    }
+   ],
+   "start": 100.851,
+   "cardEnd": 104.151,
+   "end": 131.388
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Drain 4",
+    "Sugar spikes and crashes"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "A sugary breakfast or a big lunch full of refined carbs gives you a quick high.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Quick high",
+        "sub": "sugar and refined carbs",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "high",
+        "p": [
+         {
+          "n": "Cookies"
+         }
+        ]
+       },
+       "file": "voice/c51a15b158.wav",
+       "dur": 5.507,
+       "start": 135.688,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.09
+        },
+        {
+         "w": "sugary",
+         "s": 0.09,
+         "e": 0.59
+        },
+        {
+         "w": "breakfast",
+         "s": 0.59,
+         "e": 1.22
+        },
+        {
+         "w": "or",
+         "s": 1.22,
+         "e": 1.57
+        },
+        {
+         "w": "a",
+         "s": 1.57,
+         "e": 1.64
+        },
+        {
+         "w": "big",
+         "s": 1.64,
+         "e": 1.98
+        },
+        {
+         "w": "lunch",
+         "s": 1.98,
+         "e": 2.3
+        },
+        {
+         "w": "full",
+         "s": 2.3,
+         "e": 2.67
+        },
+        {
+         "w": "of",
+         "s": 2.67,
+         "e": 2.81
+        },
+        {
+         "w": "refined",
+         "s": 2.81,
+         "e": 3.35
+        },
+        {
+         "w": "carbs",
+         "s": 3.35,
+         "e": 3.98
+        },
+        {
+         "w": "gives",
+         "s": 4.3,
+         "e": 4.52
+        },
+        {
+         "w": "you",
+         "s": 4.52,
+         "e": 4.65
+        },
+        {
+         "w": "a",
+         "s": 4.65,
+         "e": 4.68
+        },
+        {
+         "w": "quick",
+         "s": 4.68,
+         "e": 4.99
+        },
+        {
+         "w": "high.",
+         "s": 4.99,
+         "e": 5.51
+        }
+       ]
+      },
+      {
+       "t": "Then your blood sugar drops, and so does your energy. That's the afternoon slump.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 1500,
+          "pose": "slump",
+          "face": "sad",
+          "kw": "slump"
+         }
+        ],
+        "arrows": [
+         [
+          300,
+          300,
+          700,
+          600,
+          "drops",
+          "red"
+         ],
+         [
+          700,
+          600,
+          1100,
+          700,
+          "energy",
+          "red"
+         ]
+        ],
+        "title": "the afternoon slump",
+        "tx": 800,
+        "ty": 200,
+        "kw": "slump"
+       },
+       "file": "voice/7137eeb926.wav",
+       "dur": 5.286,
+       "start": 141.595,
+       "words": [
+        {
+         "w": "Then",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "your",
+         "s": 0.2,
+         "e": 0.36
+        },
+        {
+         "w": "blood",
+         "s": 0.36,
+         "e": 0.72
+        },
+        {
+         "w": "sugar",
+         "s": 0.72,
+         "e": 1.12
+        },
+        {
+         "w": "drops,",
+         "s": 1.12,
+         "e": 1.64
+        },
+        {
+         "w": "and",
+         "s": 1.64,
+         "e": 1.76
+        },
+        {
+         "w": "so",
+         "s": 1.76,
+         "e": 2.09
+        },
+        {
+         "w": "does",
+         "s": 2.09,
+         "e": 2.3
+        },
+        {
+         "w": "your",
+         "s": 2.3,
+         "e": 2.45
+        },
+        {
+         "w": "energy.",
+         "s": 2.45,
+         "e": 3.08
+        },
+        {
+         "w": "That's",
+         "s": 3.55,
+         "e": 3.81
+        },
+        {
+         "w": "the",
+         "s": 3.81,
+         "e": 3.97
+        },
+        {
+         "w": "afternoon",
+         "s": 3.97,
+         "e": 4.61
+        },
+        {
+         "w": "slump.",
+         "s": 4.61,
+         "e": 5.29
+        }
+       ]
+      },
+      {
+       "t": "Add protein, fibre and vegetables to your meals. Steadier food means steadier energy.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Steady food",
+        "sub": "means steady energy",
+        "mark": "underline",
+        "kw": "steadier",
+        "color": "green"
+       },
+       "file": "voice/4e2edc904c.wav",
+       "dur": 6.36,
+       "start": 147.281,
+       "words": [
+        {
+         "w": "Add",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "protein,",
+         "s": 0.28,
+         "e": 1.02
+        },
+        {
+         "w": "fibre",
+         "s": 1.24,
+         "e": 1.8
+        },
+        {
+         "w": "and",
+         "s": 1.8,
+         "e": 1.93
+        },
+        {
+         "w": "vegetables",
+         "s": 1.93,
+         "e": 2.57
+        },
+        {
+         "w": "to",
+         "s": 2.57,
+         "e": 2.68
+        },
+        {
+         "w": "your",
+         "s": 2.68,
+         "e": 2.81
+        },
+        {
+         "w": "meals.",
+         "s": 2.81,
+         "e": 3.47
+        },
+        {
+         "w": "Steadier",
+         "s": 3.97,
+         "e": 4.42
+        },
+        {
+         "w": "food",
+         "s": 4.42,
+         "e": 4.88
+        },
+        {
+         "w": "means",
+         "s": 4.88,
+         "e": 5.17
+        },
+        {
+         "w": "steadier",
+         "s": 5.17,
+         "e": 5.72
+        },
+        {
+         "w": "energy.",
+         "s": 5.72,
+         "e": 6.36
+        }
+       ]
+      },
+      {
+       "t": "You don't need a perfect diet. Just fewer spikes and crashes.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "spikes and crashes",
+         "worry",
+         "slump",
+         null
+        ],
+        "r": [
+         "steady all day",
+         "smile",
+         "relaxed",
+         null
+        ],
+        "kwl": "spikes",
+        "kwr": "perfect",
+        "lc": "red",
+        "rc": "green"
+       },
+       "file": "voice/acf63d11a9.wav",
+       "dur": 4.04,
+       "start": 154.521,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "don't",
+         "s": 0.16,
+         "e": 0.33
+        },
+        {
+         "w": "need",
+         "s": 0.33,
+         "e": 0.49
+        },
+        {
+         "w": "a",
+         "s": 0.49,
+         "e": 0.54
+        },
+        {
+         "w": "perfect",
+         "s": 0.54,
+         "e": 1.01
+        },
+        {
+         "w": "diet.",
+         "s": 1.01,
+         "e": 1.53
+        },
+        {
+         "w": "Just",
+         "s": 1.94,
+         "e": 2.18
+        },
+        {
+         "w": "fewer",
+         "s": 2.18,
+         "e": 2.6
+        },
+        {
+         "w": "spikes",
+         "s": 2.6,
+         "e": 3.1
+        },
+        {
+         "w": "and",
+         "s": 3.1,
+         "e": 3.22
+        },
+        {
+         "w": "crashes.",
+         "s": 3.22,
+         "e": 4.04
+        }
+       ]
+      },
+      {
+       "t": "And don't skip breakfast and then eat a huge late lunch. Spread your fuel through the day.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Spread your fuel",
+        "sub": "through the whole day",
+        "pose": "present",
+        "face": "smile",
+        "kw": "spread",
+        "p": [
+         {
+          "n": "Clock"
+         }
+        ]
+       },
+       "file": "voice/fc806356c9.wav",
+       "dur": 5.985,
+       "start": 159.441,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "don't",
+         "s": 0.18,
+         "e": 0.47
+        },
+        {
+         "w": "skip",
+         "s": 0.47,
+         "e": 0.8
+        },
+        {
+         "w": "breakfast",
+         "s": 0.8,
+         "e": 1.42
+        },
+        {
+         "w": "and",
+         "s": 1.42,
+         "e": 1.54
+        },
+        {
+         "w": "then",
+         "s": 1.54,
+         "e": 1.78
+        },
+        {
+         "w": "eat",
+         "s": 1.98,
+         "e": 2.14
+        },
+        {
+         "w": "a",
+         "s": 2.14,
+         "e": 2.22
+        },
+        {
+         "w": "huge",
+         "s": 2.22,
+         "e": 2.82
+        },
+        {
+         "w": "late",
+         "s": 2.82,
+         "e": 3.11
+        },
+        {
+         "w": "lunch.",
+         "s": 3.11,
+         "e": 3.6
+        },
+        {
+         "w": "Spread",
+         "s": 4.07,
+         "e": 4.43
+        },
+        {
+         "w": "your",
+         "s": 4.43,
+         "e": 4.56
+        },
+        {
+         "w": "fuel",
+         "s": 4.56,
+         "e": 5.07
+        },
+        {
+         "w": "through",
+         "s": 5.07,
+         "e": 5.34
+        },
+        {
+         "w": "the",
+         "s": 5.34,
+         "e": 5.43
+        },
+        {
+         "w": "day.",
+         "s": 5.43,
+         "e": 5.98
+        }
+       ]
+      }
+     ],
+     "start": 134.688,
+     "end": 167.006
+    }
+   ],
+   "start": 131.388,
+   "cardEnd": 134.688,
+   "end": 167.006
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Drain 5",
+    "Too much caffeine, too late"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Caffeine can stay in your body for many hours. A coffee at four PM can still be working when you go to bed.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "4 PM",
+        "label": "coffee still working at bedtime",
+        "kw": "four",
+        "color": "ink",
+        "pose": "hold",
+        "face": "worry"
+       },
+       "file": "voice/41d70145c8.wav",
+       "dur": 7.507,
+       "start": 171.306,
+       "words": [
+        {
+         "w": "Caffeine",
+         "s": 0.0,
+         "e": 0.6
+        },
+        {
+         "w": "can",
+         "s": 0.6,
+         "e": 0.75
+        },
+        {
+         "w": "stay",
+         "s": 0.75,
+         "e": 1.06
+        },
+        {
+         "w": "in",
+         "s": 1.06,
+         "e": 1.15
+        },
+        {
+         "w": "your",
+         "s": 1.15,
+         "e": 1.26
+        },
+        {
+         "w": "body",
+         "s": 1.26,
+         "e": 1.63
+        },
+        {
+         "w": "for",
+         "s": 1.63,
+         "e": 1.79
+        },
+        {
+         "w": "many",
+         "s": 1.79,
+         "e": 2.22
+        },
+        {
+         "w": "hours.",
+         "s": 2.22,
+         "e": 2.9
+        },
+        {
+         "w": "A",
+         "s": 3.44,
+         "e": 3.5
+        },
+        {
+         "w": "coffee",
+         "s": 3.5,
+         "e": 4.11
+        },
+        {
+         "w": "at",
+         "s": 4.11,
+         "e": 4.25
+        },
+        {
+         "w": "four",
+         "s": 4.25,
+         "e": 4.63
+        },
+        {
+         "w": "PM",
+         "s": 4.63,
+         "e": 5.29
+        },
+        {
+         "w": "can",
+         "s": 5.29,
+         "e": 5.46
+        },
+        {
+         "w": "still",
+         "s": 5.46,
+         "e": 5.77
+        },
+        {
+         "w": "be",
+         "s": 5.77,
+         "e": 5.9
+        },
+        {
+         "w": "working",
+         "s": 5.9,
+         "e": 6.4
+        },
+        {
+         "w": "when",
+         "s": 6.4,
+         "e": 6.54
+        },
+        {
+         "w": "you",
+         "s": 6.54,
+         "e": 6.65
+        },
+        {
+         "w": "go",
+         "s": 6.65,
+         "e": 6.87
+        },
+        {
+         "w": "to",
+         "s": 6.87,
+         "e": 6.95
+        },
+        {
+         "w": "bed.",
+         "s": 6.95,
+         "e": 7.51
+        }
+       ]
+      },
+      {
+       "t": "You might fall asleep, but your deep sleep can suffer. So you wake up tired, and reach for more coffee.",
+       "pause": 0.4,
+       "v": {
+        "k": "path",
+        "from": "tired",
+        "to": "more coffee",
+        "title": "the coffee loop"
+       },
+       "file": "voice/9db7708d9b.wav",
+       "dur": 6.602,
+       "start": 179.213,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "might",
+         "s": 0.15,
+         "e": 0.4
+        },
+        {
+         "w": "fall",
+         "s": 0.4,
+         "e": 0.72
+        },
+        {
+         "w": "asleep,",
+         "s": 0.72,
+         "e": 1.27
+        },
+        {
+         "w": "but",
+         "s": 1.27,
+         "e": 1.55
+        },
+        {
+         "w": "your",
+         "s": 1.55,
+         "e": 1.78
+        },
+        {
+         "w": "deep",
+         "s": 1.78,
+         "e": 2.09
+        },
+        {
+         "w": "sleep",
+         "s": 2.09,
+         "e": 2.49
+        },
+        {
+         "w": "can",
+         "s": 2.49,
+         "e": 2.68
+        },
+        {
+         "w": "suffer.",
+         "s": 2.68,
+         "e": 3.27
+        },
+        {
+         "w": "So",
+         "s": 3.77,
+         "e": 3.91
+        },
+        {
+         "w": "you",
+         "s": 3.91,
+         "e": 4.05
+        },
+        {
+         "w": "wake",
+         "s": 4.05,
+         "e": 4.3
+        },
+        {
+         "w": "up",
+         "s": 4.3,
+         "e": 4.47
+        },
+        {
+         "w": "tired,",
+         "s": 4.47,
+         "e": 5.08
+        },
+        {
+         "w": "and",
+         "s": 5.08,
+         "e": 5.25
+        },
+        {
+         "w": "reach",
+         "s": 5.25,
+         "e": 5.52
+        },
+        {
+         "w": "for",
+         "s": 5.52,
+         "e": 5.65
+        },
+        {
+         "w": "more",
+         "s": 5.65,
+         "e": 5.88
+        },
+        {
+         "w": "coffee.",
+         "s": 5.88,
+         "e": 6.6
+        }
+       ]
+      },
+      {
+       "t": "Try keeping coffee to the morning, and notice how you feel after a week.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Coffee before noon",
+        "sub": "try it for one week",
+        "pose": "relaxed",
+        "face": "smile",
+        "kw": "morning",
+        "p": [
+         {
+          "n": "Sun"
+         }
+        ]
+       },
+       "file": "voice/8620a844bc.wav",
+       "dur": 4.8,
+       "start": 186.215,
+       "words": [
+        {
+         "w": "Try",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "keeping",
+         "s": 0.3,
+         "e": 0.73
+        },
+        {
+         "w": "coffee",
+         "s": 0.73,
+         "e": 1.27
+        },
+        {
+         "w": "to",
+         "s": 1.27,
+         "e": 1.38
+        },
+        {
+         "w": "the",
+         "s": 1.38,
+         "e": 1.47
+        },
+        {
+         "w": "morning,",
+         "s": 1.47,
+         "e": 2.06
+        },
+        {
+         "w": "and",
+         "s": 2.45,
+         "e": 2.62
+        },
+        {
+         "w": "notice",
+         "s": 2.62,
+         "e": 2.99
+        },
+        {
+         "w": "how",
+         "s": 2.99,
+         "e": 3.2
+        },
+        {
+         "w": "you",
+         "s": 3.2,
+         "e": 3.36
+        },
+        {
+         "w": "feel",
+         "s": 3.36,
+         "e": 3.84
+        },
+        {
+         "w": "after",
+         "s": 3.84,
+         "e": 4.21
+        },
+        {
+         "w": "a",
+         "s": 4.21,
+         "e": 4.24
+        },
+        {
+         "w": "week.",
+         "s": 4.24,
+         "e": 4.8
+        }
+       ]
+      },
+      {
+       "t": "Get some daylight in the first hour after waking. Morning light helps set your body clock, so you feel alert by day and sleepy at night.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Morning daylight",
+        "sub": "sets your body clock",
+        "pose": "cheer",
+        "face": "smile",
+        "kw": "daylight",
+        "p": [
+         {
+          "n": "Sun"
+         }
+        ]
+       },
+       "file": "voice/daafc64939.wav",
+       "dur": 9.17,
+       "start": 191.895,
+       "words": [
+        {
+         "w": "Get",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "some",
+         "s": 0.21,
+         "e": 0.44
+        },
+        {
+         "w": "daylight",
+         "s": 0.44,
+         "e": 1.06
+        },
+        {
+         "w": "in",
+         "s": 1.06,
+         "e": 1.18
+        },
+        {
+         "w": "the",
+         "s": 1.18,
+         "e": 1.24
+        },
+        {
+         "w": "first",
+         "s": 1.24,
+         "e": 1.71
+        },
+        {
+         "w": "hour",
+         "s": 1.71,
+         "e": 2.1
+        },
+        {
+         "w": "after",
+         "s": 2.1,
+         "e": 2.37
+        },
+        {
+         "w": "waking.",
+         "s": 2.37,
+         "e": 2.97
+        },
+        {
+         "w": "Morning",
+         "s": 3.52,
+         "e": 3.96
+        },
+        {
+         "w": "light",
+         "s": 3.96,
+         "e": 4.27
+        },
+        {
+         "w": "helps",
+         "s": 4.27,
+         "e": 4.63
+        },
+        {
+         "w": "set",
+         "s": 4.63,
+         "e": 4.88
+        },
+        {
+         "w": "your",
+         "s": 4.88,
+         "e": 5.03
+        },
+        {
+         "w": "body",
+         "s": 5.03,
+         "e": 5.4
+        },
+        {
+         "w": "clock,",
+         "s": 5.4,
+         "e": 6.0
+        },
+        {
+         "w": "so",
+         "s": 6.34,
+         "e": 6.51
+        },
+        {
+         "w": "you",
+         "s": 6.51,
+         "e": 6.64
+        },
+        {
+         "w": "feel",
+         "s": 6.64,
+         "e": 6.95
+        },
+        {
+         "w": "alert",
+         "s": 6.95,
+         "e": 7.29
+        },
+        {
+         "w": "by",
+         "s": 7.29,
+         "e": 7.56
+        },
+        {
+         "w": "day",
+         "s": 7.56,
+         "e": 7.99
+        },
+        {
+         "w": "and",
+         "s": 7.99,
+         "e": 8.11
+        },
+        {
+         "w": "sleepy",
+         "s": 8.11,
+         "e": 8.58
+        },
+        {
+         "w": "at",
+         "s": 8.58,
+         "e": 8.67
+        },
+        {
+         "w": "night.",
+         "s": 8.67,
+         "e": 9.17
+        }
+       ]
+      }
+     ],
+     "start": 170.306,
+     "end": 202.645
+    }
+   ],
+   "start": 167.006,
+   "cardEnd": 170.306,
+   "end": 202.645
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Drain 6",
+    "Decision overload"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Every choice you make uses a bit of mental energy. What to wear, what to eat, which email first, which notification to check.",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "what to wear?",
+         "what to eat?",
+         "which email?",
+         "check that?"
+        ],
+        "sit": false,
+        "pose": "think",
+        "kws": [
+         "wear",
+         "eat",
+         "email",
+         "notification"
+        ]
+       },
+       "file": "voice/516dfcb765.wav",
+       "dur": 9.194,
+       "start": 206.945,
+       "words": [
+        {
+         "w": "Every",
+         "s": 0.0,
+         "e": 0.3
+        },
+        {
+         "w": "choice",
+         "s": 0.3,
+         "e": 0.82
+        },
+        {
+         "w": "you",
+         "s": 0.82,
+         "e": 0.94
+        },
+        {
+         "w": "make",
+         "s": 0.94,
+         "e": 1.21
+        },
+        {
+         "w": "uses",
+         "s": 1.21,
+         "e": 1.66
+        },
+        {
+         "w": "a",
+         "s": 1.66,
+         "e": 1.73
+        },
+        {
+         "w": "bit",
+         "s": 1.73,
+         "e": 1.93
+        },
+        {
+         "w": "of",
+         "s": 1.93,
+         "e": 2.04
+        },
+        {
+         "w": "mental",
+         "s": 2.04,
+         "e": 2.56
+        },
+        {
+         "w": "energy.",
+         "s": 2.56,
+         "e": 3.18
+        },
+        {
+         "w": "What",
+         "s": 3.78,
+         "e": 3.93
+        },
+        {
+         "w": "to",
+         "s": 3.93,
+         "e": 4.02
+        },
+        {
+         "w": "wear,",
+         "s": 4.02,
+         "e": 4.58
+        },
+        {
+         "w": "what",
+         "s": 4.88,
+         "e": 5.08
+        },
+        {
+         "w": "to",
+         "s": 5.08,
+         "e": 5.27
+        },
+        {
+         "w": "eat,",
+         "s": 5.27,
+         "e": 5.64
+        },
+        {
+         "w": "which",
+         "s": 5.64,
+         "e": 5.93
+        },
+        {
+         "w": "email",
+         "s": 5.93,
+         "e": 6.46
+        },
+        {
+         "w": "first,",
+         "s": 6.46,
+         "e": 7.04
+        },
+        {
+         "w": "which",
+         "s": 7.04,
+         "e": 7.61
+        },
+        {
+         "w": "notification",
+         "s": 7.61,
+         "e": 8.48
+        },
+        {
+         "w": "to",
+         "s": 8.48,
+         "e": 8.59
+        },
+        {
+         "w": "check.",
+         "s": 8.59,
+         "e": 9.19
+        }
+       ]
+      },
+      {
+       "t": "By evening, your brain feels like a phone at two percent.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "2% battery",
+        "pose": "slump",
+        "face": "sad",
+        "kw": "percent",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.04
+         }
+        ]
+       },
+       "file": "voice/d775fa07d6.wav",
+       "dur": 3.673,
+       "start": 216.539,
+       "words": [
+        {
+         "w": "By",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "evening,",
+         "s": 0.21,
+         "e": 0.75
+        },
+        {
+         "w": "your",
+         "s": 1.01,
+         "e": 1.16
+        },
+        {
+         "w": "brain",
+         "s": 1.16,
+         "e": 1.57
+        },
+        {
+         "w": "feels",
+         "s": 1.57,
+         "e": 1.97
+        },
+        {
+         "w": "like",
+         "s": 1.97,
+         "e": 2.13
+        },
+        {
+         "w": "a",
+         "s": 2.13,
+         "e": 2.17
+        },
+        {
+         "w": "phone",
+         "s": 2.17,
+         "e": 2.69
+        },
+        {
+         "w": "at",
+         "s": 2.69,
+         "e": 2.81
+        },
+        {
+         "w": "two",
+         "s": 2.81,
+         "e": 3.03
+        },
+        {
+         "w": "percent.",
+         "s": 3.03,
+         "e": 3.67
+        }
+       ]
+      },
+      {
+       "t": "Simplify. Plan tomorrow tonight. Batch your messages. Turn off notifications you don't need.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Simplify",
+        "items": [
+         "plan tomorrow tonight",
+         "batch your messages",
+         "turn off notifications"
+        ],
+        "mark": "check",
+        "kws": [
+         "plan",
+         "batch",
+         "notifications"
+        ]
+       },
+       "file": "voice/d3ec3fe3ec.wav",
+       "dur": 6.585,
+       "start": 220.612,
+       "words": [
+        {
+         "w": "Simplify.",
+         "s": 0.0,
+         "e": 0.85
+        },
+        {
+         "w": "Plan",
+         "s": 0.85,
+         "e": 1.3
+        },
+        {
+         "w": "tomorrow",
+         "s": 1.3,
+         "e": 1.8
+        },
+        {
+         "w": "tonight.",
+         "s": 1.8,
+         "e": 2.27
+        },
+        {
+         "w": "Batch",
+         "s": 2.69,
+         "e": 3.05
+        },
+        {
+         "w": "your",
+         "s": 3.05,
+         "e": 3.15
+        },
+        {
+         "w": "messages.",
+         "s": 3.15,
+         "e": 3.96
+        },
+        {
+         "w": "Turn",
+         "s": 4.23,
+         "e": 4.53
+        },
+        {
+         "w": "off",
+         "s": 4.53,
+         "e": 4.75
+        },
+        {
+         "w": "notifications",
+         "s": 4.75,
+         "e": 5.69
+        },
+        {
+         "w": "you",
+         "s": 5.69,
+         "e": 5.79
+        },
+        {
+         "w": "don't",
+         "s": 5.79,
+         "e": 6.0
+        },
+        {
+         "w": "need.",
+         "s": 6.0,
+         "e": 6.58
+        }
+       ]
+      },
+      {
+       "t": "The fewer small choices you make, the more energy is left for the ones that matter.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Fewer choices",
+        "sub": "more energy",
+        "mark": "underline",
+        "kw": "fewer"
+       },
+       "file": "voice/1292e09ac6.wav",
+       "dur": 5.259,
+       "start": 228.077,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "fewer",
+         "s": 0.1,
+         "e": 0.56
+        },
+        {
+         "w": "small",
+         "s": 0.56,
+         "e": 0.96
+        },
+        {
+         "w": "choices",
+         "s": 0.96,
+         "e": 1.53
+        },
+        {
+         "w": "you",
+         "s": 1.53,
+         "e": 1.65
+        },
+        {
+         "w": "make,",
+         "s": 1.65,
+         "e": 2.05
+        },
+        {
+         "w": "the",
+         "s": 2.46,
+         "e": 2.53
+        },
+        {
+         "w": "more",
+         "s": 2.53,
+         "e": 2.93
+        },
+        {
+         "w": "energy",
+         "s": 2.93,
+         "e": 3.41
+        },
+        {
+         "w": "is",
+         "s": 3.41,
+         "e": 3.59
+        },
+        {
+         "w": "left",
+         "s": 3.59,
+         "e": 3.94
+        },
+        {
+         "w": "for",
+         "s": 3.94,
+         "e": 4.08
+        },
+        {
+         "w": "the",
+         "s": 4.08,
+         "e": 4.15
+        },
+        {
+         "w": "ones",
+         "s": 4.15,
+         "e": 4.51
+        },
+        {
+         "w": "that",
+         "s": 4.51,
+         "e": 4.71
+        },
+        {
+         "w": "matter.",
+         "s": 4.71,
+         "e": 5.26
+        }
+       ]
+      },
+      {
+       "t": "Same breakfast on weekdays. Clothes ready the night before. Fewer decisions, more fuel.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Decide once",
+        "sub": "breakfast, clothes, routine",
+        "pose": "present",
+        "face": "smile",
+        "kw": "same"
+       },
+       "file": "voice/3e011d00a5.wav",
+       "dur": 6.247,
+       "start": 234.216,
+       "words": [
+        {
+         "w": "Same",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "breakfast",
+         "s": 0.39,
+         "e": 0.9
+        },
+        {
+         "w": "on",
+         "s": 0.9,
+         "e": 1.14
+        },
+        {
+         "w": "weekdays.",
+         "s": 1.14,
+         "e": 1.82
+        },
+        {
+         "w": "Clothes",
+         "s": 2.19,
+         "e": 2.66
+        },
+        {
+         "w": "ready",
+         "s": 2.66,
+         "e": 3.0
+        },
+        {
+         "w": "the",
+         "s": 3.0,
+         "e": 3.09
+        },
+        {
+         "w": "night",
+         "s": 3.09,
+         "e": 3.36
+        },
+        {
+         "w": "before.",
+         "s": 3.36,
+         "e": 4.04
+        },
+        {
+         "w": "Fewer",
+         "s": 4.33,
+         "e": 4.71
+        },
+        {
+         "w": "decisions,",
+         "s": 4.71,
+         "e": 5.37
+        },
+        {
+         "w": "more",
+         "s": 5.37,
+         "e": 5.6
+        },
+        {
+         "w": "fuel.",
+         "s": 5.6,
+         "e": 6.25
+        }
+       ]
+      }
+     ],
+     "start": 205.945,
+     "end": 242.043
+    }
+   ],
+   "start": 202.645,
+   "cardEnd": 205.945,
+   "end": 242.043
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Drain 7",
+    "Stress you never switch off"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Constant stress keeps your body on high alert, like an engine that never gets turned off.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Always on high alert",
+        "pose": "worry",
+        "face": "worry",
+        "kw": "alert",
+        "p": [
+         {
+          "n": "Warn",
+          "label": "STRESS"
+         }
+        ]
+       },
+       "file": "voice/86f3b454e4.wav",
+       "dur": 5.933,
+       "start": 246.343,
+       "words": [
+        {
+         "w": "Constant",
+         "s": 0.0,
+         "e": 0.53
+        },
+        {
+         "w": "stress",
+         "s": 0.53,
+         "e": 0.96
+        },
+        {
+         "w": "keeps",
+         "s": 0.96,
+         "e": 1.31
+        },
+        {
+         "w": "your",
+         "s": 1.31,
+         "e": 1.41
+        },
+        {
+         "w": "body",
+         "s": 1.41,
+         "e": 1.89
+        },
+        {
+         "w": "on",
+         "s": 1.89,
+         "e": 2.05
+        },
+        {
+         "w": "high",
+         "s": 2.05,
+         "e": 2.44
+        },
+        {
+         "w": "alert,",
+         "s": 2.44,
+         "e": 3.43
+        },
+        {
+         "w": "like",
+         "s": 3.43,
+         "e": 3.64
+        },
+        {
+         "w": "an",
+         "s": 3.64,
+         "e": 3.75
+        },
+        {
+         "w": "engine",
+         "s": 3.75,
+         "e": 4.34
+        },
+        {
+         "w": "that",
+         "s": 4.34,
+         "e": 4.5
+        },
+        {
+         "w": "never",
+         "s": 4.5,
+         "e": 4.82
+        },
+        {
+         "w": "gets",
+         "s": 4.82,
+         "e": 5.1
+        },
+        {
+         "w": "turned",
+         "s": 5.1,
+         "e": 5.44
+        },
+        {
+         "w": "off.",
+         "s": 5.44,
+         "e": 5.93
+        }
+       ]
+      },
+      {
+       "t": "It burns energy even when you're sitting still, and it ruins the quality of your rest.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "pose": "sit",
+          "face": "worry"
+         }
+        ],
+        "props": [
+         {
+          "n": "Flame",
+          "s": 1.3,
+          "kw": "burns",
+          "x": 1250,
+          "y": 860
+         },
+         {
+          "n": "Battery",
+          "kw": "energy",
+          "x": 1550,
+          "y": 450
+         }
+        ],
+        "title": "burning energy while still",
+        "tx": 1250,
+        "ty": 220,
+        "kw": "burns"
+       },
+       "file": "voice/e1baa105e1.wav",
+       "dur": 5.748,
+       "start": 252.676,
+       "words": [
+        {
+         "w": "It",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "burns",
+         "s": 0.14,
+         "e": 0.72
+        },
+        {
+         "w": "energy",
+         "s": 0.72,
+         "e": 1.37
+        },
+        {
+         "w": "even",
+         "s": 1.37,
+         "e": 1.65
+        },
+        {
+         "w": "when",
+         "s": 1.65,
+         "e": 1.81
+        },
+        {
+         "w": "you're",
+         "s": 1.81,
+         "e": 1.93
+        },
+        {
+         "w": "sitting",
+         "s": 1.93,
+         "e": 2.32
+        },
+        {
+         "w": "still,",
+         "s": 2.32,
+         "e": 2.85
+        },
+        {
+         "w": "and",
+         "s": 3.28,
+         "e": 3.42
+        },
+        {
+         "w": "it",
+         "s": 3.42,
+         "e": 3.5
+        },
+        {
+         "w": "ruins",
+         "s": 3.5,
+         "e": 4.15
+        },
+        {
+         "w": "the",
+         "s": 4.15,
+         "e": 4.24
+        },
+        {
+         "w": "quality",
+         "s": 4.24,
+         "e": 4.87
+        },
+        {
+         "w": "of",
+         "s": 4.87,
+         "e": 4.98
+        },
+        {
+         "w": "your",
+         "s": 4.98,
+         "e": 5.12
+        },
+        {
+         "w": "rest.",
+         "s": 5.12,
+         "e": 5.75
+        }
+       ]
+      },
+      {
+       "t": "Give your nervous system a real off switch. A walk outside, time with friends, a hobby with no goal.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Off switches",
+        "items": [
+         "a walk outside",
+         "time with friends",
+         "a hobby with no goal"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "walk",
+         "friends",
+         "hobby"
+        ]
+       },
+       "file": "voice/01e2735afe.wav",
+       "dur": 7.125,
+       "start": 258.824,
+       "words": [
+        {
+         "w": "Give",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "your",
+         "s": 0.22,
+         "e": 0.33
+        },
+        {
+         "w": "nervous",
+         "s": 0.33,
+         "e": 0.73
+        },
+        {
+         "w": "system",
+         "s": 0.73,
+         "e": 1.15
+        },
+        {
+         "w": "a",
+         "s": 1.15,
+         "e": 1.24
+        },
+        {
+         "w": "real",
+         "s": 1.24,
+         "e": 1.7
+        },
+        {
+         "w": "off",
+         "s": 1.7,
+         "e": 1.91
+        },
+        {
+         "w": "switch.",
+         "s": 1.91,
+         "e": 2.54
+        },
+        {
+         "w": "A",
+         "s": 3.07,
+         "e": 3.13
+        },
+        {
+         "w": "walk",
+         "s": 3.13,
+         "e": 3.51
+        },
+        {
+         "w": "outside,",
+         "s": 3.51,
+         "e": 4.53
+        },
+        {
+         "w": "time",
+         "s": 4.53,
+         "e": 4.88
+        },
+        {
+         "w": "with",
+         "s": 4.88,
+         "e": 5.01
+        },
+        {
+         "w": "friends,",
+         "s": 5.01,
+         "e": 5.66
+        },
+        {
+         "w": "a",
+         "s": 5.66,
+         "e": 5.7
+        },
+        {
+         "w": "hobby",
+         "s": 5.7,
+         "e": 6.19
+        },
+        {
+         "w": "with",
+         "s": 6.19,
+         "e": 6.38
+        },
+        {
+         "w": "no",
+         "s": 6.38,
+         "e": 6.59
+        },
+        {
+         "w": "goal.",
+         "s": 6.59,
+         "e": 7.12
+        }
+       ]
+      },
+      {
+       "t": "And if you're exhausted for weeks no matter what you change, talk to a doctor. Sometimes tiredness has a medical cause.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "See a doctor",
+        "sub": "if it lasts for weeks",
+        "look": "OLD",
+        "pose": "present",
+        "face": "calm",
+        "kw": "doctor",
+        "mark": "box"
+       },
+       "file": "voice/648b6d7e52.wav",
+       "dur": 8.271,
+       "start": 266.349,
+       "words": [
+        {
+         "w": "And",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "if",
+         "s": 0.15,
+         "e": 0.27
+        },
+        {
+         "w": "you're",
+         "s": 0.27,
+         "e": 0.46
+        },
+        {
+         "w": "exhausted",
+         "s": 0.46,
+         "e": 1.1
+        },
+        {
+         "w": "for",
+         "s": 1.1,
+         "e": 1.26
+        },
+        {
+         "w": "weeks",
+         "s": 1.26,
+         "e": 1.63
+        },
+        {
+         "w": "no",
+         "s": 1.63,
+         "e": 1.83
+        },
+        {
+         "w": "matter",
+         "s": 1.83,
+         "e": 2.19
+        },
+        {
+         "w": "what",
+         "s": 2.19,
+         "e": 2.39
+        },
+        {
+         "w": "you",
+         "s": 2.39,
+         "e": 2.53
+        },
+        {
+         "w": "change,",
+         "s": 2.53,
+         "e": 3.25
+        },
+        {
+         "w": "talk",
+         "s": 3.62,
+         "e": 3.9
+        },
+        {
+         "w": "to",
+         "s": 3.9,
+         "e": 4.1
+        },
+        {
+         "w": "a",
+         "s": 4.1,
+         "e": 4.14
+        },
+        {
+         "w": "doctor.",
+         "s": 4.14,
+         "e": 4.79
+        },
+        {
+         "w": "Sometimes",
+         "s": 5.33,
+         "e": 5.94
+        },
+        {
+         "w": "tiredness",
+         "s": 5.94,
+         "e": 6.74
+        },
+        {
+         "w": "has",
+         "s": 6.74,
+         "e": 6.97
+        },
+        {
+         "w": "a",
+         "s": 6.97,
+         "e": 7.03
+        },
+        {
+         "w": "medical",
+         "s": 7.03,
+         "e": 7.51
+        },
+        {
+         "w": "cause.",
+         "s": 7.51,
+         "e": 8.27
+        }
+       ]
+      },
+      {
+       "t": "Rest isn't laziness. It's maintenance.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Rest is maintenance",
+        "mark": "underline",
+        "kw": "maintenance"
+       },
+       "file": "voice/98bf9f7f90.wav",
+       "dur": 2.812,
+       "start": 275.5,
+       "words": [
+        {
+         "w": "Rest",
+         "s": 0.0,
+         "e": 0.41
+        },
+        {
+         "w": "isn't",
+         "s": 0.41,
+         "e": 0.65
+        },
+        {
+         "w": "laziness.",
+         "s": 0.65,
+         "e": 1.44
+        },
+        {
+         "w": "It's",
+         "s": 1.69,
+         "e": 1.88
+        },
+        {
+         "w": "maintenance.",
+         "s": 1.88,
+         "e": 2.81
+        }
+       ]
+      }
+     ],
+     "start": 245.343,
+     "end": 279.892
+    }
+   ],
+   "start": 242.043,
+   "cardEnd": 245.343,
+   "end": 279.892
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Energy isn't something you find. It's something you build, one habit at a time.",
+       "pause": 0.4,
+       "v": {
+        "k": "climb",
+        "steps": 5,
+        "labels": [
+         "water",
+         "move",
+         "food",
+         "sleep",
+         "calm"
+        ],
+        "top": "energy",
+        "title": "build your energy"
+       },
+       "file": "voice/aee35b59ef.wav",
+       "dur": 5.291,
+       "start": 280.892,
+       "words": [
+        {
+         "w": "Energy",
+         "s": 0.0,
+         "e": 0.51
+        },
+        {
+         "w": "isn't",
+         "s": 0.51,
+         "e": 0.74
+        },
+        {
+         "w": "something",
+         "s": 0.74,
+         "e": 1.13
+        },
+        {
+         "w": "you",
+         "s": 1.13,
+         "e": 1.26
+        },
+        {
+         "w": "find.",
+         "s": 1.26,
+         "e": 1.88
+        },
+        {
+         "w": "It's",
+         "s": 2.26,
+         "e": 2.47
+        },
+        {
+         "w": "something",
+         "s": 2.47,
+         "e": 2.84
+        },
+        {
+         "w": "you",
+         "s": 2.84,
+         "e": 3.0
+        },
+        {
+         "w": "build,",
+         "s": 3.0,
+         "e": 3.54
+        },
+        {
+         "w": "one",
+         "s": 3.83,
+         "e": 4.04
+        },
+        {
+         "w": "habit",
+         "s": 4.04,
+         "e": 4.5
+        },
+        {
+         "w": "at",
+         "s": 4.5,
+         "e": 4.63
+        },
+        {
+         "w": "a",
+         "s": 4.63,
+         "e": 4.69
+        },
+        {
+         "w": "time.",
+         "s": 4.69,
+         "e": 5.29
+        }
+       ]
+      },
+      {
+       "t": "Pick just one drain from this list and fix it this week.",
+       "pause": 0.4,
+       "v": {
+        "k": "word",
+        "w": "Fix one drain",
+        "sub": "this week",
+        "mark": "circle",
+        "kw": "one"
+       },
+       "file": "voice/33228bee45.wav",
+       "dur": 3.748,
+       "start": 286.583,
+       "words": [
+        {
+         "w": "Pick",
+         "s": 0.0,
+         "e": 0.22
+        },
+        {
+         "w": "just",
+         "s": 0.22,
+         "e": 0.54
+        },
+        {
+         "w": "one",
+         "s": 0.54,
+         "e": 0.98
+        },
+        {
+         "w": "drain",
+         "s": 0.98,
+         "e": 1.42
+        },
+        {
+         "w": "from",
+         "s": 1.42,
+         "e": 1.62
+        },
+        {
+         "w": "this",
+         "s": 1.62,
+         "e": 1.84
+        },
+        {
+         "w": "list",
+         "s": 1.84,
+         "e": 2.36
+        },
+        {
+         "w": "and",
+         "s": 2.36,
+         "e": 2.51
+        },
+        {
+         "w": "fix",
+         "s": 2.51,
+         "e": 2.86
+        },
+        {
+         "w": "it",
+         "s": 2.86,
+         "e": 2.98
+        },
+        {
+         "w": "this",
+         "s": 2.98,
+         "e": 3.2
+        },
+        {
+         "w": "week.",
+         "s": 3.2,
+         "e": 3.75
+        }
+       ]
+      },
+      {
+       "t": "Then the next. And watch how different you feel a month from now.",
+       "pause": 1.12,
+       "v": {
+        "k": "say",
+        "title": "A month from now",
+        "pose": "cheer",
+        "face": "big",
+        "kw": "month",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.95
+         }
+        ]
+       },
+       "file": "voice/65e2b2b54d.wav",
+       "dur": 4.032,
+       "start": 290.731,
+       "words": [
+        {
+         "w": "Then",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "the",
+         "s": 0.29,
+         "e": 0.38
+        },
+        {
+         "w": "next.",
+         "s": 0.38,
+         "e": 0.99
+        },
+        {
+         "w": "And",
+         "s": 1.34,
+         "e": 1.51
+        },
+        {
+         "w": "watch",
+         "s": 1.51,
+         "e": 1.86
+        },
+        {
+         "w": "how",
+         "s": 1.86,
+         "e": 2.1
+        },
+        {
+         "w": "different",
+         "s": 2.1,
+         "e": 2.51
+        },
+        {
+         "w": "you",
+         "s": 2.51,
+         "e": 2.62
+        },
+        {
+         "w": "feel",
+         "s": 2.62,
+         "e": 2.92
+        },
+        {
+         "w": "a",
+         "s": 2.92,
+         "e": 2.95
+        },
+        {
+         "w": "month",
+         "s": 2.95,
+         "e": 3.26
+        },
+        {
+         "w": "from",
+         "s": 3.26,
+         "e": 3.49
+        },
+        {
+         "w": "now.",
+         "s": 3.49,
+         "e": 4.03
+        }
+       ]
+      }
+     ],
+     "start": 279.892,
+     "end": 296.583
+    }
+   ],
+   "start": 279.892,
+   "end": 296.583
+  }
+ ],
+ "outroStart": 296.583,
+ "total": 304.083
+}

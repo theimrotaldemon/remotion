@@ -1,0 +1,4049 @@
+{
+ "slug": "musashi-7-rules",
+ "title": "Miyamoto Musashi: 7 Rules From the Undefeated Swordsman",
+ "mood": "minor",
+ "cardLook": "MUSASHI",
+ "outro": [
+  "The Way is in training.",
+  "Train a little today. Then again tomorrow.",
+  "Subscribe for more lessons from history."
+ ],
+ "thumb": {
+  "top": "Undefeated in 60+ duels",
+  "l1": "Musashi's",
+  "l2": "7 Rules",
+  "ul": 760,
+  "b1": "from Japan's greatest",
+  "b2": "swordsman",
+  "seal": "7",
+  "figs": [
+   {
+    "x": 1450,
+    "look": "MUSASHI",
+    "pose": "cheer",
+    "face": "angry",
+    "s": 1.8
+   }
+  ],
+  "props": [
+   {
+    "n": "Sword",
+    "x": 1150,
+    "y": 900,
+    "s": 1.6,
+    "rot": -15
+   },
+   {
+    "n": "Sword",
+    "x": 1780,
+    "y": 900,
+    "s": 1.6,
+    "rot": 15
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "open",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "In Japan, around 1584, a boy was born who would become the most famous swordsman in the country's history.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "PLAIN",
+          "pose": "stand",
+          "face": "calm",
+          "s": 0.75,
+          "kw": "boy"
+         }
+        ],
+        "props": [
+         {
+          "n": "Temple",
+          "s": 0.8,
+          "x": 1350,
+          "y": 860
+         }
+        ],
+        "title": "Japan, around 1584",
+        "kw": "born"
+       },
+       "file": "voice/b386f8d563.wav",
+       "dur": 9.823,
+       "start": 1.6,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.1,
+         "e": 0.501
+        },
+        {
+         "w": "Japan,",
+         "s": 0.501,
+         "e": 1.169
+        },
+        {
+         "w": "around 1584,",
+         "s": 1.169,
+         "e": 1.837
+        },
+        {
+         "w": "a",
+         "s": 1.837,
+         "e": 2.238
+        },
+        {
+         "w": "boy",
+         "s": 2.238,
+         "e": 2.639
+        },
+        {
+         "w": "was",
+         "s": 2.639,
+         "e": 3.04
+        },
+        {
+         "w": "born",
+         "s": 3.04,
+         "e": 3.441
+        },
+        {
+         "w": "who",
+         "s": 3.441,
+         "e": 3.842
+        },
+        {
+         "w": "would",
+         "s": 3.842,
+         "e": 4.243
+        },
+        {
+         "w": "become",
+         "s": 4.243,
+         "e": 5.179
+        },
+        {
+         "w": "the",
+         "s": 5.179,
+         "e": 5.58
+        },
+        {
+         "w": "most",
+         "s": 5.58,
+         "e": 5.981
+        },
+        {
+         "w": "famous",
+         "s": 5.981,
+         "e": 6.649
+        },
+        {
+         "w": "swordsman",
+         "s": 6.649,
+         "e": 7.317
+        },
+        {
+         "w": "in",
+         "s": 7.317,
+         "e": 7.718
+        },
+        {
+         "w": "the",
+         "s": 7.718,
+         "e": 8.119
+        },
+        {
+         "w": "country's",
+         "s": 8.119,
+         "e": 8.787
+        },
+        {
+         "w": "history.",
+         "s": 8.787,
+         "e": 9.723
+        }
+       ]
+      },
+      {
+       "t": "At thirteen, he fought his first duel, against a trained samurai, and won.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "13",
+        "label": "his first duel",
+        "sub": "against a trained samurai",
+        "kw": "thirteen",
+        "look": "MUSASHI",
+        "pose": "point",
+        "face": "angry",
+        "props": [
+         {
+          "n": "Sword",
+          "s": 0.8,
+          "kw": "duel",
+          "x": 1650,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/ec3bff2b17.wav",
+       "dur": 4.925,
+       "start": 11.823,
+       "words": [
+        {
+         "w": "At",
+         "s": 0.0,
+         "e": 0.18
+        },
+        {
+         "w": "thirteen,",
+         "s": 0.18,
+         "e": 0.81
+        },
+        {
+         "w": "he",
+         "s": 0.81,
+         "e": 0.97
+        },
+        {
+         "w": "fought",
+         "s": 0.97,
+         "e": 1.24
+        },
+        {
+         "w": "his",
+         "s": 1.24,
+         "e": 1.39
+        },
+        {
+         "w": "first",
+         "s": 1.39,
+         "e": 1.73
+        },
+        {
+         "w": "duel,",
+         "s": 1.73,
+         "e": 2.19
+        },
+        {
+         "w": "against",
+         "s": 2.6,
+         "e": 2.95
+        },
+        {
+         "w": "a",
+         "s": 2.95,
+         "e": 2.99
+        },
+        {
+         "w": "trained",
+         "s": 2.99,
+         "e": 3.43
+        },
+        {
+         "w": "samurai,",
+         "s": 3.43,
+         "e": 4.26
+        },
+        {
+         "w": "and",
+         "s": 4.26,
+         "e": 4.52
+        },
+        {
+         "w": "won.",
+         "s": 4.52,
+         "e": 4.92
+        }
+       ]
+      },
+      {
+       "t": "By his own account, he fought more than sixty duels in his life, and was never defeated.",
+       "pause": 0.4,
+       "v": {
+        "k": "stat",
+        "n": "60+",
+        "label": "duels, never defeated",
+        "sub": "by his own account",
+        "kw": "sixty",
+        "look": "MUSASHI",
+        "pose": "cheer",
+        "face": "big",
+        "side": "l"
+       },
+       "file": "voice/b5cf368e49.wav",
+       "dur": 6.139,
+       "start": 17.148,
+       "words": [
+        {
+         "w": "By",
+         "s": 0.0,
+         "e": 0.25
+        },
+        {
+         "w": "his",
+         "s": 0.25,
+         "e": 0.43
+        },
+        {
+         "w": "own",
+         "s": 0.43,
+         "e": 0.69
+        },
+        {
+         "w": "account,",
+         "s": 0.69,
+         "e": 1.27
+        },
+        {
+         "w": "he",
+         "s": 1.64,
+         "e": 1.75
+        },
+        {
+         "w": "fought",
+         "s": 1.75,
+         "e": 2.08
+        },
+        {
+         "w": "more",
+         "s": 2.08,
+         "e": 2.35
+        },
+        {
+         "w": "than",
+         "s": 2.35,
+         "e": 2.53
+        },
+        {
+         "w": "sixty",
+         "s": 2.53,
+         "e": 3.01
+        },
+        {
+         "w": "duels",
+         "s": 3.01,
+         "e": 3.54
+        },
+        {
+         "w": "in",
+         "s": 3.54,
+         "e": 3.62
+        },
+        {
+         "w": "his",
+         "s": 3.62,
+         "e": 3.78
+        },
+        {
+         "w": "life,",
+         "s": 3.78,
+         "e": 4.31
+        },
+        {
+         "w": "and",
+         "s": 4.69,
+         "e": 4.84
+        },
+        {
+         "w": "was",
+         "s": 4.84,
+         "e": 4.99
+        },
+        {
+         "w": "never",
+         "s": 4.99,
+         "e": 5.34
+        },
+        {
+         "w": "defeated.",
+         "s": 5.34,
+         "e": 6.14
+        }
+       ]
+      },
+      {
+       "t": "His name was Miyamoto Musashi. Near the end of his life, he wrote down what he had learned.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Miyamoto Musashi",
+        "sub": "swordsman, painter, writer",
+        "look": "MUSASHI",
+        "pose": "write",
+        "face": "calm",
+        "kw": "musashi",
+        "p": [
+         {
+          "n": "Scroll",
+          "w": 360,
+          "h": 160
+         }
+        ]
+       },
+       "file": "voice/45ca2375be.wav",
+       "dur": 6.267,
+       "start": 23.687,
+       "words": [
+        {
+         "w": "His",
+         "s": 0.1,
+         "e": 0.36
+        },
+        {
+         "w": "name",
+         "s": 0.36,
+         "e": 0.793
+        },
+        {
+         "w": "was",
+         "s": 0.793,
+         "e": 1.053
+        },
+        {
+         "w": "Miyamoto",
+         "s": 1.053,
+         "e": 1.66
+        },
+        {
+         "w": "Musashi.",
+         "s": 1.66,
+         "e": 2.267
+        },
+        {
+         "w": "Near",
+         "s": 2.267,
+         "e": 2.527
+        },
+        {
+         "w": "the",
+         "s": 2.527,
+         "e": 2.787
+        },
+        {
+         "w": "end",
+         "s": 2.787,
+         "e": 3.047
+        },
+        {
+         "w": "of",
+         "s": 3.047,
+         "e": 3.307
+        },
+        {
+         "w": "his",
+         "s": 3.307,
+         "e": 3.567
+        },
+        {
+         "w": "life,",
+         "s": 3.567,
+         "e": 4.0
+        },
+        {
+         "w": "he",
+         "s": 4.0,
+         "e": 4.26
+        },
+        {
+         "w": "wrote",
+         "s": 4.26,
+         "e": 4.694
+        },
+        {
+         "w": "down",
+         "s": 4.694,
+         "e": 4.954
+        },
+        {
+         "w": "what",
+         "s": 4.954,
+         "e": 5.214
+        },
+        {
+         "w": "he",
+         "s": 5.214,
+         "e": 5.474
+        },
+        {
+         "w": "had",
+         "s": 5.474,
+         "e": 5.734
+        },
+        {
+         "w": "learned.",
+         "s": 5.734,
+         "e": 6.167
+        }
+       ]
+      },
+      {
+       "t": "Here are seven of his rules, and what they mean for your life today.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "7 rules",
+        "sub": "from the undefeated swordsman",
+        "mark": "circle",
+        "kw": "seven",
+        "look": "MUSASHI"
+       },
+       "file": "voice/a56e12cace.wav",
+       "dur": 4.264,
+       "start": 30.354,
+       "words": [
+        {
+         "w": "Here",
+         "s": 0.0,
+         "e": 0.32
+        },
+        {
+         "w": "are",
+         "s": 0.32,
+         "e": 0.42
+        },
+        {
+         "w": "seven",
+         "s": 0.42,
+         "e": 0.86
+        },
+        {
+         "w": "of",
+         "s": 0.86,
+         "e": 0.93
+        },
+        {
+         "w": "his",
+         "s": 0.93,
+         "e": 1.09
+        },
+        {
+         "w": "rules,",
+         "s": 1.09,
+         "e": 1.76
+        },
+        {
+         "w": "and",
+         "s": 2.12,
+         "e": 2.3
+        },
+        {
+         "w": "what",
+         "s": 2.3,
+         "e": 2.48
+        },
+        {
+         "w": "they",
+         "s": 2.48,
+         "e": 2.64
+        },
+        {
+         "w": "mean",
+         "s": 2.64,
+         "e": 3.0
+        },
+        {
+         "w": "for",
+         "s": 3.0,
+         "e": 3.16
+        },
+        {
+         "w": "your",
+         "s": 3.16,
+         "e": 3.34
+        },
+        {
+         "w": "life",
+         "s": 3.34,
+         "e": 3.68
+        },
+        {
+         "w": "today.",
+         "s": 3.68,
+         "e": 4.25
+        }
+       ]
+      }
+     ],
+     "start": 0.6,
+     "end": 36.198
+    }
+   ],
+   "start": 0.6,
+   "end": 36.198
+  },
+  {
+   "id": "p1",
+   "label": [
+    "Rule 1",
+    "The Way is in training"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Musashi's book, The Book of Five Rings, lists nine principles. One of them is simply: the Way is in training.",
+       "pause": 0.4,
+       "v": {
+        "k": "quote",
+        "q": "The Way is in training.",
+        "by": "The Book of Five Rings",
+        "look": "MUSASHI"
+       },
+       "file": "voice/359b645aaa.wav",
+       "dur": 7.797,
+       "start": 40.498,
+       "words": [
+        {
+         "w": "Musashi's",
+         "s": 0.1,
+         "e": 0.782
+        },
+        {
+         "w": "book,",
+         "s": 0.782,
+         "e": 1.074
+        },
+        {
+         "w": "The",
+         "s": 1.074,
+         "e": 1.366
+        },
+        {
+         "w": "Book",
+         "s": 1.366,
+         "e": 1.658
+        },
+        {
+         "w": "of",
+         "s": 1.658,
+         "e": 1.951
+        },
+        {
+         "w": "Five",
+         "s": 1.951,
+         "e": 2.438
+        },
+        {
+         "w": "Rings,",
+         "s": 2.438,
+         "e": 2.73
+        },
+        {
+         "w": "lists",
+         "s": 2.73,
+         "e": 3.022
+        },
+        {
+         "w": "nine",
+         "s": 3.022,
+         "e": 3.509
+        },
+        {
+         "w": "principles.",
+         "s": 3.509,
+         "e": 4.191
+        },
+        {
+         "w": "One",
+         "s": 4.191,
+         "e": 4.678
+        },
+        {
+         "w": "of",
+         "s": 4.678,
+         "e": 4.97
+        },
+        {
+         "w": "them",
+         "s": 4.97,
+         "e": 5.262
+        },
+        {
+         "w": "is",
+         "s": 5.262,
+         "e": 5.554
+        },
+        {
+         "w": "simply:",
+         "s": 5.554,
+         "e": 6.041
+        },
+        {
+         "w": "the",
+         "s": 6.041,
+         "e": 6.333
+        },
+        {
+         "w": "Way",
+         "s": 6.333,
+         "e": 6.626
+        },
+        {
+         "w": "is",
+         "s": 6.626,
+         "e": 6.918
+        },
+        {
+         "w": "in",
+         "s": 6.918,
+         "e": 7.21
+        },
+        {
+         "w": "training.",
+         "s": 7.21,
+         "e": 7.697
+        }
+       ]
+      },
+      {
+       "t": "He didn't believe in talent. He believed in practice, thousands of hours of it, until the sword moved like part of his arm.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "talent",
+         "flat",
+         "stand",
+         null
+        ],
+        "r": [
+         "practice",
+         "angry",
+         "cheer",
+         "MUSASHI"
+        ],
+        "kwl": "talent",
+        "kwr": "practice",
+        "lc": "grey",
+        "rc": "green",
+        "pr": [
+         {
+          "n": "Sword",
+          "s": 0.8,
+          "x": 1650,
+          "y": 860
+         }
+        ]
+       },
+       "file": "voice/3d22661732.wav",
+       "dur": 8.817,
+       "start": 48.695,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "didn't",
+         "s": 0.14,
+         "e": 0.39
+        },
+        {
+         "w": "believe",
+         "s": 0.39,
+         "e": 0.95
+        },
+        {
+         "w": "in",
+         "s": 0.95,
+         "e": 1.1
+        },
+        {
+         "w": "talent.",
+         "s": 1.1,
+         "e": 1.74
+        },
+        {
+         "w": "He",
+         "s": 2.22,
+         "e": 2.34
+        },
+        {
+         "w": "believed",
+         "s": 2.34,
+         "e": 2.89
+        },
+        {
+         "w": "in",
+         "s": 2.89,
+         "e": 3.03
+        },
+        {
+         "w": "practice,",
+         "s": 3.03,
+         "e": 3.8
+        },
+        {
+         "w": "thousands",
+         "s": 4.04,
+         "e": 4.76
+        },
+        {
+         "w": "of",
+         "s": 4.76,
+         "e": 4.86
+        },
+        {
+         "w": "hours",
+         "s": 4.97,
+         "e": 5.48
+        },
+        {
+         "w": "of",
+         "s": 5.48,
+         "e": 5.61
+        },
+        {
+         "w": "it,",
+         "s": 5.61,
+         "e": 5.76
+        },
+        {
+         "w": "until",
+         "s": 6.08,
+         "e": 6.36
+        },
+        {
+         "w": "the",
+         "s": 6.36,
+         "e": 6.46
+        },
+        {
+         "w": "sword",
+         "s": 6.46,
+         "e": 6.93
+        },
+        {
+         "w": "moved",
+         "s": 6.93,
+         "e": 7.45
+        },
+        {
+         "w": "like",
+         "s": 7.45,
+         "e": 7.7
+        },
+        {
+         "w": "part",
+         "s": 7.7,
+         "e": 8.01
+        },
+        {
+         "w": "of",
+         "s": 8.01,
+         "e": 8.07
+        },
+        {
+         "w": "his",
+         "s": 8.07,
+         "e": 8.23
+        },
+        {
+         "w": "arm.",
+         "s": 8.23,
+         "e": 8.82
+        }
+       ]
+      },
+      {
+       "t": "Whatever you want to be good at, the secret is boring and simple. Train. Every day.",
+       "pause": 0.88,
+       "v": {
+        "k": "climb",
+        "steps": 6,
+        "labels": [
+         "day 1",
+         "",
+         "",
+         "",
+         "",
+         "mastery"
+        ],
+        "look": "MUSASHI",
+        "top": "mastery",
+        "title": "train every day"
+       },
+       "file": "voice/bf116bdab6.wav",
+       "dur": 5.522,
+       "start": 57.912,
+       "words": [
+        {
+         "w": "Whatever",
+         "s": 0.0,
+         "e": 0.4
+        },
+        {
+         "w": "you",
+         "s": 0.4,
+         "e": 0.55
+        },
+        {
+         "w": "want",
+         "s": 0.55,
+         "e": 0.75
+        },
+        {
+         "w": "to",
+         "s": 0.75,
+         "e": 0.81
+        },
+        {
+         "w": "be",
+         "s": 0.81,
+         "e": 0.93
+        },
+        {
+         "w": "good",
+         "s": 0.93,
+         "e": 1.18
+        },
+        {
+         "w": "at,",
+         "s": 1.18,
+         "e": 1.46
+        },
+        {
+         "w": "the",
+         "s": 1.46,
+         "e": 1.57
+        },
+        {
+         "w": "secret",
+         "s": 1.57,
+         "e": 2.04
+        },
+        {
+         "w": "is",
+         "s": 2.04,
+         "e": 2.18
+        },
+        {
+         "w": "boring",
+         "s": 2.18,
+         "e": 2.73
+        },
+        {
+         "w": "and",
+         "s": 2.73,
+         "e": 2.85
+        },
+        {
+         "w": "simple.",
+         "s": 2.85,
+         "e": 3.4
+        },
+        {
+         "w": "Train.",
+         "s": 3.87,
+         "e": 4.51
+        },
+        {
+         "w": "Every",
+         "s": 4.64,
+         "e": 4.97
+        },
+        {
+         "w": "day.",
+         "s": 4.97,
+         "e": 5.52
+        }
+       ]
+      },
+      {
+       "t": "He practised alone, in forests and mountains, testing himself over and over.",
+       "pause": 0.88,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 700,
+          "look": "MUSASHI",
+          "pose": "cheer",
+          "face": "angry"
+         }
+        ],
+        "props": [
+         {
+          "n": "Tree",
+          "kw": "forests",
+          "x": 1250,
+          "y": 860
+         },
+         {
+          "n": "Mountain",
+          "w": 420,
+          "h": 260,
+          "kw": "mountains",
+          "x": 1600,
+          "y": 860
+         },
+         {
+          "n": "Sword",
+          "rot": 20,
+          "x": 900,
+          "y": 860
+         }
+        ],
+        "title": "practising alone",
+        "kw": "alone"
+       },
+       "file": "voice/416274047e.wav",
+       "dur": 5.485,
+       "start": 64.314,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.13
+        },
+        {
+         "w": "practised",
+         "s": 0.13,
+         "e": 0.66
+        },
+        {
+         "w": "alone,",
+         "s": 0.66,
+         "e": 1.32
+        },
+        {
+         "w": "in",
+         "s": 1.61,
+         "e": 1.73
+        },
+        {
+         "w": "forests",
+         "s": 1.73,
+         "e": 2.35
+        },
+        {
+         "w": "and",
+         "s": 2.35,
+         "e": 2.49
+        },
+        {
+         "w": "mountains,",
+         "s": 2.49,
+         "e": 3.2
+        },
+        {
+         "w": "testing",
+         "s": 3.56,
+         "e": 3.95
+        },
+        {
+         "w": "himself",
+         "s": 3.95,
+         "e": 4.39
+        },
+        {
+         "w": "over",
+         "s": 4.39,
+         "e": 4.86
+        },
+        {
+         "w": "and",
+         "s": 4.86,
+         "e": 4.96
+        },
+        {
+         "w": "over.",
+         "s": 4.96,
+         "e": 5.48
+        }
+       ]
+      }
+     ],
+     "start": 39.498,
+     "end": 71.379
+    }
+   ],
+   "start": 36.198,
+   "cardEnd": 39.498,
+   "end": 71.379
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Rule 2",
+    "Do nothing which is of no use"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Another of his principles: do nothing which is of no use.",
+       "pause": 0.4,
+       "v": {
+        "k": "quote",
+        "q": "Do nothing which is of no use.",
+        "by": "The Book of Five Rings",
+        "look": "MUSASHI"
+       },
+       "file": "voice/c0e89d884f.wav",
+       "dur": 3.858,
+       "start": 75.679,
+       "words": [
+        {
+         "w": "Another",
+         "s": 0.0,
+         "e": 0.49
+        },
+        {
+         "w": "of",
+         "s": 0.49,
+         "e": 0.58
+        },
+        {
+         "w": "his",
+         "s": 0.58,
+         "e": 0.71
+        },
+        {
+         "w": "principles:",
+         "s": 0.71,
+         "e": 1.45
+        },
+        {
+         "w": "do",
+         "s": 1.81,
+         "e": 1.95
+        },
+        {
+         "w": "nothing",
+         "s": 1.95,
+         "e": 2.39
+        },
+        {
+         "w": "which",
+         "s": 2.39,
+         "e": 2.63
+        },
+        {
+         "w": "is",
+         "s": 2.63,
+         "e": 2.8
+        },
+        {
+         "w": "of",
+         "s": 2.8,
+         "e": 2.91
+        },
+        {
+         "w": "no",
+         "s": 2.91,
+         "e": 3.24
+        },
+        {
+         "w": "use.",
+         "s": 3.24,
+         "e": 3.86
+        }
+       ]
+      },
+      {
+       "t": "In a sword fight, every wasted movement could get you killed. So he cut out everything unnecessary.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "No wasted movement",
+        "pose": "cheer",
+        "face": "angry",
+        "look": "MUSASHI",
+        "kw": "wasted",
+        "p": [
+         {
+          "n": "Sword",
+          "rot": 30
+         }
+        ]
+       },
+       "file": "voice/2fc67fc3de.wav",
+       "dur": 7.007,
+       "start": 79.937,
+       "words": [
+        {
+         "w": "In",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "a",
+         "s": 0.15,
+         "e": 0.19
+        },
+        {
+         "w": "sword",
+         "s": 0.19,
+         "e": 0.62
+        },
+        {
+         "w": "fight,",
+         "s": 0.62,
+         "e": 1.04
+        },
+        {
+         "w": "every",
+         "s": 1.42,
+         "e": 1.69
+        },
+        {
+         "w": "wasted",
+         "s": 1.69,
+         "e": 2.27
+        },
+        {
+         "w": "movement",
+         "s": 2.27,
+         "e": 2.8
+        },
+        {
+         "w": "could",
+         "s": 2.8,
+         "e": 2.97
+        },
+        {
+         "w": "get",
+         "s": 2.97,
+         "e": 3.14
+        },
+        {
+         "w": "you",
+         "s": 3.14,
+         "e": 3.31
+        },
+        {
+         "w": "killed.",
+         "s": 3.31,
+         "e": 3.91
+        },
+        {
+         "w": "So",
+         "s": 4.45,
+         "e": 4.62
+        },
+        {
+         "w": "he",
+         "s": 4.62,
+         "e": 4.71
+        },
+        {
+         "w": "cut",
+         "s": 4.71,
+         "e": 4.95
+        },
+        {
+         "w": "out",
+         "s": 4.95,
+         "e": 5.27
+        },
+        {
+         "w": "everything",
+         "s": 5.27,
+         "e": 5.8
+        },
+        {
+         "w": "unnecessary.",
+         "s": 5.8,
+         "e": 7.01
+        }
+       ]
+      },
+      {
+       "t": "How much of your day is wasted movement? Pointless scrolling, pointless arguments, pointless worry?",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Wasted movement",
+        "items": [
+         "pointless scrolling",
+         "pointless arguments",
+         "pointless worry"
+        ],
+        "mark": "cross",
+        "side": "r",
+        "kws": [
+         "scrolling",
+         "arguments",
+         "worry"
+        ]
+       },
+       "file": "voice/965e08f527.wav",
+       "dur": 6.828,
+       "start": 87.344,
+       "words": [
+        {
+         "w": "How",
+         "s": 0.0,
+         "e": 0.21
+        },
+        {
+         "w": "much",
+         "s": 0.21,
+         "e": 0.51
+        },
+        {
+         "w": "of",
+         "s": 0.51,
+         "e": 0.58
+        },
+        {
+         "w": "your",
+         "s": 0.58,
+         "e": 0.72
+        },
+        {
+         "w": "day",
+         "s": 0.72,
+         "e": 1.07
+        },
+        {
+         "w": "is",
+         "s": 1.07,
+         "e": 1.22
+        },
+        {
+         "w": "wasted",
+         "s": 1.22,
+         "e": 1.69
+        },
+        {
+         "w": "movement?",
+         "s": 1.69,
+         "e": 2.3
+        },
+        {
+         "w": "Pointless",
+         "s": 2.79,
+         "e": 3.29
+        },
+        {
+         "w": "scrolling,",
+         "s": 3.29,
+         "e": 4.07
+        },
+        {
+         "w": "pointless",
+         "s": 4.32,
+         "e": 4.85
+        },
+        {
+         "w": "arguments,",
+         "s": 4.85,
+         "e": 5.64
+        },
+        {
+         "w": "pointless",
+         "s": 5.64,
+         "e": 6.25
+        },
+        {
+         "w": "worry?",
+         "s": 6.25,
+         "e": 6.83
+        }
+       ]
+      },
+      {
+       "t": "Cut it out, and you'll be amazed how much time and energy you have left.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Cut it out",
+        "sub": "watch your energy come back",
+        "pose": "relaxed",
+        "face": "smile",
+        "kw": "cut",
+        "p": [
+         {
+          "n": "Battery",
+          "level": 0.95
+         }
+        ]
+       },
+       "file": "voice/dff48da29c.wav",
+       "dur": 4.582,
+       "start": 94.572,
+       "words": [
+        {
+         "w": "Cut",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "it",
+         "s": 0.2,
+         "e": 0.3
+        },
+        {
+         "w": "out,",
+         "s": 0.3,
+         "e": 0.89
+        },
+        {
+         "w": "and",
+         "s": 0.89,
+         "e": 1.01
+        },
+        {
+         "w": "you'll",
+         "s": 1.01,
+         "e": 1.12
+        },
+        {
+         "w": "be",
+         "s": 1.12,
+         "e": 1.29
+        },
+        {
+         "w": "amazed",
+         "s": 1.29,
+         "e": 2.07
+        },
+        {
+         "w": "how",
+         "s": 2.07,
+         "e": 2.26
+        },
+        {
+         "w": "much",
+         "s": 2.26,
+         "e": 2.58
+        },
+        {
+         "w": "time",
+         "s": 2.58,
+         "e": 3.05
+        },
+        {
+         "w": "and",
+         "s": 3.05,
+         "e": 3.21
+        },
+        {
+         "w": "energy",
+         "s": 3.21,
+         "e": 3.72
+        },
+        {
+         "w": "you",
+         "s": 3.72,
+         "e": 3.85
+        },
+        {
+         "w": "have",
+         "s": 3.85,
+         "e": 4.0
+        },
+        {
+         "w": "left.",
+         "s": 4.0,
+         "e": 4.58
+        }
+       ]
+      },
+      {
+       "t": "Musashi kept his life simple. Few possessions, few distractions, one clear purpose.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "A simple life",
+        "items": [
+         "few possessions",
+         "few distractions",
+         "one clear purpose"
+        ],
+        "mark": "check",
+        "look": "MUSASHI",
+        "kws": [
+         "possessions",
+         "distractions",
+         "purpose"
+        ]
+       },
+       "file": "voice/01ba406a47.wav",
+       "dur": 6.05,
+       "start": 100.034,
+       "words": [
+        {
+         "w": "Musashi",
+         "s": 0.1,
+         "e": 0.806
+        },
+        {
+         "w": "kept",
+         "s": 0.806,
+         "e": 1.109
+        },
+        {
+         "w": "his",
+         "s": 1.109,
+         "e": 1.411
+        },
+        {
+         "w": "life",
+         "s": 1.411,
+         "e": 1.916
+        },
+        {
+         "w": "simple.",
+         "s": 1.916,
+         "e": 2.42
+        },
+        {
+         "w": "Few",
+         "s": 2.42,
+         "e": 2.722
+        },
+        {
+         "w": "possessions,",
+         "s": 2.722,
+         "e": 3.428
+        },
+        {
+         "w": "few",
+         "s": 3.428,
+         "e": 3.731
+        },
+        {
+         "w": "distractions,",
+         "s": 3.731,
+         "e": 4.437
+        },
+        {
+         "w": "one",
+         "s": 4.437,
+         "e": 4.941
+        },
+        {
+         "w": "clear",
+         "s": 4.941,
+         "e": 5.244
+        },
+        {
+         "w": "purpose.",
+         "s": 5.244,
+         "e": 5.95
+        }
+       ]
+      }
+     ],
+     "start": 74.679,
+     "end": 107.664
+    }
+   ],
+   "start": 71.379,
+   "cardEnd": 74.679,
+   "end": 107.664
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Rule 3",
+    "Pay attention to small things"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Musashi wrote that you must pay attention even to trifles. The small details.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Even the trifles",
+        "sub": "the small details",
+        "look": "MUSASHI",
+        "pose": "think",
+        "face": "calm",
+        "kw": "trifles",
+        "p": [
+         {
+          "n": "Magnifier"
+         }
+        ]
+       },
+       "file": "voice/8219bee09c.wav",
+       "dur": 5.747,
+       "start": 111.964,
+       "words": [
+        {
+         "w": "Musashi",
+         "s": 0.1,
+         "e": 0.806
+        },
+        {
+         "w": "wrote",
+         "s": 0.806,
+         "e": 1.31
+        },
+        {
+         "w": "that",
+         "s": 1.31,
+         "e": 1.613
+        },
+        {
+         "w": "you",
+         "s": 1.613,
+         "e": 1.915
+        },
+        {
+         "w": "must",
+         "s": 1.915,
+         "e": 2.218
+        },
+        {
+         "w": "pay",
+         "s": 2.218,
+         "e": 2.521
+        },
+        {
+         "w": "attention",
+         "s": 2.521,
+         "e": 3.226
+        },
+        {
+         "w": "even",
+         "s": 3.226,
+         "e": 3.731
+        },
+        {
+         "w": "to",
+         "s": 3.731,
+         "e": 4.033
+        },
+        {
+         "w": "trifles.",
+         "s": 4.033,
+         "e": 4.538
+        },
+        {
+         "w": "The",
+         "s": 4.538,
+         "e": 4.84
+        },
+        {
+         "w": "small",
+         "s": 4.84,
+         "e": 5.143
+        },
+        {
+         "w": "details.",
+         "s": 5.143,
+         "e": 5.647
+        }
+       ]
+      },
+      {
+       "t": "Before his most famous duel against Sasaki Kojiro in 1612, he carved his weapon from a wooden oar, longer than his opponent's sword.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 600,
+          "look": "MUSASHI",
+          "pose": "crouch",
+          "face": "calm",
+          "kw": "carved"
+         }
+        ],
+        "props": [
+         {
+          "n": "Ruler",
+          "s": 1.2,
+          "kw": "oar",
+          "x": 1250,
+          "y": 700
+         }
+        ],
+        "title": "a wooden sword, carved from an oar",
+        "tx": 1200,
+        "ty": 250,
+        "kw": "oar"
+       },
+       "file": "voice/37b3367736.wav",
+       "dur": 11.239,
+       "start": 118.111,
+       "words": [
+        {
+         "w": "Before",
+         "s": 0.1,
+         "e": 0.922
+        },
+        {
+         "w": "his",
+         "s": 0.922,
+         "e": 1.274
+        },
+        {
+         "w": "most",
+         "s": 1.274,
+         "e": 1.627
+        },
+        {
+         "w": "famous",
+         "s": 1.627,
+         "e": 2.214
+        },
+        {
+         "w": "duel",
+         "s": 2.214,
+         "e": 2.566
+        },
+        {
+         "w": "against",
+         "s": 2.566,
+         "e": 3.153
+        },
+        {
+         "w": "Sasaki",
+         "s": 3.153,
+         "e": 3.975
+        },
+        {
+         "w": "Kojiro",
+         "s": 3.975,
+         "e": 4.797
+        },
+        {
+         "w": "in 1612,",
+         "s": 4.797,
+         "e": 5.15
+        },
+        {
+         "w": "he",
+         "s": 5.15,
+         "e": 5.502
+        },
+        {
+         "w": "carved",
+         "s": 5.502,
+         "e": 6.089
+        },
+        {
+         "w": "his",
+         "s": 6.089,
+         "e": 6.442
+        },
+        {
+         "w": "weapon",
+         "s": 6.442,
+         "e": 7.029
+        },
+        {
+         "w": "from",
+         "s": 7.029,
+         "e": 7.381
+        },
+        {
+         "w": "a",
+         "s": 7.381,
+         "e": 7.733
+        },
+        {
+         "w": "wooden",
+         "s": 7.733,
+         "e": 8.321
+        },
+        {
+         "w": "oar,",
+         "s": 8.321,
+         "e": 8.673
+        },
+        {
+         "w": "longer",
+         "s": 8.673,
+         "e": 9.26
+        },
+        {
+         "w": "than",
+         "s": 9.26,
+         "e": 9.612
+        },
+        {
+         "w": "his",
+         "s": 9.612,
+         "e": 9.965
+        },
+        {
+         "w": "opponent's",
+         "s": 9.965,
+         "e": 10.787
+        },
+        {
+         "w": "sword.",
+         "s": 10.787,
+         "e": 11.139
+        }
+       ]
+      },
+      {
+       "t": "Small details decide big outcomes. In fights, in exams, in business, in relationships.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Details decide",
+        "mark": "underline",
+        "kw": "details"
+       },
+       "file": "voice/06c36fbd67.wav",
+       "dur": 6.885,
+       "start": 129.75,
+       "words": [
+        {
+         "w": "Small",
+         "s": 0.0,
+         "e": 0.43
+        },
+        {
+         "w": "details",
+         "s": 0.43,
+         "e": 1.01
+        },
+        {
+         "w": "decide",
+         "s": 1.01,
+         "e": 1.55
+        },
+        {
+         "w": "big",
+         "s": 1.55,
+         "e": 1.79
+        },
+        {
+         "w": "outcomes.",
+         "s": 1.79,
+         "e": 2.62
+        },
+        {
+         "w": "In",
+         "s": 3.13,
+         "e": 3.25
+        },
+        {
+         "w": "fights,",
+         "s": 3.25,
+         "e": 3.86
+        },
+        {
+         "w": "in",
+         "s": 4.1,
+         "e": 4.21
+        },
+        {
+         "w": "exams,",
+         "s": 4.21,
+         "e": 4.88
+        },
+        {
+         "w": "in",
+         "s": 4.88,
+         "e": 5.09
+        },
+        {
+         "w": "business,",
+         "s": 5.09,
+         "e": 5.62
+        },
+        {
+         "w": "in",
+         "s": 5.62,
+         "e": 5.75
+        },
+        {
+         "w": "relationships.",
+         "s": 5.75,
+         "e": 6.88
+        }
+       ]
+      },
+      {
+       "t": "Check the small things before they become big things. Your sleep, your words, your habits.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Check the small things",
+        "items": [
+         "your sleep",
+         "your words",
+         "your habits"
+        ],
+        "mark": "check",
+        "look": "MUSASHI",
+        "kws": [
+         "sleep",
+         "words",
+         "habits"
+        ]
+       },
+       "file": "voice/938e137200.wav",
+       "dur": 5.632,
+       "start": 137.515,
+       "words": [
+        {
+         "w": "Check",
+         "s": 0.0,
+         "e": 0.29
+        },
+        {
+         "w": "the",
+         "s": 0.29,
+         "e": 0.38
+        },
+        {
+         "w": "small",
+         "s": 0.38,
+         "e": 0.79
+        },
+        {
+         "w": "things",
+         "s": 0.79,
+         "e": 1.27
+        },
+        {
+         "w": "before",
+         "s": 1.27,
+         "e": 1.56
+        },
+        {
+         "w": "they",
+         "s": 1.56,
+         "e": 1.7
+        },
+        {
+         "w": "become",
+         "s": 1.7,
+         "e": 2.12
+        },
+        {
+         "w": "big",
+         "s": 2.12,
+         "e": 2.34
+        },
+        {
+         "w": "things.",
+         "s": 2.34,
+         "e": 2.94
+        },
+        {
+         "w": "Your",
+         "s": 3.4,
+         "e": 3.59
+        },
+        {
+         "w": "sleep,",
+         "s": 3.59,
+         "e": 4.18
+        },
+        {
+         "w": "your",
+         "s": 4.18,
+         "e": 4.33
+        },
+        {
+         "w": "words,",
+         "s": 4.33,
+         "e": 4.83
+        },
+        {
+         "w": "your",
+         "s": 4.83,
+         "e": 4.97
+        },
+        {
+         "w": "habits.",
+         "s": 4.97,
+         "e": 5.63
+        }
+       ]
+      }
+     ],
+     "start": 110.964,
+     "end": 144.727
+    }
+   ],
+   "start": 107.664,
+   "cardEnd": 110.964,
+   "end": 144.727
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Rule 4",
+    "Control the timing"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Legend says Musashi arrived late to that duel, on purpose. Kojiro grew angry and impatient.",
+       "pause": 0.4,
+       "v": {
+        "k": "vs",
+        "l": [
+         "Kojiro: angry, waiting",
+         "angry",
+         "point",
+         "SOLDIER"
+        ],
+        "r": [
+         "Musashi: calm, late",
+         "calm",
+         "walk",
+         "MUSASHI"
+        ],
+        "kwl": "kojiro",
+        "kwr": "musashi",
+        "pl": [
+         {
+          "n": "Clock",
+          "x": 260,
+          "y": 500
+         }
+        ]
+       },
+       "file": "voice/1a07db9eb5.wav",
+       "dur": 7.372,
+       "start": 149.027,
+       "words": [
+        {
+         "w": "Legend",
+         "s": 0.1,
+         "e": 0.605
+        },
+        {
+         "w": "says",
+         "s": 0.605,
+         "e": 0.908
+        },
+        {
+         "w": "Musashi",
+         "s": 0.908,
+         "e": 1.615
+        },
+        {
+         "w": "arrived",
+         "s": 1.615,
+         "e": 2.322
+        },
+        {
+         "w": "late",
+         "s": 2.322,
+         "e": 2.827
+        },
+        {
+         "w": "to",
+         "s": 2.827,
+         "e": 3.13
+        },
+        {
+         "w": "that",
+         "s": 3.13,
+         "e": 3.433
+        },
+        {
+         "w": "duel,",
+         "s": 3.433,
+         "e": 3.737
+        },
+        {
+         "w": "on",
+         "s": 3.737,
+         "e": 4.04
+        },
+        {
+         "w": "purpose.",
+         "s": 4.04,
+         "e": 4.747
+        },
+        {
+         "w": "Kojiro",
+         "s": 4.747,
+         "e": 5.454
+        },
+        {
+         "w": "grew",
+         "s": 5.454,
+         "e": 5.757
+        },
+        {
+         "w": "angry",
+         "s": 5.757,
+         "e": 6.262
+        },
+        {
+         "w": "and",
+         "s": 6.262,
+         "e": 6.565
+        },
+        {
+         "w": "impatient.",
+         "s": 6.565,
+         "e": 7.272
+        }
+       ]
+      },
+      {
+       "t": "An angry opponent makes mistakes. Musashi won the fight with one strike.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "One strike",
+        "look": "MUSASHI",
+        "pose": "cheer",
+        "face": "angry",
+        "kw": "strike",
+        "p": [
+         {
+          "n": "Sword",
+          "rot": 40
+         }
+        ],
+        "stamp": {
+         "t": "WON",
+         "x": 1230,
+         "y": 700,
+         "kw": "won"
+        }
+       },
+       "file": "voice/8f37e32956.wav",
+       "dur": 5.114,
+       "start": 156.799,
+       "words": [
+        {
+         "w": "An",
+         "s": 0.1,
+         "e": 0.363
+        },
+        {
+         "w": "angry",
+         "s": 0.363,
+         "e": 0.802
+        },
+        {
+         "w": "opponent",
+         "s": 0.802,
+         "e": 1.416
+        },
+        {
+         "w": "makes",
+         "s": 1.416,
+         "e": 1.855
+        },
+        {
+         "w": "mistakes.",
+         "s": 1.855,
+         "e": 2.469
+        },
+        {
+         "w": "Musashi",
+         "s": 2.469,
+         "e": 3.083
+        },
+        {
+         "w": "won",
+         "s": 3.083,
+         "e": 3.347
+        },
+        {
+         "w": "the",
+         "s": 3.347,
+         "e": 3.61
+        },
+        {
+         "w": "fight",
+         "s": 3.61,
+         "e": 3.873
+        },
+        {
+         "w": "with",
+         "s": 3.873,
+         "e": 4.137
+        },
+        {
+         "w": "one",
+         "s": 4.137,
+         "e": 4.575
+        },
+        {
+         "w": "strike.",
+         "s": 4.575,
+         "e": 5.014
+        }
+       ]
+      },
+      {
+       "t": "Whoever controls their emotions controls the timing. Don't let anyone rush you into a bad decision.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Don't get rushed",
+        "sub": "calm controls the timing",
+        "pose": "relaxed",
+        "face": "calm",
+        "look": "MUSASHI",
+        "kw": "rush",
+        "mark": "underline"
+       },
+       "file": "voice/4cf20a4348.wav",
+       "dur": 7.088,
+       "start": 162.313,
+       "words": [
+        {
+         "w": "Whoever",
+         "s": 0.0,
+         "e": 0.36
+        },
+        {
+         "w": "controls",
+         "s": 0.36,
+         "e": 1.09
+        },
+        {
+         "w": "their",
+         "s": 1.09,
+         "e": 1.29
+        },
+        {
+         "w": "emotions",
+         "s": 1.29,
+         "e": 1.99
+        },
+        {
+         "w": "controls",
+         "s": 1.99,
+         "e": 2.78
+        },
+        {
+         "w": "the",
+         "s": 2.78,
+         "e": 2.88
+        },
+        {
+         "w": "timing.",
+         "s": 2.88,
+         "e": 3.55
+        },
+        {
+         "w": "Don't",
+         "s": 4.09,
+         "e": 4.28
+        },
+        {
+         "w": "let",
+         "s": 4.28,
+         "e": 4.54
+        },
+        {
+         "w": "anyone",
+         "s": 4.54,
+         "e": 5.02
+        },
+        {
+         "w": "rush",
+         "s": 5.02,
+         "e": 5.46
+        },
+        {
+         "w": "you",
+         "s": 5.46,
+         "e": 5.63
+        },
+        {
+         "w": "into",
+         "s": 5.63,
+         "e": 5.91
+        },
+        {
+         "w": "a",
+         "s": 5.91,
+         "e": 5.95
+        },
+        {
+         "w": "bad",
+         "s": 5.95,
+         "e": 6.43
+        },
+        {
+         "w": "decision.",
+         "s": 6.43,
+         "e": 7.08
+        }
+       ]
+      },
+      {
+       "t": "When someone tries to provoke you, slow down. The calm person usually wins.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "provoked",
+         "angry",
+         "point",
+         "SPIKY"
+        ],
+        "r": [
+         "calm",
+         "calm",
+         "relaxed",
+         "MUSASHI"
+        ],
+        "kwl": "provoke",
+        "kwr": "calm",
+        "lc": "red",
+        "rc": "green"
+       },
+       "file": "voice/f28ff27cb8.wav",
+       "dur": 5.592,
+       "start": 170.281,
+       "words": [
+        {
+         "w": "When",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "someone",
+         "s": 0.17,
+         "e": 0.51
+        },
+        {
+         "w": "tries",
+         "s": 0.51,
+         "e": 0.88
+        },
+        {
+         "w": "to",
+         "s": 0.88,
+         "e": 0.98
+        },
+        {
+         "w": "provoke",
+         "s": 0.98,
+         "e": 1.47
+        },
+        {
+         "w": "you,",
+         "s": 1.47,
+         "e": 1.76
+        },
+        {
+         "w": "slow",
+         "s": 1.76,
+         "e": 2.22
+        },
+        {
+         "w": "down.",
+         "s": 2.22,
+         "e": 2.85
+        },
+        {
+         "w": "The",
+         "s": 3.33,
+         "e": 3.41
+        },
+        {
+         "w": "calm",
+         "s": 3.41,
+         "e": 3.88
+        },
+        {
+         "w": "person",
+         "s": 3.88,
+         "e": 4.33
+        },
+        {
+         "w": "usually",
+         "s": 4.33,
+         "e": 4.87
+        },
+        {
+         "w": "wins.",
+         "s": 4.87,
+         "e": 5.59
+        }
+       ]
+      }
+     ],
+     "start": 148.027,
+     "end": 177.453
+    }
+   ],
+   "start": 144.727,
+   "cardEnd": 148.027,
+   "end": 177.453
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Rule 5",
+    "Accept things as they are"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Just before he died, Musashi wrote a short list of twenty one rules for himself, called the Dokkodo, the path of walking alone.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "Dokkodo",
+        "items": [
+         "the path of walking alone",
+         "21 rules",
+         "written for himself"
+        ],
+        "mark": "num",
+        "look": "MUSASHI",
+        "kws": [
+         "dokkodo",
+         "twenty",
+         "himself"
+        ]
+       },
+       "file": "voice/823cac6b8b.wav",
+       "dur": 9.466,
+       "start": 181.753,
+       "words": [
+        {
+         "w": "Just",
+         "s": 0.1,
+         "e": 0.381
+        },
+        {
+         "w": "before",
+         "s": 0.381,
+         "e": 1.036
+        },
+        {
+         "w": "he",
+         "s": 1.036,
+         "e": 1.317
+        },
+        {
+         "w": "died,",
+         "s": 1.317,
+         "e": 1.598
+        },
+        {
+         "w": "Musashi",
+         "s": 1.598,
+         "e": 2.253
+        },
+        {
+         "w": "wrote",
+         "s": 2.253,
+         "e": 2.721
+        },
+        {
+         "w": "a",
+         "s": 2.721,
+         "e": 3.001
+        },
+        {
+         "w": "short",
+         "s": 3.001,
+         "e": 3.282
+        },
+        {
+         "w": "list",
+         "s": 3.282,
+         "e": 3.563
+        },
+        {
+         "w": "of",
+         "s": 3.563,
+         "e": 3.844
+        },
+        {
+         "w": "twenty",
+         "s": 3.844,
+         "e": 4.312
+        },
+        {
+         "w": "one",
+         "s": 4.312,
+         "e": 4.78
+        },
+        {
+         "w": "rules",
+         "s": 4.78,
+         "e": 5.248
+        },
+        {
+         "w": "for",
+         "s": 5.248,
+         "e": 5.529
+        },
+        {
+         "w": "himself,",
+         "s": 5.529,
+         "e": 5.997
+        },
+        {
+         "w": "called",
+         "s": 5.997,
+         "e": 6.465
+        },
+        {
+         "w": "the",
+         "s": 6.465,
+         "e": 6.745
+        },
+        {
+         "w": "Dokkodo,",
+         "s": 6.745,
+         "e": 7.4
+        },
+        {
+         "w": "the",
+         "s": 7.4,
+         "e": 7.681
+        },
+        {
+         "w": "path",
+         "s": 7.681,
+         "e": 7.962
+        },
+        {
+         "w": "of",
+         "s": 7.962,
+         "e": 8.243
+        },
+        {
+         "w": "walking",
+         "s": 8.243,
+         "e": 8.711
+        },
+        {
+         "w": "alone.",
+         "s": 8.711,
+         "e": 9.366
+        }
+       ]
+      },
+      {
+       "t": "The first one: accept everything just the way it is.",
+       "pause": 0.4,
+       "v": {
+        "k": "quote",
+        "q": "Accept everything just the way it is.",
+        "by": "Dokkodo",
+        "look": "MUSASHI"
+       },
+       "file": "voice/446a410617.wav",
+       "dur": 3.641,
+       "start": 191.619,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.1,
+         "e": 0.358
+        },
+        {
+         "w": "first",
+         "s": 0.358,
+         "e": 0.616
+        },
+        {
+         "w": "one:",
+         "s": 0.616,
+         "e": 1.046
+        },
+        {
+         "w": "accept",
+         "s": 1.046,
+         "e": 1.476
+        },
+        {
+         "w": "everything",
+         "s": 1.476,
+         "e": 2.251
+        },
+        {
+         "w": "just",
+         "s": 2.251,
+         "e": 2.509
+        },
+        {
+         "w": "the",
+         "s": 2.509,
+         "e": 2.767
+        },
+        {
+         "w": "way",
+         "s": 2.767,
+         "e": 3.025
+        },
+        {
+         "w": "it",
+         "s": 3.025,
+         "e": 3.283
+        },
+        {
+         "w": "is.",
+         "s": 3.283,
+         "e": 3.541
+        }
+       ]
+      },
+      {
+       "t": "Not giving up. Accepting reality first, so you can respond to it clearly instead of fighting what has already happened.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "fighting reality",
+         "angry",
+         "point",
+         null
+        ],
+        "r": [
+         "accepting it",
+         "calm",
+         "relaxed",
+         "MUSASHI"
+        ],
+        "kwl": "fighting",
+        "kwr": "accepting",
+        "lc": "red",
+        "rc": "green"
+       },
+       "file": "voice/67dd134bc3.wav",
+       "dur": 8.021,
+       "start": 195.66,
+       "words": [
+        {
+         "w": "Not",
+         "s": 0.0,
+         "e": 0.34
+        },
+        {
+         "w": "giving",
+         "s": 0.34,
+         "e": 0.74
+        },
+        {
+         "w": "up.",
+         "s": 0.74,
+         "e": 1.08
+        },
+        {
+         "w": "Accepting",
+         "s": 1.62,
+         "e": 2.16
+        },
+        {
+         "w": "reality",
+         "s": 2.16,
+         "e": 2.74
+        },
+        {
+         "w": "first,",
+         "s": 2.74,
+         "e": 3.32
+        },
+        {
+         "w": "so",
+         "s": 3.53,
+         "e": 3.73
+        },
+        {
+         "w": "you",
+         "s": 3.73,
+         "e": 3.89
+        },
+        {
+         "w": "can",
+         "s": 3.89,
+         "e": 4.08
+        },
+        {
+         "w": "respond",
+         "s": 4.08,
+         "e": 4.66
+        },
+        {
+         "w": "to",
+         "s": 4.66,
+         "e": 4.84
+        },
+        {
+         "w": "it",
+         "s": 4.84,
+         "e": 4.95
+        },
+        {
+         "w": "clearly",
+         "s": 4.95,
+         "e": 5.55
+        },
+        {
+         "w": "instead",
+         "s": 5.55,
+         "e": 5.97
+        },
+        {
+         "w": "of",
+         "s": 5.97,
+         "e": 6.05
+        },
+        {
+         "w": "fighting",
+         "s": 6.05,
+         "e": 6.73
+        },
+        {
+         "w": "what",
+         "s": 6.73,
+         "e": 6.86
+        },
+        {
+         "w": "has",
+         "s": 6.86,
+         "e": 7.0
+        },
+        {
+         "w": "already",
+         "s": 7.0,
+         "e": 7.39
+        },
+        {
+         "w": "happened.",
+         "s": 7.39,
+         "e": 8.02
+        }
+       ]
+      },
+      {
+       "t": "You can't change the opponent in front of you. You can change how you face them.",
+       "pause": 0.88,
+       "v": {
+        "k": "say",
+        "title": "Change how you face it",
+        "look": "MUSASHI",
+        "pose": "stand",
+        "face": "calm",
+        "kw": "face",
+        "p": [
+         {
+          "n": "Sword"
+         }
+        ]
+       },
+       "file": "voice/592d778825.wav",
+       "dur": 4.815,
+       "start": 204.561,
+       "words": [
+        {
+         "w": "You",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "can't",
+         "s": 0.16,
+         "e": 0.48
+        },
+        {
+         "w": "change",
+         "s": 0.48,
+         "e": 0.95
+        },
+        {
+         "w": "the",
+         "s": 0.95,
+         "e": 1.1
+        },
+        {
+         "w": "opponent",
+         "s": 1.1,
+         "e": 1.62
+        },
+        {
+         "w": "in",
+         "s": 1.62,
+         "e": 1.72
+        },
+        {
+         "w": "front",
+         "s": 1.72,
+         "e": 2.02
+        },
+        {
+         "w": "of",
+         "s": 2.02,
+         "e": 2.13
+        },
+        {
+         "w": "you.",
+         "s": 2.13,
+         "e": 2.42
+        },
+        {
+         "w": "You",
+         "s": 2.84,
+         "e": 2.97
+        },
+        {
+         "w": "can",
+         "s": 2.97,
+         "e": 3.16
+        },
+        {
+         "w": "change",
+         "s": 3.16,
+         "e": 3.67
+        },
+        {
+         "w": "how",
+         "s": 3.67,
+         "e": 3.9
+        },
+        {
+         "w": "you",
+         "s": 3.9,
+         "e": 4.04
+        },
+        {
+         "w": "face",
+         "s": 4.04,
+         "e": 4.47
+        },
+        {
+         "w": "them.",
+         "s": 4.47,
+         "e": 4.81
+        }
+       ]
+      }
+     ],
+     "start": 180.753,
+     "end": 210.956
+    }
+   ],
+   "start": 177.453,
+   "cardEnd": 180.753,
+   "end": 210.956
+  },
+  {
+   "id": "p6",
+   "label": [
+    "Rule 6",
+    "Don't regret, learn"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Another rule from the Dokkodo: do not regret what you have done.",
+       "pause": 0.4,
+       "v": {
+        "k": "quote",
+        "q": "Do not regret what you have done.",
+        "by": "Dokkodo",
+        "look": "MUSASHI"
+       },
+       "file": "voice/5e8d28437b.wav",
+       "dur": 4.197,
+       "start": 215.256,
+       "words": [
+        {
+         "w": "Another",
+         "s": 0.1,
+         "e": 0.638
+        },
+        {
+         "w": "rule",
+         "s": 0.638,
+         "e": 1.022
+        },
+        {
+         "w": "from",
+         "s": 1.022,
+         "e": 1.253
+        },
+        {
+         "w": "the",
+         "s": 1.253,
+         "e": 1.484
+        },
+        {
+         "w": "Dokkodo:",
+         "s": 1.484,
+         "e": 2.022
+        },
+        {
+         "w": "do",
+         "s": 2.022,
+         "e": 2.252
+        },
+        {
+         "w": "not",
+         "s": 2.252,
+         "e": 2.483
+        },
+        {
+         "w": "regret",
+         "s": 2.483,
+         "e": 2.867
+        },
+        {
+         "w": "what",
+         "s": 2.867,
+         "e": 3.098
+        },
+        {
+         "w": "you",
+         "s": 3.098,
+         "e": 3.328
+        },
+        {
+         "w": "have",
+         "s": 3.328,
+         "e": 3.713
+        },
+        {
+         "w": "done.",
+         "s": 3.713,
+         "e": 4.097
+        }
+       ]
+      },
+      {
+       "t": "Musashi made mistakes. Every warrior does. But regret only keeps you stuck in a moment you can't change.",
+       "pause": 0.4,
+       "v": {
+        "k": "think",
+        "items": [
+         "if only...",
+         "why did I...?",
+         "I should have..."
+        ],
+        "kws": [
+         "mistakes",
+         "regret",
+         "change"
+        ]
+       },
+       "file": "voice/3e252590a8.wav",
+       "dur": 7.669,
+       "start": 219.853,
+       "words": [
+        {
+         "w": "Musashi",
+         "s": 0.1,
+         "e": 0.77
+        },
+        {
+         "w": "made",
+         "s": 0.77,
+         "e": 1.249
+        },
+        {
+         "w": "mistakes.",
+         "s": 1.249,
+         "e": 1.919
+        },
+        {
+         "w": "Every",
+         "s": 1.919,
+         "e": 2.59
+        },
+        {
+         "w": "warrior",
+         "s": 2.59,
+         "e": 3.068
+        },
+        {
+         "w": "does.",
+         "s": 3.068,
+         "e": 3.356
+        },
+        {
+         "w": "But",
+         "s": 3.356,
+         "e": 3.643
+        },
+        {
+         "w": "regret",
+         "s": 3.643,
+         "e": 4.122
+        },
+        {
+         "w": "only",
+         "s": 4.122,
+         "e": 4.601
+        },
+        {
+         "w": "keeps",
+         "s": 4.601,
+         "e": 4.888
+        },
+        {
+         "w": "you",
+         "s": 4.888,
+         "e": 5.175
+        },
+        {
+         "w": "stuck",
+         "s": 5.175,
+         "e": 5.462
+        },
+        {
+         "w": "in",
+         "s": 5.462,
+         "e": 5.75
+        },
+        {
+         "w": "a",
+         "s": 5.75,
+         "e": 6.037
+        },
+        {
+         "w": "moment",
+         "s": 6.037,
+         "e": 6.516
+        },
+        {
+         "w": "you",
+         "s": 6.516,
+         "e": 6.803
+        },
+        {
+         "w": "can't",
+         "s": 6.803,
+         "e": 7.09
+        },
+        {
+         "w": "change.",
+         "s": 7.09,
+         "e": 7.569
+        }
+       ]
+      },
+      {
+       "t": "Take the lesson, leave the shame, and walk forward.",
+       "pause": 0.88,
+       "v": {
+        "k": "list",
+        "title": "Instead",
+        "items": [
+         "take the lesson",
+         "leave the shame",
+         "walk forward"
+        ],
+        "mark": "check",
+        "side": "r",
+        "kws": [
+         "lesson",
+         "shame",
+         "walk"
+        ]
+       },
+       "file": "voice/ce5a4c99cc.wav",
+       "dur": 3.167,
+       "start": 227.922,
+       "words": [
+        {
+         "w": "Take",
+         "s": 0.0,
+         "e": 0.28
+        },
+        {
+         "w": "the",
+         "s": 0.28,
+         "e": 0.37
+        },
+        {
+         "w": "lesson,",
+         "s": 0.37,
+         "e": 0.98
+        },
+        {
+         "w": "leave",
+         "s": 1.22,
+         "e": 1.53
+        },
+        {
+         "w": "the",
+         "s": 1.53,
+         "e": 1.6
+        },
+        {
+         "w": "shame,",
+         "s": 1.6,
+         "e": 2.12
+        },
+        {
+         "w": "and",
+         "s": 2.12,
+         "e": 2.27
+        },
+        {
+         "w": "walk",
+         "s": 2.27,
+         "e": 2.49
+        },
+        {
+         "w": "forward.",
+         "s": 2.49,
+         "e": 3.17
+        }
+       ]
+      },
+      {
+       "t": "The past is a teacher, not a prison.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "A teacher, not a prison",
+        "mark": "underline",
+        "kw": "teacher",
+        "look": "MUSASHI"
+       },
+       "file": "voice/e631d174ee.wav",
+       "dur": 2.603,
+       "start": 231.969,
+       "words": [
+        {
+         "w": "The",
+         "s": 0.0,
+         "e": 0.14
+        },
+        {
+         "w": "past",
+         "s": 0.14,
+         "e": 0.64
+        },
+        {
+         "w": "is",
+         "s": 0.64,
+         "e": 0.75
+        },
+        {
+         "w": "a",
+         "s": 0.75,
+         "e": 0.82
+        },
+        {
+         "w": "teacher,",
+         "s": 0.82,
+         "e": 1.45
+        },
+        {
+         "w": "not",
+         "s": 1.67,
+         "e": 1.87
+        },
+        {
+         "w": "a",
+         "s": 1.87,
+         "e": 1.92
+        },
+        {
+         "w": "prison.",
+         "s": 1.92,
+         "e": 2.6
+        }
+       ]
+      }
+     ],
+     "start": 214.256,
+     "end": 236.152
+    }
+   ],
+   "start": 210.956,
+   "cardEnd": 214.256,
+   "end": 236.152
+  },
+  {
+   "id": "p7",
+   "label": [
+    "Rule 7",
+    "Master more than one thing"
+   ],
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Musashi wasn't only a fighter. He was also a painter, a sculptor and a calligrapher. His ink paintings are treasured in Japan today.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 500,
+          "look": "MUSASHI",
+          "pose": "write",
+          "face": "calm"
+         }
+        ],
+        "props": [
+         {
+          "n": "Easel",
+          "kw": "painter",
+          "x": 1000,
+          "y": 860
+         },
+         {
+          "n": "Bamboo",
+          "s": 0.6,
+          "kw": "ink",
+          "x": 1450,
+          "y": 860
+         },
+         {
+          "n": "Scroll",
+          "w": 420,
+          "h": 140,
+          "kw": "calligrapher",
+          "x": 1250,
+          "y": 300
+         }
+        ],
+        "title": "",
+        "kw": "painter"
+       },
+       "file": "voice/00ef1be91d.wav",
+       "dur": 9.824,
+       "start": 240.452,
+       "words": [
+        {
+         "w": "Musashi",
+         "s": 0.1,
+         "e": 0.767
+        },
+        {
+         "w": "wasn't",
+         "s": 0.767,
+         "e": 1.053
+        },
+        {
+         "w": "only",
+         "s": 1.053,
+         "e": 1.529
+        },
+        {
+         "w": "a",
+         "s": 1.529,
+         "e": 1.815
+        },
+        {
+         "w": "fighter.",
+         "s": 1.815,
+         "e": 2.292
+        },
+        {
+         "w": "He",
+         "s": 2.292,
+         "e": 2.577
+        },
+        {
+         "w": "was",
+         "s": 2.577,
+         "e": 2.863
+        },
+        {
+         "w": "also",
+         "s": 2.863,
+         "e": 3.34
+        },
+        {
+         "w": "a",
+         "s": 3.34,
+         "e": 3.626
+        },
+        {
+         "w": "painter,",
+         "s": 3.626,
+         "e": 4.102
+        },
+        {
+         "w": "a",
+         "s": 4.102,
+         "e": 4.388
+        },
+        {
+         "w": "sculptor",
+         "s": 4.388,
+         "e": 4.864
+        },
+        {
+         "w": "and",
+         "s": 4.864,
+         "e": 5.15
+        },
+        {
+         "w": "a",
+         "s": 5.15,
+         "e": 5.436
+        },
+        {
+         "w": "calligrapher.",
+         "s": 5.436,
+         "e": 6.294
+        },
+        {
+         "w": "His",
+         "s": 6.294,
+         "e": 6.58
+        },
+        {
+         "w": "ink",
+         "s": 6.58,
+         "e": 6.865
+        },
+        {
+         "w": "paintings",
+         "s": 6.865,
+         "e": 7.342
+        },
+        {
+         "w": "are",
+         "s": 7.342,
+         "e": 7.818
+        },
+        {
+         "w": "treasured",
+         "s": 7.818,
+         "e": 8.485
+        },
+        {
+         "w": "in",
+         "s": 8.485,
+         "e": 8.771
+        },
+        {
+         "w": "Japan",
+         "s": 8.771,
+         "e": 9.248
+        },
+        {
+         "w": "today.",
+         "s": 9.248,
+         "e": 9.724
+        }
+       ]
+      },
+      {
+       "t": "He believed the principles of one art could teach you about all the others.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "One art teaches all",
+        "pose": "present",
+        "face": "smile",
+        "look": "MUSASHI",
+        "kw": "principles"
+       },
+       "file": "voice/b555e126e4.wav",
+       "dur": 4.706,
+       "start": 250.676,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.15
+        },
+        {
+         "w": "believed",
+         "s": 0.15,
+         "e": 0.67
+        },
+        {
+         "w": "the",
+         "s": 0.67,
+         "e": 0.77
+        },
+        {
+         "w": "principles",
+         "s": 0.77,
+         "e": 1.47
+        },
+        {
+         "w": "of",
+         "s": 1.47,
+         "e": 1.61
+        },
+        {
+         "w": "one",
+         "s": 1.61,
+         "e": 1.91
+        },
+        {
+         "w": "art",
+         "s": 1.91,
+         "e": 2.29
+        },
+        {
+         "w": "could",
+         "s": 2.29,
+         "e": 2.51
+        },
+        {
+         "w": "teach",
+         "s": 2.51,
+         "e": 2.87
+        },
+        {
+         "w": "you",
+         "s": 2.87,
+         "e": 3.06
+        },
+        {
+         "w": "about",
+         "s": 3.3,
+         "e": 3.61
+        },
+        {
+         "w": "all",
+         "s": 3.61,
+         "e": 3.93
+        },
+        {
+         "w": "the",
+         "s": 3.93,
+         "e": 4.09
+        },
+        {
+         "w": "others.",
+         "s": 4.09,
+         "e": 4.71
+        }
+       ]
+      },
+      {
+       "t": "Don't be just one thing. Learn widely. A curious mind is a sharper sword.",
+       "pause": 0.88,
+       "v": {
+        "k": "word",
+        "w": "Learn widely",
+        "sub": "a curious mind is a sharper sword",
+        "mark": "circle",
+        "kw": "learn",
+        "look": "MUSASHI"
+       },
+       "file": "voice/5b00d63c7b.wav",
+       "dur": 5.324,
+       "start": 255.782,
+       "words": [
+        {
+         "w": "Don't",
+         "s": 0.0,
+         "e": 0.17
+        },
+        {
+         "w": "be",
+         "s": 0.17,
+         "e": 0.29
+        },
+        {
+         "w": "just",
+         "s": 0.29,
+         "e": 0.58
+        },
+        {
+         "w": "one",
+         "s": 0.58,
+         "e": 0.84
+        },
+        {
+         "w": "thing.",
+         "s": 0.84,
+         "e": 1.3
+        },
+        {
+         "w": "Learn",
+         "s": 1.62,
+         "e": 1.94
+        },
+        {
+         "w": "widely.",
+         "s": 1.94,
+         "e": 2.6
+        },
+        {
+         "w": "A",
+         "s": 3.01,
+         "e": 3.07
+        },
+        {
+         "w": "curious",
+         "s": 3.07,
+         "e": 3.57
+        },
+        {
+         "w": "mind",
+         "s": 3.57,
+         "e": 4.05
+        },
+        {
+         "w": "is",
+         "s": 4.05,
+         "e": 4.18
+        },
+        {
+         "w": "a",
+         "s": 4.18,
+         "e": 4.22
+        },
+        {
+         "w": "sharper",
+         "s": 4.22,
+         "e": 4.71
+        },
+        {
+         "w": "sword.",
+         "s": 4.71,
+         "e": 5.32
+        }
+       ]
+      },
+      {
+       "t": "A runner who also paints, a coder who also cooks. Different skills sharpen each other.",
+       "pause": 0.88,
+       "v": {
+        "k": "vs",
+        "l": [
+         "runner who paints",
+         "smile",
+         "run",
+         null
+        ],
+        "r": [
+         "coder who cooks",
+         "smile",
+         "hold",
+         "CURLY"
+        ],
+        "kwl": "runner",
+        "kwr": "coder",
+        "lc": "ink",
+        "rc": "ink"
+       },
+       "file": "voice/5e1750e8ac.wav",
+       "dur": 6.036,
+       "start": 261.986,
+       "words": [
+        {
+         "w": "A",
+         "s": 0.0,
+         "e": 0.1
+        },
+        {
+         "w": "runner",
+         "s": 0.1,
+         "e": 0.51
+        },
+        {
+         "w": "who",
+         "s": 0.51,
+         "e": 0.69
+        },
+        {
+         "w": "also",
+         "s": 0.69,
+         "e": 1.07
+        },
+        {
+         "w": "paints,",
+         "s": 1.07,
+         "e": 1.6
+        },
+        {
+         "w": "a",
+         "s": 1.83,
+         "e": 1.91
+        },
+        {
+         "w": "coder",
+         "s": 1.91,
+         "e": 2.44
+        },
+        {
+         "w": "who",
+         "s": 2.44,
+         "e": 2.61
+        },
+        {
+         "w": "also",
+         "s": 2.61,
+         "e": 2.99
+        },
+        {
+         "w": "cooks.",
+         "s": 2.99,
+         "e": 3.56
+        },
+        {
+         "w": "Different",
+         "s": 4.01,
+         "e": 4.41
+        },
+        {
+         "w": "skills",
+         "s": 4.41,
+         "e": 4.9
+        },
+        {
+         "w": "sharpen",
+         "s": 4.9,
+         "e": 5.38
+        },
+        {
+         "w": "each",
+         "s": 5.38,
+         "e": 5.6
+        },
+        {
+         "w": "other.",
+         "s": 5.6,
+         "e": 6.04
+        }
+       ]
+      }
+     ],
+     "start": 239.452,
+     "end": 269.602
+    }
+   ],
+   "start": 236.152,
+   "cardEnd": 239.452,
+   "end": 269.602
+  },
+  {
+   "id": "close",
+   "label": null,
+   "scenes": [
+    {
+     "lines": [
+      {
+       "t": "Musashi spent his last years in a cave, writing The Book of Five Rings. He died in 1645.",
+       "pause": 0.4,
+       "v": {
+        "k": "fig",
+        "figs": [
+         {
+          "x": 800,
+          "look": "MUSASHI",
+          "pose": "write",
+          "face": "calm",
+          "kw": "cave"
+         }
+        ],
+        "props": [
+         {
+          "n": "Rock",
+          "w": 900,
+          "h": 420,
+          "kw": "cave",
+          "x": 960,
+          "y": 860
+         },
+         {
+          "n": "Candle",
+          "x": 1250,
+          "y": 860
+         }
+        ],
+        "title": "1645",
+        "tx": 1550,
+        "ty": 250,
+        "kw": "died"
+       },
+       "file": "voice/4920606452.wav",
+       "dur": 9.091,
+       "start": 270.602,
+       "words": [
+        {
+         "w": "Musashi",
+         "s": 0.1,
+         "e": 1.12
+        },
+        {
+         "w": "spent",
+         "s": 1.12,
+         "e": 1.558
+        },
+        {
+         "w": "his",
+         "s": 1.558,
+         "e": 1.995
+        },
+        {
+         "w": "last",
+         "s": 1.995,
+         "e": 2.432
+        },
+        {
+         "w": "years",
+         "s": 2.432,
+         "e": 2.869
+        },
+        {
+         "w": "in",
+         "s": 2.869,
+         "e": 3.307
+        },
+        {
+         "w": "a",
+         "s": 3.307,
+         "e": 3.744
+        },
+        {
+         "w": "cave,",
+         "s": 3.744,
+         "e": 4.473
+        },
+        {
+         "w": "writing",
+         "s": 4.473,
+         "e": 5.201
+        },
+        {
+         "w": "The",
+         "s": 5.201,
+         "e": 5.639
+        },
+        {
+         "w": "Book",
+         "s": 5.639,
+         "e": 6.076
+        },
+        {
+         "w": "of",
+         "s": 6.076,
+         "e": 6.513
+        },
+        {
+         "w": "Five",
+         "s": 6.513,
+         "e": 7.242
+        },
+        {
+         "w": "Rings.",
+         "s": 7.242,
+         "e": 7.679
+        },
+        {
+         "w": "He",
+         "s": 7.679,
+         "e": 8.116
+        },
+        {
+         "w": "died",
+         "s": 8.116,
+         "e": 8.554
+        },
+        {
+         "w": "in 1645.",
+         "s": 8.554,
+         "e": 8.991
+        }
+       ]
+      },
+      {
+       "t": "His greatest weapon was never the sword. It was his discipline, his patience and his calm.",
+       "pause": 0.4,
+       "v": {
+        "k": "list",
+        "title": "His real weapons",
+        "items": [
+         "discipline",
+         "patience",
+         "calm"
+        ],
+        "mark": "check",
+        "look": "MUSASHI",
+        "kws": [
+         "discipline",
+         "patience",
+         "calm"
+        ]
+       },
+       "file": "voice/714d90a98a.wav",
+       "dur": 6.034,
+       "start": 280.093,
+       "words": [
+        {
+         "w": "His",
+         "s": 0.0,
+         "e": 0.2
+        },
+        {
+         "w": "greatest",
+         "s": 0.2,
+         "e": 0.69
+        },
+        {
+         "w": "weapon",
+         "s": 0.69,
+         "e": 1.09
+        },
+        {
+         "w": "was",
+         "s": 1.09,
+         "e": 1.33
+        },
+        {
+         "w": "never",
+         "s": 1.33,
+         "e": 1.62
+        },
+        {
+         "w": "the",
+         "s": 1.62,
+         "e": 1.73
+        },
+        {
+         "w": "sword.",
+         "s": 1.73,
+         "e": 2.35
+        },
+        {
+         "w": "It",
+         "s": 2.82,
+         "e": 2.91
+        },
+        {
+         "w": "was",
+         "s": 2.91,
+         "e": 3.12
+        },
+        {
+         "w": "his",
+         "s": 3.12,
+         "e": 3.29
+        },
+        {
+         "w": "discipline,",
+         "s": 3.29,
+         "e": 4.22
+        },
+        {
+         "w": "his",
+         "s": 4.22,
+         "e": 4.41
+        },
+        {
+         "w": "patience",
+         "s": 4.41,
+         "e": 5.12
+        },
+        {
+         "w": "and",
+         "s": 5.12,
+         "e": 5.26
+        },
+        {
+         "w": "his",
+         "s": 5.26,
+         "e": 5.4
+        },
+        {
+         "w": "calm.",
+         "s": 5.4,
+         "e": 6.03
+        }
+       ]
+      },
+      {
+       "t": "He lived by the sword, but he's remembered for his mind.",
+       "pause": 0.4,
+       "v": {
+        "k": "say",
+        "title": "Remembered for his mind",
+        "look": "MUSASHI",
+        "pose": "write",
+        "face": "calm",
+        "kw": "mind",
+        "p": [
+         {
+          "n": "Brain"
+         }
+        ]
+       },
+       "file": "voice/3c611628da.wav",
+       "dur": 3.601,
+       "start": 286.527,
+       "words": [
+        {
+         "w": "He",
+         "s": 0.0,
+         "e": 0.16
+        },
+        {
+         "w": "lived",
+         "s": 0.16,
+         "e": 0.51
+        },
+        {
+         "w": "by",
+         "s": 0.51,
+         "e": 0.77
+        },
+        {
+         "w": "the",
+         "s": 0.77,
+         "e": 0.88
+        },
+        {
+         "w": "sword,",
+         "s": 0.88,
+         "e": 1.47
+        },
+        {
+         "w": "but",
+         "s": 1.47,
+         "e": 1.84
+        },
+        {
+         "w": "he's",
+         "s": 1.84,
+         "e": 2.1
+        },
+        {
+         "w": "remembered",
+         "s": 2.1,
+         "e": 2.64
+        },
+        {
+         "w": "for",
+         "s": 2.64,
+         "e": 2.81
+        },
+        {
+         "w": "his",
+         "s": 2.81,
+         "e": 2.96
+        },
+        {
+         "w": "mind.",
+         "s": 2.96,
+         "e": 3.6
+        }
+       ]
+      },
+      {
+       "t": "Train every day. Cut what's useless. And walk your own path, even when you walk it alone.",
+       "pause": 1.12,
+       "v": {
+        "k": "path",
+        "from": "today",
+        "to": "your path",
+        "look": "MUSASHI",
+        "title": "walk your own path"
+       },
+       "file": "voice/c4af0be49c.wav",
+       "dur": 6.142,
+       "start": 290.528,
+       "words": [
+        {
+         "w": "Train",
+         "s": 0.0,
+         "e": 0.39
+        },
+        {
+         "w": "every",
+         "s": 0.39,
+         "e": 0.69
+        },
+        {
+         "w": "day.",
+         "s": 0.69,
+         "e": 1.16
+        },
+        {
+         "w": "Cut",
+         "s": 1.54,
+         "e": 1.73
+        },
+        {
+         "w": "what's",
+         "s": 1.73,
+         "e": 2.04
+        },
+        {
+         "w": "useless.",
+         "s": 2.04,
+         "e": 2.68
+        },
+        {
+         "w": "And",
+         "s": 2.96,
+         "e": 3.14
+        },
+        {
+         "w": "walk",
+         "s": 3.14,
+         "e": 3.37
+        },
+        {
+         "w": "your",
+         "s": 3.37,
+         "e": 3.54
+        },
+        {
+         "w": "own",
+         "s": 3.54,
+         "e": 3.81
+        },
+        {
+         "w": "path,",
+         "s": 3.81,
+         "e": 4.34
+        },
+        {
+         "w": "even",
+         "s": 4.34,
+         "e": 4.69
+        },
+        {
+         "w": "when",
+         "s": 4.69,
+         "e": 4.84
+        },
+        {
+         "w": "you",
+         "s": 4.84,
+         "e": 4.96
+        },
+        {
+         "w": "walk",
+         "s": 4.96,
+         "e": 5.34
+        },
+        {
+         "w": "it",
+         "s": 5.34,
+         "e": 5.46
+        },
+        {
+         "w": "alone.",
+         "s": 5.46,
+         "e": 6.14
+        }
+       ]
+      }
+     ],
+     "start": 269.602,
+     "end": 298.49
+    }
+   ],
+   "start": 269.602,
+   "end": 298.49
+  }
+ ],
+ "outroStart": 298.49,
+ "total": 305.99
+}
